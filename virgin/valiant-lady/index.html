@@ -89,7 +89,7 @@ a{color:#1b1b1b}a:hover{color:#8a6d2c}
 </div>
 
 <sc-if value="{{showSailings}}" hint-placeholder-val="{{ false }}">
-<div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;background:#f5f3ef;border-radius:14px;padding:14px 20px;margin-bottom:28px;font-size:14px;color:#444"><b style="font-size:12px;letter-spacing:.1em;color:#161616">HOW PRICING WORKS</b><span>Per person</span><span>·</span><span>Based on 2 guests sharing a stateroom</span><span>·</span><span>Taxes &amp; port fees extra</span><span>·</span><span>Sample sailings and prices for this mockup</span></div>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;background:#f5f3ef;border-radius:14px;padding:14px 20px;margin-bottom:28px;font-size:14px;color:#444"><b style="font-size:12px;letter-spacing:.1em;color:#161616">HOW PRICING WORKS</b><span>Per person</span><span>·</span><span>Based on 2 sailors sharing a cabin</span><span>·</span><span>Taxes &amp; port fees extra</span><span>·</span><span>Sample sailings and prices for this mockup</span></div>
 <h3 style="margin:0 0 14px;font-family:'Fjalla One',Arial,sans-serif;font-weight:400;font-size:22px;letter-spacing:.04em">UPCOMING SAILINGS</h3>
 <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-bottom:36px">
 <sc-for list="{{sailHoliday}}" as="sl" hint-placeholder-count="4">
@@ -108,7 +108,7 @@ a{color:#1b1b1b}a:hover{color:#8a6d2c}
 </sc-for>
 </div>
 
-<p style="margin:0;font-size:14px;color:#555">Don't see your dates? Ryan can check every Valiant Lady sailing and confirm the live fare, stateroom and perks. <a href="https://calendar.app.google/tvFMJVp1KqiW3yre7" style="color:#161616;font-weight:700">Book a call →</a></p>
+<p style="margin:0;font-size:14px;color:#555">Don't see your dates? Ryan can check every Valiant Lady sailing and confirm the live fare, cabin and perks. <a href="https://calendar.app.google/tvFMJVp1KqiW3yre7" style="color:#161616;font-weight:700">Book a call →</a></p>
 </sc-if>
 
 <sc-if value="{{showDecks}}" hint-placeholder-val="{{ true }}">
@@ -170,7 +170,7 @@ a{color:#1b1b1b}a:hover{color:#8a6d2c}
 </sc-if>
 
 <sc-if value="{{showRooms}}" hint-placeholder-val="{{ false }}">
-<sc-if value="{{hasRoomP}}" hint-placeholder-val="{{ true }}"><p style="margin:0 0 10px;font-family:'Fjalla One',Arial,sans-serif;font-size:18px;letter-spacing:.05em">A LOOK INSIDE THE STATEROOMS</p>
+<sc-if value="{{hasRoomP}}" hint-placeholder-val="{{ true }}"><p style="margin:0 0 10px;font-family:'Fjalla One',Arial,sans-serif;font-size:18px;letter-spacing:.05em">A LOOK INSIDE THE CABINS</p>
 <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:26px">
 <sc-for list="{{roomPics}}" as="ph" hint-placeholder-count="6">
 <figure style="margin:0"><img src="{{ph.src}}" alt="{{ph.cap}}" loading="lazy" style="display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px"><figcaption style="margin-top:6px;font-size:13px;color:#444">{{ph.cap}}</figcaption></figure>
@@ -181,7 +181,7 @@ a{color:#1b1b1b}a:hover{color:#8a6d2c}
 <div style="background:#f5f3ef;border-radius:12px;padding:16px"><b style="display:block;font-family:'Fjalla One',Arial,sans-serif;font-weight:400;font-size:32px">{{m.v}}</b><span style="font-size:14px;color:#555">{{m.l}}</span></div>
 </sc-for>
 </div>
-<p style="margin:0 0 24px;font-size:13px;color:#666">Approximate stateroom counts by type.</p>
+<p style="margin:0 0 24px;font-size:13px;color:#666">Cabin counts by type, from Virgin’s deck plans.</p>
 <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:28px">
 <div style="border:1px solid #e4e0d8;border-radius:12px;padding:16px"><p style="margin:0 0 6px;font-family:'Fjalla One',Arial,sans-serif;font-size:18px">THE INSIDER</p><p style="margin:0;font-size:14px;line-height:1.55;color:#444">Cozy, clever and the best value, with mood lighting in place of a window.</p></div>
 <div style="border:1px solid #e4e0d8;border-radius:12px;padding:16px"><p style="margin:0 0 6px;font-family:'Fjalla One',Arial,sans-serif;font-size:18px">SEA VIEW</p><p style="margin:0;font-size:14px;line-height:1.55;color:#444">A big porthole window and the same smart design.</p></div>
