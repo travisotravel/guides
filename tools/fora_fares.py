@@ -22,6 +22,7 @@ FILES = {
 CAT = {
     'Virgin Voyages': {'Inside': 'Insider cabin', 'Outside': 'Sea View cabin', 'Balcony': 'Sea Terrace cabin', 'Suite': 'RockStar Suite'},
     'Explora Journeys': {'Inside': 'suite', 'Outside': 'suite', 'Balcony': 'suite', 'Suite': 'suite'},
+    'Celebrity Cruises': {'Inside': 'Inside stateroom', 'Outside': 'Ocean View stateroom', 'Balcony': 'Veranda stateroom', 'Suite': 'Retreat suite'},
 }
 DEFCAT = {'Inside': 'Inside stateroom', 'Outside': 'Oceanview stateroom', 'Balcony': 'Verandah stateroom', 'Suite': 'Suite'}
 
