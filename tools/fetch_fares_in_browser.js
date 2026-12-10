@@ -5,7 +5,7 @@
 // traviso-fora-fares.json (per person, double occupancy, incl. taxes & fees).
 (async () => {
   const sleep = ms => new Promise(r => setTimeout(r, ms));
-  const LINES = { 4: 'Disney Cruise Line', 8807: 'Virgin Voyages', 9204: 'Explora Journeys', 2: 'Celebrity Cruises', 8112: 'Viking River', 8175: 'Viking Ocean', 9072: 'Viking Expeditions' };
+  const LINES = { 4: 'Disney Cruise Line', 8807: 'Virgin Voyages', 9204: 'Explora Journeys', 2: 'Celebrity Cruises', 8112: 'Viking River', 8175: 'Viking Ocean', 9072: 'Viking Expeditions', 8: 'Royal Caribbean', 6: 'Norwegian Cruise Line' };
   // Viking results carry no ship names; tools/fora_fares.py names each ship from its sailing code.
   const SHIPS = {
     32: 'Disney Magic', 33: 'Disney Wonder', 13259: 'Disney Dream', 13372: 'Disney Fantasy', 15090: 'Disney Wish',
@@ -13,6 +13,9 @@
     14477: 'Scarlet Lady', 14803: 'Valiant Lady', 15065: 'Resilient Lady', 15182: 'Brilliant Lady',
     15110: 'Explora I', 15241: 'Explora II', 15447: 'Explora III', 15539: 'Explora IV', 15581: 'Explora V', 15651: 'Explora VI',
     13858: 'Celebrity Edge', 14393: 'Celebrity Apex', 14948: 'Celebrity Beyond', 15141: 'Celebrity Ascent', 15336: 'Celebrity Xcel', 14014: 'Celebrity Flora',
+    1191: 'Oasis of the Seas', 13233: 'Allure of the Seas', 13716: 'Harmony of the Seas', 13825: 'Symphony of the Seas', 14719: 'Wonder of the Seas',
+    15128: 'Icon of the Seas', 15215: 'Utopia of the Seas', 15330: 'Star of the Seas', 15469: 'Legend of the Seas',
+    15089: 'Norwegian Prima', 15159: 'Norwegian Viva', 15329: 'Norwegian Aqua', 15413: 'Norwegian Luna',
   };
   // 1. capture the planner's own search request (headers carry the session)
   let cap = null;

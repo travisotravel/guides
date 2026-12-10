@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <title>Cruises | Traviso Travel</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Find your perfect cruise with Traviso Travel: Disney, Virgin Voyages, Viking, Celebrity and Explora, with perks when you book with Ryan.">
+<meta name="description" content="Find your perfect cruise with Traviso Travel: Disney, Royal Caribbean, Norwegian, Virgin Voyages, Viking, Celebrity and Explora, with perks when you book with Ryan.">
 <link rel="canonical" href="https://guides.travisotravel.com/cruises/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Cruises | Traviso Travel">
-<meta property="og:description" content="Find your perfect cruise with Traviso Travel: Disney, Virgin Voyages, Viking, Celebrity and Explora, with perks when you book with Ryan.">
+<meta property="og:description" content="Find your perfect cruise with Traviso Travel: Disney, Royal Caribbean, Norwegian, Virgin Voyages, Viking, Celebrity and Explora, with perks when you book with Ryan.">
 <meta property="og:url" content="https://guides.travisotravel.com/cruises/">
 <meta property="og:image" content="https://guides.travisotravel.com/assets/img/ship-53fe38.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -98,10 +98,18 @@ a{color:#1b1b1b}a:hover{color:#8a6d2c}
 <section style="padding:72px 48px">
 <div style="max-width:1200px;margin:0 auto">
 <h2 style="margin:0 0 24px;font-family:'Fjalla One',Arial,sans-serif;font-weight:400;font-size:30px;letter-spacing:.04em">BROWSE BY CRUISE LINE</h2>
-<div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px">
+<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px">
 <a href="/disney/" style="display:flex;flex-direction:column;text-decoration:none;color:#1b1b1b;border:1px solid #e4e0d8;border-radius:12px;overflow:hidden">
 <img src="/assets/img/ship-46b4ef.webp" alt="Disney Fantasy at sea" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block">
 <div style="padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Fjalla One',Arial,sans-serif;font-size:22px">DISNEY CRUISE LINE</span><span style="font-size:14px;line-height:1.5;color:#444">Nine ships of family magic, Broadway-style shows and Disney's private islands.</span><span style="font-family:'Fjalla One',Arial,sans-serif;font-size:13px;letter-spacing:.08em;color:#8a6d2c">SHIP &amp; DECK GUIDE →</span></div>
+</a>
+<a href="/royal-caribbean/" style="display:flex;flex-direction:column;text-decoration:none;color:#1b1b1b;border:1px solid #e4e0d8;border-radius:12px;overflow:hidden">
+<img src="/assets/img/rc-icon-031-cd7087.webp" alt="Icon of the Seas at sea" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block">
+<div style="padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Fjalla One',Arial,sans-serif;font-size:22px">ROYAL CARIBBEAN</span><span style="font-size:14px;line-height:1.5;color:#444">The biggest ships at sea: Icon and Oasis Class, with waterparks, Central Park and Perfect Day at CocoCay.</span><span style="font-family:'Fjalla One',Arial,sans-serif;font-size:13px;letter-spacing:.08em;color:#8a6d2c">SHIP &amp; DECK GUIDE →</span></div>
+</a>
+<a href="/norwegian/" style="display:flex;flex-direction:column;text-decoration:none;color:#1b1b1b;border:1px solid #e4e0d8;border-radius:12px;overflow:hidden">
+<img src="/assets/img/ncl-prima-040-87857c.webp" alt="Norwegian Prima at sea" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block">
+<div style="padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Fjalla One',Arial,sans-serif;font-size:22px">NORWEGIAN CRUISE LINE</span><span style="font-size:14px;line-height:1.5;color:#444">Freestyle cruising on the new Prima Class, with Indulge Food Hall and The Haven.</span><span style="font-family:'Fjalla One',Arial,sans-serif;font-size:13px;letter-spacing:.08em;color:#8a6d2c">SHIP &amp; DECK GUIDE →</span></div>
 </a>
 <a href="/virgin/" style="display:flex;flex-direction:column;text-decoration:none;color:#1b1b1b;border:1px solid #e4e0d8;border-radius:12px;overflow:hidden">
 <img src="/assets/img/vv-000-d88f9e.webp" alt="Scarlet Lady at sea" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block">
@@ -183,6 +191,11 @@ class Component extends DCLogic {
       { line:'Virgin', title:'Scarlet Lady, 4- or 5-night Caribbean', why:'Adults-only (18+), no buffets and 20+ eateries included, on short sailings from Miami.', t:['couple','solo','friends','resort','caribbean','short'], bg:img('/assets/img/vv-000-d88f9e.webp'), href:'/virgin/scarlet-lady/', cta:'Explore Scarlet Lady' },
       { line:'Virgin', title:'Valiant Lady, a week from San Juan', why:'Seven nights of Caribbean ports on an adults-only ship with Sea Terrace cabins and hammocks.', t:['couple','solo','friends','resort','caribbean','week'], bg:img('/assets/img/vv-033-655096.webp'), href:'/virgin/valiant-lady/', cta:'Explore Valiant Lady' },
       { line:'Virgin', title:'Resilient Lady, Mediterranean summer', why:'Longer, port-heavy Europe sailings with an adults-only crowd and all restaurants included.', t:['couple','solo','friends','resort','europe','week','long'], bg:img('/assets/img/vv-064-e1fd27.webp'), href:'/virgin/resilient-lady/', cta:'Explore Resilient Lady' },
+      { line:'Royal Caribbean', title:'Utopia of the Seas, 3- or 4-night Bahamas', why:'Short getaways from Port Canaveral with Perfect Day at CocoCay, the AquaTheater and the Boardwalk.', t:['family','friends','multigen','magic','resort','caribbean','short'], bg:img('/assets/img/rc-utopia-108-79d3c0.webp'), href:'/royal-caribbean/utopia-of-the-seas/', cta:'Explore Utopia of the Seas' },
+      { line:'Royal Caribbean', title:'Icon or Star of the Seas, Caribbean week', why:'The biggest ships at sea: Category 6 waterpark, Surfside for little ones and Perfect Day at CocoCay.', t:['family','friends','multigen','magic','resort','caribbean','week'], bg:img('/assets/img/rc-icon-031-cd7087.webp'), href:'/royal-caribbean/star-of-the-seas/', cta:'Explore Star of the Seas' },
+      { line:'Royal Caribbean', title:'Wonder of the Seas, Caribbean week', why:'Oasis Class with Central Park, the Boardwalk, the Ultimate Abyss and a Suite Neighborhood.', t:['family','friends','multigen','resort','caribbean','week'], bg:img('/assets/img/rc-wonder-112-2a1b43.webp'), href:'/royal-caribbean/wonder-of-the-seas/', cta:'Explore Wonder of the Seas' },
+      { line:'NCL', title:'Norwegian Aqua, Caribbean week', why:'The Aqua Slidecoaster, Indulge Food Hall and The Haven, on NCL’s Prima Plus ship.', t:['family','couple','friends','multigen','resort','caribbean','week'], bg:img('/assets/img/ncl-aqua-001-0048d5.webp'), href:'/norwegian/aqua/', cta:'Explore Norwegian Aqua' },
+      { line:'NCL', title:'Norwegian Viva, Mediterranean', why:'Port-rich Europe on a new Prima Class ship with lots of included dining.', t:['couple','solo','friends','multigen','resort','europe','week'], bg:img('/assets/img/ncl-viva-056-df1c60.webp'), href:'/norwegian/viva/', cta:'Explore Norwegian Viva' },
       { line:'Celebrity', title:'Celebrity Xcel, Caribbean week', why:'Celebrity’s newest Edge Series ship: modern design, great dining and a resort feel.', t:['couple','friends','multigen','resort','caribbean','week'], href:'/celebrity/xcel/', cta:'Explore Celebrity Xcel' },
       { line:'Celebrity', title:'Celebrity Edge Series, Mediterranean', why:'Seven- to eleven-night Europe sailings on Celebrity’s most modern ships.', t:['couple','solo','friends','multigen','resort','europe','week','long'], href:'/celebrity/', cta:'Explore the Edge Series' },
       { line:'Celebrity', title:'Celebrity Flora, Galápagos', why:'A small expedition ship built for the Galápagos, with naturalist-led landings.', t:['couple','multigen','wild','far','week'], href:'#', cta:'Celebrity guide coming soon' },
@@ -193,7 +206,7 @@ class Component extends DCLogic {
       { line:'Viking', title:'Viking Ocean, Scandinavia & Northern Europe', why:'Small ocean ships, culture-rich ports and a quiet, adult atmosphere.', t:['couple','solo','friends','luxury','river','europe','long'], href:'/viking/', cta:'Explore Viking Ocean', adults:true },
       { line:'Viking', title:'Viking Expedition, Antarctica or the Arctic', why:'Purpose-built expedition ships for the ends of the earth.', t:['couple','solo','wild','far','long'], href:'/viking/expedition/octantis/', cta:'Explore Viking Octantis', adults:true }
     ];
-    const tints = { Disney:'#e9e5dc', Celebrity:'#dfe6ea', Explora:'#e8e1d6', Viking:'#e2e6df', Virgin:'#f0dfdf' };
+    const tints = { Disney:'#e9e5dc', 'Royal Caribbean':'#dde3ee', NCL:'#e6e0ea', Celebrity:'#dfe6ea', Explora:'#e8e1d6', Viking:'#e2e6df', Virgin:'#f0dfdf' };
     const want = [st.who, st.style, st.where, st.len];
     const scored = M.map((m) => { let s = 0; want.forEach((w, i) => { if (m.t.includes(w)) s += [3, 4, 3, 1][i]; }); if (m.adults && st.who === 'family') s -= 10; return { ...m, s }; }).sort((a, b) => b.s - a.s).slice(0, 3);
     const results = scored.map((m, i) => ({ line: m.line, title: m.title, why: m.why + (m.adults ? ' Adults only.' : ''), href: m.href, cta: m.cta, bg: m.bg || 'none', tint: tints[m.line], match: i === 0 ? 'BEST MATCH' : 'ALSO GREAT', offer: (m.line === 'Disney' && /Bahamas|Caribbean/.test(m.title)) ? ' · OFFER: FREE PARK TICKETS' : '' }));

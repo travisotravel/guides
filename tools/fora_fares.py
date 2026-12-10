@@ -49,6 +49,12 @@ FILES = {
     'Viking Saigon': 'VikingSaigon',
     'Viking Tonle': 'VikingTonle',
     'Viking Brahmaputra & Ganges': 'VikingIndia',
+    # Royal Caribbean: Icon and Oasis classes
+    'Icon of the Seas': 'RCIcon', 'Star of the Seas': 'RCStar', 'Legend of the Seas': 'RCLegend',
+    'Utopia of the Seas': 'RCUtopia', 'Wonder of the Seas': 'RCWonder', 'Symphony of the Seas': 'RCSymphony',
+    'Harmony of the Seas': 'RCHarmony', 'Allure of the Seas': 'RCAllure', 'Oasis of the Seas': 'RCOasis',
+    # Norwegian Cruise Line: Prima class
+    'Norwegian Prima': 'NCLPrima', 'Norwegian Viva': 'NCLViva', 'Norwegian Aqua': 'NCLAqua', 'Norwegian Luna': 'NCLLuna',
 }
 CAT = {
     'Virgin Voyages': {'Inside': 'Insider cabin', 'Outside': 'Sea View cabin', 'Balcony': 'Sea Terrace cabin', 'Suite': 'RockStar Suite'},
@@ -57,6 +63,8 @@ CAT = {
     'Viking Ocean': {'Inside': 'Veranda stateroom', 'Outside': 'Veranda stateroom', 'Balcony': 'Veranda stateroom', 'Suite': 'Penthouse or suite'},
     'Viking Expeditions': {'Inside': 'Nordic Balcony', 'Outside': 'Nordic Balcony', 'Balcony': 'Nordic Balcony', 'Suite': 'Nordic Penthouse or suite'},
     'Celebrity Cruises': {'Inside': 'Inside stateroom', 'Outside': 'Ocean View stateroom', 'Balcony': 'Veranda stateroom', 'Suite': 'Retreat suite'},
+    'Royal Caribbean': {'Inside': 'Interior stateroom', 'Outside': 'Ocean View stateroom', 'Balcony': 'Balcony stateroom', 'Suite': 'suite'},
+    'Norwegian Cruise Line': {'Inside': 'Inside stateroom', 'Outside': 'Oceanview stateroom', 'Balcony': 'Balcony stateroom', 'Suite': 'suite'},
 }
 DEFCAT = {'Inside': 'Inside stateroom', 'Outside': 'Oceanview stateroom', 'Balcony': 'Verandah stateroom', 'Suite': 'Suite'}
 
