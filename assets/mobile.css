@@ -1,0 +1,68 @@
+/* Traviso cruise guides: phone and small-tablet layout.
+   The pages are built with inline styles, so these rules use attribute selectors and !important. */
+@media (max-width: 760px) {
+  html, body { overflow-x: hidden; -webkit-text-size-adjust: 100%; }
+  img { max-width: 100%; }
+
+  /* Header: logo on top, nav and button in one tidy row */
+  header[style] { padding: 12px 16px !important; gap: 10px 14px !important; justify-content: center !important; }
+  header[style] > a[style*="font-size:34px"] { order: -1; width: 100%; text-align: center; font-size: 22px !important; padding: 3px 10px !important; box-sizing: border-box; max-width: 240px; margin: 0 auto; }
+  header[style] > nav[style] { gap: 16px !important; font-size: 12px !important; justify-content: center; width: 100%; }
+  header[style] > a[style*="border-radius:999px"] { padding: 8px 18px !important; font-size: 12px !important; }
+  div[style*="background:#302c2c"] { font-size: 12px !important; padding: 8px 12px !important; }
+
+  /* Side padding */
+  section[style], footer[style], div[style*="padding:0 48px"], div[style*="padding:48px"], div[style*="48px 48px"], div[style*="padding:40px 48px"], div[style*="padding:56px 48px"], div[style*="padding:64px 48px"] {
+    padding-left: 16px !important; padding-right: 16px !important;
+  }
+  [style*="padding:56px"], [style*="padding:64px"], [style*="padding:72px"], [style*="padding:80px"] { padding-top: 32px !important; padding-bottom: 32px !important; }
+
+  /* Grids: stack the wide layouts */
+  [style*="grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)"],
+  [style*="grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)"],
+  [style*="grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)"],
+  [style*="grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)"],
+  [style*="grid-template-columns:200px minmax(0,1fr) 300px"],
+  [style*="grid-template-columns:260px minmax(0,1fr)"],
+  [style*="grid-template-columns:150px minmax(0,1fr)"],
+  [style*="grid-template-columns:repeat(3,minmax(0,1fr))"],
+  [style*="grid-template-columns:repeat(2,minmax(0,1fr))"] {
+    grid-template-columns: minmax(0, 1fr) !important; gap: 16px !important;
+  }
+  [style*="grid-template-columns:repeat(4,minmax(0,1fr))"],
+  [style*="grid-template-columns:repeat(5,minmax(0,1fr))"] { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 12px !important; }
+  /* Ship stats strip: three across, two rows */
+  [style*="grid-template-columns:repeat(6,minmax(0,1fr))"] { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+  [style*="grid-template-columns:repeat(6,minmax(0,1fr))"] > div { white-space: normal !important; border-left: 0 !important; padding-left: 0 !important; }
+  /* Flex rows that should wrap */
+  [style*="display:flex"][style*="gap:28px"], [style*="display:flex"][style*="gap:24px"], [style*="display:flex"][style*="gap:32px"] { flex-wrap: wrap !important; }
+  [style*="grid-template-columns:repeat(6"] [style*="white-space:nowrap"] { white-space: normal !important; }
+
+  /* Deck guide: deck buttons as a swipeable row, plan shorter */
+  [style*="grid-template-columns:200px minmax(0,1fr) 300px"] > div[style*="flex-direction:column"]:first-child {
+    flex-direction: row !important; overflow-x: auto; -webkit-overflow-scrolling: touch; padding-bottom: 6px; gap: 6px !important;
+  }
+  [style*="grid-template-columns:200px minmax(0,1fr) 300px"] > div[style*="flex-direction:column"]:first-child > p { display: none; }
+  [style*="grid-template-columns:200px minmax(0,1fr) 300px"] > div[style*="flex-direction:column"]:first-child button { flex: 0 0 auto; }
+  [style*="grid-template-columns:200px minmax(0,1fr) 300px"] > div[style*="flex-direction:column"]:first-child button > span + span { display: none; }
+  div[style*="height:720px"][style*="overflow-y:auto"] { height: 60vh !important; }
+
+  /* Type scale */
+  [style*="font-size:64px"], [style*="font-size:62px"] { font-size: 40px !important; line-height: 1.05 !important; }
+  [style*="font-size:42px"], [style*="font-size:38px"] { font-size: 32px !important; line-height: 1.08 !important; }
+  [style*="font-size:34px"], [style*="font-size:32px"] { font-size: 26px !important; line-height: 1.15 !important; }
+  [style*="font-size:30px"], [style*="font-size:26px"] { font-size: 22px !important; line-height: 1.2 !important; }
+  h1, h2, h3 { overflow-wrap: break-word; }
+
+  /* Tall hero and gallery images */
+  [style*="height:560px"], [style*="height:520px"], [style*="height:480px"], [style*="min-height:560px"], [style*="min-height:520px"] { height: auto !important; min-height: 0 !important; }
+  [style*="height:420px"], [style*="height:440px"], [style*="height:460px"], [style*="height:400px"] { height: 260px !important; }
+
+  /* Tabs: one swipeable row */
+  [role="tablist"] { overflow-x: auto; flex-wrap: nowrap !important; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  [role="tablist"] > button, [role="tablist"] [role="tab"] { flex: 0 0 auto; white-space: nowrap; padding: 0 12px !important; letter-spacing: .1em !important; }
+
+  /* Buttons stay tappable and on one line each */
+  a[style*="border-radius:999px"] { display: inline-flex !important; align-items: center; justify-content: center; text-align: center; line-height: 1.2 !important; min-height: 0 !important; height: auto !important; }
+  input { font-size: 16px !important; min-width: 0; }
+}
