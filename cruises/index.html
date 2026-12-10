@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <title>Cruises | Traviso Travel</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Find your perfect cruise with Traviso Travel: Disney, Royal Caribbean, Norwegian, Virgin Voyages, Viking, Celebrity and Explora, with perks when you book with Ryan.">
+<meta name="description" content="Find your perfect cruise with Traviso Travel: Disney, Royal Caribbean, Norwegian, Silversea, Virgin Voyages, Viking, Celebrity and Explora, with perks when you book with Ryan.">
 <link rel="canonical" href="https://guides.travisotravel.com/cruises/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Cruises | Traviso Travel">
-<meta property="og:description" content="Find your perfect cruise with Traviso Travel: Disney, Royal Caribbean, Norwegian, Virgin Voyages, Viking, Celebrity and Explora, with perks when you book with Ryan.">
+<meta property="og:description" content="Find your perfect cruise with Traviso Travel: Disney, Royal Caribbean, Norwegian, Silversea, Virgin Voyages, Viking, Celebrity and Explora, with perks when you book with Ryan.">
 <meta property="og:url" content="https://guides.travisotravel.com/cruises/">
 <meta property="og:image" content="https://guides.travisotravel.com/assets/img/ship-53fe38.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -123,6 +123,10 @@ a{color:#1b1b1b}a:hover{color:#8a6d2c}
 <img src="/assets/img/cb-000-d4254c.webp" alt="Celebrity Edge at sea" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block">
 <div style="padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Fjalla One',Arial,sans-serif;font-size:22px">CELEBRITY CRUISES</span><span style="font-size:14px;line-height:1.5;color:#444">Modern premium ships, led by the Edge Series, plus expedition sailing in the Galápagos.</span><span style="font-family:'Fjalla One',Arial,sans-serif;font-size:13px;letter-spacing:.08em;color:#8a6d2c">SHIP &amp; DECK GUIDE →</span></div>
 </a>
+<a href="/silversea/" style="display:flex;flex-direction:column;text-decoration:none;color:#1b1b1b;border:1px solid #e4e0d8;border-radius:12px;overflow:hidden">
+<img src="/assets/img/sv-silver-nova-00-b7a6dc.webp" alt="Silver Nova at sea" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block">
+<div style="padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Fjalla One',Arial,sans-serif;font-size:22px">SILVERSEA</span><span style="font-size:14px;line-height:1.5;color:#444">Ultra-luxury, all-suite ships with butler service, from Silver Nova to the poles and the Galápagos.</span><span style="font-family:'Fjalla One',Arial,sans-serif;font-size:13px;letter-spacing:.08em;color:#8a6d2c">SHIP &amp; DECK GUIDE →</span></div>
+</a>
 <a href="/explora/" style="display:flex;flex-direction:column;text-decoration:none;color:#1b1b1b;border:1px solid #e4e0d8;border-radius:12px;overflow:hidden">
 <img src="/assets/img/ex-239-3f335b.webp" alt="Explora IV at sea" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block">
 <div style="padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Fjalla One',Arial,sans-serif;font-size:22px">EXPLORA JOURNEYS</span><span style="font-size:14px;line-height:1.5;color:#444">Ocean-front suites and slow, yacht-like journeys on a young fleet of luxury ships.</span><span style="font-family:'Fjalla One',Arial,sans-serif;font-size:13px;letter-spacing:.08em;color:#8a6d2c">SHIP &amp; DECK GUIDE →</span></div>
@@ -199,6 +203,11 @@ class Component extends DCLogic {
       { line:'Celebrity', title:'Celebrity Xcel, Caribbean week', why:'Celebrity’s newest Edge Series ship: modern design, great dining and a resort feel.', t:['couple','friends','multigen','resort','caribbean','week'], href:'/celebrity/xcel/', cta:'Explore Celebrity Xcel' },
       { line:'Celebrity', title:'Celebrity Edge Series, Mediterranean', why:'Seven- to eleven-night Europe sailings on Celebrity’s most modern ships.', t:['couple','solo','friends','multigen','resort','europe','week','long'], href:'/celebrity/', cta:'Explore the Edge Series' },
       { line:'Celebrity', title:'Celebrity Flora, Galápagos', why:'A small expedition ship built for the Galápagos, with naturalist-led landings.', t:['couple','multigen','wild','far','week'], href:'#', cta:'Celebrity guide coming soon' },
+      { line:'Silversea', title:'Silver Nova or Silver Ray, Mediterranean', why:'All-suite luxury with butler service, S.A.L.T. dining and drinks included, on Silversea’s newest ships.', t:['couple','solo','friends','multigen','luxury','europe','week','long'], bg:img('/assets/img/sv-silver-nova-00-b7a6dc.webp'), href:'/silversea/silver-nova/', cta:'Explore Silver Nova' },
+      { line:'Silversea', title:'Silver Ray, Caribbean winter', why:'Island-hopping on an intimate all-suite ship with Door-to-Door fares available.', t:['couple','solo','friends','luxury','caribbean','week'], bg:img('/assets/img/sv-silver-ray-00-3df1ed.webp'), href:'/silversea/silver-ray/', cta:'Explore Silver Ray' },
+      { line:'Silversea', title:'Silver Endeavour, Antarctica', why:'A luxury polar expedition with Zodiac landings and an expert team.', t:['couple','solo','friends','luxury','wild','far','long'], bg:img('/assets/img/sv-silver-endeavour-00-5af148.webp'), href:'/silversea/silver-endeavour/', cta:'Explore Silver Endeavour' },
+      { line:'Silversea', title:'Silver Origin, the Galápagos', why:'100 guests, naturalist guides and an all-inclusive week in the islands.', t:['couple','solo','multigen','luxury','wild','far','week'], bg:img('/assets/img/sv-silver-origin-00-51810f.webp'), href:'/silversea/silver-origin/', cta:'Explore Silver Origin' },
+      { line:'Silversea', title:'Silver Muse, Alaska', why:'Glaciers and wildlife from a small luxury ship with veranda suites.', t:['couple','solo','friends','multigen','luxury','alaska','week','wild'], bg:img('/assets/img/sv-silver-muse-00-db1385.webp'), href:'/silversea/silver-muse/', cta:'Explore Silver Muse' },
       { line:'Explora', title:'Explora II, Mediterranean', why:'Ocean-front suites with terraces and longer, slower days in Rome, Barcelona, Lisbon and Malta.', t:['couple','solo','friends','luxury','europe','week','long'], bg:img('/assets/img/ex-004-a1b266.webp'), href:'/explora/explora-ii/', cta:'Explore Explora II' },
       { line:'Explora', title:'Explora III, Caribbean winter', why:'Luxury island-hopping from Miami and San Juan on the newest Explora ship.', t:['couple','solo','friends','luxury','caribbean','week'], bg:img('/assets/img/ex-147-1dbf23.webp'), href:'/explora/explora-iii/', cta:'Explore Explora III' },
       { line:'Explora', title:'Explora III, Alaska 2027', why:'Glaciers and wildlife from a calm, all-suite ship in her first Alaska season.', t:['couple','friends','luxury','alaska','week','wild'], bg:img('/assets/img/ex-070-191211.webp'), href:'/explora/explora-iii/', cta:'Explore Explora III' },
@@ -206,7 +215,7 @@ class Component extends DCLogic {
       { line:'Viking', title:'Viking Ocean, Scandinavia & Northern Europe', why:'Small ocean ships, culture-rich ports and a quiet, adult atmosphere.', t:['couple','solo','friends','luxury','river','europe','long'], href:'/viking/', cta:'Explore Viking Ocean', adults:true },
       { line:'Viking', title:'Viking Expedition, Antarctica or the Arctic', why:'Purpose-built expedition ships for the ends of the earth.', t:['couple','solo','wild','far','long'], href:'/viking/expedition/octantis/', cta:'Explore Viking Octantis', adults:true }
     ];
-    const tints = { Disney:'#e9e5dc', 'Royal Caribbean':'#dde3ee', NCL:'#e6e0ea', Celebrity:'#dfe6ea', Explora:'#e8e1d6', Viking:'#e2e6df', Virgin:'#f0dfdf' };
+    const tints = { Disney:'#e9e5dc', Silversea:'#e4e4e8', 'Royal Caribbean':'#dde3ee', NCL:'#e6e0ea', Celebrity:'#dfe6ea', Explora:'#e8e1d6', Viking:'#e2e6df', Virgin:'#f0dfdf' };
     const want = [st.who, st.style, st.where, st.len];
     const scored = M.map((m) => { let s = 0; want.forEach((w, i) => { if (m.t.includes(w)) s += [3, 4, 3, 1][i]; }); if (m.adults && st.who === 'family') s -= 10; return { ...m, s }; }).sort((a, b) => b.s - a.s).slice(0, 3);
     const results = scored.map((m, i) => ({ line: m.line, title: m.title, why: m.why + (m.adults ? ' Adults only.' : ''), href: m.href, cta: m.cta, bg: m.bg || 'none', tint: tints[m.line], match: i === 0 ? 'BEST MATCH' : 'ALSO GREAT', offer: (m.line === 'Disney' && /Bahamas|Caribbean/.test(m.title)) ? ' · OFFER: FREE PARK TICKETS' : '' }));

@@ -55,6 +55,10 @@ FILES = {
     'Harmony of the Seas': 'RCHarmony', 'Allure of the Seas': 'RCAllure', 'Oasis of the Seas': 'RCOasis',
     # Norwegian Cruise Line: Prima class
     'Norwegian Prima': 'NCLPrima', 'Norwegian Viva': 'NCLViva', 'Norwegian Aqua': 'NCLAqua', 'Norwegian Luna': 'NCLLuna',
+    # Silversea: whole fleet
+    'Silver Nova': 'SVNova', 'Silver Ray': 'SVRay', 'Silver Dawn': 'SVDawn', 'Silver Moon': 'SVMoon', 'Silver Muse': 'SVMuse',
+    'Silver Spirit': 'SVSpirit', 'Silver Shadow': 'SVShadow', 'Silver Whisper': 'SVWhisper', 'Silver Endeavour': 'SVEndeavour',
+    'Silver Origin': 'SVOrigin', 'Silver Cloud': 'SVCloud', 'Silver Wind': 'SVWind',
 }
 CAT = {
     'Virgin Voyages': {'Inside': 'Insider cabin', 'Outside': 'Sea View cabin', 'Balcony': 'Sea Terrace cabin', 'Suite': 'RockStar Suite'},
@@ -65,6 +69,7 @@ CAT = {
     'Celebrity Cruises': {'Inside': 'Inside stateroom', 'Outside': 'Ocean View stateroom', 'Balcony': 'Veranda stateroom', 'Suite': 'Retreat suite'},
     'Royal Caribbean': {'Inside': 'Interior stateroom', 'Outside': 'Ocean View stateroom', 'Balcony': 'Balcony stateroom', 'Suite': 'suite'},
     'Norwegian Cruise Line': {'Inside': 'Inside stateroom', 'Outside': 'Oceanview stateroom', 'Balcony': 'Balcony stateroom', 'Suite': 'suite'},
+    'Silversea': {'Inside': 'Vista Suite', 'Outside': 'Vista or Panorama Suite', 'Balcony': 'Veranda Suite', 'Suite': 'larger suite'},
 }
 DEFCAT = {'Inside': 'Inside stateroom', 'Outside': 'Oceanview stateroom', 'Balcony': 'Verandah stateroom', 'Suite': 'Suite'}
 
