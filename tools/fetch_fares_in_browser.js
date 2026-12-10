@@ -1,0 +1,60 @@
+// Run in Ryan's Chrome on the Fora cruise planner, signed in, e.g.
+//   https://cruises.fora.travel/swift/cruise?searchcruise=1&cruiseline=8807&durations=&destinationtype=All&siid=1451807
+// Paste the whole file into the page (javascript tool). It captures the planner's own
+// search request, pages through every sailing for the lines below, and downloads
+// traviso-fora-fares.json (per person, double occupancy, incl. taxes & fees).
+(async () => {
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
+  const LINES = { 4: 'Disney Cruise Line', 8807: 'Virgin Voyages', 9204: 'Explora Journeys', 2: 'Celebrity Cruises' };
+  const SHIPS = {
+    32: 'Disney Magic', 33: 'Disney Wonder', 13259: 'Disney Dream', 13372: 'Disney Fantasy', 15090: 'Disney Wish',
+    15311: 'Disney Treasure', 15406: 'Disney Adventure', 15407: 'Disney Destiny', 15650: 'Disney Believe',
+    14477: 'Scarlet Lady', 14803: 'Valiant Lady', 15065: 'Resilient Lady', 15182: 'Brilliant Lady',
+    15110: 'Explora I', 15241: 'Explora II', 15447: 'Explora III', 15539: 'Explora IV', 15581: 'Explora V', 15651: 'Explora VI',
+    13858: 'Celebrity Edge', 14393: 'Celebrity Apex', 14948: 'Celebrity Beyond', 15141: 'Celebrity Ascent', 15336: 'Celebrity Xcel', 14014: 'Celebrity Flora',
+  };
+  // 1. capture the planner's own search request (headers carry the session)
+  let cap = null;
+  const O = XMLHttpRequest.prototype.open, S = XMLHttpRequest.prototype.send, H = XMLHttpRequest.prototype.setRequestHeader;
+  XMLHttpRequest.prototype.open = function (m, u) { this.__u = u; this.__h = {}; return O.apply(this, arguments); };
+  XMLHttpRequest.prototype.setRequestHeader = function (k, v) { this.__h[k] = v; return H.apply(this, arguments); };
+  XMLHttpRequest.prototype.send = function (b) { if (/nitroapi\/v2\/cruise/.test(this.__u) && !cap) cap = { u: this.__u, h: this.__h, b }; return S.apply(this, arguments); };
+  for (let i = 0; i < 20 && !cap; i++) {
+    const vm = [...document.querySelectorAll('button.btn-view-more')];
+    if (vm.length) vm[vm.length - 1].click(); else window.scrollTo(0, document.body.scrollHeight);
+    await sleep(1500);
+  }
+  if (!cap) throw new Error('Could not capture the planner search request: is this the cruise planner, signed in?');
+  const lineInBody = (cap.b.match(/"cruiselineId","values":\["(\d+)"\]/) || [])[1];
+  const q = async (line, page) => {
+    const u = new URL(cap.u, location.href);
+    u.searchParams.set('pageSize', '50'); u.searchParams.set('pageStart', String(page)); u.searchParams.set('groupByItineraryId', 'false');
+    const body = lineInBody ? cap.b.replace('"' + lineInBody + '"', '"' + line + '"') : cap.b;
+    const r = await fetch(u.toString(), { method: 'POST', headers: cap.h, body, credentials: 'include' });
+    return r.json();
+  };
+  // 2. page through every sailing for each line
+  const lines = {}; const log = [];
+  for (const [id, name] of Object.entries(LINES)) {
+    const got = []; let total = 0;
+    for (let page = 1; page <= 60; page++) {
+      const j = await q(id, page);
+      if (!j.isSucceed || !j.data) { log.push(name + ' error on page ' + page); break; }
+      total = j.data.total;
+      for (const s of j.data.list) {
+        if (!SHIPS[s.ship && s.ship.id]) continue;
+        const it = {}; (s.prices && s.prices[0] ? s.prices[0].items : []).forEach(p => { if (p.name) it[p.name] = p.value; if (p.code) it[p.code] = p.value; });
+        const pr = {}; ['Inside', 'Outside', 'Balcony', 'Suite'].forEach(c => { if (it[c] != null) pr[c] = Math.round(it[c] + (it[c + 'CruiseTax'] ?? it.CruiseTax ?? 0)); });
+        got.push({ id: s.id, code: s.code, name: s.name, start: s.startDateTime, end: s.endDateTime, n: s.itinerary && s.itinerary.duration,
+          ports: s.itinerary && s.itinerary.portsOfCalls, ship: SHIPS[s.ship.id], shipId: s.ship.id, pr });
+      }
+      if (page * 50 >= total || !j.data.list.length) break;
+    }
+    lines[name] = got; log.push(name + ': ' + got.length + ' sailings');
+  }
+  // 3. download one file
+  const blob = new Blob([JSON.stringify({ fetched: new Date().toISOString(), source: 'Fora cruise planner, per person, double occupancy, incl. taxes & fees', lines })], { type: 'application/json' });
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'traviso-fora-fares.json'; document.body.appendChild(a); a.click();
+  window.__foraFaresLog = log.join(' | ');
+  return window.__foraFaresLog;
+})();
