@@ -5,7 +5,8 @@
 // traviso-fora-fares.json (per person, double occupancy, incl. taxes & fees).
 (async () => {
   const sleep = ms => new Promise(r => setTimeout(r, ms));
-  const LINES = { 4: 'Disney Cruise Line', 8807: 'Virgin Voyages', 9204: 'Explora Journeys', 2: 'Celebrity Cruises' };
+  const LINES = { 4: 'Disney Cruise Line', 8807: 'Virgin Voyages', 9204: 'Explora Journeys', 2: 'Celebrity Cruises', 8112: 'Viking River', 8175: 'Viking Ocean', 9072: 'Viking Expeditions' };
+  // Viking results carry no ship names; tools/fora_fares.py names each ship from its sailing code.
   const SHIPS = {
     32: 'Disney Magic', 33: 'Disney Wonder', 13259: 'Disney Dream', 13372: 'Disney Fantasy', 15090: 'Disney Wish',
     15311: 'Disney Treasure', 15406: 'Disney Adventure', 15407: 'Disney Destiny', 15650: 'Disney Believe',
@@ -37,16 +38,17 @@
   const lines = {}; const log = [];
   for (const [id, name] of Object.entries(LINES)) {
     const got = []; let total = 0;
-    for (let page = 1; page <= 60; page++) {
+    for (let page = 1; page <= 160; page++) {
       const j = await q(id, page);
       if (!j.isSucceed || !j.data) { log.push(name + ' error on page ' + page); break; }
       total = j.data.total;
       for (const s of j.data.list) {
-        if (!SHIPS[s.ship && s.ship.id]) continue;
+        const viking = name.startsWith('Viking');
+        if (!viking && !SHIPS[s.ship && s.ship.id]) continue;
         const it = {}; (s.prices && s.prices[0] ? s.prices[0].items : []).forEach(p => { if (p.name) it[p.name] = p.value; if (p.code) it[p.code] = p.value; });
         const pr = {}; ['Inside', 'Outside', 'Balcony', 'Suite'].forEach(c => { if (it[c] != null) pr[c] = Math.round(it[c] + (it[c + 'CruiseTax'] ?? it.CruiseTax ?? 0)); });
         got.push({ id: s.id, code: s.code, name: s.name, start: s.startDateTime, end: s.endDateTime, n: s.itinerary && s.itinerary.duration,
-          ports: s.itinerary && s.itinerary.portsOfCalls, ship: SHIPS[s.ship.id], shipId: s.ship.id, pr });
+          ports: s.itinerary && s.itinerary.portsOfCalls, ship: viking ? '' : SHIPS[s.ship.id], shipId: s.ship && s.ship.id, pr });
       }
       if (page * 50 >= total || !j.data.list.length) break;
     }
@@ -58,3 +60,6 @@
   window.__foraFaresLog = log.join(' | ');
   return window.__foraFaresLog;
 })();
+// The pull takes a few minutes (Viking River alone has ~7,000 sailings): this returns at once.
+// When window.__foraFaresLog is set, the download has been triggered.
+'started: check window.__foraFaresLog in a few minutes';
