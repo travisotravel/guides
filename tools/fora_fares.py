@@ -11,6 +11,8 @@ PROJ = '/home/claude/mock/project'
 PER_SHIP = 6
 
 FILES = {
+    # Oceania
+    'Oceania Allura': 'OCAllura', 'Oceania Vista': 'OCVista', 'Oceania Sonata': 'OCSonata', 'Oceania Marina': 'OCMarina', 'Oceania Riviera': 'OCRiviera', 'Oceania Sirena': 'OCSirena', 'Oceania Insignia': 'OCInsignia', 'Oceania Nautica': 'OCNautica',
     # Seabourn
     'Seabourn Ovation': 'SBOvation', 'Seabourn Encore': 'SBEncore', 'Seabourn Quest': 'SBQuest', 'Seabourn Pursuit': 'SBPursuit', 'Seabourn Venture': 'SBVenture',
     # Ritz-Carlton Yacht Collection
@@ -74,6 +76,7 @@ CAT = {
     'Royal Caribbean': {'Inside': 'Interior stateroom', 'Outside': 'Ocean View stateroom', 'Balcony': 'Balcony stateroom', 'Suite': 'suite'},
     'Norwegian Cruise Line': {'Inside': 'Inside stateroom', 'Outside': 'Oceanview stateroom', 'Balcony': 'Balcony stateroom', 'Suite': 'suite'},
     'The Ritz-Carlton Yacht Collection': {'Inside': 'Terrace Suite', 'Outside': 'Terrace Suite', 'Balcony': 'Terrace Suite', 'Suite': 'Terrace Suite'},
+    'Oceania Cruises': {'Inside': 'inside stateroom', 'Outside': 'ocean view stateroom', 'Balcony': 'veranda stateroom', 'Suite': 'suite'},
     'Seabourn': {'Inside': 'suite', 'Outside': 'suite', 'Balcony': 'Veranda Suite', 'Suite': 'suite'},
     'Silversea': {'Inside': 'Vista Suite', 'Outside': 'Vista or Panorama Suite', 'Balcony': 'Veranda Suite', 'Suite': 'larger suite'},
 }
