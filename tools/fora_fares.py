@@ -11,6 +11,8 @@ PROJ = '/home/claude/mock/project'
 PER_SHIP = 6
 
 FILES = {
+    # AmaWaterways
+    'AmaRudi': 'AWRudi', 'AmaMagna': 'AWMagna', 'AmaFiora': 'AWFiora', 'AmaSofia': 'AWSofia', 'AmaLucia': 'AWLucia', 'AmaSiena': 'AWSiena', 'AmaLea': 'AWLea', 'AmaMora': 'AWMora', 'AmaKristina': 'AWKristina', 'AmaStella': 'AWStella', 'AmaViola': 'AWViola', 'AmaSerena': 'AWSerena', 'AmaVenita': 'AWVenita', 'AmaReina': 'AWReina', 'AmaSonata': 'AWSonata', 'AmaPrima': 'AWPrima', 'AmaCerto': 'AWCerto', 'AmaVerde': 'AWVerde', 'AmaBella': 'AWBella', 'AmaDolce': 'AWDolce', 'AmaLyra': 'AWLyra', 'AmaDante': 'AWDante', 'AmaCello': 'AWCello', 'AmaSintra': 'AWSintra', 'AmaDouro': 'AWDouro', 'AmaVida': 'AWVida', 'AmaCleo': 'AWCleo', 'AmaNubia': 'AWNubia', 'AmaLilia': 'AWLilia', 'AmaDahlia': 'AWDahlia', 'AmaMaya': 'AWMaya', 'AmaDara': 'AWDara', 'AmaMelodia': 'AWMelodia', 'AmaMagdalena': 'AWMagdalena',
     # HX Expeditions
     'MS Fridtjof Nansen': 'HXNansen', 'MS Roald Amundsen': 'HXAmundsen', 'MS Spitsbergen': 'HXSpitsbergen', 'MS Fram': 'HXFram', 'MS Santa Cruz II': 'HXSantaCruz',
     # Ponant
@@ -80,6 +82,7 @@ CAT = {
     'Royal Caribbean': {'Inside': 'Interior stateroom', 'Outside': 'Ocean View stateroom', 'Balcony': 'Balcony stateroom', 'Suite': 'suite'},
     'Norwegian Cruise Line': {'Inside': 'Inside stateroom', 'Outside': 'Oceanview stateroom', 'Balcony': 'Balcony stateroom', 'Suite': 'suite'},
     'The Ritz-Carlton Yacht Collection': {'Inside': 'Terrace Suite', 'Outside': 'Terrace Suite', 'Balcony': 'Terrace Suite', 'Suite': 'Terrace Suite'},
+    'AmaWaterways': {'Inside': 'stateroom', 'Outside': 'fixed-window stateroom', 'Balcony': 'balcony stateroom', 'Suite': 'suite'},
     'HX Expeditions': {'Inside': 'Polar Inside cabin', 'Outside': 'Polar Outside cabin', 'Balcony': 'balcony cabin', 'Suite': 'Expedition Suite'},
     'Ponant': {'Inside': 'stateroom', 'Outside': 'stateroom', 'Balcony': 'balcony stateroom', 'Suite': 'suite'},
     'Oceania Cruises': {'Inside': 'inside stateroom', 'Outside': 'ocean view stateroom', 'Balcony': 'veranda stateroom', 'Suite': 'suite'},
@@ -106,6 +109,7 @@ def short_port(p):
     p = re.sub(r'\s*\((Cruising|Scenic Cruising)\)', ' (cruising)', p)
     keep = p.split(',')[0].strip()
     keep = re.sub(r'\s*\(Day \d+\)$', '', keep)
+    keep = {'Drnstein': 'Dürnstein', 'Villny': 'Villány', 'Wrzburg': 'Würzburg', 'Nrnberg': 'Nürnberg', 'Rdesheim': 'Rüdesheim', 'Kln': 'Köln', 'Dsseldorf': 'Düsseldorf', 'Mlk': 'Melk', 'Esztergom': 'Esztergom', 'Mohcs': 'Mohács', 'Bamberg': 'Bamberg', 'Mcon': 'Mâcon', 'Chlon-sur-Sane': 'Chalon-sur-Saône', 'Chalon-sur-Sane': 'Chalon-sur-Saône', 'Chalon-Sur-Sane': 'Chalon-sur-Saône', 'Vega de Terrn': 'Vega de Terrón', 'Barca dAlva': 'Barca d’Alva', 'Tournon-sur-Rhne': 'Tournon-sur-Rhône', 'Vila Nova de Foz Ca': 'Vila Nova de Foz Côa', 'Rgua': 'Régua', 'Pinho': 'Pinhão', 'Ptas': 'Pécs', 'Saint-mile': 'Saint-Émilion', 'St. mile': 'Saint-Émilion'}.get(keep, keep)
     if keep.lower().startswith('the beach club'):
         keep = 'The Beach Club at Bimini'
     return keep
@@ -127,6 +131,7 @@ def title(name, n):
     t = re.sub(r'\s+', ' ', t)
     t = re.sub(r'^\d+[- ]Days?\s+', '', t)
     t = re.sub(r'\s+-\s+Tour\s+\w+$', '', t)
+    t = re.sub(r'\s+[Ww]ith\s+\d+[- ]Nights?\s.*$', '', t)
     return f"{n}-Night {t}"
 
 
