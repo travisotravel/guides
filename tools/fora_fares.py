@@ -11,6 +11,8 @@ PROJ = '/home/claude/mock/project'
 PER_SHIP = 6
 
 FILES = {
+    # Seabourn
+    'Seabourn Ovation': 'SBOvation', 'Seabourn Encore': 'SBEncore', 'Seabourn Quest': 'SBQuest', 'Seabourn Pursuit': 'SBPursuit', 'Seabourn Venture': 'SBVenture',
     # Ritz-Carlton Yacht Collection
     'Evrima': 'RCYEvrima', 'Ilma': 'RCYIlma', 'Luminara': 'RCYLuminara',
     'Disney Wish': 'Ship', 'Disney Treasure': 'Treasure', 'Disney Destiny': 'Destiny', 'Disney Believe': 'Believe',
@@ -72,6 +74,7 @@ CAT = {
     'Royal Caribbean': {'Inside': 'Interior stateroom', 'Outside': 'Ocean View stateroom', 'Balcony': 'Balcony stateroom', 'Suite': 'suite'},
     'Norwegian Cruise Line': {'Inside': 'Inside stateroom', 'Outside': 'Oceanview stateroom', 'Balcony': 'Balcony stateroom', 'Suite': 'suite'},
     'The Ritz-Carlton Yacht Collection': {'Inside': 'Terrace Suite', 'Outside': 'Terrace Suite', 'Balcony': 'Terrace Suite', 'Suite': 'Terrace Suite'},
+    'Seabourn': {'Inside': 'suite', 'Outside': 'suite', 'Balcony': 'Veranda Suite', 'Suite': 'suite'},
     'Silversea': {'Inside': 'Vista Suite', 'Outside': 'Vista or Panorama Suite', 'Balcony': 'Veranda Suite', 'Suite': 'larger suite'},
 }
 DEFCAT = {'Inside': 'Inside stateroom', 'Outside': 'Oceanview stateroom', 'Balcony': 'Verandah stateroom', 'Suite': 'Suite'}
@@ -93,6 +96,7 @@ def short_port(p):
     p = p.strip()
     p = re.sub(r'\s*\((Cruising|Scenic Cruising)\)', ' (cruising)', p)
     keep = p.split(',')[0].strip()
+    keep = re.sub(r'\s*\(Day \d+\)$', '', keep)
     if keep.lower().startswith('the beach club'):
         keep = 'The Beach Club at Bimini'
     return keep
@@ -110,6 +114,8 @@ def ports(s):
 def title(name, n):
     t = re.sub(r'^\s*\d+[- ]Nights?\s*', '', name).strip()
     t = re.sub(r'\s+', ' ', t)
+    t = re.sub(r'^\d+[- ]Days?\s+', '', t)
+    t = re.sub(r'\s+-\s+Tour\s+\w+$', '', t)
     return f"{n}-Night {t}"
 
 
