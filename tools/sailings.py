@@ -1,0 +1,80 @@
+"""Build the date-search data (data/sailings/) from a Fora fares export.
+
+Every upcoming sailing goes in, one file per month, so the search page loads only
+the month a client picks. Ship pages are linked through data/shippages.json,
+which build_site.py writes.
+"""
+import json, os, collections
+import fora_fares as F
+
+LINES = {  # Fora line name -> (label on the page, kind)
+    'Disney Cruise Line': ('Disney', 'ocean'), 'Royal Caribbean': ('Royal Caribbean', 'ocean'),
+    'Norwegian Cruise Line': ('Norwegian', 'ocean'), 'Celebrity Cruises': ('Celebrity', 'ocean'),
+    'MSC Cruises': ('MSC', 'ocean'), 'Virgin Voyages': ('Virgin Voyages', 'ocean'),
+    'Oceania Cruises': ('Oceania', 'ocean'), 'Viking Ocean': ('Viking Ocean', 'ocean'),
+    'Explora Journeys': ('Explora Journeys', 'luxury'), 'Regent Seven Seas Cruises': ('Regent Seven Seas', 'luxury'),
+    'Seabourn': ('Seabourn', 'luxury'), 'Silversea': ('Silversea', 'luxury'),
+    'The Ritz-Carlton Yacht Collection': ('Ritz-Carlton Yachts', 'luxury'), 'Four Seasons Yachts': ('Four Seasons Yachts', 'luxury'),
+    'Viking River': ('Viking River', 'river'), 'AmaWaterways': ('AmaWaterways', 'river'),
+    'Ponant': ('Ponant', 'expedition'), 'HX Expeditions': ('HX Expeditions', 'expedition'),
+    'Viking Expeditions': ('Viking Expeditions', 'expedition'),
+}
+EXPED_SHIPS = {'Silver Endeavour', 'Silver Origin', 'Silver Cloud', 'Silver Wind', 'Seabourn Pursuit', 'Seabourn Venture'}
+ORDER = ['Inside', 'Outside', 'Balcony', 'Suite']
+
+
+def label(line, cat):
+    c = F.CAT.get(line, F.DEFCAT)[cat]
+    c = c.replace(' stateroom', '').replace(' cabin', '')
+    return c[:1].upper() + c[1:]
+
+
+def build(data, root):
+    F.normalize(data)
+    fetched = data.get('fetched', '')[:10]
+    asof = F.dt.date.fromisoformat(fetched) if fetched else F.dt.date.today()
+    pages = {}
+    try:
+        pages = json.load(open(os.path.join(root, 'data', 'shippages.json')))
+    except Exception:
+        pass
+    lines = [k for k in LINES if k in data['lines']] + [k for k in data['lines'] if k not in LINES]
+    rows = collections.defaultdict(list)
+    for li, line in enumerate(lines):
+        lab, kind = LINES.get(line, (line, 'ocean'))
+        by = collections.defaultdict(list)
+        for s in data['lines'][line]:
+            if s.get('pr') and F.d(s['start']) > asof:
+                by[s['ship']].append(s)
+        for ship, ss in by.items():
+            mins = sorted(min(s['pr'].values()) for s in ss)
+            med = mins[len(mins) // 2]
+            seen = set()
+            for s in ss:
+                if min(s['pr'].values()) > 2.5 * med or (s['name'], s['start']) in seen:
+                    continue
+                seen.add((s['name'], s['start']))
+                a, b = F.d(s['start']), F.d(s['end'])
+                pr = {}
+                for cat in ORDER:
+                    if cat in s['pr']:
+                        L = label(line, cat)
+                        if L not in pr or s['pr'][cat] < pr[L]:
+                            pr[L] = s['pr'][cat]
+                pts = F.ports(s.get('ports') or '')
+                page = pages.get(s.get('group') or ship) or pages.get(ship) or ''
+                k = 'expedition' if ship in EXPED_SHIPS else kind
+                rows[f'{a:%Y-%m}'].append([a.isoformat(), F.span(a, b), s['n'], li, ship, F.title(s['name'], s['n']),
+                                           pts, [[L, p] for L, p in pr.items()], page, k])
+    out = os.path.join(root, 'data', 'sailings')
+    os.makedirs(out, exist_ok=True)
+    for f in os.listdir(out):
+        os.remove(os.path.join(out, f))
+    months = []
+    for m in sorted(rows):
+        rs = sorted(rows[m], key=lambda r: (r[0], r[4]))
+        json.dump(rs, open(os.path.join(out, m + '.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+        months.append([m, len(rs)])
+    idx = {'asof': f"{asof:%b} {asof.day}, {asof.year}", 'lines': [LINES.get(l, (l, 'ocean'))[0] for l in lines], 'months': months}
+    json.dump(idx, open(os.path.join(out, 'index.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+    return idx
