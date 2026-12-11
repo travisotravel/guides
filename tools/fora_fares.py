@@ -11,6 +11,8 @@ PROJ = '/home/claude/mock/project'
 PER_SHIP = 6
 
 FILES = {
+    # Ritz-Carlton Yacht Collection
+    'Evrima': 'RCYEvrima', 'Ilma': 'RCYIlma', 'Luminara': 'RCYLuminara',
     'Disney Wish': 'Ship', 'Disney Treasure': 'Treasure', 'Disney Destiny': 'Destiny', 'Disney Believe': 'Believe',
     'Disney Dream': 'Dream', 'Disney Fantasy': 'Fantasy', 'Disney Magic': 'Magic', 'Disney Wonder': 'Wonder',
     'Disney Adventure': 'Adventure',
@@ -69,6 +71,7 @@ CAT = {
     'Celebrity Cruises': {'Inside': 'Inside stateroom', 'Outside': 'Ocean View stateroom', 'Balcony': 'Veranda stateroom', 'Suite': 'Retreat suite'},
     'Royal Caribbean': {'Inside': 'Interior stateroom', 'Outside': 'Ocean View stateroom', 'Balcony': 'Balcony stateroom', 'Suite': 'suite'},
     'Norwegian Cruise Line': {'Inside': 'Inside stateroom', 'Outside': 'Oceanview stateroom', 'Balcony': 'Balcony stateroom', 'Suite': 'suite'},
+    'The Ritz-Carlton Yacht Collection': {'Inside': 'Terrace Suite', 'Outside': 'Terrace Suite', 'Balcony': 'Terrace Suite', 'Suite': 'Terrace Suite'},
     'Silversea': {'Inside': 'Vista Suite', 'Outside': 'Vista or Panorama Suite', 'Balcony': 'Veranda Suite', 'Suite': 'larger suite'},
 }
 DEFCAT = {'Inside': 'Inside stateroom', 'Outside': 'Oceanview stateroom', 'Balcony': 'Verandah stateroom', 'Suite': 'Suite'}

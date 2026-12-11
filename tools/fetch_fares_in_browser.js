@@ -5,7 +5,7 @@
 // traviso-fora-fares.json (per person, double occupancy, incl. taxes & fees).
 (async () => {
   const sleep = ms => new Promise(r => setTimeout(r, ms));
-  const LINES = { 4: 'Disney Cruise Line', 8807: 'Virgin Voyages', 9204: 'Explora Journeys', 2: 'Celebrity Cruises', 8112: 'Viking River', 8175: 'Viking Ocean', 9072: 'Viking Expeditions', 8: 'Royal Caribbean', 6: 'Norwegian Cruise Line', 8115: 'Silversea' };
+  const LINES = { 4: 'Disney Cruise Line', 8807: 'Virgin Voyages', 9204: 'Explora Journeys', 2: 'Celebrity Cruises', 8112: 'Viking River', 8175: 'Viking Ocean', 9072: 'Viking Expeditions', 8: 'Royal Caribbean', 6: 'Norwegian Cruise Line', 8115: 'Silversea', 8829: 'The Ritz-Carlton Yacht Collection', 14: 'Oceania Cruises', 8116: 'Regent Seven Seas Cruises', 11: 'Seabourn', 982: 'MSC Cruises' };
   // Viking results carry no ship names; tools/fora_fares.py names each ship from its sailing code.
   const SHIPS = {
     32: 'Disney Magic', 33: 'Disney Wonder', 13259: 'Disney Dream', 13372: 'Disney Fantasy', 15090: 'Disney Wish',
@@ -18,6 +18,13 @@
     13286: 'Silver Wind', 13287: 'Silver Shadow', 13288: 'Silver Whisper', 13289: 'Silver Spirit', 13758: 'Silver Cloud', 13761: 'Silver Muse',
     14328: 'Silver Moon', 14504: 'Silver Origin', 14717: 'Silver Dawn', 15112: 'Silver Nova', 15219: 'Silver Ray', 15220: 'Silver Endeavour',
     15089: 'Norwegian Prima', 15159: 'Norwegian Viva', 15329: 'Norwegian Aqua', 15413: 'Norwegian Luna',
+    14492: 'Evrima', 15262: 'Ilma', 15342: 'Luminara',
+    120: 'Oceania Insignia', 121: 'Oceania Nautica', 122: 'Oceania Regatta', 13485: 'Oceania Riviera', 13715: 'Oceania Sirena', 15257: 'Oceania Allura', 15621: 'Oceania Sonata', 13241: 'Oceania Marina', 15084: 'Oceania Vista',
+    13294: 'Seven Seas Voyager', 13295: 'Seven Seas Mariner', 13296: 'Seven Seas Navigator', 13713: 'Seven Seas Explorer', 14106: 'Seven Seas Splendor', 15109: 'Seven Seas Grandeur', 15386: 'Seven Seas Prestige',
+    13237: 'Seabourn Sojourn', 13255: 'Seabourn Quest', 13714: 'Seabourn Encore', 13824: 'Seabourn Ovation', 14514: 'Seabourn Venture', 15126: 'Seabourn Pursuit',
+    1104: 'MSC Armonia', 1105: 'MSC Lirica', 1108: 'MSC Musica', 1109: 'MSC Opera', 1110: 'MSC Orchestra', 1112: 'MSC Sinfonia', 1181: 'MSC Poesia', 1183: 'MSC Fantasia', 13239: 'MSC Splendida', 13240: 'MSC Magnifica',
+    13496: 'MSC Divina', 13510: 'MSC Preziosa', 13725: 'MSC Meraviglia', 13757: 'MSC Seaside', 13788: 'MSC Seaview', 13983: 'MSC Bellissima', 14091: 'MSC Grandiosa', 14390: 'MSC Virtuosa', 14538: 'MSC Seashore',
+    14964: 'MSC World Europa', 15127: 'MSC Seascape', 15174: 'MSC Euribia', 15240: 'MSC World America', 15460: 'MSC World Asia', 15608: 'MSC World Atlantic',
   };
   // 1. capture the planner's own search request (headers carry the session)
   let cap = null;
