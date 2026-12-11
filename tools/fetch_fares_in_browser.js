@@ -5,7 +5,7 @@
 // traviso-fora-fares.json (per person, double occupancy, incl. taxes & fees).
 (async () => {
   const sleep = ms => new Promise(r => setTimeout(r, ms));
-  const LINES = { 4: 'Disney Cruise Line', 8807: 'Virgin Voyages', 9204: 'Explora Journeys', 2: 'Celebrity Cruises', 8112: 'Viking River', 8175: 'Viking Ocean', 9072: 'Viking Expeditions', 8: 'Royal Caribbean', 6: 'Norwegian Cruise Line', 8115: 'Silversea', 8829: 'The Ritz-Carlton Yacht Collection', 14: 'Oceania Cruises', 8116: 'Regent Seven Seas Cruises', 11: 'Seabourn', 982: 'MSC Cruises' };
+  const LINES = { 4: 'Disney Cruise Line', 8807: 'Virgin Voyages', 9204: 'Explora Journeys', 2: 'Celebrity Cruises', 8112: 'Viking River', 8175: 'Viking Ocean', 9072: 'Viking Expeditions', 8: 'Royal Caribbean', 6: 'Norwegian Cruise Line', 8115: 'Silversea', 8829: 'The Ritz-Carlton Yacht Collection', 14: 'Oceania Cruises', 8116: 'Regent Seven Seas Cruises', 11: 'Seabourn', 982: 'MSC Cruises', 9275: 'Four Seasons Yachts', 8156: 'Ponant', 9191: 'HX Expeditions', 8138: 'AmaWaterways' };
   // Viking results carry no ship names; tools/fora_fares.py names each ship from its sailing code.
   const SHIPS = {
     32: 'Disney Magic', 33: 'Disney Wonder', 13259: 'Disney Dream', 13372: 'Disney Fantasy', 15090: 'Disney Wish',
@@ -25,6 +25,10 @@
     1104: 'MSC Armonia', 1105: 'MSC Lirica', 1108: 'MSC Musica', 1109: 'MSC Opera', 1110: 'MSC Orchestra', 1112: 'MSC Sinfonia', 1181: 'MSC Poesia', 1183: 'MSC Fantasia', 13239: 'MSC Splendida', 13240: 'MSC Magnifica',
     13496: 'MSC Divina', 13510: 'MSC Preziosa', 13725: 'MSC Meraviglia', 13757: 'MSC Seaside', 13788: 'MSC Seaview', 13983: 'MSC Bellissima', 14091: 'MSC Grandiosa', 14390: 'MSC Virtuosa', 14538: 'MSC Seashore',
     14964: 'MSC World Europa', 15127: 'MSC Seascape', 15174: 'MSC Euribia', 15240: 'MSC World America', 15460: 'MSC World Asia', 15608: 'MSC World Atlantic',
+    15376: 'Four Seasons I', 15639: 'Four Seasons II',
+    13573: 'Le Ponant', 13575: 'Le Boreal', 13576: "L'Austral", 13577: 'Le Soleal', 13793: 'Le Lyrial', 13822: 'Le Champlain', 13823: 'Le Laperouse', 14040: "Le Dumont D'urville", 14043: 'Le Bougainville', 14275: 'Le Bellot', 14435: 'Le Jacques Cartier', 14528: 'Le Commandant Charcot',
+    13449: 'MS Fram', 14109: 'MS Roald Amundsen', 14110: 'MS Fridtjof Nansen', 15087: 'MS Spitsbergen', 15108: 'MS Santa Cruz II',
+    13380: 'AmaDolce', 13383: 'AmaLyra', 13385: 'AmaCello', 13386: 'AmaDante', 13387: 'AmaDouro', 13392: 'AmaVerde', 13393: 'AmaBella', 13500: 'AmaCerto', 13522: 'AmaPrima', 13523: 'AmaVida', 13524: 'Zambezi Queen', 13627: 'AmaSonata', 13628: 'AmaReina', 13695: 'AmaSerena', 13696: 'AmaDara', 13733: 'AmaStella', 13734: 'AmaViola', 13771: 'AmaVenita', 13772: 'AmaKristina', 13796: 'AmaLea', 14045: 'AmaMora', 14047: 'AmaMagna', 14472: 'AmaSiena', 14712: 'AmaLucia', 14829: 'AmaDahlia', 15225: 'AmaLilia', 15260: 'AmaMagdalena', 15261: 'AmaMelodia', 15305: 'AmaSintra', 15397: 'AmaSofia', 15398: 'AmaMaya', 15563: 'AmaRudi', 15571: 'AmaFiora', 15641: 'AmaNubia', 15664: 'AmaCleo', 15670: 'AmaMaria', 15671: 'AmaGaia', 15682: 'AmaLusa',
   };
   // 1. capture the planner's own search request (headers carry the session)
   let cap = null;
@@ -38,11 +42,11 @@
     await sleep(1500);
   }
   if (!cap) throw new Error('Could not capture the planner search request: is this the cruise planner, signed in?');
-  const lineInBody = (cap.b.match(/"cruiselineId","values":\["(\d+)"\]/) || [])[1];
+  const lineInBody = /"cruiselineId","values":\[[^\]]*\]/.test(cap.b);
   const q = async (line, page) => {
     const u = new URL(cap.u, location.href);
     u.searchParams.set('pageSize', '50'); u.searchParams.set('pageStart', String(page)); u.searchParams.set('groupByItineraryId', 'false');
-    const body = lineInBody ? cap.b.replace('"' + lineInBody + '"', '"' + line + '"') : cap.b;
+    const body = lineInBody ? cap.b.replace(/"cruiselineId","values":\[[^\]]*\]/, '"cruiselineId","values":["' + line + '"]') : cap.b;
     const r = await fetch(u.toString(), { method: 'POST', headers: cap.h, body, credentials: 'include' });
     return r.json();
   };
