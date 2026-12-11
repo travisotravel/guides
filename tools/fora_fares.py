@@ -11,6 +11,8 @@ PROJ = '/home/claude/mock/project'
 PER_SHIP = 6
 
 FILES = {
+    # Ponant
+    'Le Jacques Cartier': 'PNJacquesCartier', 'Le Bellot': 'PNBellot', 'Le Bougainville': 'PNBougainville', "Le Dumont D'urville": 'PNDumontDUrville', 'Le Champlain': 'PNChamplain', 'Le Laperouse': 'PNLaperouse', 'Le Commandant Charcot': 'PNCharcot', 'Le Lyrial': 'PNLyrial', 'Le Soleal': 'PNSoleal', "L'Austral": 'PNAustral', 'Le Boreal': 'PNBoreal', 'Le Ponant': 'PNLePonant',
     # Oceania
     'Oceania Allura': 'OCAllura', 'Oceania Vista': 'OCVista', 'Oceania Sonata': 'OCSonata', 'Oceania Marina': 'OCMarina', 'Oceania Riviera': 'OCRiviera', 'Oceania Sirena': 'OCSirena', 'Oceania Insignia': 'OCInsignia', 'Oceania Nautica': 'OCNautica',
     # Seabourn
@@ -76,6 +78,7 @@ CAT = {
     'Royal Caribbean': {'Inside': 'Interior stateroom', 'Outside': 'Ocean View stateroom', 'Balcony': 'Balcony stateroom', 'Suite': 'suite'},
     'Norwegian Cruise Line': {'Inside': 'Inside stateroom', 'Outside': 'Oceanview stateroom', 'Balcony': 'Balcony stateroom', 'Suite': 'suite'},
     'The Ritz-Carlton Yacht Collection': {'Inside': 'Terrace Suite', 'Outside': 'Terrace Suite', 'Balcony': 'Terrace Suite', 'Suite': 'Terrace Suite'},
+    'Ponant': {'Inside': 'stateroom', 'Outside': 'stateroom', 'Balcony': 'balcony stateroom', 'Suite': 'suite'},
     'Oceania Cruises': {'Inside': 'inside stateroom', 'Outside': 'ocean view stateroom', 'Balcony': 'veranda stateroom', 'Suite': 'suite'},
     'Seabourn': {'Inside': 'suite', 'Outside': 'suite', 'Balcony': 'Veranda Suite', 'Suite': 'suite'},
     'Silversea': {'Inside': 'Vista Suite', 'Outside': 'Vista or Panorama Suite', 'Balcony': 'Veranda Suite', 'Suite': 'larger suite'},
