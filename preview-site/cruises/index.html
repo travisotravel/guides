@@ -228,6 +228,16 @@ footer.tvf .fine{border-top:1px solid var(--line);margin-top:40px;padding-top:18
 .tvqs{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
 .tvqs .tvq-o{margin-top:10px}
 .tvq-a{display:inline-flex;align-items:center;text-decoration:none;background:var(--card)}
+.tvql{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.tvql li{border-bottom:1px solid var(--line)}
+.tvql a{display:flex;justify-content:space-between;align-items:center;padding:10px 2px;text-decoration:none;color:var(--ink);font-size:15px}
+.tvql a:after{content:"→";color:var(--gold-d);transition:transform .15s}
+.tvql a:hover{color:var(--gold-d)}.tvql a:hover:after{transform:translateX(3px)}
+.tvq-b{min-height:36px;padding:0 14px;font-size:13px;border-radius:18px}
+.tvq{padding:14px 16px}
+.tvq-h{font-size:19px;margin-bottom:10px}
+.tvq-o{gap:6px}
+@media (max-width:900px){.tvql{grid-template-columns:1fr}.tvq-b{min-height:44px;padding:0 16px;font-size:14px}}
 body{margin:0;font-family:'Poppins',Arial,sans-serif;color:#1C1A17;background:#FDFBF6}
 a{color:#1b1b1b}a:hover{color:#8a6d2c}
 .hero{background-image:linear-gradient(90deg,rgba(14,14,14,.8) 0%,rgba(14,14,14,.4) 60%,rgba(14,14,14,.15) 100%),url(/assets/img/ship-53fe38.webp);background-size:cover;background-position:center}
@@ -300,7 +310,7 @@ a{color:#1b1b1b}a:hover{color:#8a6d2c}
 <sc-if value="{{hShowL}}" hint-placeholder-val="{{ false }}"><div class="tvpop tvpop-l"><sc-for list="{{hLines}}" as="hl" hint-placeholder-count="10"><button type="button" class="{{hl.cls}}" onClick="{{hl.pick}}"><b>{{hl.l}}</b><span>{{hl.c}}</span></button></sc-for></div></sc-if></div>
 </div>
 <a class="tvsb-go" href="#dates" onClick="{{hGo}}">{{heroCta}}</a>
-<div class="tvqs"><p class="tvq-n">Popular searches</p><div class="tvq-o"><sc-for list="{{hQuick}}" as="qq" hint-placeholder-count="6"><a class="tvq-b tvq-a" href="#dates" onClick="{{qq.pick}}">{{qq.l}}</a></sc-for></div></div>
+<div class="tvqs"><p class="tvq-n">Popular searches</p><ul class="tvql"><sc-for list="{{hQuick}}" as="qq" hint-placeholder-count="6"><li><a href="#dates" onClick="{{qq.pick}}">{{qq.l}}</a></li></sc-for></ul></div>
 <p class="tvps-b">Or <a href="#guides">browse ship guides and deck plans for every cruise line →</a></p>
 </div>
 <div class="tvblk-or" aria-hidden="true"><span>or</span></div>
