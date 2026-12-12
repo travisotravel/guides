@@ -180,7 +180,7 @@ footer p{color:var(--muted)}
 .fine{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;font-size:12px;color:var(--muted)}
 
 .mbar{display:none}
-@media (max-width:1060px){.nav,.tools .btn{display:none}}
+@media (max-width:1200px){.nav{gap:0}.nav>li>a{padding:0 9px;font-size:13px;letter-spacing:.1em}}@media (max-width:900px){.nav,.tools .btn{display:none}}
 @media (max-width:900px){
  .hero{min-height:0!important;display:block;background-size:auto 300px!important;background-position:center top!important;background-color:var(--paper)!important;padding:250px 0 0!important}
  .hero .in{width:auto;margin:0 14px 24px;padding:26px 20px}
@@ -205,7 +205,7 @@ footer p{color:var(--muted)}
 .mm nav a{display:block;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;font:500 19px var(--serif)}
 .mm nav a:last-child{border-bottom:0}
 details.mm{border:0;padding:0}
-@media (max-width:1060px){.mm{display:block}}
+@media (max-width:900px){.mm{display:block}}
 
 /* Fora Reserve badge on hotel cards */
 .resv{position:absolute;top:12px;left:12px;z-index:2;background:var(--ink);color:var(--gold);font:500 11px var(--cond);letter-spacing:.08em;padding:5px 10px;border-radius:4px}
