@@ -148,3 +148,7 @@ footer a:hover{color:var(--gold)}
 .rmap{height:200px;margin:6px 20px 4px;border-radius:10px;border:1px solid var(--line);overflow:hidden;background:#f5f3ef}
 .rlab{background:#161616;color:#fff;border:0;font:11px Roboto,Arial,sans-serif;padding:2px 6px;box-shadow:none}
 .rlab:before{display:none}
+.rtiles{filter:grayscale(1) sepia(.25) brightness(1.04) contrast(.92)}
+.rnum{background:#c9a24d;color:#161616;border:2px solid #161616;border-radius:50%;font:700 11px/18px Roboto,Arial,sans-serif;text-align:center}
+.rleg{margin:0 20px;font-size:12px;color:#555;line-height:1.6}
+.rleg b{display:inline-block;width:16px;height:16px;border-radius:50%;background:#c9a24d;color:#161616;font-size:10px;line-height:16px;text-align:center}
