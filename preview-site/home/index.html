@@ -142,7 +142,7 @@ header.top{position:sticky;top:0;z-index:50;background:rgba(253,251,246,.96);bac
     <div class="drop"><div class="wrap mini">
      <a href="#about"><b>Meet Ryan</b><small>Your advisor</small></a>
      <a href="#how"><b>How it works</b><small>Process, perks and fees</small></a>
-     <a href="#stories"><b>Client reviews</b><small>5.0 stars from 27 reviews</small></a>
+     <a href="#stories"><b>Client reviews</b><small>What clients are saying</small></a>
      <a href="#faq"><b>FAQ</b><small>Quick answers</small></a>
     </div></div></li>
   </ul>
@@ -198,7 +198,7 @@ textarea{padding:12px;min-height:110px;resize:vertical}
  <div><b>Fora X Travel Advisor</b><span>Partner perks at luxury hotels and cruise lines</span></div>
  <div><b>Entrepreneur</b><span>As featured in</span></div>
  <div><b>125+ hotels</b><span>Personally stayed in this year</span></div>
- <div><b>5.0 stars</b><span>From 27 client reviews on Fora</span></div>
+ <div><b>5-star reviews</b><span>From Traviso clients on Fora</span></div>
 </div></section>
 
 <style>
@@ -441,17 +441,42 @@ draw();
 .trips{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:8px}
 .trips div{background:var(--card);border-radius:8px;padding:22px 18px}
 .trips b{display:block;font:500 20px var(--serif);margin-bottom:4px}.trips span{font-size:13px;color:var(--muted)}
-.reviews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.rvc{max-width:860px;margin:0 auto;text-align:center;display:flex;flex-direction:column;align-items:center}
+.rvc h2{margin:8px 0 14px}
+.rvc-stars{color:var(--gold);letter-spacing:4px;font-size:18px;margin-bottom:22px}
+.rvc-view{overflow:hidden;width:100%}
+.rvc-track{display:flex;transition:transform .6s ease}
+.rvc-track>figure{flex:0 0 100%;margin:0;padding:0 8px;box-sizing:border-box}
+.rvc blockquote{margin:0 0 20px;font:italic 500 26px/1.45 var(--serif);color:#2B2824}
+.rvc figcaption{font-size:15px;color:var(--muted)}.rvc figcaption b{color:var(--ink);font-weight:600}
+.rvc-nav{display:flex;align-items:center;gap:18px;margin:30px 0 18px}
+.rvc-arw{width:44px;height:44px;border-radius:22px;border:1px solid var(--gold);background:var(--card);color:var(--ink);font-size:18px;cursor:pointer}
+.rvc-arw:hover,.rvc-arw:focus-visible{background:var(--gold)}
+.rvc-dots{display:flex;gap:4px}
+.rvc-dots button{width:24px;height:44px;border:0;background:none;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center}
+.rvc-dots button:before{content:"";width:8px;height:8px;border-radius:4px;background:var(--line);transition:width .3s,background .3s}
+.rvc-dots button[aria-current=true]:before{width:22px;background:var(--gold)}
+@media(max-width:700px){.rvc blockquote{font-size:20px}}
+@media(prefers-reduced-motion:reduce){.rvc-track{transition:none}}
 .rv{margin:0;background:var(--card);border-radius:8px;padding:28px;display:flex;flex-direction:column;gap:14px}
 .rv .stars{color:var(--gold);letter-spacing:3px;font-size:15px}
 .rv blockquote{margin:0;font:italic 500 18px/1.5 var(--serif);color:#2B2824;flex:1}
 .rv figcaption{font-size:14px;color:var(--muted)}.rv figcaption b{color:var(--ink);font-weight:600}
-@media(max-width:900px){.reviews{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:86%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.reviews>*{scroll-snap-align:start}}
 @media(max-width:900px){.trips{grid-template-columns:1fr 1fr}}
 </style>
 <section class="band stone" id="stories"><div class="wrap">
- <div class="head"><div><div class="kick">Client reviews</div><h2>5.0 stars from 27 client reviews</h2></div><a class="more" href="https://www.foratravel.com/advisor/ryan-ali">Read all 27 on Fora →</a></div>
- <div class="reviews" id="reviews"></div>
+ <div class="rvc" aria-roledescription="carousel" aria-label="What clients are saying">
+  <div class="kick">Client reviews</div>
+  <h2>What clients are saying</h2>
+  <div class="rvc-stars" aria-label="5 out of 5 stars">★★★★★</div>
+  <div class="rvc-view"><div class="rvc-track" id="reviews"></div></div>
+  <div class="rvc-nav">
+   <button type="button" class="rvc-arw" id="rvPrev" aria-label="Previous review">←</button>
+   <div class="rvc-dots" id="rvDots"></div>
+   <button type="button" class="rvc-arw" id="rvNext" aria-label="Next review">→</button>
+  </div>
+  <a class="more" href="https://www.foratravel.com/advisor/ryan-ali">Read more reviews on Fora →</a>
+ </div>
  <h3 style="font-size:24px;margin:56px 0 18px">Where Traviso clients have been lately</h3>
  <div class="trips">
   <div><b>Wimbledon</b><span>Tickets and London stays</span></div>
@@ -649,7 +674,21 @@ const R=[
  ['Yash S.','Cancún',"Ryan helped us find a different weekend at half the price which also worked great for us. He was super easy to work with and even was able to get us room upgrades and confirmed all the travel to and from the hotel and Airport for us."],
  ['Jamie H.','Girls trip, Fort Lauderdale',"Ryan went above and beyond to make this girls trip special for us. He helped us to make a last minute change in room type - from 2 rooms to a 2 bedroom suite and was very communicative and helpful."],
  ['Chantelle D.','Family cruise',"Family time is very important and I am so glad that he made it all the more special with my family. I highly recommend Ryan for your next family trip- he goes out of his way to make sure we were well taken care of."]];
-document.getElementById('reviews').innerHTML=R.map(([n,t,q])=>`<figure class="rv"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“${esc(q)}”</blockquote><figcaption><b>${esc(n)}</b> · ${esc(t)}</figcaption></figure>`).join('');
+(function(){
+ const tr=document.getElementById('reviews'),dots=document.getElementById('rvDots'),box=tr.closest('.rvc');
+ tr.innerHTML=R.map(([n,t,q],i)=>`<figure aria-roledescription="slide" aria-label="${i+1} of ${R.length}"><blockquote>“${esc(q)}”</blockquote><figcaption><b>${esc(n)}</b> · ${esc(t)}</figcaption></figure>`).join('');
+ dots.innerHTML=R.map((r,i)=>`<button type="button" aria-label="Show review ${i+1}"></button>`).join('');
+ let i=0,timer=null;const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const go=(n)=>{i=(n+R.length)%R.length;tr.style.transform=`translateX(-${i*100}%)`;[...dots.children].forEach((d,k)=>d.setAttribute('aria-current',k===i?'true':'false'));[...tr.children].forEach((f,k)=>f.setAttribute('aria-hidden',k===i?'false':'true'));};
+ const stop=()=>{clearInterval(timer);timer=null;},start=()=>{if(!reduce&&!timer)timer=setInterval(()=>go(i+1),7000);};
+ document.getElementById('rvPrev').onclick=()=>{go(i-1);stop();};
+ document.getElementById('rvNext').onclick=()=>{go(i+1);stop();};
+ [...dots.children].forEach((d,k)=>d.onclick=()=>{go(k);stop();});
+ box.addEventListener('mouseenter',stop);box.addEventListener('mouseleave',start);box.addEventListener('focusin',stop);
+ let x0=null;tr.addEventListener('touchstart',(e)=>{x0=e.touches[0].clientX;stop();},{passive:true});
+ tr.addEventListener('touchend',(e)=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)go(i+(dx<0?1:-1));x0=null;});
+ go(0);start();
+})();
 
 /* shortlist */
 let SL=[];try{SL=JSON.parse(localStorage.getItem('traviso-shortlist')||'[]')}catch(e){}
