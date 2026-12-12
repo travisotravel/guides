@@ -217,6 +217,44 @@ footer.tvf .fine{border-top:1px solid var(--line);margin-top:40px;padding-top:18
 .tvslim-h h1{font-size:clamp(30px,3.4vw,44px)}
 .tvslim-wrap{margin-top:-190px}
 @media (max-width:900px){.tvpro{grid-template-columns:1fr;gap:12px}.tvslim-wrap{margin-top:-40px}}
+/* chat finder */
+.tvchat-g{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:34px;align-items:start}
+.tvchat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 26px 26px}
+.tvc-top{display:flex;align-items:center;gap:14px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.tvc-av{width:52px;height:52px;border-radius:26px;background:var(--gold);display:flex;align-items:center;justify-content:center;font:500 18px var(--serif);color:var(--ink);flex:none;background-size:cover;background-position:center}
+.tvc-top b{display:block;font:500 18px var(--serif);color:var(--ink)}.tvc-top span{font-size:13px;color:var(--muted)}
+.tvc-prog{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:16px 0 6px}
+.tvc-p{font:500 11px var(--cond);letter-spacing:.14em;text-transform:uppercase;color:#8f877b}
+.tvc-p span{display:block;height:4px;border-radius:2px;background:var(--line);margin-bottom:7px}
+.tvc-p.done,.tvc-p.cur{color:var(--ink)}.tvc-p.done span,.tvc-p.cur span{background:var(--gold)}
+.tvc-log{display:flex;flex-direction:column;gap:10px;padding-top:12px}
+.tvc-r{margin:0;align-self:flex-start;max-width:78%;background:var(--gold-l);border-radius:20px 20px 20px 4px;padding:11px 16px;font-size:15px;line-height:1.5;color:var(--ink)}
+.tvc-r.big{font:500 20px/1.35 var(--serif)}
+.tvc-u{margin:0;align-self:flex-end;background:var(--gold);border-radius:20px 20px 4px 20px;padding:9px 16px;font:500 14px 'Poppins',sans-serif;color:var(--ink)}
+.tvc-ch{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;margin-top:4px}
+.tvc-b{min-height:44px;padding:0 18px;border-radius:22px 22px 4px 22px;border:1px solid var(--gold);background:var(--card);font:500 14px 'Poppins',sans-serif;color:var(--ink);cursor:pointer}
+.tvc-b:hover,.tvc-b:focus-visible{background:var(--gold)}
+.tvc-ph{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:4px}
+.tvc-pc{padding:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card);cursor:pointer;text-align:left;font-family:inherit;display:flex;flex-direction:column}
+.tvc-pc:hover,.tvc-pc:focus-visible{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}
+.tvc-pc .i{height:96px;background:#E9DDC2 center/cover}
+.tvc-pc .t{padding:9px 10px}.tvc-pc b{display:block;font:500 15px var(--serif);color:var(--ink)}.tvc-pc .t span{font-size:11.5px;color:var(--muted)}
+.tvc-res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tvc-rc{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card);text-decoration:none;color:var(--ink);display:flex;flex-direction:column}
+.tvc-rc:hover{border-color:var(--gold)}
+.tvc-rc .i{height:120px;background:#E9DDC2 center/cover}
+.tvc-rc .t{padding:10px 12px 12px;display:flex;flex-direction:column;gap:4px}
+.tvc-rc .ln{font:500 11px var(--cond);letter-spacing:.14em;text-transform:uppercase;color:var(--gold-d)}
+.tvc-rc b{font:500 16px/1.25 var(--serif)}.tvc-rc .w{font-size:12.5px;line-height:1.45;color:var(--muted)}.tvc-rc .go{font-size:12.5px;font-weight:600;color:var(--gold-d);margin-top:2px}
+.tvc-end{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.tvc-over{border:0;background:none;color:var(--gold-d);font:500 14px 'Poppins',sans-serif;cursor:pointer;min-height:44px;padding:0 8px}
+.tvc-side{padding-top:6px}
+.tvc-side h2{font:500 34px/1.12 var(--serif);margin:0 0 12px;color:var(--ink)}
+.tvc-sl{margin:0 0 14px;color:var(--muted)}
+.tvc-get{list-style:none;margin:0 0 22px;padding:0;counter-reset:g;display:flex;flex-direction:column;gap:12px}
+.tvc-get li{counter-increment:g;display:flex;gap:12px;align-items:flex-start;color:var(--ink)}
+.tvc-get li:before{content:counter(g);flex:none;width:26px;height:26px;border-radius:13px;background:var(--gold);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600}
+@media (max-width:900px){.tvchat-g{grid-template-columns:1fr}.tvc-side{order:-1}.tvc-ph{grid-template-columns:1fr 1fr}.tvc-res{grid-template-columns:1fr}.tvchat{padding:18px 16px}.tvc-r{max-width:92%}.tvc-prog{gap:6px}}
 body{margin:0;font-family:'Poppins',Arial,sans-serif;color:#1C1A17;background:#FDFBF6}
 a{color:#1b1b1b}a:hover{color:#8a6d2c}
 .hero{background-image:linear-gradient(90deg,rgba(14,14,14,.8) 0%,rgba(14,14,14,.4) 60%,rgba(14,14,14,.15) 100%),url(/assets/img/ship-53fe38.webp);background-size:cover;background-position:center}
@@ -502,42 +540,28 @@ a{color:#1b1b1b}a:hover{color:#8a6d2c}
 </sc-if>
 </section>
 
-<section id="finder" style="padding:72px 48px;background:#F9F3E3">
-<div style="max-width:1200px;margin:0 auto">
-<h2 style="margin:0 0 6px;font-family:'Oswald','Arial Narrow',sans-serif;font-weight:400;font-size:34px;letter-spacing:.04em">THE TRAVISO CRUISE FINDER</h2>
-<p style="margin:0 0 28px;font-size:16px;color:#444">Tap one answer in each row. Your matches update as you go.</p>
-<div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px;align-items:start">
-<div style="display:flex;flex-direction:column;gap:22px">
-<sc-for list="{{questions}}" as="q" hint-placeholder-count="4">
-<div>
-<p style="margin:0 0 10px;font-family:'Oswald','Arial Narrow',sans-serif;font-size:16px;letter-spacing:.06em">{{q.n}}. {{q.label}}</p>
-<div style="display:flex;flex-wrap:wrap;gap:8px">
-<sc-for list="{{q.opts}}" as="o" hint-placeholder-count="4">
-<button onClick="{{o.pick}}" style="min-height:44px;padding:0 18px;border-radius:999px;font:500 14px 'Poppins',Arial,sans-serif;cursor:pointer;border:1.5px solid {{o.border}};background:{{o.fill}};color:{{o.ink}}">{{o.label}}</button>
-</sc-for>
+<section id="finder" class="tvsec cream" aria-label="The Traviso Cruise Finder"><div class="tw"><div class="tvchat-g">
+<div class="tvchat">
+<div class="tvc-top"><div class="tvc-av" aria-hidden="true">RA</div><div><b>Ryan Ali</b><span>Chief Vacation Officer · four quick questions, instant results</span></div></div>
+<div class="tvc-prog"><sc-for list="{{fProg}}" as="pg" hint-placeholder-count="4"><div class="{{pg.cls}}"><span></span>{{pg.l}}</div></sc-for></div>
+<div class="tvc-log" aria-live="polite">
+<sc-for list="{{fLog}}" as="lg" hint-placeholder-count="2"><p class="{{lg.cls}}">{{lg.t}}</p></sc-for>
+<sc-if value="{{fPhotos}}" hint-placeholder-val="{{ false }}"><div class="tvc-ph"><sc-for list="{{fOpts}}" as="fo" hint-placeholder-count="5"><button type="button" class="tvc-pc" onClick="{{fo.pick}}"><span class="i" style="{{fo.bg}}"></span><span class="t"><b>{{fo.l}}</b><span>{{fo.s}}</span></span></button></sc-for></div></sc-if>
+<sc-if value="{{fChips}}" hint-placeholder-val="{{ false }}"><div class="tvc-ch"><sc-for list="{{fOpts}}" as="fo" hint-placeholder-count="4"><button type="button" class="tvc-b" onClick="{{fo.pick}}">{{fo.l}}</button></sc-for></div></sc-if>
+<sc-if value="{{fDone}}" hint-placeholder-val="{{ false }}"><div class="tvc-res"><sc-for list="{{fRes}}" as="fr" hint-placeholder-count="3"><a class="tvc-rc" href="{{fr.href}}"><span class="i" style="{{fr.bg}}"></span><span class="t"><span class="ln">{{fr.tag}}</span><b>{{fr.title}}</b><span class="w">{{fr.why}}</span><span class="go">{{fr.cta}} →</span></span></a></sc-for></div>
+<p class="tvc-r">Want me to check live fares and the perks I can add for you? I'll reply personally.</p>
+<div class="tvc-end"><a class="btn solid" href="{{fMail}}">Send these to Ryan</a><a class="btn" href="#dates">Search sailings</a><button type="button" class="tvc-over" onClick="{{fRestart}}">Start over</button></div></sc-if>
 </div>
 </div>
-</sc-for>
-<button onClick="{{reset}}" style="align-self:flex-start;min-height:44px;padding:0 4px;border:0;background:none;font:500 14px 'Poppins',Arial,sans-serif;color:#555;text-decoration:underline;cursor:pointer">Start over</button>
+<div class="tvc-side">
+<p class="tv-k">The Traviso Cruise Finder</p>
+<h2>Let me match you with the right ship</h2>
+<p class="tvc-sl">Four quick questions, instant results. Then you'll see:</p>
+<ol class="tvc-get"><li>Your best-matched ships</li><li>Ship guides, deck plans and live fares</li><li>The Traviso perks you'd get when you book with Ryan</li></ol>
+<a class="tvmore" href="#dates">Prefer to search every sailing? →</a>
 </div>
-<div style="display:flex;flex-direction:column;gap:14px">
-<p style="margin:0;font-family:'Oswald','Arial Narrow',sans-serif;font-size:16px;letter-spacing:.06em">{{resultTitle}}</p>
-<sc-for list="{{results}}" as="r" hint-placeholder-count="3">
-<a href="{{r.href}}" style="display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;text-decoration:none;color:#1b1b1b;background:#ffffff;border:1px solid #e4e0d8;border-radius:12px;overflow:hidden">
-<div style="min-height:150px;background-color:{{r.tint}};background-image:{{r.bg}};background-size:cover;background-position:center;display:flex;align-items:flex-end;padding:10px"><span style="background:#ffffff;font-size:12px;font-weight:500;padding:3px 9px;border-radius:999px">{{r.line}}</span></div>
-<div style="padding:14px 16px 14px 0;display:flex;flex-direction:column;gap:6px">
-<span style="font-size:12px;color:#8a6d2c;font-weight:700">{{r.match}}{{r.offer}}</span>
-<span style="font-family:'Oswald','Arial Narrow',sans-serif;font-size:21px;letter-spacing:.02em">{{r.title}}</span>
-<span style="font-size:14px;line-height:1.5;color:#444">{{r.why}}</span>
-<span style="font-family:'Oswald','Arial Narrow',sans-serif;font-size:13px;letter-spacing:.08em;color:#8a6d2c">{{r.cta}} →</span>
-</div>
-</a>
-</sc-for>
-<p style="margin:4px 0 0;font-size:13px;color:#555">Dates, fares and Traviso perks come from Ryan. <a href="https://calendar.app.google/tvFMJVp1KqiW3yre7">Book a quick call</a>.</p>
-</div>
-</div>
-</div>
-</section>
+</div></div></section>
+
 
 <section style="padding:56px 48px 8px">
 <div style="max-width:1200px;margin:0 auto">
@@ -853,6 +877,28 @@ class Component extends DCLogic {
       onQ: (e) => this.setState({ q: e.target.value, show: 20 }),
       fareNote: idx ? (this.live ? 'Fora fares as of ' + idx.asof + '.' : 'Mockup shows a sample of sailings; the live site searches every sailing. Fora fares as of ' + idx.asof + '.') : '' };
   }
+  finderVals(results) {
+    const st = this.state, step = st.fStep || 0;
+    const IMG = (f) => 'background-image:url(/assets/img/' + f + ')';
+    const QQ = [
+      ['who', 'Hi! Four quick questions and I’ll match you with the right ship. First, who’s coming along?', 'Who', false, [['couple', 'A couple'], ['family', 'Family with kids'], ['multigen', 'Grandparents too'], ['friends', 'Friends'], ['solo', 'Just me']]],
+      ['style', 'Lovely. What feels most like you?', 'Style', true, [['luxury', 'Relaxed luxury', 'All-suite and calm', 'ex-016-8a5247.webp'], ['river', 'Rivers & culture', 'A new town each day', 'aw-amadahlia-0-794392.webp'], ['wild', 'Wild & remote', 'Polar and Galápagos', 'hx-fridtjof-nansen-0-850f27.webp'], ['resort', 'Resort-ship fun', 'Big ships, big fun', 'rc-icon-030-624d97.webp'], ['magic', 'Family magic', 'Disney and more', 'ship-46b4ef.webp']]],
+      ['where', 'Where would you love to sail?', 'Where', false, [['caribbean', 'Caribbean & Bahamas'], ['europe', 'Europe'], ['alaska', 'Alaska'], ['far', 'Somewhere far-flung']]],
+      ['len', 'And how long can you get away?', 'How long', false, [['short', 'A long weekend'], ['week', 'About a week'], ['long', '10 nights or more']]]];
+    const lab = (k) => { const q = QQ.find((x) => x[0] === k); const o = q[4].find((x) => x[0] === st[k]); return o ? o[1] : ''; };
+    const fProg = QQ.map((q, i) => ({ l: (i < step ? '✓ ' : '') + q[2], cls: 'tvc-p' + (i < step ? ' done' : i === step ? ' cur' : '') }));
+    const fLog = [];
+    QQ.forEach((q, i) => { if (i < step) { fLog.push({ t: q[1], cls: 'tvc-r' }); fLog.push({ t: lab(q[0]), cls: 'tvc-u' }); } else if (i === step) fLog.push({ t: q[1], cls: 'tvc-r big' }); });
+    const done = step >= 4;
+    if (done) fLog.push({ t: 'Here are your best matches:', cls: 'tvc-r big' });
+    const cur = QQ[Math.min(step, 3)];
+    const fOpts = done ? [] : cur[4].map(([v, l, s, img]) => ({ l, s: s || '', bg: img ? IMG(img) : '', pick: () => this.setState({ [cur[0]]: v, fStep: step + 1 }) }));
+    const fRes = (results || []).slice(0, 3).map((r, i) => ({ tag: (i === 0 ? 'Best match · ' : '') + r.line, title: r.title, why: r.why, href: r.href, cta: r.cta, bg: r.bg && r.bg !== 'none' ? 'background-image:' + r.bg : 'background:' + (r.tint || '#E9DDC2') }));
+    const body = 'Hi Ryan,\n\nI used the Traviso Cruise Finder.\nWho: ' + lab('who') + '\nStyle: ' + lab('style') + '\nWhere: ' + lab('where') + '\nHow long: ' + lab('len') + '\n\nMy matches:\n' + fRes.map((r) => '- ' + r.title + ' (' + r.tag.replace('Best match · ', '') + ')').join('\n') + '\n\nCould you check fares and the perks you can add?\n';
+    return { fProg, fLog, fOpts, fPhotos: !done && cur[3], fChips: !done && !cur[3], fDone: done, fRes,
+      fMail: 'mailto:Ryan.Ali@fora.travel?subject=' + encodeURIComponent('Cruise Finder matches') + '&body=' + encodeURIComponent(body),
+      fRestart: () => this.setState({ fStep: 0 }) };
+  }
   heroVals() {
     const st = this.state, idx = st.idx;
     const MN = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
@@ -970,7 +1016,7 @@ class Component extends DCLogic {
     const want = [st.who, st.style, st.where, st.len];
     const scored = M.map((m) => { let s = 0; want.forEach((w, i) => { if (m.t.includes(w)) s += [3, 4, 3, 1][i]; }); if (m.adults && st.who === 'family') s -= 10; return { ...m, s }; }).sort((a, b) => b.s - a.s).slice(0, 3);
     const results = scored.map((m, i) => ({ line: m.line, title: m.title, why: m.why + (m.adults ? ' Adults only.' : ''), href: m.href, cta: m.cta, bg: m.bg || 'none', tint: tints[m.line], match: i === 0 ? 'BEST MATCH' : 'ALSO GREAT', offer: (m.line === 'Disney' && /Bahamas|Caribbean/.test(m.title)) ? ' · OFFER: FREE PARK TICKETS' : '' }));
-    return { ...this.sailVals(), ...this.heroVals(), questions, results, resultTitle: 'YOUR TOP MATCHES', reset: () => this.setState({ who: 'family', style: 'magic', where: 'caribbean', len: 'short' }) };
+    return { ...this.sailVals(), ...this.heroVals(), ...this.finderVals(results), questions, results, resultTitle: 'YOUR TOP MATCHES', reset: () => this.setState({ who: 'family', style: 'magic', where: 'caribbean', len: 'short' }) };
   }
 }
 __dcBoot(Component);
