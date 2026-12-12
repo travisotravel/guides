@@ -154,6 +154,60 @@ footer.tvf .fine{border-top:1px solid var(--line);margin-top:40px;padding-top:18
 }
 @media (max-width:520px){.tvperks{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.tvh-bg div{animation:none}.tvh-bg .s1{opacity:1}}
+
+
+/* hero v3: two paths */
+.tvh{min-height:min(600px,78vh);align-items:center}
+.tvh-card{max-width:600px;padding:34px 38px;margin:40px 0 150px}
+.tvh-card h1{font-size:clamp(34px,4vw,50px)}
+.tvh-l{margin:0}
+.tvh-cap{bottom:128px}
+.tvpaths-wrap{position:relative;z-index:20;margin-top:-110px;padding-bottom:20px}
+.tvpaths{display:grid;grid-template-columns:1.55fr 1fr;gap:20px;align-items:stretch}
+.tvpath{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 18px 50px rgba(28,26,23,.16);padding:28px 30px;display:flex;flex-direction:column}
+.tvpath h2{font:500 28px/1.15 var(--serif);margin:0 0 18px;color:var(--ink)}
+.tvpath-f{background:var(--cream)}
+.tvpath-f h2{margin-bottom:10px}
+.tvsb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.tvsf{position:relative;border-right:1px solid var(--line)}
+.tvsf:last-child{border-right:0}
+.tvsf-b{width:100%;text-align:left;background:none;border:0;border-radius:11px;padding:12px 16px;cursor:pointer;display:flex;flex-direction:column;gap:2px;font-family:inherit;min-height:66px}
+.tvsf-b:hover,.tvsf-b[aria-expanded=true]{background:var(--cream)}
+.tvsf-l{font:500 12px var(--cond);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-d)}
+.tvsf-v{font:500 18px var(--serif);color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tvsf-v:after{content:" ▾";font-size:12px;color:var(--gold-d)}
+.tvsb-go{display:flex;align-items:center;justify-content:center;margin-top:14px;min-height:54px;border-radius:27px;background:var(--gold);color:var(--ink);font:600 16px 'Poppins',sans-serif;text-decoration:none}
+.tvsb-go:hover{filter:brightness(1.05)}
+.tvpf-l{margin:0 0 14px;color:var(--muted);font-size:15px;line-height:1.55}
+.tvpf-q{list-style:none;margin:0 0 18px;padding:0;display:flex;flex-wrap:wrap;gap:8px;counter-reset:q}
+.tvpf-q li{counter-increment:q;font-size:13px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:5px 12px 5px 8px;color:var(--ink)}
+.tvpf-q li:before{content:counter(q);display:inline-flex;width:18px;height:18px;border-radius:9px;background:var(--gold);font-size:11px;font-weight:600;align-items:center;justify-content:center;margin-right:6px}
+.tvpf-go{margin-top:auto;align-self:flex-start}
+.tvpop{position:absolute;left:-1px;top:calc(100% + 10px);background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:0 24px 50px rgba(28,26,23,.18);padding:12px;z-index:30;display:grid;gap:6px}
+.tvpop-m{grid-template-columns:repeat(4,minmax(0,1fr));width:500px}
+.tvpop-k{grid-template-columns:1fr;width:280px}
+.tvpop-l{grid-template-columns:repeat(2,minmax(0,1fr));width:460px;max-height:360px;overflow:auto;left:auto;right:-1px}
+.tvo{background:var(--card);border:1px solid transparent;border-radius:10px;padding:10px 12px;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:1px;font-family:inherit;color:var(--ink)}
+.tvo:hover{border-color:var(--line);background:var(--cream)}
+.tvo.on{background:var(--gold);border-color:var(--gold)}
+.tvo b{font:500 15px var(--serif)}
+.tvo span{font-size:12px;color:var(--muted)}
+.tvo.on span{color:var(--ink)}
+@media (max-width:900px){
+ .tvh{padding-top:250px;min-height:0}
+ .tvh-card{margin:0 0 16px}
+ .tvpaths-wrap{margin-top:0}
+ .tvpaths{grid-template-columns:1fr}
+ .tvpath{padding:22px 18px;box-shadow:none}
+ .tvsb{grid-template-columns:1fr}
+ .tvsf{border-right:0;border-bottom:1px solid var(--line)}
+ .tvsf:last-child{border-bottom:0}
+ .tvpop{position:static;width:auto!important;margin:4px 8px 10px;box-shadow:none}
+ .tvpop-m{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .tvpop-l{grid-template-columns:1fr 1fr}
+}
+.tvps-b{margin:16px 0 0;font-size:14px;color:var(--muted);line-height:1.8}
+.tvps-b a{color:var(--gold-d);font-weight:500;text-decoration:none}.tvps-b a:hover{text-decoration:underline}
 body{margin:0;font-family:'Poppins',Arial,sans-serif;color:#1C1A17;background:#FDFBF6}
 a{color:#1b1b1b}a:hover{color:#8a6d2c}
 .hero{background-image:linear-gradient(90deg,rgba(14,14,14,.8) 0%,rgba(14,14,14,.4) 60%,rgba(14,14,14,.15) 100%),url(/assets/img/ship-53fe38.webp);background-size:cover;background-position:center}
@@ -211,21 +265,34 @@ a{color:#1b1b1b}a:hover{color:#8a6d2c}
 <div class="tvh-card">
 <p class="tv-k">Cruises with Traviso</p>
 <h1>Find the sailing that feels like you.</h1>
-<p class="tvh-l">Live fares on {{heroTotal}} sailings across {{lineCount}} cruise lines, ship guides with deck plans, and perks when you book with Ryan.</p>
-<p class="tvf-lab">When do you want to sail?</p>
-<div class="tvf-row" role="group" aria-label="Choose a month">
-<sc-for list="{{hMonths}}" as="hm" hint-placeholder-count="12"><button type="button" class="{{hm.cls}}" aria-pressed="{{hm.on}}" onClick="{{hm.pick}}">{{hm.l}}</button></sc-for>
-</div>
-<p class="tvf-lab">What kind of cruise?</p>
-<div class="tvf-row" role="group" aria-label="Choose a cruise style">
-<sc-for list="{{hKinds}}" as="hk" hint-placeholder-count="5"><button type="button" class="{{hk.cls}}" aria-pressed="{{hk.on}}" onClick="{{hk.pick}}">{{hk.l}}</button></sc-for>
-</div>
-<a class="tvf-go" href="#dates" onClick="{{hGo}}">{{heroCta}}</a>
-<p class="tvh-alt">Not sure yet? <a href="#finder">Take the 4-question cruise finder</a> or <a href="/preview-site/home/#plan">ask Ryan</a></p>
+<p class="tvh-l">Live fares on {{heroTotal}} sailings across {{lineCount}} cruise lines, with ship guides, deck plans and perks when you book with Ryan.</p>
 </div>
 </div></div>
 <span class="tvh-cap">Explora Journeys, Silversea and HX · photos courtesy of the cruise lines</span>
 </section>
+<div class="tvpaths-wrap"><div class="tw"><div class="tvpaths">
+<div class="tvpath tvpath-s">
+<p class="tv-k">I know what I'm looking for</p>
+<h2>Search sailings</h2>
+<div class="tvsb" role="search" aria-label="Search sailings">
+<div class="tvsf"><button type="button" class="tvsf-b" aria-expanded="{{hOpenM}}" onClick="{{hToggleM}}"><span class="tvsf-l">When</span><span class="tvsf-v">{{hMonthLabel}}</span></button>
+<sc-if value="{{hShowM}}" hint-placeholder-val="{{ false }}"><div class="tvpop tvpop-m"><sc-for list="{{hMonths}}" as="hm" hint-placeholder-count="12"><button type="button" class="{{hm.cls}}" onClick="{{hm.pick}}"><b>{{hm.l}}</b><span>{{hm.c}}</span></button></sc-for></div></sc-if></div>
+<div class="tvsf"><button type="button" class="tvsf-b" aria-expanded="{{hOpenK}}" onClick="{{hToggleK}}"><span class="tvsf-l">Style</span><span class="tvsf-v">{{hKindLabel}}</span></button>
+<sc-if value="{{hShowK}}" hint-placeholder-val="{{ false }}"><div class="tvpop tvpop-k"><sc-for list="{{hKinds}}" as="hk" hint-placeholder-count="5"><button type="button" class="{{hk.cls}}" onClick="{{hk.pick}}"><b>{{hk.l}}</b><span>{{hk.c}}</span></button></sc-for></div></sc-if></div>
+<div class="tvsf"><button type="button" class="tvsf-b" aria-expanded="{{hOpenL}}" onClick="{{hToggleL}}"><span class="tvsf-l">Cruise line</span><span class="tvsf-v">{{hLineLabel}}</span></button>
+<sc-if value="{{hShowL}}" hint-placeholder-val="{{ false }}"><div class="tvpop tvpop-l"><sc-for list="{{hLines}}" as="hl" hint-placeholder-count="10"><button type="button" class="{{hl.cls}}" onClick="{{hl.pick}}"><b>{{hl.l}}</b><span>{{hl.c}}</span></button></sc-for></div></sc-if></div>
+</div>
+<a class="tvsb-go" href="#dates" onClick="{{hGo}}">{{heroCta}}</a>
+<p class="tvps-b">Or browse ship guides: <a href="/explora/">Explora</a> · <a href="/silversea/">Silversea</a> · <a href="/ritz-carlton/">Ritz-Carlton</a> · <a href="/viking/">Viking</a> · <a href="/disney/">Disney</a> · <a href="#guides">All lines →</a></p>
+</div>
+<div class="tvpath tvpath-f">
+<p class="tv-k">Not sure yet?</p>
+<h2>Let the Traviso Cruise Finder match you</h2>
+<p class="tvpf-l">Four quick questions about who's going, your style, where and how long. Your best-matched ships appear instantly, each with a ship guide and deck plans.</p>
+<ol class="tvpf-q"><li>Who's going?</li><li>What feels like you?</li><li>Where to?</li><li>How long?</li></ol>
+<a class="btn tvpf-go" href="#finder">Start the cruise finder</a>
+</div>
+</div></div></div>
 
 <section class="tvs" aria-label="Why book cruises with Traviso"><div class="tw">
 <div><b>{{heroTotal}}</b><span>Sailings with live fares</span></div>
@@ -444,7 +511,7 @@ a{color:#1b1b1b}a:hover{color:#8a6d2c}
 
 <section id="finder" style="padding:72px 48px;background:#F9F3E3">
 <div style="max-width:1200px;margin:0 auto">
-<h2 style="margin:0 0 6px;font-family:'Oswald','Arial Narrow',sans-serif;font-weight:400;font-size:34px;letter-spacing:.04em">THE PERFECT CRUISE FINDER</h2>
+<h2 style="margin:0 0 6px;font-family:'Oswald','Arial Narrow',sans-serif;font-weight:400;font-size:34px;letter-spacing:.04em">THE TRAVISO CRUISE FINDER</h2>
 <p style="margin:0 0 28px;font-size:16px;color:#444">Tap one answer in each row. Your matches update as you go.</p>
 <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px;align-items:start">
 <div style="display:flex;flex-direction:column;gap:22px">
@@ -490,7 +557,7 @@ a{color:#1b1b1b}a:hover{color:#8a6d2c}
 </div>
 </section>
 
-<section style="padding:72px 48px">
+<section id="guides" style="padding:72px 48px">
 <div style="max-width:1200px;margin:0 auto">
 <h2 style="margin:0 0 24px;font-family:'Oswald','Arial Narrow',sans-serif;font-weight:400;font-size:30px;letter-spacing:.04em">BROWSE BY CRUISE LINE</h2>
 <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px">
@@ -800,15 +867,21 @@ class Component extends DCLogic {
     const fmt = (n) => n.toLocaleString('en-US');
     const total = idx ? idx.months.reduce((a, mm) => a + (mm[1] || 0), 0) : 0;
     const toDates = () => setTimeout(() => { const el = document.getElementById('dates'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 40);
-    const hMonths = idx ? idx.months.slice(0, 12).map((mm) => { const m = mm[0], on = st.m === m; return { l: MN[+m.slice(5) - 1] + ' ' + m.slice(2, 4).replace(/^/, "'"), on: on ? 'true' : 'false', cls: 'tvf-chip' + (on ? ' on' : ''), pick: () => this.pickMonth(m) }; }) : [];
-    const KS = [['', 'Any style'], ['ocean', 'Ocean'], ['luxury', 'Luxury & yacht'], ['river', 'River'], ['expedition', 'Expedition']];
-    const hKinds = KS.map(([v, l]) => { const on = st.sKind === v; return { l, on: on ? 'true' : 'false', cls: 'tvf-chip' + (on ? ' on' : ''), pick: () => this.setState({ sKind: v, show: 20 }) }; });
+    const op = st.hOpen || '';
+    const tog = (k) => () => this.setState({ hOpen: op === k ? '' : k });
+    const hMonths = idx ? idx.months.slice(0, 12).map((mm) => { const m = mm[0], on = st.m === m; return { l: MF[+m.slice(5) - 1].slice(0, 3) + ' ' + m.slice(0, 4), c: fmt(mm[1]) + ' sailings', cls: 'tvo' + (on ? ' on' : ''), pick: () => { this.setState({ hOpen: '' }); this.pickMonth(m); } }; }) : [];
     const rows = st.rows || [];
     const byKind = (k) => rows.filter((r) => !k || r[9] === k);
     const mName = st.m ? MF[+st.m.slice(5) - 1] + ' ' + st.m.slice(0, 4) : '';
+    const KS = [['', 'Any style'], ['ocean', 'Ocean'], ['luxury', 'Luxury & yacht'], ['river', 'River'], ['expedition', 'Expedition']];
+    const inLine = (r) => st.sLine === '' || String(r[3]) === st.sLine;
+    const hKinds = KS.map(([v, l]) => { const on = st.sKind === v; const c = st.rows === null ? '' : fmt(rows.filter((r) => (!v || r[9] === v) && inLine(r)).length) + ' this month'; return { l, c, cls: 'tvo' + (on ? ' on' : ''), pick: () => this.setState({ sKind: v, show: 20, hOpen: '' }) }; });
     const baseKind = ['ocean', 'luxury', 'river', 'expedition'].includes(st.sKind) ? st.sKind : '';
-    const n = st.rows === null || !idx ? null : byKind(baseKind).length;
-    const heroCta = n === null ? 'Loading sailings…' : 'See ' + fmt(n) + (n === 1 ? ' sailing' : ' sailings') + ' in ' + mName + ' →';
+    const n = st.rows === null || !idx ? null : byKind(baseKind).filter(inLine).length;
+    const heroCta = n === null ? 'Loading…' : 'Search ' + fmt(n) + (n === 1 ? ' sailing' : ' sailings');
+    const lineCounts = {}; rows.filter((r) => !baseKind || r[9] === baseKind).forEach((r) => { lineCounts[r[3]] = (lineCounts[r[3]] || 0) + 1; });
+    const hLines = idx ? [{ l: 'Any cruise line', c: fmt(byKind(baseKind).length) + ' sailings', cls: 'tvo' + (st.sLine === '' ? ' on' : ''), pick: () => this.setState({ sLine: '', show: 20, hOpen: '' }) }].concat(idx.lines.map((l, i) => ({ l, i })).filter(({ i }) => lineCounts[i] || st.sLine === String(i)).sort((a, b) => a.l.localeCompare(b.l)).map(({ l, i }) => ({ l, c: (lineCounts[i] || 0) ? fmt(lineCounts[i]) + ' sailings' : 'None this month', cls: 'tvo' + (st.sLine === String(i) ? ' on' : ''), pick: () => this.setState({ sLine: String(i), show: 20, hOpen: '' }) }))) : [];
+    const kl = KS.find((x) => x[0] === st.sKind);
     const SD = [['luxury', 'Luxury & yacht', 'All-suite ships and yachts: Explora, Silversea, Ritz-Carlton, Seabourn.', '/assets/img/ex-147-1dbf23.webp'],
       ['river', 'River cruises', 'A new town every day on the Rhine, Danube, Douro and Nile.', '/assets/img/aw-amadahlia-0-794392.webp'],
       ['expedition', 'Expedition', 'Antarctica, the Arctic and the Galápagos, with Zodiac landings.', '/assets/img/hx-fridtjof-nansen-0-850f27.webp'],
@@ -830,7 +903,10 @@ class Component extends DCLogic {
       from: 'From $' + fmt(low(r)), night: '$' + fmt(Math.round(low(r) / r[2])),
       bg: md[0] && md[1] ? 'background-image:url(' + IMG + 'cruise/' + md[0] + '/' + md[1] + '/ship_375.jpg)' : '',
       go: () => { this.setState({ pin: kk(r), open: kk(r), cat: '', guests: 2, show: Math.max(st.show, 20) }); setTimeout(() => { const el = document.getElementById('sail-results'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60); } }; }) : [];
-    return { heroTotal: total ? fmt(total) : '50,000+', hMonths, hKinds, heroCta, hGo: () => this.setState({ show: 20 }), hStyles, perkCards,
+    return { heroTotal: total ? fmt(total) : '50,000+', hMonths, hKinds, hLines, heroCta, hGo: () => this.setState({ show: 20, hOpen: '' }),
+      hToggleM: tog('m'), hToggleK: tog('k'), hToggleL: tog('l'), hShowM: op === 'm', hShowK: op === 'k', hShowL: op === 'l',
+      hOpenM: op === 'm' ? 'true' : 'false', hOpenK: op === 'k' ? 'true' : 'false', hOpenL: op === 'l' ? 'true' : 'false',
+      hMonthLabel: mName || 'Any month', hKindLabel: kl ? kl[1] : 'Any style', hLineLabel: st.sLine === '' || !idx ? 'Any cruise line' : idx.lines[+st.sLine], hStyles, perkCards,
       perkKick: mName ? 'Perks in ' + mName : 'Perks', hOffersOnly: () => this.setState({ sOffer: true, show: 20 }),
       house: (idx && idx.house ? idx.house.replace(/^New to Traviso\? /, '') : 'Book with Ryan and get $250 onboard credit.') };
   }
