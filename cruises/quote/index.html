@@ -46,9 +46,9 @@ td.head{border-top:0}td.head .line{display:block;font-size:7.5pt;letter-spacing:
   var P = new URLSearchParams(location.search), q;
   try { q = JSON.parse(decodeURIComponent(escape(atob(P.get('q').replace(/-/g, '+').replace(/_/g, '/'))))); } catch (e) { return fail('This quote link is incomplete.'); }
   var name = q.n || '', picks = q.s || [], made = q.d || '';
-  fetch('/data/sailings/index.json').then(function (r) { return r.json(); }).then(function (idx) {
+  fetch('/data/sailings/index.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (idx) {
     var months = Array.from(new Set(picks.map(function (p) { return p[0]; })));
-    return Promise.all(months.map(function (m) { return fetch('/data/sailings/' + m + '.json').then(function (r) { return r.ok ? r.json() : []; }); })).then(function (lists) {
+    return Promise.all(months.map(function (m) { return fetch('/data/sailings/' + m + '.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : []; }); })).then(function (lists) {
       var byM = {}; months.forEach(function (m, i) { byM[m] = lists[i]; });
       var cmp = picks.map(function (p) { var rows = byM[p[0]] || []; var r = rows.find(function (x) { return x[0] + '|' + x[4] + '|' + x[11] + '|' + x[5] === p[1]; }); return r ? { r: r, line: idx.lines[r[3]] } : null; }).filter(Boolean);
       if (!cmp.length) return fail('These sailings are no longer available. Ryan can find you the closest match.');

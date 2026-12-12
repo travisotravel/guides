@@ -381,14 +381,14 @@ const SAMPLE = {"2027-01":[["2027-01-01","Jan 1–11, 2027",10,15,"AmaDara","10-
 class Component extends DCLogic {
   constructor(p) { super(p); this.state = { who: 'family', style: 'magic', where: 'caribbean', len: 'short', idx: null, m: '', rows: null, sLine: '', sKind: '', sLen: '', sPrice: '', q: '', sort: 'date', show: 20, open: '', cat: '', guests: 2, pin: '', sOffer: false, cmp: [], cmpView: false, qGate: false, qName: '', qEmail: '', qErr: '', qSending: false, qSent: '' }; this.cache = {}; }
   componentDidMount() {
-    fetch('/data/sailings/index.json').then((r) => { if (!r.ok) throw 0; return r.json(); }).then((idx) => { this.live = true; this.setState({ idx }); this.pickMonth(idx.months[0][0]); })
+    fetch('/data/sailings/index.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw 0; return r.json(); }).then((idx) => { this.live = true; this.setState({ idx }); this.pickMonth(idx.months[0][0]); })
       .catch(() => { const idx = SAMPLE_IDX; this.cache = Object.assign({}, SAMPLE); this.setState({ idx }); this.pickMonth(idx.months[0][0]); });
   }
   componentDidUpdate() { if (this.lineEl && this.lineEl.value !== this.state.sLine) this.lineEl.value = this.state.sLine; }
   pickMonth(m) {
     this.setState({ m, show: 20, pin: '', rows: this.cache[m] || null });
     if (this.cache[m]) return;
-    fetch('/data/sailings/' + m + '.json').then((r) => r.json()).then((rows) => { this.cache[m] = rows; if (this.state.m === m) this.setState({ rows }); }).catch(() => this.setState({ rows: [] }));
+    fetch('/data/sailings/' + m + '.json', { cache: 'no-cache' }).then((r) => r.json()).then((rows) => { this.cache[m] = rows; if (this.state.m === m) this.setState({ rows }); }).catch(() => this.setState({ rows: [] }));
   }
   toggleCmp(key, r) {
     const cmp = this.state.cmp;
