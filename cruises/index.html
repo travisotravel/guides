@@ -822,7 +822,7 @@ class Component extends DCLogic {
     this.setState({ qSending: true, qErr: '' });
     Promise.all([
       send(EJ.clientTemplate, Object.assign({}, common, { to_email: em, to_name: nm, sailings_rows: clientRows })),
-      send(EJ.ryanTemplate, Object.assign({}, common, { lead_name: nm || '(no name)', lead_email: em, requested_at: now.toLocaleString('en-US', { timeZone: 'America/New_York', dateStyle: 'medium', timeStyle: 'short' }) + ' ET', sailings_cards: ryanCards })),
+      send(EJ.ryanTemplate, Object.assign({}, common, { lead_name: nm || '(no name)', lead_email: em, requested_at: now.toLocaleString('en-US', { timeZone: 'America/New_York', dateStyle: 'medium', timeStyle: 'short' }) + ' ET', sailings_cards: ryanCards, subject_line: 'New cruise quote request: ' + (nm || em) + ' (' + em + ')', lead_label: 'CRUISE QUOTE', headline: (nm || 'A client') + ' wants a quote on ' + st.cmp.length + ' ' + (st.cmp.length === 1 ? 'sailing' : 'sailings'), details_html: '<p style="font-family:Arial,sans-serif;font-size:14px;margin:0 0 12px"><a href="' + url + '">View the exact quote they received &rarr;</a></p>' + ryanCards, footer_note: 'Fares as of ' + (st.idx ? st.idx.asof : '') + '.' })),
     ]).then(() => this.setState({ qSending: false, qSent: em }))
       .catch(() => this.setState({ qSending: false, qErr: 'Sorry, that did not send. Please try again, or tap "Email Ryan about these sailings" below.' }));
   }
