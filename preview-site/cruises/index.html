@@ -156,58 +156,67 @@ footer.tvf .fine{border-top:1px solid var(--line);margin-top:40px;padding-top:18
 @media (prefers-reduced-motion:reduce){.tvh-bg div{animation:none}.tvh-bg .s1{opacity:1}}
 
 
-/* hero v3: two paths */
-.tvh{min-height:min(600px,78vh);align-items:center}
-.tvh-card{max-width:600px;padding:34px 38px;margin:40px 0 150px}
-.tvh-card h1{font-size:clamp(34px,4vw,50px)}
-.tvh-l{margin:0}
-.tvh-cap{bottom:128px}
-.tvpaths-wrap{position:relative;z-index:20;margin-top:-110px;padding-bottom:20px}
-.tvpaths{display:grid;grid-template-columns:1.55fr 1fr;gap:20px;align-items:stretch}
-.tvpath{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 18px 50px rgba(28,26,23,.16);padding:28px 30px;display:flex;flex-direction:column}
-.tvpath h2{font:500 28px/1.15 var(--serif);margin:0 0 18px;color:var(--ink)}
-.tvpath-f{background:var(--cream)}
-.tvpath-f h2{margin-bottom:10px}
-.tvsb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+
+/* hero v4: one block */
+.tvh{min-height:0;height:min(560px,62vh);display:block}
+.tvh-cap{bottom:auto;top:16px}
+.tvblk-wrap{position:relative;z-index:20;margin-top:-190px;padding-bottom:28px}
+.tvblk{background:var(--cream);border:1px solid var(--line);border-radius:18px;box-shadow:0 24px 60px rgba(28,26,23,.18)}
+.tvblk-h{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:end;padding:38px 44px 30px;border-bottom:1px solid var(--line)}
+.tvblk-h h1{font:500 clamp(34px,4vw,50px)/1.06 var(--serif);margin:0;color:var(--ink)}
+.tvblk-l{margin:0;color:var(--muted);font-size:16px;line-height:1.6}
+.tvblk-g{display:grid;grid-template-columns:1.5fr auto 1fr}
+.tvblk-s{padding:28px 34px 30px 44px}
+.tvblk-f{padding:28px 44px 30px 34px;display:flex;flex-direction:column}
+.tvblk-f h2{font:500 24px/1.2 var(--serif);margin:0 0 8px;color:var(--ink)}
+.tvblk-k{font:500 12px var(--cond);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-d);margin:0 0 12px}
+.tvblk-or{position:relative;width:1px;background:var(--line);margin:28px 0}
+.tvblk-or span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:19px;background:var(--cream);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font:italic 500 15px var(--serif);color:var(--gold-d)}
+.tvsb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:12px;background:var(--card)}
 .tvsf{position:relative;border-right:1px solid var(--line)}
 .tvsf:last-child{border-right:0}
 .tvsf-b{width:100%;text-align:left;background:none;border:0;border-radius:11px;padding:12px 16px;cursor:pointer;display:flex;flex-direction:column;gap:2px;font-family:inherit;min-height:66px}
-.tvsf-b:hover,.tvsf-b[aria-expanded=true]{background:var(--cream)}
+.tvsf-b:hover,.tvsf-b[aria-expanded=true]{background:var(--gold-l)}
 .tvsf-l{font:500 12px var(--cond);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-d)}
 .tvsf-v{font:500 18px var(--serif);color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tvsf-v:after{content:" ▾";font-size:12px;color:var(--gold-d)}
 .tvsb-go{display:flex;align-items:center;justify-content:center;margin-top:14px;min-height:54px;border-radius:27px;background:var(--gold);color:var(--ink);font:600 16px 'Poppins',sans-serif;text-decoration:none}
 .tvsb-go:hover{filter:brightness(1.05)}
+.tvps-b{margin:14px 0 0;font-size:14px;color:var(--muted);line-height:1.8}
+.tvps-b a{color:var(--gold-d);font-weight:500;text-decoration:none}.tvps-b a:hover{text-decoration:underline}
 .tvpf-l{margin:0 0 14px;color:var(--muted);font-size:15px;line-height:1.55}
-.tvpf-q{list-style:none;margin:0 0 18px;padding:0;display:flex;flex-wrap:wrap;gap:8px;counter-reset:q}
-.tvpf-q li{counter-increment:q;font-size:13px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:5px 12px 5px 8px;color:var(--ink)}
+.tvpf-q{list-style:none;margin:0 0 18px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px;counter-reset:q}
+.tvpf-q li{counter-increment:q;font-size:13px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px 12px 6px 8px;color:var(--ink);white-space:nowrap}
 .tvpf-q li:before{content:counter(q);display:inline-flex;width:18px;height:18px;border-radius:9px;background:var(--gold);font-size:11px;font-weight:600;align-items:center;justify-content:center;margin-right:6px}
-.tvpf-go{margin-top:auto;align-self:flex-start}
+.tvpf-go{margin-top:auto;align-self:stretch}
 .tvpop{position:absolute;left:-1px;top:calc(100% + 10px);background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:0 24px 50px rgba(28,26,23,.18);padding:12px;z-index:30;display:grid;gap:6px}
 .tvpop-m{grid-template-columns:repeat(4,minmax(0,1fr));width:500px}
 .tvpop-k{grid-template-columns:1fr;width:280px}
-.tvpop-l{grid-template-columns:repeat(2,minmax(0,1fr));width:460px;max-height:360px;overflow:auto;left:auto;right:-1px}
+.tvpop-l{grid-template-columns:repeat(2,minmax(0,1fr));width:440px;max-height:360px;overflow:auto;left:auto;right:-1px}
 .tvo{background:var(--card);border:1px solid transparent;border-radius:10px;padding:10px 12px;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:1px;font-family:inherit;color:var(--ink)}
 .tvo:hover{border-color:var(--line);background:var(--cream)}
 .tvo.on{background:var(--gold);border-color:var(--gold)}
 .tvo b{font:500 15px var(--serif)}
 .tvo span{font-size:12px;color:var(--muted)}
 .tvo.on span{color:var(--ink)}
+@media (max-width:1100px){.tvblk-g{grid-template-columns:1fr}.tvblk-or{width:auto;height:1px;margin:0 34px}.tvblk-s{padding:26px 34px}.tvblk-f{padding:26px 34px}}
 @media (max-width:900px){
- .tvh{padding-top:250px;min-height:0}
- .tvh-card{margin:0 0 16px}
- .tvpaths-wrap{margin-top:0}
- .tvpaths{grid-template-columns:1fr}
- .tvpath{padding:22px 18px;box-shadow:none}
+ .tvh{height:290px;padding:0}
+ .tvh-bg{height:290px}
+ .tvblk-wrap{margin-top:-40px}
+ .tvblk{border-radius:14px}
+ .tvblk-h{grid-template-columns:1fr;gap:12px;padding:24px 20px 20px}
+ .tvblk-s,.tvblk-f{padding:22px 20px}
+ .tvblk-or{margin:0 20px}
  .tvsb{grid-template-columns:1fr}
  .tvsf{border-right:0;border-bottom:1px solid var(--line)}
  .tvsf:last-child{border-bottom:0}
  .tvpop{position:static;width:auto!important;margin:4px 8px 10px;box-shadow:none}
  .tvpop-m{grid-template-columns:repeat(3,minmax(0,1fr))}
  .tvpop-l{grid-template-columns:1fr 1fr}
+ .tvpf-q{grid-template-columns:1fr 1fr}
 }
-.tvps-b{margin:16px 0 0;font-size:14px;color:var(--muted);line-height:1.8}
-.tvps-b a{color:var(--gold-d);font-weight:500;text-decoration:none}.tvps-b a:hover{text-decoration:underline}
+.tvh-bg div{background-position:center 72%}
 body{margin:0;font-family:'Poppins',Arial,sans-serif;color:#1C1A17;background:#FDFBF6}
 a{color:#1b1b1b}a:hover{color:#8a6d2c}
 .hero{background-image:linear-gradient(90deg,rgba(14,14,14,.8) 0%,rgba(14,14,14,.4) 60%,rgba(14,14,14,.15) 100%),url(/assets/img/ship-53fe38.webp);background-size:cover;background-position:center}
@@ -259,21 +268,18 @@ a{color:#1b1b1b}a:hover{color:#8a6d2c}
 </header>
 
 
-<section class="tvh" id="top" aria-label="Find a cruise">
+<section class="tvh" id="top" aria-label="Cruises with Traviso">
 <div class="tvh-bg" aria-hidden="true"><div class="s1"></div><div class="s2"></div><div class="s3"></div><div class="s4"></div></div>
-<div class="tvh-in"><div class="tw">
-<div class="tvh-card">
-<p class="tv-k">Cruises with Traviso</p>
-<h1>Find the sailing that feels like you.</h1>
-<p class="tvh-l">Live fares on {{heroTotal}} sailings across {{lineCount}} cruise lines, with ship guides, deck plans and perks when you book with Ryan.</p>
-</div>
-</div></div>
 <span class="tvh-cap">Explora Journeys, Silversea and HX · photos courtesy of the cruise lines</span>
 </section>
-<div class="tvpaths-wrap"><div class="tw"><div class="tvpaths">
-<div class="tvpath tvpath-s">
-<p class="tv-k">I know what I'm looking for</p>
-<h2>Search sailings</h2>
+<div class="tvblk-wrap"><div class="tw"><div class="tvblk">
+<div class="tvblk-h">
+<div><p class="tv-k">Cruises with Traviso</p><h1>Find the sailing that feels like you.</h1></div>
+<p class="tvblk-l">Live fares on {{heroTotal}} sailings across {{lineCount}} cruise lines, with ship guides, deck plans and perks when you book with Ryan.</p>
+</div>
+<div class="tvblk-g">
+<div class="tvblk-s">
+<p class="tvblk-k">I know what I'm looking for</p>
 <div class="tvsb" role="search" aria-label="Search sailings">
 <div class="tvsf"><button type="button" class="tvsf-b" aria-expanded="{{hOpenM}}" onClick="{{hToggleM}}"><span class="tvsf-l">When</span><span class="tvsf-v">{{hMonthLabel}}</span></button>
 <sc-if value="{{hShowM}}" hint-placeholder-val="{{ false }}"><div class="tvpop tvpop-m"><sc-for list="{{hMonths}}" as="hm" hint-placeholder-count="12"><button type="button" class="{{hm.cls}}" onClick="{{hm.pick}}"><b>{{hm.l}}</b><span>{{hm.c}}</span></button></sc-for></div></sc-if></div>
@@ -285,12 +291,14 @@ a{color:#1b1b1b}a:hover{color:#8a6d2c}
 <a class="tvsb-go" href="#dates" onClick="{{hGo}}">{{heroCta}}</a>
 <p class="tvps-b">Or browse ship guides: <a href="/explora/">Explora</a> · <a href="/silversea/">Silversea</a> · <a href="/ritz-carlton/">Ritz-Carlton</a> · <a href="/viking/">Viking</a> · <a href="/disney/">Disney</a> · <a href="#guides">All lines →</a></p>
 </div>
-<div class="tvpath tvpath-f">
-<p class="tv-k">Not sure yet?</p>
+<div class="tvblk-or" aria-hidden="true"><span>or</span></div>
+<div class="tvblk-f">
+<p class="tvblk-k">Not sure yet?</p>
 <h2>Let the Traviso Cruise Finder match you</h2>
-<p class="tvpf-l">Four quick questions about who's going, your style, where and how long. Your best-matched ships appear instantly, each with a ship guide and deck plans.</p>
+<p class="tvpf-l">Four quick questions, and your best-matched ships appear instantly.</p>
 <ol class="tvpf-q"><li>Who's going?</li><li>What feels like you?</li><li>Where to?</li><li>How long?</li></ol>
 <a class="btn tvpf-go" href="#finder">Start the cruise finder</a>
+</div>
 </div>
 </div></div></div>
 
