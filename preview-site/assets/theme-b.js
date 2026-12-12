@@ -1,8 +1,8 @@
 (function(){
  function headerSetup(){
-  var h=document.querySelector('header.top'),p=document.querySelector('.promo');
+  var h=document.querySelector('header.top');
   if(!h||h.dataset.tb)return !!h; h.dataset.tb=1; if(h.classList.contains('ship'))return true;
-  var f=function(){var ph=p?p.offsetHeight:0;h.classList.toggle('solid',scrollY>ph);document.body.classList.toggle('scrolled',scrollY>ph);h.style.top=Math.max(0,ph-scrollY)+'px';};
+  var f=function(){var p=document.querySelector('.promo'),ph=p?p.offsetHeight:0;h.classList.toggle('solid',scrollY>ph);document.body.classList.toggle('scrolled',scrollY>ph);h.style.top=Math.max(0,ph-scrollY)+'px';};
   addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f();return true;
  }
  function chat(){

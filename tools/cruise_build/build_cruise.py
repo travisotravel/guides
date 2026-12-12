@@ -71,6 +71,6 @@ assert 'finderVals(results)' in s
 assert 'heroVals()' in s and 'class="tvh"' in s and 'class="top"' in s and 'tvf' in s
 
 s=s.replace('<link rel="stylesheet" href="/assets/mobile.css?v=1">','<link rel="stylesheet" href="/assets/mobile.css?v=1">\n<link rel="stylesheet" href="/preview-site/assets/theme-b.css?v=6">',1)
-s=s.replace('</body>','<script src="/preview-site/assets/theme-b.js?v=4"></script>\n</body>',1)
+s=s.replace('</body>','<script src="/preview-site/assets/theme-b.js?v=5"></script>\n</body>',1)
 import os; os.makedirs(os.path.dirname(OUT),exist_ok=True)
 open(OUT,'w').write(s); print('ok',len(s))
