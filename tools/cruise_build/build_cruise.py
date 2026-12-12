@@ -71,10 +71,18 @@ assert 'finderVals(results)' in s
 assert 'heroVals()' in s and 'class="tvh"' in s and 'class="top"' in s and 'tvf' in s
 
 s=s.replace('<link rel="stylesheet" href="/assets/mobile.css?v=1">','<link rel="stylesheet" href="/assets/mobile.css?v=1">\n<link rel="stylesheet" href="/preview-site/assets/theme-b.css?v=6">',1)
-s=s.replace('</body>','<script src="/preview-site/assets/theme-b.js?v=5"></script>\n</body>',1)
+s=s.replace('</body>','<script src="/preview-site/assets/theme-b.js?v=6"></script>\n</body>',1)
 
 s=s.replace('<div style="display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;border:1px solid #e4e0d8;border-radius:12px;padding:16px 18px;background:#ffffff">','<div class="sailrow" style="display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;border:1px solid #e4e0d8;border-radius:12px;padding:16px 18px;background:#ffffff">',1)
 s=s.replace('<div style="flex:1 1 100%;border-top:1px solid #e4e0d8;padding-top:18px;margin-top:4px;display:flex;flex-wrap:wrap;gap:24px 40px">','<div class="sailopen" style="flex:1 1 100%;border-top:1px solid #e4e0d8;padding-top:18px;margin-top:4px;display:flex;flex-wrap:wrap;gap:24px 40px">',1)
 assert 'class="sailrow"' in s and 'class="sailopen"' in s
+
+# ---- Design B type + chips across the whole page
+s=s.replace("--serif:'Lora',Georgia,serif","--serif:'Fjalla One','Arial Narrow',sans-serif").replace("--cond:'Oswald','Arial Narrow',sans-serif","--cond:'Fjalla One','Arial Narrow',sans-serif")
+s=s.replace("'Poppins'","'Roboto'").replace("'Oswald'","'Fjalla One'").replace("'Lora'","'Fjalla One'")
+s=s.replace("fill: on ? '#B18E56' : '#FFFDF8', ink: '#1C1A17'","fill: on ? '#161616' : '#FFFDF8', ink: on ? '#ffffff' : '#1C1A17'")
+s=s.replace("fill: on ? '#B18E56' : '#FFFDF8', ink: v ? '#1C1A17' : '#999'","fill: on ? '#161616' : '#FFFDF8', ink: on ? '#ffffff' : (v ? '#1C1A17' : '#999')")
+s=s.replace("border: on ? '#B18E56'","border: on ? '#161616'")
+s=s.replace("background:#B18E56;color:#1C1A17;border:0;border-radius:999px","background:#161616;color:#ffffff;border:0;border-radius:999px").replace("background:#B18E56;color:#1C1A17;text-decoration:none;border-radius:999px","background:#161616;color:#ffffff;text-decoration:none;border-radius:999px")
 import os; os.makedirs(os.path.dirname(OUT),exist_ok=True)
 open(OUT,'w').write(s); print('ok',len(s))

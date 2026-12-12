@@ -253,3 +253,10 @@ footer.tvf .fine{border-top:1px solid var(--line);margin-top:40px;padding-top:18
 .tvst h3{font:400 23px/1.05 'Fjalla One','Arial Narrow',sans-serif!important;letter-spacing:.03em;text-transform:uppercase;color:#fff!important;margin:0 0 6px!important}
 .tvst p{color:#EDE7DC!important;font:400 14px/1.45 Roboto,Arial,sans-serif!important;margin:0 0 10px!important}
 .tvst span{color:#C9A24D!important;font-family:'Fjalla One','Arial Narrow',sans-serif!important;font-weight:400!important}
+.btn.solid{background:#161616!important;border-color:#161616!important;color:#fff!important}
+.btn.solid:hover{background:#000!important}
+.tvf{background:#161616!important;color:#D9D4CA!important}
+.tvf a{color:#EDE7DC!important}.tvf a:hover{color:#C9A24D!important}
+.tvf h4{color:#C9A24D!important}
+.tvf p,.tvf .fine{color:#A8A196!important}
+.tvf img[src*="logo-stacked"]{content:url(/preview-site/assets/img/logo-stacked-white.png)}
