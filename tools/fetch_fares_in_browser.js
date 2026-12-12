@@ -5,7 +5,7 @@
 // traviso-fora-fares.json (per person, double occupancy, incl. taxes & fees).
 (async () => {
   const sleep = ms => new Promise(r => setTimeout(r, ms));
-  const LINES = { 4: 'Disney Cruise Line', 8807: 'Virgin Voyages', 9204: 'Explora Journeys', 2: 'Celebrity Cruises', 8112: 'Viking River', 8175: 'Viking Ocean', 9072: 'Viking Expeditions', 8: 'Royal Caribbean', 6: 'Norwegian Cruise Line', 8115: 'Silversea', 8829: 'The Ritz-Carlton Yacht Collection', 14: 'Oceania Cruises', 8116: 'Regent Seven Seas Cruises', 11: 'Seabourn', 982: 'MSC Cruises', 9275: 'Four Seasons Yachts', 8156: 'Ponant', 9191: 'HX Expeditions', 8138: 'AmaWaterways' };
+  const LINES = { 4: 'Disney Cruise Line', 8807: 'Virgin Voyages', 9204: 'Explora Journeys', 2: 'Celebrity Cruises', 8112: 'Viking River', 8175: 'Viking Ocean', 9072: 'Viking Expeditions', 8: 'Royal Caribbean', 6: 'Norwegian Cruise Line', 8115: 'Silversea', 8829: 'The Ritz-Carlton Yacht Collection', 14: 'Oceania Cruises', 8116: 'Regent Seven Seas Cruises', 11: 'Seabourn', 982: 'MSC Cruises', 9275: 'Four Seasons Yachts', 8156: 'Ponant', 9191: 'HX Expeditions', 8138: 'AmaWaterways', 7: 'Princess Cruises', 5: 'Holland America Line', 12: 'Cunard', 3: 'Crystal', 9: 'Windstar Cruises', 8149: 'Uniworld', 8148: 'Scenic', 8192: 'Lindblad Expeditions' };
   // Viking results carry no ship names; tools/fora_fares.py names each ship from its sailing code.
   const SHIPS = {
     32: 'Disney Magic', 33: 'Disney Wonder', 13259: 'Disney Dream', 13372: 'Disney Fantasy', 15090: 'Disney Wish',
@@ -42,25 +42,28 @@
     await sleep(1500);
   }
   if (!cap) throw new Error('Could not capture the planner search request: is this the cruise planner, signed in?');
-  const lineInBody = /"cruiselineId","values":\[[^\]]*\]/.test(cap.b);
+  const from = new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' }).replace(/ /g, '-');
   const q = async (line, page) => {
     const u = new URL(cap.u, location.href);
     u.searchParams.set('pageSize', '50'); u.searchParams.set('pageStart', String(page)); u.searchParams.set('groupByItineraryId', 'false');
-    const body = lineInBody ? cap.b.replace(/"cruiselineId","values":\[[^\]]*\]/, '"cruiselineId","values":["' + line + '"]') : cap.b;
+    const body = JSON.stringify({ filters: [{ key: 'destinationType', value: 'All' }, { key: 'departureDateTime', ranges: [{ from }] }, { key: 'cruiselineId', values: [String(line)] }] });
     const r = await fetch(u.toString(), { method: 'POST', headers: cap.h, body, credentials: 'include' });
     return r.json();
   };
+  // ship names for every line come from the planner's own ship list
+  const sj = await (await fetch(new URL(cap.u, location.href).origin + '/nitroapi/v2/master/all/Ship', { headers: cap.h, credentials: 'include' })).json();
+  ((sj.data && (sj.data.list || sj.data)) || []).forEach(x => { if (!SHIPS[x.id]) SHIPS[x.id] = x.name; });
   // 2. page through every sailing for each line
   const lines = {}; const log = [];
   for (const [id, name] of Object.entries(LINES)) {
     const got = []; let total = 0;
-    for (let page = 1; page <= 160; page++) {
+    for (let page = 1; page <= 400; page++) {
       const j = await q(id, page);
       if (!j.isSucceed || !j.data) { log.push(name + ' error on page ' + page); break; }
       total = j.data.total;
       for (const s of j.data.list) {
         const viking = name.startsWith('Viking');
-        if (!viking && !SHIPS[s.ship && s.ship.id]) continue;
+        
         const it = {}; (s.prices && s.prices[0] ? s.prices[0].items : []).forEach(p => { if (p.name) it[p.name] = p.value; if (p.code) it[p.code] = p.value; });
         const pr = {}; ['Inside', 'Outside', 'Balcony', 'Suite'].forEach(c => { if (it[c] != null) pr[c] = Math.round(it[c] + (it[c + 'CruiseTax'] ?? it.CruiseTax ?? 0)); });
         got.push({ id: s.id, code: s.code, name: s.name, start: s.startDateTime, end: s.endDateTime, n: s.itinerary && s.itinerary.duration,
