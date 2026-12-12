@@ -18,8 +18,11 @@ LINES = {  # Fora line name -> (label on the page, kind)
     'Viking River': ('Viking River', 'river'), 'AmaWaterways': ('AmaWaterways', 'river'),
     'Ponant': ('Ponant', 'expedition'), 'HX Expeditions': ('HX Expeditions', 'expedition'),
     'Viking Expeditions': ('Viking Expeditions', 'expedition'),
+    'Princess Cruises': ('Princess', 'ocean'), 'Holland America Line': ('Holland America', 'ocean'), 'Cunard': ('Cunard', 'ocean'),
+    'Crystal': ('Crystal', 'luxury'), 'Windstar Cruises': ('Windstar', 'luxury'),
+    'Uniworld': ('Uniworld', 'river'), 'Scenic': ('Scenic', 'river'), 'Lindblad Expeditions': ('Lindblad–National Geographic', 'expedition'),
 }
-EXPED_SHIPS = {'Silver Endeavour', 'Silver Origin', 'Silver Cloud', 'Silver Wind', 'Seabourn Pursuit', 'Seabourn Venture'}
+EXPED_SHIPS = {'Scenic Eclipse', 'Scenic Eclipse II', 'Silver Endeavour', 'Silver Origin', 'Silver Cloud', 'Silver Wind', 'Seabourn Pursuit', 'Seabourn Venture'}
 ORDER = ['Inside', 'Outside', 'Balcony', 'Suite']
 
 
