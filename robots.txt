@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://guides.travisotravel.com/sitemap.xml
+
+Sitemap: https://travisotravel.com/sitemap.xml

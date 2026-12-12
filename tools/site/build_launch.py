@@ -1,0 +1,98 @@
+"""Publish the new travisotravel.com pages from preview-site/ to their final addresses.
+
+  preview-site/home/            -> /                      (home page)
+  preview-site/destinations/    -> /destinations/
+  preview-site/<guide>/         -> /destinations/<guide>/
+  preview-site/insider-offers/  -> /insider-offers/
+  preview-site/privacy|terms/   -> /privacy/ and /terms/
+
+Shared files (CSS, JS, images, fonts) stay in preview-site/assets/ and preview-site/home/img/,
+so nothing is duplicated. Run from the repo root after editing any preview page:
+    python3 tools/site/build_launch.py
+Never hand-edit the published copies; edit preview-site/ and run this again.
+"""
+import os, re, glob, datetime
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+P = os.path.join(ROOT, 'preview-site')
+SITE = 'https://travisotravel.com'
+SPECIAL = {'home': '/', 'destinations': '/destinations/', 'insider-offers': '/insider-offers/',
+           'privacy': '/privacy/', 'terms': '/terms/', 'cruises': '/cruises/'}
+SKIP = {'assets', 'home-b', 'cruises'}
+GUIDES = sorted(d for d in os.listdir(P) if os.path.isfile(os.path.join(P, d, 'index.html')) and d not in SKIP and d not in SPECIAL)
+
+
+def target(name):
+    if name == 'assets':
+        return '/preview-site/assets/'
+    if name in SPECIAL:
+        return SPECIAL[name]
+    if name in GUIDES:
+        return '/destinations/' + name + '/'
+    return None
+
+
+def rewrite(html, page):
+    html = html.replace('<meta name="robots" content="noindex">\n', '').replace('<meta name="robots" content="noindex">', '')
+    html = html.replace('https://guides.travisotravel.com/', SITE + '/')
+    # shared images used by the home page
+    html = re.sub(r'(\.\./|/preview-site/)home/img/', '/preview-site/home/img/', html)
+    if page == 'home':  # the home page's own relative images
+        html = re.sub(r'''(["'(`])img/''', r'\1/preview-site/home/img/', html)
+    # JS-built guide links on the home page
+    html = html.replace("../${k}/", "/destinations/${k}/").replace("`../${k}/`", '`/destinations/${k}/`').replace("'../'+k+'/'", "'/destinations/'+k+'/'")
+    html = html.replace("'../'+", "'/destinations/'+")
+
+    def sub(m):
+        t = target(m.group(2))
+        return t if t else m.group(0)
+    html = re.sub(r'(\.\./|/preview-site/)(?!home/img/)([a-z0-9-]+)/', sub, html)
+    html = re.sub(r'(href=")\.\./home/?(")', r'\1/\2', html)
+    html = re.sub(r'(<a\b[^>]*?href=")https://travisotravel\.com/', r'\1/', html)
+    html = html.replace('href="/insider-offers"', 'href="/insider-offers/"')
+    return html
+
+
+def out_path(name):
+    rel = target(name).strip('/')
+    return os.path.join(ROOT, rel, 'index.html') if rel else os.path.join(ROOT, 'index.html')
+
+
+def main():
+    pages = ['home', 'destinations', 'insider-offers', 'privacy', 'terms'] + GUIDES
+    urls = []
+    for name in pages:
+        html = rewrite(open(os.path.join(P, name, 'index.html')).read(), name)
+        dst = out_path(name)
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        open(dst, 'w').write(html)
+        urls.append(SITE + target(name))
+    # old GoDaddy addresses
+    for old, new in {'disney-cruise-ships': '/disney/', 'current-trips': '/'}.items():
+        os.makedirs(os.path.join(ROOT, old), exist_ok=True)
+        open(os.path.join(ROOT, old, 'index.html'), 'w').write(
+            f'<!DOCTYPE html><meta charset="utf-8"><title>Traviso Travel</title><link rel="canonical" href="{SITE}{new}">'
+            f'<meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url={new}"><script>location.replace("{new}")</script>')
+    # cruise and ship pages: point their canonical addresses at travisotravel.com
+    for f in glob.glob(os.path.join(ROOT, '**', 'index.html'), recursive=True):
+        if '/preview-site/' in f or '/tools/' in f:
+            continue
+        s = open(f).read()
+        n = s.replace('https://guides.travisotravel.com/', SITE + '/')
+        if n != s:
+            open(f, 'w').write(n)
+        rel = os.path.relpath(os.path.dirname(f), ROOT)
+        u = SITE + '/' + ('' if rel == '.' else rel + '/')
+        if 'noindex' not in n[:3000] and u not in urls:
+            urls.append(u)
+    today = datetime.date.today().isoformat()
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    sm += [f'<url><loc>{u}</loc><lastmod>{today}</lastmod></url>' for u in sorted(set(urls))]
+    sm.append('</urlset>')
+    open(os.path.join(ROOT, 'sitemap.xml'), 'w').write('\n'.join(sm) + '\n')
+    open(os.path.join(ROOT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
+    print(len(pages), 'pages published;', len(set(urls)), 'URLs in sitemap')
+
+
+if __name__ == '__main__':
+    main()
