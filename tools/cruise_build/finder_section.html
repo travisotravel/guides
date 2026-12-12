@@ -1,0 +1,21 @@
+<section id="finder" class="tvsec cream" aria-label="The Traviso Cruise Finder"><div class="tw"><div class="tvchat-g">
+<div class="tvchat">
+<div class="tvc-top"><div class="tvc-av" role="img" aria-label="Ryan Ali"></div><div><b>Ryan Ali</b><span>Chief Vacation Officer · four quick questions, instant results</span></div></div>
+<div class="tvc-prog"><sc-for list="{{fProg}}" as="pg" hint-placeholder-count="4"><div class="{{pg.cls}}"><span></span>{{pg.l}}</div></sc-for></div>
+<div class="tvc-log" aria-live="polite">
+<sc-for list="{{fLog}}" as="lg" hint-placeholder-count="2"><p class="{{lg.cls}}">{{lg.t}}</p></sc-for>
+<sc-if value="{{fPhotos}}" hint-placeholder-val="{{ false }}"><div class="tvc-ph"><sc-for list="{{fOpts}}" as="fo" hint-placeholder-count="5"><button type="button" class="tvc-pc" onClick="{{fo.pick}}"><span class="i" style="{{fo.bg}}"></span><span class="t"><b>{{fo.l}}</b><span>{{fo.s}}</span></span></button></sc-for></div></sc-if>
+<sc-if value="{{fChips}}" hint-placeholder-val="{{ false }}"><div class="tvc-ch"><sc-for list="{{fOpts}}" as="fo" hint-placeholder-count="4"><button type="button" class="tvc-b" onClick="{{fo.pick}}">{{fo.l}}</button></sc-for></div></sc-if>
+<sc-if value="{{fDone}}" hint-placeholder-val="{{ false }}"><div class="tvc-res"><sc-for list="{{fRes}}" as="fr" hint-placeholder-count="3"><a class="tvc-rc" href="{{fr.href}}"><span class="i" style="{{fr.bg}}"></span><span class="t"><span class="ln">{{fr.tag}}</span><b>{{fr.title}}</b><span class="w">{{fr.why}}</span><span class="go">{{fr.cta}} →</span></span></a></sc-for></div>
+<p class="tvc-r">Want me to check live fares and the perks I can add for you? I'll reply personally.</p>
+<div class="tvc-end"><a class="btn solid" href="{{fMail}}">Send these to Ryan</a><a class="btn" href="#dates">Search sailings</a><button type="button" class="tvc-over" onClick="{{fRestart}}">Start over</button></div></sc-if>
+</div>
+</div>
+<div class="tvc-side">
+<p class="tv-k">The Traviso Cruise Finder</p>
+<h2>Let me match you with the right ship</h2>
+<p class="tvc-sl">Four quick questions, instant results. Then you'll see:</p>
+<ol class="tvc-get"><li>Your best-matched ships</li><li>Ship guides, deck plans and live fares</li><li>The Traviso perks you'd get when you book with Ryan</li></ol>
+<a class="tvmore" href="#dates">Prefer to search every sailing? →</a>
+</div>
+</div></div></section>

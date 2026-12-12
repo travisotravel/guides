@@ -1,0 +1,57 @@
+<section class="tvh" id="top" aria-label="Cruises with Traviso">
+<div class="tvh-bg" aria-hidden="true"><div class="s1"></div><div class="s2"></div><div class="s3"></div><div class="s4"></div></div>
+<span class="tvh-cap">Explora Journeys, Silversea and HX · photos courtesy of the cruise lines</span>
+</section>
+<div class="tvslim-wrap"><div class="tw"><div class="tvslim">
+<div class="tvslim-h"><p class="tv-k">Cruises with Traviso</p><h1>Find the sailing that feels like you.</h1></div>
+<ul class="tvpro">
+<li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8A6420" stroke-width="1.6" aria-hidden="true"><path d="M3 17l2 3h14l2-3M5 17V11h14v6M8 11V7h8v4M12 3v4"/></svg><span><b>The world's top cruise lines</b>Explora, Silversea, Ritz-Carlton Yachts, Seabourn, Viking and more</span></li>
+<li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8A6420" stroke-width="1.6" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><span><b>Live fares on {{heroTotal}} sailings</b>Across {{lineCount}} lines, with ship guides and deck plans</span></li>
+<li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8A6420" stroke-width="1.6" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg><span><b>Traviso perks and amenities</b>Onboard credit, VIP extras and Ryan's personal service</span></li>
+</ul>
+<div class="tvsb" role="search" aria-label="Search sailings">
+<div class="tvsf"><button type="button" class="tvsf-b" aria-expanded="{{hOpenM}}" onClick="{{hToggleM}}"><span class="tvsf-l">When</span><span class="tvsf-v">{{hMonthLabel}}</span></button>
+<sc-if value="{{hShowM}}" hint-placeholder-val="{{ false }}"><div class="tvpop tvpop-m"><sc-for list="{{hMonths}}" as="hm" hint-placeholder-count="12"><button type="button" class="{{hm.cls}}" onClick="{{hm.pick}}"><b>{{hm.l}}</b><span>{{hm.c}}</span></button></sc-for></div></sc-if></div>
+<div class="tvsf"><button type="button" class="tvsf-b" aria-expanded="{{hOpenK}}" onClick="{{hToggleK}}"><span class="tvsf-l">Style</span><span class="tvsf-v">{{hKindLabel}}</span></button>
+<sc-if value="{{hShowK}}" hint-placeholder-val="{{ false }}"><div class="tvpop tvpop-k"><sc-for list="{{hKinds}}" as="hk" hint-placeholder-count="5"><button type="button" class="{{hk.cls}}" onClick="{{hk.pick}}"><b>{{hk.l}}</b><span>{{hk.c}}</span></button></sc-for></div></sc-if></div>
+<div class="tvsf"><button type="button" class="tvsf-b" aria-expanded="{{hOpenL}}" onClick="{{hToggleL}}"><span class="tvsf-l">Cruise line</span><span class="tvsf-v">{{hLineLabel}}</span></button>
+<sc-if value="{{hShowL}}" hint-placeholder-val="{{ false }}"><div class="tvpop tvpop-l"><sc-for list="{{hLines}}" as="hl" hint-placeholder-count="10"><button type="button" class="{{hl.cls}}" onClick="{{hl.pick}}"><b>{{hl.l}}</b><span>{{hl.c}}</span></button></sc-for></div></sc-if></div>
+<a class="tvsb-go" href="#dates" onClick="{{hGo}}">{{heroCta}}</a>
+</div>
+<div class="tvslim-f">
+<p class="tvslim-pop"><span>Popular:</span> <sc-for list="{{hQuick}}" as="qq" hint-placeholder-count="4"><a href="#dates" onClick="{{qq.pick}}">{{qq.l}}</a></sc-for></p>
+<a class="tvslim-fin" href="#finder">Not sure? Let the Traviso Cruise Finder match you <span aria-hidden="true">→</span></a>
+</div>
+</div></div></div>
+
+<section class="tvsec" aria-label="Cruise styles"><div class="tw">
+<div class="tvhead"><div><p class="tv-k">Pick your style</p><h2>Every way to cruise, in one place</h2></div></div>
+<div class="tvstyles">
+<sc-for list="{{hStyles}}" as="sx" hint-placeholder-count="4"><a class="tvst" href="#dates" onClick="{{sx.pick}}" style="{{sx.bg}}"><div class="t"><h3>{{sx.t}}</h3><p>{{sx.d}}</p><span>{{sx.n}}</span></div></a></sc-for>
+</div>
+</div></section>
+
+<section class="tvsec cream" aria-label="Sailings with perks"><div class="tw">
+<div class="tvhead"><div><p class="tv-k">{{perkKick}}</p><h2>Sailings with perks right now</h2><p>The best value per night among sailings with a line offer or a Traviso perk. Tap one to see its fares and route.</p></div><a class="tvmore" href="#dates" onClick="{{hOffersOnly}}">See every sailing with perks →</a></div>
+<div class="tvperks">
+<sc-for list="{{perkCards}}" as="pc" hint-placeholder-count="4"><a class="tvp" href="#sail-results" onClick="{{pc.go}}"><div class="ph" style="{{pc.bg}}"></div><div class="b"><span class="ln">{{pc.line}}</span><h3>{{pc.title}}</h3><span class="m">{{pc.ship}} · {{pc.span}}</span><span class="of">{{pc.offer}}</span><div class="pr"><b>{{pc.from}}</b><span>{{pc.night}} a night</span></div></div></a></sc-for>
+</div>
+</div></section>
+
+<section class="tvsec" aria-label="Ryan's cruise picks"><div class="tw">
+<div class="tvhead"><div><p class="tv-k">Ryan's picks</p><h2>Two voyages I'd book this week</h2></div><a class="tvmore" href="https://travisotravel.com/insider-offers">All cruise offers →</a></div>
+<div class="tvpicks">
+<article class="tvpk"><div class="ph" style="background-image:url(/assets/img/rc-evrima-10-4e61a5.webp)"></div><div class="b"><span class="pill">Ryan's pick</span><h3>The Ritz-Carlton Yacht Collection</h3><div class="deal">Business-class air included on select voyages</div><q>Yacht-style luxury at sea, and business-class flights included. That's thousands back in your pocket.</q><span style="font-size:13px;color:#5E584F">Select 2027–2028 voyages</span><a class="btn solid" href="/ritz-carlton/">See the yachts</a></div></article>
+<article class="tvpk"><div class="ph" style="background-image:url(/assets/img/ex-002-f79141.webp)"></div><div class="b"><span class="pill">Ryan's pick</span><h3>Explora Journeys</h3><div class="deal">Savings when you combine back-to-back journeys</div><q>Explora feels like a boutique hotel at sea. Stringing two journeys together is the best way to experience it, and now it costs less.</q><span style="font-size:13px;color:#5E584F">Book by Sep 30, 2027</span><a class="btn solid" href="/explora/">See the ships</a></div></article>
+</div>
+</div></section>
+
+<section class="tvsec cream" aria-label="Cruise client reviews"><div class="tw">
+<div class="tvhead"><div><p class="tv-k">Cruise clients</p><h2>Cruises are my specialty</h2></div><a class="tvmore" href="https://www.foratravel.com/advisor/ryan-ali">What clients are saying on Fora →</a></div>
+<div class="tvrev">
+<figure class="tvr"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“He helped to take the stress out of a large family booking, made sure we understood the options on board and he also provided excellent knowledge of excursions and more.”</blockquote><figcaption><b>Sarah F.</b> · Family cruise</figcaption></figure>
+<figure class="tvr"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“From start to finish, he went above and beyond to make our cruising expedition seamless, stress-free, and truly unforgettable.”</blockquote><figcaption><b>Myriam R.</b> · Cruise</figcaption></figure>
+<figure class="tvr"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“I highly recommend Ryan for your next family trip- he goes out of his way to make sure we were well taken care of.”</blockquote><figcaption><b>Chantelle D.</b> · Family cruise</figcaption></figure>
+</div>
+<div class="tvoffer"><div><b>New to Traviso?</b> <span style="color:#5E584F">{{house}}</span></div><a class="btn solid" href="https://calendar.app.google/tvFMJVp1KqiW3yre7">Book a call with Ryan</a></div>
+</div></section>

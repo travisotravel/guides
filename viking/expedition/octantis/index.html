@@ -16,6 +16,7 @@
 <link rel="stylesheet" href="/assets/mobile.css?v=1">
 <script>(function(){try{var x=new XMLHttpRequest();x.open("GET","/data/fares.json?v="+Math.floor(Date.now()/3600000),false);x.send();if(x.status==200){var j=JSON.parse(x.responseText);window.__F=j.ships;window.__FA=j.asof;}}catch(e){}var n=0,t=setInterval(function(){if(!window.__FA||++n>40){clearInterval(t);return;}var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),k;while(k=w.nextNode()){if(/Fora fares as of [A-Z][a-z]{2} \d{1,2}, \d{4}/.test(k.nodeValue))k.nodeValue=k.nodeValue.replace(/Fora fares as of [A-Z][a-z]{2} \d{1,2}, \d{4}/,"Fora fares as of "+window.__FA);}},250);})();</script>
 <script src="/assets/app.js"></script>
+<link rel="stylesheet" href="/preview-site/assets/ship-header.css?v=1">
 </head>
 <body>
 <template id="dc-tpl">
@@ -28,17 +29,26 @@ a{color:#1b1b1b}a:hover{color:#8a6d2c}
 </helmet>
 <div style="width:100%;background:#ffffff">
 
-<div style="background:#302c2c;color:#ffffff;text-align:center;font-size:14px;padding:10px 16px">New Insider Offers: free nights at Rosewood, Four Seasons &amp; more</div>
-<header style="background:#161616;color:#ffffff;padding:18px 48px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap">
-<nav style="display:flex;gap:28px;flex-wrap:wrap;font-family:'Fjalla One',Arial,sans-serif;font-size:14px;letter-spacing:.08em">
-<a href="https://travisotravel.com/" style="color:#ffffff;text-decoration:none">HOME</a>
-<a href="https://travisotravel.com/" style="color:#ffffff;text-decoration:none">INSIDER OFFERS</a>
-<a href="/cruises/" style="color:#ffffff;text-decoration:none;border-bottom:2px solid #c9a352;padding-bottom:2px">CRUISES</a>
-<a href="https://travisotravel.com/" style="color:#ffffff;text-decoration:none">MORE</a>
-</nav>
-<a href="https://travisotravel.com/" style="color:#ffffff;text-decoration:none;font-family:'Fjalla One',Arial,sans-serif;font-size:34px;letter-spacing:.06em;border:1.5px solid #ffffff;padding:4px 14px">TRAVISO TRAVEL</a>
-<a href="https://go.travisotravel.com/book" style="color:#ffffff;text-decoration:none;border:1.5px solid #ffffff;border-radius:999px;padding:12px 26px;font-family:'Fjalla One',Arial,sans-serif;font-size:14px;letter-spacing:.08em">I'M READY TO TRAVEL</a>
+<div class="promo"><a href="https://travisotravel.com/insider-offers"><b>New Insider Offers:</b> up to two free nights at Rosewood Little Dix Bay, plus yacht and cruise perks →</a></div>
+<header class="top ship">
+ <div class="wrap bar">
+  <a class="logo" href="https://travisotravel.com/" aria-label="Traviso Travel home"><img src="/preview-site/assets/img/logo-h-white.png" alt="Traviso Travel" width="137" height="48"></a>
+  <ul class="nav" style="margin:0;padding:0">
+   <li><a href="/cruises/">Cruises</a></li>
+   <li><a href="/cruises/#dates">Search by date</a></li>
+   <li><a href="/cruises/#guides">Ship guides</a></li>
+   <li><a href="https://travisotravel.com/insider-offers">Insider Offers</a></li>
+   <li><a href="https://travisotravel.com/">About Ryan</a></li>
+  </ul>
+  <div class="tools">
+   <details class="mm"><summary aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+    <nav><a href="/cruises/">Cruises</a><a href="/cruises/#dates">Search by date</a><a href="/cruises/#guides">Ship guides</a><a href="/cruises/#finder">Cruise finder</a><a href="https://travisotravel.com/insider-offers">Insider Offers</a><a href="https://travisotravel.com/">About Ryan</a><a href="https://calendar.app.google/tvFMJVp1KqiW3yre7">Book a call with Ryan</a></nav>
+   </details>
+   <a class="btn solid" href="https://calendar.app.google/tvFMJVp1KqiW3yre7">Book a call</a>
+  </div>
+ </div>
 </header>
+
 
 
 <section style="padding:16px 48px 12px">
@@ -295,5 +305,6 @@ class Component extends DCLogic {
 }
 __dcBoot(Component);
 </script>
+<script src="/preview-site/assets/theme-b.js?v=4"></script>
 </body>
 </html>

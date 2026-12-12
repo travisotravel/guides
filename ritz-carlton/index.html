@@ -15,6 +15,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TravelAgency", "@id": "https://travisotravel.com/#agency", "name": "Traviso Travel", "url": "https://travisotravel.com/", "founder": {"@type": "Person", "name": "Ryan Ali", "jobTitle": "Chief Vacation Officer"}, "address": {"@type": "PostalAddress", "addressLocality": "Jacksonville", "addressRegion": "FL", "addressCountry": "US"}, "parentOrganization": {"@type": "Organization", "name": "Fora Travel", "url": "https://www.foratravel.com/"}}, {"@type": "WebPage", "url": "https://guides.travisotravel.com/ritz-carlton/", "name": "Ritz-Carlton Yacht Collection Yachts & Deck Plans | Traviso", "publisher": {"@id": "https://travisotravel.com/#agency"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Cruises", "item": "https://guides.travisotravel.com/cruises/"}, {"@type": "ListItem", "position": 2, "name": "Ritz-Carlton Yacht Collection Yachts &", "item": "https://guides.travisotravel.com/ritz-carlton/"}]}]}</script>
 <link rel="stylesheet" href="/assets/mobile.css?v=1">
 <script src="/assets/app.js"></script>
+<link rel="stylesheet" href="/preview-site/assets/ship-header.css?v=1">
 </head>
 <body>
 <template id="dc-tpl">
@@ -33,18 +34,26 @@ a{color:#1b1b1b}
 <div style="background:#ffffff">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="ship" viewBox="0 0 300 30"><path d="M0 18 L300 15 L285 28 L9 28 Z" fill="#1b1b1b"></path><rect x="18" y="11" width="252" height="4" fill="#ffffff" stroke="#9a9a9a" stroke-width=".5"></rect><rect x="27" y="7" width="228" height="4" fill="#ffffff" stroke="#9a9a9a" stroke-width=".5"></rect><rect x="36" y="3" width="204" height="4" fill="#ffffff" stroke="#9a9a9a" stroke-width=".5"></rect><path d="M99 3 l2 -6 h6 l1 6z M186 3 l2 -6 h6 l1 6z" fill="#b08d3c"></path></symbol></defs></svg>
 
-<div style="background:#302c2c;color:#ffffff;text-align:center;font-size:14px;padding:10px 16px">New Insider Offers: free nights at Rosewood, Four Seasons &amp; more</div>
-
-<header style="background:#161616;color:#ffffff;padding:18px 48px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap">
-<nav style="display:flex;gap:28px;flex-wrap:wrap;font-family:'Fjalla One',Arial,sans-serif;font-size:14px;letter-spacing:.08em">
-<a href="https://travisotravel.com/" style="color:#ffffff;text-decoration:none">HOME</a>
-<a href="/cruises/" style="color:#ffffff;text-decoration:none;border-bottom:2px solid #c9a352;padding-bottom:2px">CRUISES</a>
-<a href="https://travisotravel.com/" style="color:#ffffff;text-decoration:none">INSIDER OFFERS</a>
-<a href="https://travisotravel.com/" style="color:#ffffff;text-decoration:none">MORE</a>
-</nav>
-<a href="https://travisotravel.com/" style="color:#ffffff;text-decoration:none;font-family:'Fjalla One',Arial,sans-serif;font-size:34px;letter-spacing:.06em;border:1.5px solid #ffffff;padding:4px 14px">TRAVISO TRAVEL</a>
-<a href="https://go.travisotravel.com/book" style="color:#ffffff;text-decoration:none;border:1.5px solid #ffffff;border-radius:999px;padding:12px 26px;font-family:'Fjalla One',Arial,sans-serif;font-size:14px;letter-spacing:.08em">I'M READY TO TRAVEL</a>
+<div class="promo"><a href="https://travisotravel.com/insider-offers"><b>New Insider Offers:</b> up to two free nights at Rosewood Little Dix Bay, plus yacht and cruise perks →</a></div>
+<header class="top ship">
+ <div class="wrap bar">
+  <a class="logo" href="https://travisotravel.com/" aria-label="Traviso Travel home"><img src="/preview-site/assets/img/logo-h-white.png" alt="Traviso Travel" width="137" height="48"></a>
+  <ul class="nav" style="margin:0;padding:0">
+   <li><a href="/cruises/">Cruises</a></li>
+   <li><a href="/cruises/#dates">Search by date</a></li>
+   <li><a href="/cruises/#guides">Ship guides</a></li>
+   <li><a href="https://travisotravel.com/insider-offers">Insider Offers</a></li>
+   <li><a href="https://travisotravel.com/">About Ryan</a></li>
+  </ul>
+  <div class="tools">
+   <details class="mm"><summary aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+    <nav><a href="/cruises/">Cruises</a><a href="/cruises/#dates">Search by date</a><a href="/cruises/#guides">Ship guides</a><a href="/cruises/#finder">Cruise finder</a><a href="https://travisotravel.com/insider-offers">Insider Offers</a><a href="https://travisotravel.com/">About Ryan</a><a href="https://calendar.app.google/tvFMJVp1KqiW3yre7">Book a call with Ryan</a></nav>
+   </details>
+   <a class="btn solid" href="https://calendar.app.google/tvFMJVp1KqiW3yre7">Book a call</a>
+  </div>
+ </div>
 </header>
+
 
 <section class="hero" style="color:#ffffff;padding:56px 48px 0">
 <div style="max-width:1200px;margin:0 auto">
@@ -178,5 +187,6 @@ class Component extends DCLogic {
 }
 __dcBoot(Component);
 </script>
+<script src="/preview-site/assets/theme-b.js?v=4"></script>
 </body>
 </html>
