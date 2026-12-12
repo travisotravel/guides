@@ -4,7 +4,7 @@ Every upcoming sailing goes in, one file per month, so the search page loads onl
 the month a client picks. Ship pages are linked through data/shippages.json,
 which build_site.py writes.
 """
-import json, os, collections
+import json, os, re, collections
 import fora_fares as F
 
 LINES = {  # Fora line name -> (label on the page, kind)
@@ -61,11 +61,23 @@ def build(data, root):
                         L = label(line, cat)
                         if L not in pr or s['pr'][cat] < pr[L]:
                             pr[L] = s['pr'][cat]
-                pts = F.ports(s.get('ports') or '')
+                raw = s.get('ports') or ''
+                pts = F.ports(raw)
+                days = [q for q in (F.short_port(x) for x in raw.split('|')) if q and 'Airport' not in q and q != 'Bue'] if raw else []
+                dated = 1 if len(days) == s['n'] + 1 else 0
+                if not dated:  # group repeats: "Budapest (3 days)"
+                    g = []
+                    for q in days:
+                        if g and g[-1][0] == q: g[-1][1] += 1
+                        else: g.append([q, 1])
+                    days = [q + (f' ({c} days)' if c > 1 else '') for q, c in g]
+                full = re.sub(r'\s+', ' ', s['name']).strip()
+                tt = F.title(s['name'], s['n'])
                 page = pages.get(s.get('group') or ship) or pages.get(ship) or ''
                 k = 'expedition' if ship in EXPED_SHIPS else kind
-                rows[f'{a:%Y-%m}'].append([a.isoformat(), F.span(a, b), s['n'], li, ship, F.title(s['name'], s['n']),
-                                           pts, [[L, p] for L, p in pr.items()], page, k])
+                rows[f'{a:%Y-%m}'].append([a.isoformat(), F.span(a, b), s['n'], li, ship, tt,
+                                           pts, [[L, p] for L, p in pr.items()], page, k, days, s.get('code') or '',
+                                           full if re.search(r'(?i)\bwith\s+\d', full) else '', dated])
     out = os.path.join(root, 'data', 'sailings')
     os.makedirs(out, exist_ok=True)
     for f in os.listdir(out):
@@ -75,6 +87,7 @@ def build(data, root):
         rs = sorted(rows[m], key=lambda r: (r[0], r[4]))
         json.dump(rs, open(os.path.join(out, m + '.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
         months.append([m, len(rs)])
-    idx = {'asof': f"{asof:%b} {asof.day}, {asof.year}", 'lines': [LINES.get(l, (l, 'ocean'))[0] for l in lines], 'months': months}
+    cats = [list(dict.fromkeys(label(l, c) for c in ORDER)) for l in lines]
+    idx = {'asof': f"{asof:%b} {asof.day}, {asof.year}", 'lines': [LINES.get(l, (l, 'ocean'))[0] for l in lines], 'cats': cats, 'months': months}
     json.dump(idx, open(os.path.join(out, 'index.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
     return idx
