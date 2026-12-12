@@ -206,3 +206,6 @@ footer p{color:var(--muted)}
 .mm nav a:last-child{border-bottom:0}
 details.mm{border:0;padding:0}
 @media (max-width:1060px){.mm{display:block}}
+
+/* Fora Reserve badge on hotel cards */
+.resv{position:absolute;top:12px;left:12px;z-index:2;background:var(--ink);color:var(--gold);font:500 11px var(--cond);letter-spacing:.08em;padding:5px 10px;border-radius:4px}
