@@ -58,6 +58,14 @@ def build(data, root):
                     continue
                 seen.add((s['name'], s['start']))
                 a, b = F.d(s['start']), F.d(s['end'])
+                raw_pr = dict(s['pr'])
+                for i, cat in enumerate(ORDER):  # a fare far below a cheaper stateroom type is a data error
+                    lower = [raw_pr[c] for c in ORDER[:i] if c in raw_pr]
+                    if cat in raw_pr and lower and raw_pr[cat] < 0.5 * min(lower):
+                        del raw_pr[cat]
+                if not raw_pr:
+                    continue
+                s = dict(s, pr=raw_pr)
                 pr = {}
                 for cat in ORDER:
                     if cat in s['pr']:
