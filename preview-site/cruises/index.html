@@ -23,14 +23,6 @@
 <template id="dc-tpl">
 <helmet>
 <style>
-@font-face{font-family:'Fjalla One';font-weight:500;font-style:normal;font-display:swap;src:url(/preview-site/assets/fonts/lora-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:'Fjalla One';font-weight:600;font-style:normal;font-display:swap;src:url(/preview-site/assets/fonts/lora-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'Fjalla One';font-weight:500;font-style:italic;font-display:swap;src:url(/preview-site/assets/fonts/lora-latin-500-italic.woff2) format('woff2')}
-@font-face{font-family:'Fjalla One';font-weight:400;font-style:normal;font-display:swap;src:url(/preview-site/assets/fonts/oswald-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Fjalla One';font-weight:500;font-style:normal;font-display:swap;src:url(/preview-site/assets/fonts/oswald-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:'Roboto';font-weight:400;font-style:normal;font-display:swap;src:url(/preview-site/assets/fonts/poppins-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Roboto';font-weight:500;font-style:normal;font-display:swap;src:url(/preview-site/assets/fonts/poppins-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:'Roboto';font-weight:600;font-style:normal;font-display:swap;src:url(/preview-site/assets/fonts/poppins-latin-600-normal.woff2) format('woff2')}
 :root{--ink:#1C1A17;--muted:#5E584F;--gold:#B18E56;--gold-d:#8A6420;--gold-l:#F2EADC;--cream:#F9F3E3;--paper:#FDFBF6;--card:#FFFDF8;--line:#EADFC6;--serif:'Fjalla One','Arial Narrow',sans-serif;--cond:'Fjalla One','Arial Narrow',sans-serif}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
 b,strong{font-weight:600}
@@ -269,7 +261,7 @@ footer.tvf .fine{border-top:1px solid var(--line);margin-top:40px;padding-top:18
 .tv-k{font-family:'Fjalla One','Arial Narrow',sans-serif!important;font-weight:400!important}
 .tvsec h2,.tvhead h2,.tvc-side h2{font-family:'Fjalla One','Arial Narrow',sans-serif!important;font-weight:400!important;text-transform:uppercase;letter-spacing:.02em}
 .tvh{min-height:min(820px,100vh)}
-.tvh-cap{top:auto!important;bottom:180px!important}
+
 /* sailing rows: one tidy line */
 .sailrow{display:grid!important;grid-template-columns:132px 78px minmax(0,1fr) 196px;gap:14px 22px!important;align-items:center!important;background:#FFFDF8!important;border-color:#EADFC6!important}
 .sailrow>*{flex:none!important;min-width:0}
@@ -293,6 +285,58 @@ footer.tvf .fine{border-top:1px solid var(--line);margin-top:40px;padding-top:18
 .tvf h4{color:#C9A24D!important}
 .tvf p,.tvf .fine{color:#A8A196!important}
 .tvf img[src*="logo-stacked"]{content:url(/preview-site/assets/img/logo-stacked-white.png)}
+/* ===== Design B hero v2: on the photo, no box ===== */
+.tvh{min-height:min(880px,100vh)!important}
+.tvh:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,.05) 30%,rgba(0,0,0,.35) 55%,rgba(0,0,0,.78) 100%);pointer-events:none}
+.tvh-cap{z-index:2;bottom:14px!important;top:auto!important}
+.tvslim-wrap{margin-top:-410px!important;padding-bottom:0!important}
+.tvslim{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;color:#fff}
+.tvslim-h h1{font-size:clamp(42px,5.4vw,72px)!important;line-height:1.02!important;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.tvslim .tv-k{text-shadow:0 1px 8px rgba(0,0,0,.4)}
+.tvslim .tvpro{display:flex!important;flex-wrap:wrap;gap:6px 26px!important;margin:14px 0 22px!important;padding:0!important}
+.tvslim .tvpro li{display:flex!important;align-items:center;gap:8px!important;text-shadow:0 1px 8px rgba(0,0,0,.45)}
+.tvslim .tvpro svg{width:18px;height:18px;stroke:#C9A24D}
+.tvslim .tvpro b{font:500 15px 'Roboto',Arial,sans-serif!important;letter-spacing:0!important;color:#fff!important}
+.tvslim .tvpro span>span,.tvslim .tvpro small,.tvslim .tvpro br+*{display:none!important}
+.tvsb{background:rgba(22,22,22,.42)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.22)!important;border-radius:999px!important;padding:8px 8px 8px 22px!important;max-width:1000px}
+.tvsf+.tvsf{border-left:1px solid rgba(255,255,255,.2)!important}
+.tvsf-b{background:transparent!important;color:#fff!important}
+.tvsf-l{font:400 11px 'Fjalla One','Arial Narrow',sans-serif!important;letter-spacing:.14em!important;color:rgba(255,255,255,.72)!important}
+.tvsf-v{font:400 17px 'Roboto',Arial,sans-serif!important;color:#fff!important}
+.tvsf-v:after{border-top-color:#fff!important;color:#fff!important}
+.tvsb-go{background:#fff!important;color:#161616!important;border-radius:999px!important;min-height:54px;font-size:14px!important}
+.tvsb-go:hover{background:#F2EADC!important}
+.tvslim-f{margin-top:14px!important}
+.tvslim-pop,.tvslim-pop a{color:#fff!important;text-shadow:0 1px 6px rgba(0,0,0,.45)}
+.tvslim-pop a{border-color:rgba(255,255,255,.45)!important}
+.tvslim-fin{color:#fff!important;text-shadow:0 1px 6px rgba(0,0,0,.45)}
+.tvslim-fin span{color:#C9A24D}
+@media(max-width:900px){
+ .tvh{min-height:300px!important}
+ .tvslim-wrap{margin-top:0!important}
+ .tvslim-wrap .tw{padding:0!important}
+ .tvslim{background:#161616!important;padding:24px 18px 22px!important}
+ .tvsb{border-radius:16px!important;padding:10px!important}
+ .tvsf+.tvsf{border-left:0!important;border-top:1px solid rgba(255,255,255,.15)!important}
+}
+/* ===== perk cards, Design B ===== */
+.tvp{background:#FFFDF8!important;border:1px solid #EADFC6!important;border-radius:12px!important;overflow:hidden}
+.tvp .ln{font:400 12px 'Fjalla One','Arial Narrow',sans-serif!important;letter-spacing:.14em!important;color:#8A6D2C!important;text-transform:uppercase}
+.tvp h3{font:400 19px/1.2 'Fjalla One','Arial Narrow',sans-serif!important;letter-spacing:.02em!important;color:#161616!important}
+.tvp .m{font:400 13px 'Roboto',Arial,sans-serif!important;color:#5E584F!important}
+.tvp .of{background:none!important;padding:0!important;border-radius:0!important;font:500 13px 'Roboto',Arial,sans-serif!important;color:#8A6D2C!important}
+.tvp .of:before{content:"✦ "}
+.tvp .pr{border-top:1px solid #EADFC6;padding-top:12px;margin-top:4px}
+.tvp .pr b{font:400 24px 'Fjalla One','Arial Narrow',sans-serif!important;letter-spacing:.02em;color:#161616!important}
+.tvp .pr span{font:400 13px 'Roboto',Arial,sans-serif!important;color:#5E584F!important}
+.tvhead p:not(.tv-k){font-family:'Roboto',Arial,sans-serif!important}
+.tvhead .tvmore,.tvmore{font:400 14px 'Fjalla One','Arial Narrow',sans-serif!important;letter-spacing:.1em;text-transform:uppercase;color:#8A6D2C!important}
+.tvslim .tvpro li>span{font-size:0!important;line-height:0}
+.tvslim .tvpro li>span>b{display:inline!important;font-size:15px!important;line-height:1.4!important}
+.tvslim .tv-k{color:#E9CF94!important;text-shadow:0 1px 10px rgba(0,0,0,.7)!important}
+header.top .tools .btn,header.top .tools .btn.solid{background:transparent!important;border:1.5px solid #fff!important;color:#fff!important}
+header.top .tools .btn:hover{background:#fff!important;color:#161616!important}
+.tvslim .tv-k{font-size:14px!important}
 body{margin:0;font-family:'Roboto',Arial,sans-serif;color:#1C1A17;background:#FDFBF6}
 a{color:#1b1b1b}a:hover{color:#8a6d2c}
 .hero{background-image:linear-gradient(90deg,rgba(14,14,14,.8) 0%,rgba(14,14,14,.4) 60%,rgba(14,14,14,.15) 100%),url(/assets/img/ship-53fe38.webp);background-size:cover;background-position:center}

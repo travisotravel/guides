@@ -13,7 +13,7 @@ F='/preview-site/assets/fonts/'
 faces=[('Lora',500,'normal','lora-latin-500-normal'),('Lora',600,'normal','lora-latin-600-normal'),('Lora',500,'italic','lora-latin-500-italic'),('Oswald',400,'normal','oswald-latin-400-normal'),('Oswald',500,'normal','oswald-latin-500-normal'),('Poppins',400,'normal','poppins-latin-400-normal'),('Poppins',500,'normal','poppins-latin-500-normal'),('Poppins',600,'normal','poppins-latin-600-normal')]
 ff=''.join(f"@font-face{{font-family:'{a}';font-weight:{w};font-style:{st};font-display:swap;src:url({F}{f}.woff2) format('woff2')}}\n" for a,w,st,f in faces)
 css=open(HERE+'/'+'cruise.css').read()
-s=s.replace('<link href="https://fonts.googleapis.com/css2?family=Fjalla+One&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">\n<style>\n','<style>\n'+ff+css,1)
+s=s.replace('<link href="https://fonts.googleapis.com/css2?family=Fjalla+One&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">\n<style>\n','<style>\n'+css,1)
 s=s.replace("body{margin:0;font-family:Roboto,Arial,sans-serif;color:#1b1b1b}","body{margin:0;font-family:'Poppins',Arial,sans-serif;color:#1C1A17;background:#FDFBF6}")
 
 # ---- global type and palette swap for the rest of the page
