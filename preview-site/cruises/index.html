@@ -270,6 +270,22 @@ footer.tvf .fine{border-top:1px solid var(--line);margin-top:40px;padding-top:18
 .tvsec h2,.tvhead h2,.tvc-side h2{font-family:'Fjalla One','Arial Narrow',sans-serif!important;font-weight:400!important;text-transform:uppercase;letter-spacing:.02em}
 .tvh{min-height:min(820px,100vh)}
 .tvh-cap{top:auto!important;bottom:180px!important}
+/* sailing rows: one tidy line */
+.sailrow{display:grid!important;grid-template-columns:132px 78px minmax(0,1fr) 196px;gap:14px 22px!important;align-items:center!important;background:#FFFDF8!important;border-color:#EADFC6!important}
+.sailrow>*{flex:none!important;min-width:0}
+.sailrow>div:first-child{width:132px;height:100px!important}
+.sailrow>.sailopen,.sailrow>sc-if,.sailrow .sailopen{grid-column:1/-1}
+.sailrow>div:nth-child(4){align-items:stretch!important;gap:6px!important}
+.sailrow>div:nth-child(4)>button:first-of-type{text-align:center}
+@media(max-width:760px){.sailrow{grid-template-columns:96px minmax(0,1fr)}.sailrow>div:first-child{width:96px;height:80px!important}.sailrow>div:nth-child(3){grid-column:1/-1}.sailrow>div:nth-child(4){grid-column:1/-1;flex-direction:row!important;flex-wrap:wrap;align-items:center!important}}
+/* style tiles: Design B photo cards */
+.tvst{min-height:300px!important;border-radius:12px!important}
+.tvst:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.78) 100%);transition:opacity .3s}
+.tvst:hover:before{opacity:.85}
+.tvst .t{background:none!important;margin:0!important;padding:20px 20px 18px!important;color:#fff}
+.tvst h3{font:400 23px/1.05 'Fjalla One','Arial Narrow',sans-serif!important;letter-spacing:.03em;text-transform:uppercase;color:#fff!important;margin:0 0 6px!important}
+.tvst p{color:#EDE7DC!important;font:400 14px/1.45 'Poppins',Arial,sans-serif!important;margin:0 0 10px!important}
+.tvst span{color:#C9A24D!important;font-family:'Fjalla One','Arial Narrow',sans-serif!important;font-weight:400!important}
 body{margin:0;font-family:'Poppins',Arial,sans-serif;color:#1C1A17;background:#FDFBF6}
 a{color:#1b1b1b}a:hover{color:#8a6d2c}
 .hero{background-image:linear-gradient(90deg,rgba(14,14,14,.8) 0%,rgba(14,14,14,.4) 60%,rgba(14,14,14,.15) 100%),url(/assets/img/ship-53fe38.webp);background-size:cover;background-position:center}
@@ -439,7 +455,7 @@ a{color:#1b1b1b}a:hover{color:#8a6d2c}
 </div>
 <div id="sail-results" style="display:flex;flex-direction:column;gap:12px;scroll-margin-top:16px">
 <sc-for list="{{sailings}}" as="r" hint-placeholder-count="4">
-<div style="display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;border:1px solid #e4e0d8;border-radius:12px;padding:16px 18px;background:#ffffff">
+<div class="sailrow" style="display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;border:1px solid #e4e0d8;border-radius:12px;padding:16px 18px;background:#ffffff">
 <div role="img" aria-label="{{r.shipAlt}}" style="flex:0 0 150px;height:112px;border-radius:8px;background-color:#f5f3ef;background-image:{{r.shipBg}};background-size:cover;background-position:center"></div>
 <div style="flex:0 0 92px;display:flex;flex-direction:column;gap:2px"><span style="font-family:'Oswald','Arial Narrow',sans-serif;font-size:22px;letter-spacing:.02em">{{r.day}}</span><span style="font-size:13px;color:#555">{{r.nights}}</span></div>
 <div style="flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:4px">
@@ -457,7 +473,7 @@ a{color:#1b1b1b}a:hover{color:#8a6d2c}
 <button onClick="{{r.cmpToggle}}" style="display:inline-flex;align-items:center;gap:8px;background:none;border:0;padding:4px 0;cursor:pointer;font:500 14px 'Poppins',Arial,sans-serif;color:#1b1b1b"><span style="width:18px;height:18px;border-radius:5px;border:1.5px solid #1C1A17;background:{{r.cmpBox}};color:#8A6420;font-size:13px;line-height:16px;text-align:center">{{r.cmpTick}}</span>{{r.cmpLabel}}</button>
 </div>
 <sc-if value="{{r.open}}">
-<div style="flex:1 1 100%;border-top:1px solid #e4e0d8;padding-top:18px;margin-top:4px;display:flex;flex-wrap:wrap;gap:24px 40px">
+<div class="sailopen" style="flex:1 1 100%;border-top:1px solid #e4e0d8;padding-top:18px;margin-top:4px;display:flex;flex-wrap:wrap;gap:24px 40px">
 <div style="flex:1 1 320px;min-width:0">
 <sc-if value="{{r.hasMedia}}"><div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 18px">
 <figure style="margin:0"><div role="img" aria-label="{{r.destAlt}}" style="aspect-ratio:4/3;border-radius:10px;background-color:#f5f3ef;background-image:{{r.destBg}};background-size:cover;background-position:center"></div><figcaption style="margin-top:6px;font-size:11px;letter-spacing:.12em;color:#8a6d2c;font-weight:700">THE DESTINATION</figcaption></figure>
@@ -865,7 +881,7 @@ class Component extends DCLogic {
         day: MD(r[0]), nights: r[2] + (r[2] === 1 ? ' night' : ' nights'), line: line.toUpperCase(), ship: r[4].toUpperCase(), title: r[5], span: r[1], ports: r[6],
         prices: r[7].map(([l, v]) => ({ l, v: money(v) })), from: money(low(r)), page: r[8] || '',
         open, toggle: () => this.setState(open ? { open: '' } : { open: key, cat: '', guests: 2 }),
-        btnLabel: open ? 'HIDE DETAILS' : 'SEE DETAILS & PRICES', btnFill: open ? '#FFFDF8' : '#B18E56', btnInk: '#1C1A17',
+        btnLabel: open ? 'HIDE DETAILS' : 'SEE DETAILS & PRICES', btnFill: open ? '#FFFDF8' : '#161616', btnInk: open ? '#161616' : '#ffffff',
         pkg: r[12] || '', stops, undated: !dated, fares, guests: g, estimate, asof: idx.asof,
         hasOffers: offs.length > 0, badges: offs.slice(0, 2).map((o) => o[0]), moreOffers: offs.length > 2 ? '+' + (offs.length - 2) + ' more' : '',
         offers: offs.map((o) => ({ b: o[0], d: o[1] })), house: idx.house || '',

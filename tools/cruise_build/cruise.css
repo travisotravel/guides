@@ -237,3 +237,19 @@ footer.tvf .fine{border-top:1px solid var(--line);margin-top:40px;padding-top:18
 .tvsec h2,.tvhead h2,.tvc-side h2{font-family:'Fjalla One','Arial Narrow',sans-serif!important;font-weight:400!important;text-transform:uppercase;letter-spacing:.02em}
 .tvh{min-height:min(820px,100vh)}
 .tvh-cap{top:auto!important;bottom:180px!important}
+/* sailing rows: one tidy line */
+.sailrow{display:grid!important;grid-template-columns:132px 78px minmax(0,1fr) 196px;gap:14px 22px!important;align-items:center!important;background:#FFFDF8!important;border-color:#EADFC6!important}
+.sailrow>*{flex:none!important;min-width:0}
+.sailrow>div:first-child{width:132px;height:100px!important}
+.sailrow>.sailopen,.sailrow>sc-if,.sailrow .sailopen{grid-column:1/-1}
+.sailrow>div:nth-child(4){align-items:stretch!important;gap:6px!important}
+.sailrow>div:nth-child(4)>button:first-of-type{text-align:center}
+@media(max-width:760px){.sailrow{grid-template-columns:96px minmax(0,1fr)}.sailrow>div:first-child{width:96px;height:80px!important}.sailrow>div:nth-child(3){grid-column:1/-1}.sailrow>div:nth-child(4){grid-column:1/-1;flex-direction:row!important;flex-wrap:wrap;align-items:center!important}}
+/* style tiles: Design B photo cards */
+.tvst{min-height:300px!important;border-radius:12px!important}
+.tvst:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.78) 100%);transition:opacity .3s}
+.tvst:hover:before{opacity:.85}
+.tvst .t{background:none!important;margin:0!important;padding:20px 20px 18px!important;color:#fff}
+.tvst h3{font:400 23px/1.05 'Fjalla One','Arial Narrow',sans-serif!important;letter-spacing:.03em;text-transform:uppercase;color:#fff!important;margin:0 0 6px!important}
+.tvst p{color:#EDE7DC!important;font:400 14px/1.45 Roboto,Arial,sans-serif!important;margin:0 0 10px!important}
+.tvst span{color:#C9A24D!important;font-family:'Fjalla One','Arial Narrow',sans-serif!important;font-weight:400!important}

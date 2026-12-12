@@ -53,7 +53,7 @@ for a,c in [('color:#c9a24d','color:#8A6420'),('color:#e8cf95','color:#8A6420'),
  ('background:#c9a24d;color:#161616','background:#B18E56;color:#1C1A17'),('background:#161616;color:#8A6420','background:#F2EADC;color:#1C1A17'),
  ("{ bg: '#161616', ink: '#c9a24d', weight: 500 }","{ bg: '#F2EADC', ink: '#1C1A17', weight: 600 }"),
  ("fill: on ? '#161616' : '#ffffff', ink: on ? '#ffffff' : (v ? '#1b1b1b' : '#999'), border: on ? '#161616' : '#e4e0d8'","fill: on ? '#B18E56' : '#FFFDF8', ink: v ? '#1C1A17' : '#999', border: on ? '#B18E56' : '#EADFC6'"),
- ("btnFill: open ? '#ffffff' : '#161616', btnInk: open ? '#161616' : '#ffffff'","btnFill: open ? '#FFFDF8' : '#B18E56', btnInk: '#1C1A17'"),
+ ("btnFill: open ? '#ffffff' : '#161616', btnInk: open ? '#161616' : '#ffffff'","btnFill: open ? '#FFFDF8' : '#161616', btnInk: open ? '#161616' : '#ffffff'"),
  ("cmpBox: inCmp(key) ? '#161616' : '#ffffff'","cmpBox: inCmp(key) ? '#B18E56' : '#ffffff'"),
  ('color:#161616;border:0;border-radius:999px','color:#1C1A17;border:0;border-radius:999px')]:
     s=s.replace(a,c)
@@ -72,5 +72,9 @@ assert 'heroVals()' in s and 'class="tvh"' in s and 'class="top"' in s and 'tvf'
 
 s=s.replace('<link rel="stylesheet" href="/assets/mobile.css?v=1">','<link rel="stylesheet" href="/assets/mobile.css?v=1">\n<link rel="stylesheet" href="/preview-site/assets/theme-b.css?v=6">',1)
 s=s.replace('</body>','<script src="/preview-site/assets/theme-b.js?v=5"></script>\n</body>',1)
+
+s=s.replace('<div style="display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;border:1px solid #e4e0d8;border-radius:12px;padding:16px 18px;background:#ffffff">','<div class="sailrow" style="display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;border:1px solid #e4e0d8;border-radius:12px;padding:16px 18px;background:#ffffff">',1)
+s=s.replace('<div style="flex:1 1 100%;border-top:1px solid #e4e0d8;padding-top:18px;margin-top:4px;display:flex;flex-wrap:wrap;gap:24px 40px">','<div class="sailopen" style="flex:1 1 100%;border-top:1px solid #e4e0d8;padding-top:18px;margin-top:4px;display:flex;flex-wrap:wrap;gap:24px 40px">',1)
+assert 'class="sailrow"' in s and 'class="sailopen"' in s
 import os; os.makedirs(os.path.dirname(OUT),exist_ok=True)
 open(OUT,'w').write(s); print('ok',len(s))
