@@ -195,6 +195,27 @@ textarea{padding:12px;min-height:110px;resize:vertical}
 @media(max-width:700px){.trust .wrap{grid-template-columns:1fr 1fr}.trust b{font-size:18px}}
 </style>
 <section class="trust" aria-label="Why trust Traviso"><div class="wrap tt"><div class="tt-i"><span class="tt-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 2 3.3-.2.9 3.2 2.7 1.9-1.2 3.1 1.2 3.1-2.7 1.9-.9 3.2-3.3-.2L12 21l-2.6-2-3.3.2-.9-3.2-2.7-1.9L3.7 12 2.5 8.9l2.7-1.9.9-3.2 3.3.2z"/><path d="M8.5 12l2.4 2.4 4.6-4.8"/></svg></span><span class="tt-k">Fora X</span><b>Travel advisor</b><span class="tt-s">Partner perks at luxury hotels and cruise lines</span></div><div class="tt-i"><span class="tt-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h6M7 16h10M15.5 11.5h1.5v1.5"/></svg></span><span class="tt-k">As featured in</span><b>Entrepreneur</b><span class="tt-s">Ryan and Traviso in Entrepreneur magazine</span></div><div class="tt-i"><span class="tt-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18V8m0 5h18v5M7 13V10.5a1.5 1.5 0 0 1 1.5-1.5H11v4m10 0v-1a3 3 0 0 0-3-3h-4v4"/></svg></span><span class="tt-k">Personally stayed in</span><b>125+ hotels</b><span class="tt-s">This year alone, so the advice is first-hand</span></div><div class="tt-i"><span class="tt-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg></span><span class="tt-k">Client reviews</span><b>5.0 stars</b><span class="tt-s">From client reviews on Fora</span></div></div></section>
+<style>
+.tvnudge.home{padding:22px 0 0}
+.tvn{display:flex;align-items:center;gap:18px;background:linear-gradient(90deg,#DCC48F,#E8D5A8);border:1px solid #C9A24D;border-radius:999px;padding:10px 10px 10px 12px;text-decoration:none;color:#161616;box-shadow:0 12px 30px rgba(22,22,22,.12);transition:box-shadow .2s,transform .2s}
+.tvn:hover{box-shadow:0 16px 36px rgba(22,22,22,.18);transform:translateY(-1px)}
+.tvn-av{position:relative;width:46px;height:46px;border-radius:23px;background:#B18E56 url(/assets/img/ryan-avatar.webp) center/cover;flex:none;box-shadow:0 0 0 2px #fff}
+.tvn-av:after{content:"";position:absolute;right:-1px;top:1px;width:12px;height:12px;border-radius:6px;background:#3BA55D;border:2px solid #fff}
+.tvn-av:before{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid rgba(22,22,22,.35);animation:tvnp 2.4s ease-out infinite}
+@keyframes tvnp{0%{transform:scale(.9);opacity:.9}100%{transform:scale(1.35);opacity:0}}
+@media(prefers-reduced-motion:reduce){.tvn-av:before{display:none}}
+.tvn-t{flex:1;font:400 15px/1.4 Roboto,Arial,sans-serif;color:#3D3427}
+.tvn-t b{font:400 19px 'Fjalla One','Arial Narrow',sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#161616;margin-right:6px}
+.tvn-go{flex:none;background:#161616;color:#fff;border-radius:999px;padding:0 24px;min-height:46px;display:inline-flex;align-items:center;gap:8px;font:400 14px 'Fjalla One','Arial Narrow',sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.tvn-go span{color:#E8D5A8}
+@media(max-width:760px){.tvn{flex-wrap:wrap;border-radius:18px;padding:14px;gap:12px}.tvn-t{flex:1 1 200px}.tvn-t b{display:block;font-size:17px}.tvn-go{width:100%;box-sizing:border-box;justify-content:center}}
+</style>
+<div class="tvnudge home"><div class="wrap"><a class="tvn" href="#cruises">
+<span class="tvn-av" aria-hidden="true"></span>
+<span class="tvn-t"><b>Thinking about a cruise?</b> <span>Let the Traviso Cruise Finder match you with the right ship in four quick questions.</span></span>
+<span class="tvn-go">Start the cruise chat <span aria-hidden="true">→</span></span>
+</a></div></div>
+
 
 <style>
 .chips{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 40px}
@@ -752,7 +773,8 @@ select,input,textarea,button{font-family:'Roboto',sans-serif}
 header.top{position:fixed;left:0;right:0;top:34px;background:transparent;border-bottom:1px solid transparent;backdrop-filter:none;color:#fff;transition:background .25s,top .25s}
 header.top .bar{display:flex;justify-content:space-between;height:84px}
 header.top .nav{margin-right:auto!important;margin-left:28px!important}
-header.top .logo img{height:46px;content:url(../assets/img/logo-h-champagne.png)}
+header.top .logo img{height:46px;content:url(../assets/img/logo-h-light.png)}
+header.top.solid .logo img,header.top.ship .logo img{content:url(../assets/img/logo-h-champagne.png)}
 header.top .nav>li>a{font-size:13px!important;padding:0 11px;color:#fff;border-bottom:2px solid transparent}
 header.top .nav>li:hover>a{color:var(--gold);border-color:var(--gold)}
 header.top .ic{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}

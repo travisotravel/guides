@@ -24,7 +24,8 @@ select,input,textarea,button{font-family:'Roboto',sans-serif}
 header.top{position:fixed;left:0;right:0;top:34px;background:transparent;border-bottom:1px solid transparent;backdrop-filter:none;color:#fff;transition:background .25s,top .25s}
 header.top .bar{display:flex;justify-content:space-between;height:84px}
 header.top .nav{margin-right:auto!important;margin-left:28px!important}
-header.top .logo img{height:46px;content:url(img/logo-h-champagne.png)}
+header.top .logo img{height:46px;content:url(img/logo-h-light.png)}
+header.top.solid .logo img,header.top.ship .logo img{content:url(img/logo-h-champagne.png)}
 header.top .nav>li>a{font-size:13px!important;padding:0 11px;color:#fff;border-bottom:2px solid transparent}
 header.top .nav>li:hover>a{color:var(--gold);border-color:var(--gold)}
 header.top .ic{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
