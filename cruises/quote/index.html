@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your cruise quote | Traviso Travel</title><meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+@page{size:letter;margin:0.45in}*{box-sizing:border-box}
+body{margin:0;background:#f2efe9;font-family:Poppins,Arial,sans-serif;color:#1d1d1b;font-size:10.5pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sheet{max-width:8.5in;margin:24px auto;background:#fff;padding:0.45in;box-shadow:0 8px 30px rgba(0,0,0,.08)}
+@media print{body{background:#fff}.sheet{margin:0;padding:0;box-shadow:none;max-width:none}.noprint{display:none!important}}
+.bar{background:#1d1d1b;color:#c9a24d;padding:18px 26px;display:flex;justify-content:space-between;align-items:center;border-radius:6px}
+.mark{font-family:Lora,serif;letter-spacing:.32em;font-size:20pt;line-height:1}.mark small{display:block;font-family:Poppins,sans-serif;font-size:7.5pt;letter-spacing:.6em;margin-top:6px}
+.bar .r{text-align:right;font-size:8.5pt;letter-spacing:.18em;text-transform:uppercase}
+h1{font-family:Lora,serif;font-weight:600;font-size:22pt;margin:26px 0 4px}
+h2{font-family:Poppins;font-weight:500;font-size:9pt;letter-spacing:.2em;text-transform:uppercase;color:#8a6d2c;margin:0 0 10px}
+.lede{margin:0 0 18px;color:#555;font-size:10pt;line-height:1.55}
+.wrap{overflow-x:auto}
+table.cmp{width:100%;border-collapse:collapse;table-layout:fixed;min-width:560px}
+table.cmp th{width:104px;text-align:left;font-weight:500;font-size:7.5pt;letter-spacing:.14em;text-transform:uppercase;color:#8a6d2c;padding:9px 8px 9px 0;vertical-align:top;border-top:1px solid #e6dfcf}
+table.cmp td{padding:9px 10px;vertical-align:top;border-top:1px solid #e6dfcf;border-left:1px solid #f1ece1;font-size:9.5pt;line-height:1.45}
+td.head{border-top:0}td.head .line{display:block;font-size:7.5pt;letter-spacing:.16em;text-transform:uppercase;color:#8a6d2c}td.head .ship{display:block;font-family:Lora,serif;font-size:13pt;font-weight:600}
+.num{display:inline-block;width:18px;height:18px;border-radius:50%;background:#c9a24d;color:#1d1d1b;font-size:8pt;text-align:center;line-height:18px;margin-right:6px;vertical-align:1px}td.head .num{display:block;margin:0 0 6px}
+.sub{display:block;font-size:8pt;color:#777}td.best{background:#faf3e1;font-weight:600;box-shadow:inset 3px 0 0 #c9a24d}
+.itinsec{margin-top:28px}@media print{.itinsec{break-before:page;margin-top:0}}
+.itins{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px 22px}.itin{break-inside:avoid;border:1px solid #e6dfcf;border-radius:8px;padding:12px 14px}
+.itin h3{font-family:Lora,serif;font-size:11.5pt;margin:0 0 2px}.itin .meta{margin:0 0 8px;font-size:8.5pt;color:#777}.itin ol{margin:0;padding-left:18px;font-size:9pt;line-height:1.5;columns:2;column-gap:18px}
+.offer{margin-top:24px;border:1.5px solid #c9a24d;border-radius:8px;padding:12px 16px;background:#fdfaf3;font-size:9.5pt;line-height:1.55;break-inside:avoid}.offer b{color:#8a6d2c;letter-spacing:.14em;font-size:8pt;font-weight:600;text-transform:uppercase;display:block;margin-bottom:2px}
+.foot{margin-top:26px;border-top:2px solid #c9a24d;padding-top:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 20px;break-inside:avoid}.foot .n{font-family:Lora,serif;font-size:14pt;font-weight:600}.foot p{margin:2px 0;font-size:9pt;line-height:1.5}.foot a{color:#1d1d1b}
+.fine{margin-top:12px;font-size:7.5pt;color:#888;line-height:1.5}
+.tools{max-width:8.5in;margin:16px auto 0;display:flex;justify-content:flex-end;gap:10px;padding:0 12px}
+.tools button,.tools a{background:#1d1d1b;color:#c9a24d;border:0;border-radius:999px;padding:11px 20px;font:500 13px Poppins,sans-serif;cursor:pointer;text-decoration:none}
+.tools a{background:#fff;color:#1d1d1b;border:1.5px solid #1d1d1b}
+@media (max-width:600px){.sheet{margin:0;padding:18px 14px}.bar{padding:14px 16px}.mark{font-size:16pt}.bar .r{font-size:7pt}h1{font-size:18pt}.tools{margin-top:10px}.tools button,.tools a{padding:9px 14px;font-size:12px}}
+.msg{max-width:8.5in;margin:60px auto;text-align:center;font-family:Lora,serif;font-size:16pt}
+</style></head>
+<body>
+<div class="tools noprint" id="tools" style="display:none"><a href="https://calendar.app.google/tvFMJVp1KqiW3yre7">Book a call with Ryan</a><button onclick="window.print()">Download PDF / Print</button></div>
+<div id="out"><p class="msg">Loading your quote…</p></div>
+<script>
+(function () {
+  var MNS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var MNL = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var esc = function (t) { return String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); };
+  var money = function (v) { return '$' + Number(v).toLocaleString('en-US'); };
+  var out = document.getElementById('out');
+  var fail = function (m) { out.innerHTML = '<p class="msg">' + esc(m) + '<br><br><a href="/cruises/#dates" style="color:#8a6d2c">Search sailings again</a></p>'; };
+  var P = new URLSearchParams(location.search), q;
+  try { q = JSON.parse(decodeURIComponent(escape(atob(P.get('q').replace(/-/g, '+').replace(/_/g, '/'))))); } catch (e) { return fail('This quote link is incomplete.'); }
+  var name = q.n || '', picks = q.s || [], made = q.d || '';
+  fetch('/data/sailings/index.json').then(function (r) { return r.json(); }).then(function (idx) {
+    var months = Array.from(new Set(picks.map(function (p) { return p[0]; })));
+    return Promise.all(months.map(function (m) { return fetch('/data/sailings/' + m + '.json').then(function (r) { return r.ok ? r.json() : []; }); })).then(function (lists) {
+      var byM = {}; months.forEach(function (m, i) { byM[m] = lists[i]; });
+      var cmp = picks.map(function (p) { var rows = byM[p[0]] || []; var r = rows.find(function (x) { return x[0] + '|' + x[4] + '|' + x[11] + '|' + x[5] === p[1]; }); return r ? { r: r, line: idx.lines[r[3]] } : null; }).filter(Boolean);
+      if (!cmp.length) return fail('These sailings are no longer available. Ryan can find you the closest match.');
+      var today = new Date().toISOString().slice(0, 10);
+      var promos = (idx.promos || []).filter(function (p) { return today <= p.until; });
+      var offersOf = function (r) { return promos.filter(function (p) { return p.kind === r[9]; }).map(function (p) { return [p.label, p.detail]; }).concat(r[15] || []); };
+      var low = function (r) { return Math.min.apply(null, r[7].map(function (x) { return x[1]; })); };
+      var stopsOf = function (r) { return r[10] && r[10].length ? r[10] : r[6].split(' · '); };
+      var row = function (label, vals, hi) {
+        var nums = hi ? vals.map(function (v) { return v && v.n; }).filter(function (x) { return x != null; }) : [];
+        var mn = nums.length > 1 ? Math.min.apply(null, nums) : null;
+        return '<tr><th>' + label + '</th>' + vals.map(function (v) { return '<td' + (mn != null && v && v.n === mn ? ' class="best"' : '') + '>' + (v ? v.h : '&mdash;') + '</td>'; }).join('') + '</tr>';
+      };
+      var names = ['inside', 'ocean view', 'balcony', 'suite'];
+      var fare = function (r, bi) { var f = r[7].filter(function (x) { return x[2] === bi; }).sort(function (a, b) { return a[1] - b[1]; })[0]; return f ? { n: f[1], h: money(f[1]) + (f[0].toLowerCase() !== names[bi] ? '<span class="sub">' + esc(f[0]) + '</span>' : '') } : null; };
+      var t = '<div class="wrap"><table class="cmp"><tr><th></th>' + cmp.map(function (c, i) { return '<td class="head"><span class="num">' + (i + 1) + '</span><span class="line">' + esc(c.line) + '</span><span class="ship">' + esc(c.r[4]) + '</span></td>'; }).join('') + '</tr>';
+      t += row('Sailing', cmp.map(function (c) { return { h: '<b>' + esc(c.r[5]) + '</b>' }; }));
+      t += row('Dates', cmp.map(function (c) { return { h: esc(c.r[1]) + '<span class="sub">' + c.r[2] + ' nights</span>' }; }));
+      t += row('From / to', cmp.map(function (c) { var s = stopsOf(c.r).map(function (x) { return x.replace(/ \(\d+ days\)$/, ''); }); return { h: esc(s[0] === s[s.length - 1] ? 'Round trip from ' + s[0] : s[0] + ' to ' + s[s.length - 1]) }; }));
+      t += row('From, per person', cmp.map(function (c) { return { n: low(c.r), h: '<b>' + money(low(c.r)) + '</b>' }; }), true);
+      t += row('Per night', cmp.map(function (c) { var v = Math.round(low(c.r) / c.r[2]); return { n: v, h: money(v) }; }), true);
+      ['Inside', 'Ocean view', 'Balcony', 'Suite'].forEach(function (nm, bi) { var v = cmp.map(function (c) { return fare(c.r, bi); }); if (v.some(Boolean)) t += row(nm, v, true); });
+      t += row('Offers', cmp.map(function (c) { var o = offersOf(c.r); return { h: o.length ? o.map(function (x) { return '&#10022; ' + esc(x[0]); }).join('<br>') : '&mdash;' }; }));
+      t += '</table></div>';
+      var itin = cmp.map(function (c, i) { return '<div class="itin"><h3><span class="num">' + (i + 1) + '</span>' + esc(c.r[4]) + ' &middot; ' + esc(c.r[5]) + '</h3><p class="meta">' + esc(c.line) + ' &middot; ' + esc(c.r[1]) + ' &middot; ' + c.r[2] + ' nights' + (c.r[11] ? ' &middot; Sailing code ' + esc(c.r[11]) : '') + '</p><ol>' + stopsOf(c.r).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol></div>'; }).join('');
+      var dt = made ? new Date(made + 'T12:00:00') : new Date();
+      var dateTxt = MNL[dt.getMonth()] + ' ' + dt.getDate() + ', ' + dt.getFullYear();
+      var missing = picks.length - cmp.length;
+      out.innerHTML = '<div class="sheet"><div class="bar"><div class="mark">TRAVISO<small>TRAVEL</small></div><div class="r">Cruise quote<br>' + dateTxt + '</div></div>'
+        + '<h1>Your cruise comparison</h1><p class="lede">' + (name ? 'Prepared for ' + esc(name) + '. ' : '') + 'Here ' + (cmp.length === 1 ? 'is the sailing' : 'are the ' + cmp.length + ' sailings') + ' you picked, side by side with current Fora fares. The best value in each row is highlighted.'
+        + (missing ? ' ' + missing + (missing === 1 ? ' sailing is' : ' sailings are') + ' no longer listed; Ryan can find you the closest match.' : '') + '</p>'
+        + t + '<div class="itinsec"><h2>Itineraries</h2><div class="itins">' + itin + '</div></div>'
+        + (idx.house ? '<div class="offer"><b>Traviso new client offer</b>' + esc(idx.house) + '</div>' : '')
+        + '<div class="foot"><div><div class="n">Ryan Ali</div><p>Chief Vacation Officer, Traviso Travel</p><p>Affiliated with Fora Travel &middot; IATA #33520476</p></div>'
+        + '<div><p><a href="mailto:Ryan.Ali@fora.travel">Ryan.Ali@fora.travel</a></p><p>Book a call: <a href="https://calendar.app.google/tvFMJVp1KqiW3yre7">calendar.app.google/tvFMJVp1KqiW3yre7</a></p><p>Book direct: <a href="https://go.travisotravel.com/book">go.travisotravel.com/book</a></p><p><a href="https://guides.travisotravel.com/cruises/">guides.travisotravel.com</a></p></div></div>'
+        + '<p class="fine">Fares are per person, based on double occupancy, including taxes and fees, as of ' + esc(idx.asof) + '. Fares, availability and offers change often and are not guaranteed until booked. This quote is not a reservation. Ryan confirms live pricing, availability and perks before you book.</p></div>';
+      document.getElementById('tools').style.display = 'flex';
+    });
+  }).catch(function () { fail('We could not load this quote right now. Please try again in a moment.'); });
+})();
+</script>
+</body></html>
