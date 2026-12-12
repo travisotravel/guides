@@ -336,6 +336,20 @@ footer.tvf .fine{border-top:1px solid var(--line);margin-top:40px;padding-top:18
 header.top .tools .btn,header.top .tools .btn.solid{background:transparent!important;border:1.5px solid #fff!important;color:#fff!important}
 header.top .tools .btn:hover{background:#fff!important;color:#161616!important}
 .tvslim .tv-k{font-size:14px!important}
+/* finder nudge bar */
+.tvnudge{padding:28px 0 0}
+.tvn{display:flex;align-items:center;gap:18px;background:#F2EADC;border:1px solid #E2D3B4;border-radius:999px;padding:10px 10px 10px 12px;text-decoration:none;color:#161616;transition:box-shadow .2s,transform .2s}
+.tvn:hover{box-shadow:0 10px 26px rgba(22,22,22,.12);transform:translateY(-1px)}
+.tvn-av{width:46px;height:46px;border-radius:23px;background:#B18E56 url(/assets/img/ryan-avatar.webp) center/cover;flex:none;box-shadow:0 0 0 2px #fff}
+.tvn-t{flex:1;font:400 15px/1.4 'Roboto',Arial,sans-serif;color:#5E584F}
+.tvn-t b{font:400 19px 'Fjalla One','Arial Narrow',sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#161616;margin-right:6px}
+.tvn-go{flex:none;background:#161616;color:#fff;border-radius:999px;padding:0 24px;min-height:46px;display:inline-flex;align-items:center;gap:8px;font:400 14px 'Fjalla One','Arial Narrow',sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.tvn-go span{color:#C9A24D}
+@media(max-width:760px){.tvnudge{padding:16px 0 0}.tvn{flex-wrap:wrap;border-radius:18px;padding:14px;gap:12px}.tvn-t{flex:1 1 200px}.tvn-t b{display:block;font-size:17px}.tvn-go{width:100%;justify-content:center}}
+.tvnudge{position:relative;z-index:21;padding-top:112px!important;margin-bottom:-34px}
+.tvn{box-shadow:0 16px 36px rgba(22,22,22,.22)}
+@media(max-width:900px){.tvnudge{padding-top:16px!important;margin-bottom:0}.tvn-go{width:100%;box-sizing:border-box}}
+.tvh-cap{bottom:64px!important}
 body{margin:0;font-family:'Roboto',Arial,sans-serif;color:#1C1A17;background:#FDFBF6}
 a{color:#1b1b1b}a:hover{color:#8a6d2c}
 .hero{background-image:linear-gradient(90deg,rgba(14,14,14,.8) 0%,rgba(14,14,14,.4) 60%,rgba(14,14,14,.15) 100%),url(/assets/img/ship-53fe38.webp);background-size:cover;background-position:center}
@@ -387,9 +401,15 @@ a{color:#1b1b1b}a:hover{color:#8a6d2c}
 </div>
 <div class="tvslim-f">
 <p class="tvslim-pop"><span>Popular:</span> <sc-for list="{{hQuick}}" as="qq" hint-placeholder-count="4"><a href="#dates" onClick="{{qq.pick}}">{{qq.l}}</a></sc-for></p>
-<a class="tvslim-fin" href="#finder">Not sure? Let the Traviso Cruise Finder match you <span aria-hidden="true">→</span></a>
+
 </div>
 </div></div></div>
+
+<div class="tvnudge"><div class="tw"><a class="tvn" href="#finder">
+<span class="tvn-av" aria-hidden="true"></span>
+<span class="tvn-t"><b>Don't know where to start?</b> <span>Let the Traviso Cruise Finder match you with the right ship in four quick questions.</span></span>
+<span class="tvn-go">Start the cruise chat <span aria-hidden="true">→</span></span>
+</a></div></div>
 
 <section class="tvsec" aria-label="Cruise styles"><div class="tw">
 <div class="tvhead"><div><p class="tv-k">Pick your style</p><h2>Every way to cruise, in one place</h2></div></div>

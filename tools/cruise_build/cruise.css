@@ -312,3 +312,17 @@ footer.tvf .fine{border-top:1px solid var(--line);margin-top:40px;padding-top:18
 header.top .tools .btn,header.top .tools .btn.solid{background:transparent!important;border:1.5px solid #fff!important;color:#fff!important}
 header.top .tools .btn:hover{background:#fff!important;color:#161616!important}
 .tvslim .tv-k{font-size:14px!important}
+/* finder nudge bar */
+.tvnudge{padding:28px 0 0}
+.tvn{display:flex;align-items:center;gap:18px;background:#F2EADC;border:1px solid #E2D3B4;border-radius:999px;padding:10px 10px 10px 12px;text-decoration:none;color:#161616;transition:box-shadow .2s,transform .2s}
+.tvn:hover{box-shadow:0 10px 26px rgba(22,22,22,.12);transform:translateY(-1px)}
+.tvn-av{width:46px;height:46px;border-radius:23px;background:#B18E56 url(/assets/img/ryan-avatar.webp) center/cover;flex:none;box-shadow:0 0 0 2px #fff}
+.tvn-t{flex:1;font:400 15px/1.4 Roboto,Arial,sans-serif;color:#5E584F}
+.tvn-t b{font:400 19px 'Fjalla One','Arial Narrow',sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#161616;margin-right:6px}
+.tvn-go{flex:none;background:#161616;color:#fff;border-radius:999px;padding:0 24px;min-height:46px;display:inline-flex;align-items:center;gap:8px;font:400 14px 'Fjalla One','Arial Narrow',sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.tvn-go span{color:#C9A24D}
+@media(max-width:760px){.tvnudge{padding:16px 0 0}.tvn{flex-wrap:wrap;border-radius:18px;padding:14px;gap:12px}.tvn-t{flex:1 1 200px}.tvn-t b{display:block;font-size:17px}.tvn-go{width:100%;justify-content:center}}
+.tvnudge{position:relative;z-index:21;padding-top:112px!important;margin-bottom:-34px}
+.tvn{box-shadow:0 16px 36px rgba(22,22,22,.22)}
+@media(max-width:900px){.tvnudge{padding-top:16px!important;margin-bottom:0}.tvn-go{width:100%;box-sizing:border-box}}
+.tvh-cap{bottom:64px!important}
