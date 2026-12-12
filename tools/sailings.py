@@ -24,6 +24,23 @@ LINES = {  # Fora line name -> (label on the page, kind)
 }
 EXPED_SHIPS = {'Scenic Eclipse', 'Scenic Eclipse II', 'Silver Endeavour', 'Silver Origin', 'Silver Cloud', 'Silver Wind', 'Seabourn Pursuit', 'Seabourn Venture'}
 ORDER = ['Inside', 'Outside', 'Balcony', 'Suite']
+# Ocean crossings: named in the title, or a one-way sailing between these regions
+AM_E = r'miami|lauderdale|everglades|canaveral|orlando|tampa|new york|bayonne|cape liberty|brooklyn|boston|baltimore|fort lauderdale|san juan|bridgetown|barbados|galveston|new orleans|quebec|montreal|halifax|charleston|jacksonville|bermuda|philipsburg|st\.? maarten|rio de janeiro|buenos aires|santos'
+EU = r'southampton|barcelona|civitavecchia|rome|lisbon|copenhagen|amsterdam|rotterdam|hamburg|le havre|dover|london|tilbury|harwich|portsmouth|valencia|malaga|marseille|genoa|venice|trieste|piraeus|athens|kiel|warnem|oslo|bergen|reykjavik|dublin|cork|funchal|madeira|tenerife|las palmas|cadiz|seville|palma|monte carlo|monaco|nice|savona|naples|ravenna|istanbul|cape town|dubai|abu dhabi'
+PAC_A = r'seattle|vancouver|seward|anchorage|whittier|los angeles|san pedro|long beach|san diego|san francisco|honolulu|hawaii|lahaina|kona|hilo'
+PAC_B = r'tokyo|yokohama|osaka|kobe|shanghai|hong kong|singapore|sydney|melbourne|brisbane|auckland|papeete|tahiti|bali|benoa|manila|keelung|taipei|busan|seoul|incheon|beijing|tianjin|bangkok|laem chabang|ho chi minh|phu my'
+
+
+def crossing(title, stops):
+    t = title.lower()
+    if re.search(r'trans-?pacific', t): return 'tp'
+    if re.search(r'trans-?atlantic|atlantic crossing|transatlantic', t): return 'ta'
+    if len(stops) < 2: return ''
+    a, b = stops[0].lower(), stops[-1].lower()
+    m = lambda rx, x: re.search(rx, x)
+    if (m(AM_E, a) and m(EU, b)) or (m(EU, a) and m(AM_E, b)): return 'ta'
+    if (m(PAC_A, a) and m(PAC_B, b)) or (m(PAC_B, a) and m(PAC_A, b)): return 'tp'
+    return ''
 
 
 def label(line, cat):
@@ -88,7 +105,8 @@ def build(data, root):
                 k = 'expedition' if ship in EXPED_SHIPS else kind
                 rows[f'{a:%Y-%m}'].append([a.isoformat(), F.span(a, b), s['n'], li, ship, tt,
                                            pts, [[L, p] for L, p in pr.items()], page, k, days, s.get('code') or '',
-                                           full if re.search(r'(?i)\bwith\s+\d', full) else '', dated])
+                                           full if re.search(r'(?i)\bwith\s+\d', full) else '', dated,
+                                           '' if kind == 'river' else crossing(s['name'], pts.split(' · '))])
     out = os.path.join(root, 'data', 'sailings')
     os.makedirs(out, exist_ok=True)
     for f in os.listdir(out):
@@ -97,7 +115,7 @@ def build(data, root):
     for m in sorted(rows):
         rs = sorted(rows[m], key=lambda r: (r[0], r[4]))
         json.dump(rs, open(os.path.join(out, m + '.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
-        months.append([m, len(rs)])
+        months.append([m, len(rs), sum(1 for r in rs if r[14] == 'ta'), sum(1 for r in rs if r[14] == 'tp')])
     cats = [list(dict.fromkeys(label(l, c) for c in ORDER)) for l in lines]
     idx = {'asof': f"{asof:%b} {asof.day}, {asof.year}", 'lines': [LINES.get(l, (l, 'ocean'))[0] for l in lines], 'cats': cats, 'months': months}
     json.dump(idx, open(os.path.join(out, 'index.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
