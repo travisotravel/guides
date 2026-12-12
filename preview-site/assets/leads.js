@@ -2,7 +2,7 @@
    and, when someone opts in, adds them to the Traviso Insider List in Mailchimp. */
 (function () {
   var EJ = { serviceId: 'service_ihqi2ik', template: 'template_udmhqif', publicKey: 'AZ4sfiymzNW7lABn6' };
-  var MC = ''; // Mailchimp signup endpoint (…list-manage.com/subscribe/post?u=…&id=…); set once known
+  var MC = 'https://fora.us6.list-manage.com/subscribe/post?u=8cb3670fca93c5d9921ad3644&id=0fb28e7544&f_id=00eb19e0f0'; // Traviso Travel audience
   var esc = function (t) { return String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\n/g, '<br>'); };
   var now = function () { return new Date().toLocaleString('en-US', { timeZone: 'America/New_York', dateStyle: 'medium', timeStyle: 'short' }) + ' ET'; };
 
