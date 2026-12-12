@@ -13,7 +13,8 @@
 <meta property="og:url" content="https://travisotravel.com/destinations/madeira/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/site.css?v=2">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="../assets/site.css?v=3">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
  {"@type":"TouristDestination","@id":"https://travisotravel.com/destinations/madeira/#place","name":"Madeira","description":"Portuguese island archipelago in the Atlantic Ocean, known for levada walks, the UNESCO-listed Laurisilva forest, Madeira wine and a mild climate all year.","containedInPlace":{"@type":"Country","name":"Portugal"},
@@ -39,8 +40,7 @@
  <a class="cta" href="#plan">PLAN MY MADEIRA TRIP</a>
 </div></header>
 
-<section class="hero ph" style="padding:0;min-height:560px">
- <span class="phlabel" style="top:auto;bottom:18px">Madeira photo to come: yours or hotel media</span>
+<section class="hero" style="padding:0;min-height:600px;background-image:url('https://images.unsplash.com/photo-1628413283166-a7666966d26b?auto=format&fit=crop&w=2000&q=70')">
  <div class="in">
   <div class="crumbs"><a href="../home/">Home</a> › <a href="../home/#destinations">Destinations</a> › Madeira</div>
   <p class="eyebrow">Traviso pick · Portugal</p>
@@ -74,12 +74,12 @@
  </div>
  <div class="wrap" style="margin-top:36px">
   <div class="grid3">
-   <div class="card"><h3>Funchal &amp; the south coast</h3><p>The capital: harbor-front promenades, the old town's painted doors, botanical gardens, wine lodges and the cable car up to Monte. Most of the best hotels are here.</p></div>
-   <div class="card"><h3>The mountain interior</h3><p>Sunrise above the clouds at Pico do Arieiro, the hike to Pico Ruivo, the island's highest peak, and Curral das Freiras, the "Nuns' Valley" hidden in a ring of peaks.</p></div>
-   <div class="card"><h3>The green north coast</h3><p>Waterfalls, steep green valleys, Santana's thatched triangular houses and the volcanic rock pools of Porto Moniz, filled by the Atlantic.</p></div>
-   <div class="card"><h3>The levadas &amp; Laurisilva</h3><p>Centuries-old irrigation channels with walking paths through the Laurisilva, a laurel forest listed by UNESCO. Routes run from easy strolls to full-day hikes.</p></div>
-   <div class="card"><h3>The sunny west &amp; the east tip</h3><p>Calheta and Ponta do Sol for sunsets and a slower pace; the bare, windswept Ponta de São Lourenço peninsula for a coastal walk unlike the rest of the island.</p></div>
-   <div class="card"><h3>Porto Santo</h3><p>Madeira's sister island, a short ferry or flight away, with a long golden-sand beach. An easy add-on for two or three slow days.</p></div>
+   <div class="card pic"><div class="cimg" style="background-image:url('https://images.unsplash.com/photo-1674333362725-84e9996aa6fb?auto=format&fit=crop&w=800&q=70')"></div><h3>Funchal &amp; the south coast</h3><p>The capital: harbor-front promenades, the old town's painted doors, botanical gardens, wine lodges and the cable car up to Monte. Most of the best hotels are here.</p></div>
+   <div class="card pic"><div class="cimg" style="background-image:url('https://images.unsplash.com/photo-1713528193632-e711dd2b99b8?auto=format&fit=crop&w=800&q=70')"></div><h3>The mountain interior</h3><p>Sunrise above the clouds at Pico do Arieiro, the hike to Pico Ruivo, the island's highest peak, and Curral das Freiras, the "Nuns' Valley" hidden in a ring of peaks.</p></div>
+   <div class="card pic"><div class="cimg" style="background-image:url('https://images.unsplash.com/photo-1590963852640-2714d687c102?auto=format&fit=crop&w=800&q=70')"></div><h3>The green north coast</h3><p>Waterfalls, steep green valleys, Santana's thatched triangular houses and the volcanic rock pools of Porto Moniz, filled by the Atlantic.</p></div>
+   <div class="card pic"><div class="cimg" style="background-image:url('https://images.unsplash.com/photo-1717919625189-782b6ba83faf?auto=format&fit=crop&w=800&q=70')"></div><h3>The levadas &amp; Laurisilva</h3><p>Centuries-old irrigation channels with walking paths through the Laurisilva, a laurel forest listed by UNESCO. Routes run from easy strolls to full-day hikes.</p></div>
+   <div class="card pic"><div class="cimg" style="background-image:url('https://images.unsplash.com/photo-1623571473285-c9562d507794?auto=format&fit=crop&w=800&q=70')"></div><h3>The sunny west &amp; the east tip</h3><p>Calheta and Ponta do Sol for sunsets and a slower pace; the bare, windswept Ponta de São Lourenço peninsula for a coastal walk unlike the rest of the island.</p></div>
+   <div class="card pic"><div class="cimg" style="background-image:url('https://images.unsplash.com/photo-1639058198237-1f98a2e19dca?auto=format&fit=crop&w=800&q=70')"></div><h3>Porto Santo</h3><p>Madeira's sister island, a short ferry or flight away, with a long golden-sand beach. An easy add-on for two or three slow days.</p></div>
   </div>
  </div>
 </section>
@@ -101,15 +101,15 @@
  <div class="wrap">
   <div class="sec-h"><div><p class="eyebrow" style="color:var(--gold-d)">Sample itineraries</p><h2>Ways to do Madeira</h2><p>Starting points, not packages. Ryan tailors each one to your dates, pace and hotels, and adds the perks.</p></div></div>
   <div class="grid3">
-   <div class="card" style="display:flex;flex-direction:column;gap:10px"><p class="eyebrow" style="color:var(--gold-d);margin:0">5 nights</p><h3>Madeira essentials</h3>
+   <div class="card itin"><div class="cimg tall" style="background-image:url('https://images.unsplash.com/photo-1686026368380-abb0b5d24b9c?auto=format&fit=crop&w=900&q=70')"></div><p class="eyebrow" style="color:var(--gold-d);margin:0">5 nights</p><h3>Madeira essentials</h3>
     <ul class="why" style="margin:0;padding-left:18px;font-size:15px;color:#333"><li><b>Day 1:</b> Arrive in Funchal, sunset drinks on the terrace</li><li><b>Day 2:</b> Old town, market, wine lodge tasting</li><li><b>Day 3:</b> Sunrise at Pico do Arieiro, levada walk</li><li><b>Day 4:</b> North coast: Santana, Porto Moniz pools</li><li><b>Day 5:</b> Cabo Girão, Monte gardens and toboggan</li></ul>
-    <a class="more" href="#plan" style="margin-top:auto">PLAN THIS TRIP →</a></div>
-   <div class="card" style="display:flex;flex-direction:column;gap:10px"><p class="eyebrow" style="color:var(--gold-d);margin:0">8 nights</p><h3>Lisbon &amp; Madeira</h3>
+    <div class="rmap" data-pts='[[32.6497,-16.9086,"Funchal"],[32.7356,-16.9289,"Pico do Arieiro"],[32.8047,-16.8822,"Santana"],[32.8667,-17.1667,"Porto Moniz"],[32.6556,-17.0047,"Cabo Girão"],[32.6681,-16.904,"Monte"]]'></div><a class="more" href="#plan" style="margin-top:auto">PLAN THIS TRIP →</a></div>
+   <div class="card itin"><div class="cimg tall" style="background-image:url('https://images.unsplash.com/photo-1616862890964-fd20e9dd106d?auto=format&fit=crop&w=900&q=70')"></div><p class="eyebrow" style="color:var(--gold-d);margin:0">8 nights</p><h3>Lisbon &amp; Madeira</h3>
     <ul class="why" style="margin:0;padding-left:18px;font-size:15px;color:#333"><li><b>Nights 1–3:</b> Lisbon: Alfama, Belém, Sintra day trip</li><li><b>Nights 4–8:</b> Fly to Funchal (under 2 hours) for the essentials above at a slower pace</li><li>Option: swap Lisbon for Porto and a night in the Douro Valley</li></ul>
-    <a class="more" href="#plan" style="margin-top:auto">PLAN THIS TRIP →</a></div>
-   <div class="card" style="display:flex;flex-direction:column;gap:10px"><p class="eyebrow" style="color:var(--gold-d);margin:0">10–12 nights</p><h3>Atlantic islands: Madeira &amp; the Azores</h3>
+    <div class="rmap" data-pts='[[38.8029,-9.3817,"Sintra"],[38.7223,-9.1393,"Lisbon"],[32.6497,-16.9086,"Funchal"]]'></div><a class="more" href="#plan" style="margin-top:auto">PLAN THIS TRIP →</a></div>
+   <div class="card itin"><div class="cimg tall" style="background-image:url('https://images.unsplash.com/photo-1664854727516-14c2b810c0eb?auto=format&fit=crop&w=900&q=70')"></div><p class="eyebrow" style="color:var(--gold-d);margin:0">10–12 nights</p><h3>Atlantic islands: Madeira &amp; the Azores</h3>
     <ul class="why" style="margin:0;padding-left:18px;font-size:15px;color:#333"><li><b>Nights 1–5:</b> Madeira, based in Funchal</li><li><b>Nights 6–10:</b> São Miguel in the Azores: crater lakes, hot springs, whale watching</li><li>Optional: 2 nights on Porto Santo or a Lisbon finale</li></ul>
-    <a class="more" href="#plan" style="margin-top:auto">PLAN THIS TRIP →</a></div>
+    <div class="rmap" data-pts='[[33.061,-16.3395,"Porto Santo"],[32.6497,-16.9086,"Funchal"],[37.7412,-25.6756,"Ponta Delgada"],[37.8566,-25.7861,"Sete Cidades"],[37.7726,-25.3134,"Furnas"]]'></div><a class="more" href="#plan" style="margin-top:auto">PLAN THIS TRIP →</a></div>
   </div>
  </div>
 </section>
@@ -161,8 +161,20 @@
    <div><h4>CRUISES</h4><a href="https://guides.travisotravel.com/cruises/#dates">Search by date</a><a href="https://guides.travisotravel.com/cruises/">Ship guides</a></div>
    <div><h4>TRAVISO</h4><a href="../home/#offers">Insider Offers</a><a href="../home/#about">About</a><a href="../home/#contact">Contact</a></div>
   </div>
-  <div class="fine">© 2026 Traviso Travel LLC. All rights reserved.</div>
+  <div class="fine">© 2026 Traviso Travel LLC. All rights reserved. · Destination photos via Unsplash: colinwatts, sofiavilaflor, beckerworks, sldoug, slava28, mylifeart, daniele_franchi, yey_eye, nate_marko.</div>
  </div>
 </footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+document.querySelectorAll('.rmap').forEach(function(el){
+  var pts=JSON.parse(el.dataset.pts);
+  var map=L.map(el,{zoomControl:false,scrollWheelZoom:false,dragging:false,attributionControl:true});
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',{attribution:'&copy; OpenStreetMap &copy; CARTO',subdomains:'abcd',maxZoom:12}).addTo(map);
+  var ll=pts.map(function(p){return [p[0],p[1]]});
+  L.polyline(ll,{color:'#c9a24d',weight:3,dashArray:'6 6'}).addTo(map);
+  pts.forEach(function(p,i){L.circleMarker([p[0],p[1]],{radius:6,color:'#161616',weight:2,fillColor:'#c9a24d',fillOpacity:1}).addTo(map).bindTooltip(p[2],{permanent:true,direction:'top',className:'rlab',offset:[0,-6]});});
+  map.fitBounds(ll,{padding:[28,28]});
+});
+</script>
 </body>
 </html>

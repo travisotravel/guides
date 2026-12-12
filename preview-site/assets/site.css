@@ -136,3 +136,15 @@ footer a:hover{color:var(--gold)}
 .grid5{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
 @media (max-width:1000px){.grid5{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){.grid5{grid-template-columns:1fr}}
+.card.pic{padding:0;overflow:hidden}
+.card.pic h3,.card.pic p{padding:0 20px}
+.card.pic h3{margin-top:16px}
+.card.pic p{padding-bottom:20px}
+.cimg{height:190px;background:#eee center/cover no-repeat}
+.card.itin{padding:0;overflow:hidden;display:flex;flex-direction:column;gap:10px}
+.card.itin>*:not(.cimg):not(.rmap){margin-left:20px;margin-right:20px}
+.card.itin .cimg.tall{height:220px;margin-bottom:6px}
+.card.itin .more{margin-bottom:20px}
+.rmap{height:200px;margin:6px 20px 4px;border-radius:10px;border:1px solid var(--line);overflow:hidden;background:#f5f3ef}
+.rlab{background:#161616;color:#fff;border:0;font:11px Roboto,Arial,sans-serif;padding:2px 6px;box-shadow:none}
+.rlab:before{display:none}
