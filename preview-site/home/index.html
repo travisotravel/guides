@@ -281,7 +281,7 @@ textarea{padding:12px;min-height:110px;resize:vertical}
  </div>
  <div class="tvchat-g">
   <div class="tvchat" id="tvchat">
-   <div class="tvc-top"><div class="tvc-av" aria-hidden="true">RA</div><div><b>Ryan Ali</b><span>Chief Vacation Officer · four quick questions, instant results</span></div></div>
+   <div class="tvc-top"><div class="tvc-av" role="img" aria-label="Ryan Ali"></div><div><b>Ryan Ali</b><span>Chief Vacation Officer · four quick questions, instant results</span></div></div>
    <div class="tvc-prog" id="tvc-prog"></div>
    <div class="tvc-log" id="tvc-log" aria-live="polite"></div>
   </div>
@@ -299,7 +299,7 @@ textarea{padding:12px;min-height:110px;resize:vertical}
 .tvchat-g{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:40px;align-items:start}
 .tvchat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 26px 26px}
 .tvc-top{display:flex;align-items:center;gap:14px;padding-bottom:14px;border-bottom:1px solid var(--line)}
-.tvc-av{width:52px;height:52px;border-radius:26px;background:var(--gold) center/cover;display:flex;align-items:center;justify-content:center;font:500 18px var(--serif);flex:none}
+.tvc-av{width:52px;height:52px;border-radius:26px;background:var(--gold) url(/assets/img/ryan-avatar.webp) center/cover;display:flex;align-items:center;justify-content:center;font:500 18px var(--serif);flex:none}
 .tvc-top b{display:block;font:500 18px var(--serif)}.tvc-top span{font-size:13px;color:var(--muted)}
 .tvc-prog{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:16px 0 6px}
 .tvc-p{font:500 11px 'Oswald',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#8f877b}
@@ -488,12 +488,12 @@ draw();
 
 <style>
 .me{display:grid;grid-template-columns:minmax(0,460px) 1fr;gap:64px;align-items:center}
-.me .ph{aspect-ratio:4/5;border-radius:8px;background:#EADFC6;display:flex;align-items:flex-end;padding:18px;color:#3D372E;font-size:14px}
+.me .ph{aspect-ratio:4/5;border-radius:8px;background:#EADFC6 url(/assets/img/ryan-boat.webp) center 20%/cover}
 .me p{font-size:17px;color:#3F3A33;margin:0 0 14px}
 @media(max-width:900px){.me{grid-template-columns:none;gap:28px}.me .ph{aspect-ratio:4/3}}
 </style>
 <section class="band stone" id="about"><div class="wrap me">
- <div class="ph">Your photo on the wooden boat goes here</div>
+ <div class="ph" role="img" aria-label="Ryan Ali smiling aboard a classic wooden boat on a lake"></div>
  <div>
   <div class="kick">Meet your advisor</div>
   <h2 style="margin-bottom:18px">Hi, I’m Ryan Ali.</h2>

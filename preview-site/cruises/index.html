@@ -221,7 +221,7 @@ footer.tvf .fine{border-top:1px solid var(--line);margin-top:40px;padding-top:18
 .tvchat-g{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:34px;align-items:start}
 .tvchat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 26px 26px}
 .tvc-top{display:flex;align-items:center;gap:14px;padding-bottom:14px;border-bottom:1px solid var(--line)}
-.tvc-av{width:52px;height:52px;border-radius:26px;background:var(--gold);display:flex;align-items:center;justify-content:center;font:500 18px var(--serif);color:var(--ink);flex:none;background-size:cover;background-position:center}
+.tvc-av{width:52px;height:52px;border-radius:26px;background:var(--gold) url(/assets/img/ryan-avatar.webp) center/cover;display:flex;align-items:center;justify-content:center;font:500 18px var(--serif);color:var(--ink);flex:none;background-size:cover;background-position:center}
 .tvc-top b{display:block;font:500 18px var(--serif);color:var(--ink)}.tvc-top span{font-size:13px;color:var(--muted)}
 .tvc-prog{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:16px 0 6px}
 .tvc-p{font:500 11px var(--cond);letter-spacing:.14em;text-transform:uppercase;color:#8f877b}
@@ -542,7 +542,7 @@ a{color:#1b1b1b}a:hover{color:#8a6d2c}
 
 <section id="finder" class="tvsec cream" aria-label="The Traviso Cruise Finder"><div class="tw"><div class="tvchat-g">
 <div class="tvchat">
-<div class="tvc-top"><div class="tvc-av" aria-hidden="true">RA</div><div><b>Ryan Ali</b><span>Chief Vacation Officer · four quick questions, instant results</span></div></div>
+<div class="tvc-top"><div class="tvc-av" role="img" aria-label="Ryan Ali"></div><div><b>Ryan Ali</b><span>Chief Vacation Officer · four quick questions, instant results</span></div></div>
 <div class="tvc-prog"><sc-for list="{{fProg}}" as="pg" hint-placeholder-count="4"><div class="{{pg.cls}}"><span></span>{{pg.l}}</div></sc-for></div>
 <div class="tvc-log" aria-live="polite">
 <sc-for list="{{fLog}}" as="lg" hint-placeholder-count="2"><p class="{{lg.cls}}">{{lg.t}}</p></sc-for>
