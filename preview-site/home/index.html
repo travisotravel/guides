@@ -270,21 +270,154 @@ textarea{padding:12px;min-height:110px;resize:vertical}
 .sail a:hover{border-color:var(--gold)}
 @media(max-width:900px){.cru{grid-template-columns:none;gap:32px}.stats{margin-top:-50px;padding:0 12px}}
 </style>
-<section class="band stone" id="cruises"><div class="wrap cru">
- <div>
-  <div class="kick">Cruises</div>
-  <h2 style="margin-bottom:16px">Find your cruise</h2>
-  <p class="lede" style="margin:0 0 24px">Search 51,000+ sailings across 27 lines with live fares, compare up to four side by side, explore ship guides and deck plans, and get a branded quote by email.</p>
-  <div style="font-size:14px;font-weight:600">Sail in</div>
-  <div class="sail"><a href="https://guides.travisotravel.com/cruises/#dates">Jan 2027</a><a href="https://guides.travisotravel.com/cruises/#dates">Feb</a><a href="https://guides.travisotravel.com/cruises/#dates">Mar</a><a href="https://guides.travisotravel.com/cruises/#dates">Apr</a><a href="https://guides.travisotravel.com/cruises/#dates">May</a><a href="https://guides.travisotravel.com/cruises/#dates">Jun</a><a href="https://guides.travisotravel.com/cruises/#dates">Any month</a></div>
-  <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="https://guides.travisotravel.com/cruises/#dates">Search by date</a><a class="btn o" href="https://guides.travisotravel.com/cruises/">Ship guides &amp; deck plans</a></div>
-  <p style="font-size:14px;color:var(--muted);margin:22px 0 0">Explora, Silversea, Ritz-Carlton Yachts, Seabourn, Viking, Celebrity, Disney, Virgin and more.</p>
+<section class="band stone" id="cruises"><div class="wrap">
+ <div class="cru-h">
+  <div style="max-width:640px">
+   <div class="kick">Cruises with Traviso</div>
+   <h2 style="margin-bottom:12px">Find the sailing that feels like you</h2>
+   <p class="lede" style="margin:0">Our top cruise lines, live fares, plus Traviso Travel amenities and perks.</p>
+  </div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="https://guides.travisotravel.com/preview-site/cruises/#dates">Search every sailing</a><a class="btn o" href="https://guides.travisotravel.com/cruises/">Ship guides &amp; deck plans</a></div>
  </div>
- <div>
-  <div class="shot" role="img" aria-label="Explora Journeys ship in Monaco harbor"></div>
-  <div class="stats"><div><b>51,000+</b><span>sailings with live fares</span></div><div><b>160+</b><span>ship guides with deck plans</span></div><div><b>27</b><span>cruise lines</span></div><div><b>$250</b><span>onboard credit for new clients</span></div></div>
+ <div class="tvchat-g">
+  <div class="tvchat" id="tvchat">
+   <div class="tvc-top"><div class="tvc-av" aria-hidden="true">RA</div><div><b>Ryan Ali</b><span>Chief Vacation Officer · four quick questions, instant results</span></div></div>
+   <div class="tvc-prog" id="tvc-prog"></div>
+   <div class="tvc-log" id="tvc-log" aria-live="polite"></div>
+  </div>
+  <div class="tvc-side">
+   <div class="kick">Not sure yet?</div>
+   <h3>Let the Traviso Cruise Finder match you</h3>
+   <p class="tvc-sl">Four quick questions, instant results. Then you'll see:</p>
+   <ol class="tvc-get"><li>Your three best-matched ships</li><li>Ship guides, deck plans and live fares</li><li>The Traviso perks you'd get when you book with Ryan</li></ol>
+   <div class="tvc-facts"><span><b>51,000+</b> sailings with live fares</span><span><b>27</b> cruise lines, from Disney to Explora</span><span><b>$250</b> onboard credit for new clients</span></div>
+  </div>
  </div>
 </div></section>
+<style>
+.cru-h{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:36px}
+.tvchat-g{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:40px;align-items:start}
+.tvchat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 26px 26px}
+.tvc-top{display:flex;align-items:center;gap:14px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.tvc-av{width:52px;height:52px;border-radius:26px;background:var(--gold) center/cover;display:flex;align-items:center;justify-content:center;font:500 18px var(--serif);flex:none}
+.tvc-top b{display:block;font:500 18px var(--serif)}.tvc-top span{font-size:13px;color:var(--muted)}
+.tvc-prog{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:16px 0 6px}
+.tvc-p{font:500 11px 'Oswald',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#8f877b}
+.tvc-p span{display:block;height:4px;border-radius:2px;background:var(--line);margin-bottom:7px}
+.tvc-p.on{color:var(--ink)}.tvc-p.on span{background:var(--gold)}
+.tvc-log{display:flex;flex-direction:column;gap:10px;padding-top:12px}
+.tvc-r{margin:0;align-self:flex-start;max-width:78%;background:var(--gold-l);border-radius:20px 20px 20px 4px;padding:11px 16px;font-size:15px;line-height:1.5}
+.tvc-r.tvq{font:500 20px/1.35 var(--serif)}
+.tvc-u{margin:0;align-self:flex-end;background:var(--gold);border-radius:20px 20px 4px 20px;padding:9px 16px;font-size:14px;font-weight:600}
+.tvc-ch{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;margin-top:4px}
+.tvc-b{min-height:44px;padding:0 18px;border-radius:22px 22px 4px 22px;border:1px solid var(--gold);background:var(--card);font-size:14px;color:var(--ink);cursor:pointer}
+.tvc-b:hover,.tvc-b:focus-visible{background:var(--gold)}
+.tvc-ph{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:4px}
+.tvc-pc{padding:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card);cursor:pointer;text-align:left;display:flex;flex-direction:column;color:var(--ink)}
+.tvc-pc:hover,.tvc-pc:focus-visible{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}
+.tvc-pc i{display:block;height:96px;background:#E9DDC2 center/cover}
+.tvc-pc span{padding:9px 10px}.tvc-pc b{display:block;font:500 15px var(--serif)}.tvc-pc small{font-size:11.5px;color:var(--muted)}
+.tvc-res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tvc-rc{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card);text-decoration:none;color:var(--ink);display:flex;flex-direction:column}
+.tvc-rc:hover{border-color:var(--gold)}
+.tvc-rc i{display:block;height:120px;background:#E9DDC2 center/cover}
+.tvc-rc span{padding:10px 12px 12px;display:flex;flex-direction:column;gap:4px}
+.tvc-rc em{font:normal 500 11px 'Oswald',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-d)}
+.tvc-rc b{font:500 16px/1.25 var(--serif)}.tvc-rc small{font-size:12.5px;line-height:1.45;color:var(--muted)}.tvc-rc u{text-decoration:none;font-size:12.5px;font-weight:600;color:var(--gold-d)}
+.tvc-end{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.tvc-over{border:0;background:none;color:var(--gold-d);font-size:14px;font-weight:600;cursor:pointer;min-height:44px;padding:0 8px}
+.tvc-side h3{font:500 32px/1.15 var(--serif);margin:10px 0 12px}
+.tvc-sl{margin:0 0 16px;color:var(--muted)}
+.tvc-get{list-style:none;margin:0 0 22px;padding:0;counter-reset:g;display:flex;flex-direction:column;gap:12px}
+.tvc-get li{counter-increment:g;display:flex;gap:12px;align-items:flex-start}
+.tvc-get li:before{content:counter(g);flex:none;width:26px;height:26px;border-radius:13px;background:var(--gold);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600}
+.tvc-facts{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+.tvc-facts b{color:var(--ink);font-weight:600}
+@media(max-width:900px){.tvchat-g{grid-template-columns:1fr}.tvc-side{order:-1}.tvc-ph{grid-template-columns:1fr 1fr}.tvc-res{grid-template-columns:1fr}.tvchat{padding:18px 16px}.tvc-r{max-width:92%}.tvc-prog{gap:6px}}
+</style>
+<script>
+(function(){
+const I='/assets/img/', st={step:0};
+const QQ=[
+['who',"Hi! Four quick questions and I\u2019ll match you with the right ship. First, who\u2019s coming along?",'Who',0,[['couple','A couple'],['family','Family with kids'],['multigen','Grandparents too'],['friends','Friends'],['solo','Just me']]],
+['style','Lovely. What feels most like you?','Style',1,[['luxury','Relaxed luxury','All-suite and calm','ex-016-8a5247.webp'],['river','Rivers & culture','A new town each day','aw-amadahlia-0-794392.webp'],['wild','Wild & remote','Polar and Gal\u00e1pagos','hx-fridtjof-nansen-0-850f27.webp'],['resort','Resort-ship fun','Big ships, big fun','rc-icon-030-624d97.webp'],['magic','Family magic','Disney and more','ship-46b4ef.webp']]],
+['where','Where would you love to sail?','Where',0,[['caribbean','Caribbean & Bahamas'],['europe','Europe'],['alaska','Alaska'],['far','Somewhere far-flung']]],
+['len','And how long can you get away?','How long',0,[['short','A long weekend'],['week','About a week'],['long','10 nights or more']]]];
+const M = [
+      { line:'Disney', title:'Disney Wish, 3- or 4-night Bahamas', why:'Short sailings from Port Canaveral with both Disney islands, the AquaMouse and kids clubs for every age.', t:['family','multigen','magic','caribbean','short'], bg:('/assets/img/ship-12cb72.webp'), href:'/disney/wish/', cta:'Explore Disney Wish' },
+      { line:'Disney', title:'Disney Treasure, 7-night Caribbean', why:'A full week from Port Canaveral on the adventure-themed Wish-class ship.', t:['family','multigen','magic','caribbean','week'], bg:('/assets/img/ship-a2a00e.webp'), href:'/disney/', cta:'Explore Disney Treasure' },
+      { line:'Disney', title:'Disney Wonder, Alaska', why:'Glacier days from Vancouver in summer 2027 on a smaller, easy-to-navigate ship.', t:['family','multigen','magic','alaska','week','wild'], bg:('/assets/img/ship-53fe38.webp'), href:'/disney/', cta:'Explore Disney Wonder' },
+      { line:'Disney', title:'Disney Wish in Europe', why:'Summer 2027 sailings from Southampton, Barcelona and Civitavecchia.', t:['family','multigen','magic','europe','week'], bg:('/assets/img/ship-12cb72.webp'), href:'/disney/wish/', cta:'Explore Disney Wish' },
+      { line:'Virgin', title:'Scarlet Lady, 4- or 5-night Caribbean', why:'Adults-only (18+), no buffets and 20+ eateries included, on short sailings from Miami.', t:['couple','solo','friends','resort','caribbean','short'], bg:('/assets/img/vv-000-d88f9e.webp'), href:'/virgin/scarlet-lady/', cta:'Explore Scarlet Lady' },
+      { line:'Virgin', title:'Valiant Lady, a week from San Juan', why:'Seven nights of Caribbean ports on an adults-only ship with Sea Terrace cabins and hammocks.', t:['couple','solo','friends','resort','caribbean','week'], bg:('/assets/img/vv-033-655096.webp'), href:'/virgin/valiant-lady/', cta:'Explore Valiant Lady' },
+      { line:'Virgin', title:'Resilient Lady, Mediterranean summer', why:'Longer, port-heavy Europe sailings with an adults-only crowd and all restaurants included.', t:['couple','solo','friends','resort','europe','week','long'], bg:('/assets/img/vv-064-e1fd27.webp'), href:'/virgin/resilient-lady/', cta:'Explore Resilient Lady' },
+      { line:'Royal Caribbean', title:'Utopia of the Seas, 3- or 4-night Bahamas', why:'Short getaways from Port Canaveral with Perfect Day at CocoCay, the AquaTheater and the Boardwalk.', t:['family','friends','multigen','magic','resort','caribbean','short'], bg:('/assets/img/rc-utopia-108-79d3c0.webp'), href:'/royal-caribbean/utopia-of-the-seas/', cta:'Explore Utopia of the Seas' },
+      { line:'Royal Caribbean', title:'Icon or Star of the Seas, Caribbean week', why:'The biggest ships at sea: Category 6 waterpark, Surfside for little ones and Perfect Day at CocoCay.', t:['family','friends','multigen','magic','resort','caribbean','week'], bg:('/assets/img/rc-icon-031-cd7087.webp'), href:'/royal-caribbean/star-of-the-seas/', cta:'Explore Star of the Seas' },
+      { line:'Royal Caribbean', title:'Wonder of the Seas, Caribbean week', why:'Oasis Class with Central Park, the Boardwalk, the Ultimate Abyss and a Suite Neighborhood.', t:['family','friends','multigen','resort','caribbean','week'], bg:('/assets/img/rc-wonder-112-2a1b43.webp'), href:'/royal-caribbean/wonder-of-the-seas/', cta:'Explore Wonder of the Seas' },
+      { line:'NCL', title:'Norwegian Aqua, Caribbean week', why:'The Aqua Slidecoaster, Indulge Food Hall and The Haven, on NCL’s Prima Plus ship.', t:['family','couple','friends','multigen','resort','caribbean','week'], bg:('/assets/img/ncl-aqua-001-0048d5.webp'), href:'/norwegian/aqua/', cta:'Explore Norwegian Aqua' },
+      { line:'NCL', title:'Norwegian Viva, Mediterranean', why:'Port-rich Europe on a new Prima Class ship with lots of included dining.', t:['couple','solo','friends','multigen','resort','europe','week'], bg:('/assets/img/ncl-viva-056-df1c60.webp'), href:'/norwegian/viva/', cta:'Explore Norwegian Viva' },
+      { line:'Celebrity', title:'Celebrity Xcel, Caribbean week', why:'Celebrity’s newest Edge Series ship: modern design, great dining and a resort feel.', t:['couple','friends','multigen','resort','caribbean','week'], href:'/celebrity/xcel/', cta:'Explore Celebrity Xcel' },
+      { line:'Celebrity', title:'Celebrity Edge Series, Mediterranean', why:'Seven- to eleven-night Europe sailings on Celebrity’s most modern ships.', t:['couple','solo','friends','multigen','resort','europe','week','long'], href:'/celebrity/', cta:'Explore the Edge Series' },
+      { line:'Celebrity', title:'Celebrity Flora, Galápagos', why:'A small expedition ship built for the Galápagos, with naturalist-led landings.', t:['couple','multigen','wild','far','week'], href:'#', cta:'Celebrity guide coming soon' },
+      { line:'Silversea', title:'Silver Nova or Silver Ray, Mediterranean', why:'All-suite luxury with butler service, S.A.L.T. dining and drinks included, on Silversea’s newest ships.', t:['couple','solo','friends','multigen','luxury','europe','week','long'], bg:('/assets/img/sv-silver-nova-00-b7a6dc.webp'), href:'/silversea/silver-nova/', cta:'Explore Silver Nova' },
+      { line:'Silversea', title:'Silver Ray, Caribbean winter', why:'Island-hopping on an intimate all-suite ship with Door-to-Door fares available.', t:['couple','solo','friends','luxury','caribbean','week'], bg:('/assets/img/sv-silver-ray-00-3df1ed.webp'), href:'/silversea/silver-ray/', cta:'Explore Silver Ray' },
+      { line:'Silversea', title:'Silver Endeavour, Antarctica', why:'A luxury polar expedition with Zodiac landings and an expert team.', t:['couple','solo','friends','luxury','wild','far','long'], bg:('/assets/img/sv-silver-endeavour-00-5af148.webp'), href:'/silversea/silver-endeavour/', cta:'Explore Silver Endeavour' },
+      { line:'Silversea', title:'Silver Origin, the Galápagos', why:'100 guests, naturalist guides and an all-inclusive week in the islands.', t:['couple','solo','multigen','luxury','wild','far','week'], bg:('/assets/img/sv-silver-origin-00-51810f.webp'), href:'/silversea/silver-origin/', cta:'Explore Silver Origin' },
+      { line:'Silversea', title:'Silver Muse, Alaska', why:'Glaciers and wildlife from a small luxury ship with veranda suites.', t:['couple','solo','friends','multigen','luxury','alaska','week','wild'], bg:('/assets/img/sv-silver-muse-00-db1385.webp'), href:'/silversea/silver-muse/', cta:'Explore Silver Muse' },
+      { line:'AmaWaterways', title:'AmaMagna, the Danube', why:'A double-width river ship with full-balcony suites and four places to dine.', t:['couple','friends','multigen','europe','river','week','luxury'], bg:('/assets/img/aw-amamagna-1-9c0ac3.webp'), href:'/amawaterways/amamagna/', cta:'Explore AmaMagna' },
+      { line:'AmaWaterways', title:'AmaDouro, Portugal’s Douro Valley', why:'Vineyards, port-wine tastings and a Sun Deck pool, between Porto and Spain.', t:['couple','friends','solo','europe','river','week'], bg:('/assets/img/aw-amabella-2-3ba343.webp'), href:'/amawaterways/amadouro/', cta:'Explore AmaDouro' },
+      { line:'AmaWaterways', title:'AmaNubia, Egypt’s Nile', why:'The newest Nile ship, with an Egyptologist on board and temples from Luxor to Aswan.', t:['couple','friends','multigen','far','river','long'], bg:('/assets/img/aw-amanubia-0-1fe00b.webp'), href:'/amawaterways/amanubia/', cta:'Explore AmaNubia' },
+      { line:'HX', title:'MS Fridtjof Nansen, Antarctica', why:'A hybrid expedition ship with Expedition Suites, a Science Center and Zodiac landings.', t:['couple','solo','friends','multigen','wild','far','long'], bg:('/assets/img/hx-fridtjof-nansen-0-850f27.webp'), href:'/hx/fridtjof-nansen/', cta:'Explore MS Fridtjof Nansen' },
+      { line:'HX', title:'MS Spitsbergen, the High Arctic', why:'A small ship for Svalbard, polar bears and the pack ice.', t:['couple','solo','friends','wild','far','week'], bg:('/assets/img/hx-spitsbergen-0-75b5b9.webp'), href:'/hx/spitsbergen/', cta:'Explore MS Spitsbergen' },
+      { line:'HX', title:'MS Santa Cruz II, the Galápagos', why:'90 guests, naturalist guides and daily landings among the islands.', t:['couple','family','multigen','friends','wild','far','week'], bg:('/assets/img/hx-santa-cruz-ii-0-30c132.webp'), href:'/hx/santa-cruz-ii/', cta:'Explore MS Santa Cruz II' },
+      { line:'Ponant', title:'Le Commandant Charcot, to the North Pole', why:'A luxury icebreaker for 245 guests that reaches the top of the world.', t:['couple','solo','luxury','wild','far','long'], bg:('/assets/img/pn-cc-65-dcdb64.webp'), href:'/ponant/le-commandant-charcot/', cta:'Explore Le Commandant Charcot' },
+      { line:'Ponant', title:'Le Lyrial, Antarctica in style', why:'A Boréal-class yacht with a marina for Zodiac landings on the White Continent.', t:['couple','solo','friends','luxury','wild','far','week'], bg:('/assets/img/pn-img-43-e70df4.webp'), href:'/ponant/le-lyrial/', cta:'Explore Le Lyrial' },
+      { line:'Ponant', title:'Le Jacques-Cartier, the Kimberley', why:'An Explorer-class yacht for 184 guests, with the Blue Eye underwater lounge.', t:['couple','friends','luxury','wild','far','week'], bg:('/assets/img/pn-img-98-9e28dd.webp'), href:'/ponant/le-jacques-cartier/', cta:'Explore Le Jacques-Cartier' },
+      { line:'Oceania', title:'Allura, the newest Oceania ship', why:'1,200 guests, specialty restaurants included and nearly every stateroom with a veranda.', t:['couple','solo','friends','luxury','europe','caribbean','week'], bg:('/assets/img/oc-allura-003-db41bf.webp'), href:'/oceania/allura/', cta:'Explore Oceania Allura' },
+      { line:'Oceania', title:'Vista, a food lover’s Mediterranean', why:'Ember, Aquamar Kitchen and the Culinary Center on port-rich European voyages.', t:['couple','friends','luxury','europe','week'], bg:('/assets/img/oc-vista-023-a93875.webp'), href:'/oceania/vista/', cta:'Explore Oceania Vista' },
+      { line:'Oceania', title:'Marina, classic Oceania', why:'Jacques, Red Ginger, Polo Grill and Toscana, all included, for 1,250 guests.', t:['couple','solo','multigen','europe','caribbean','week','long'], bg:('/assets/img/oc-marina-046-49159d.webp'), href:'/oceania/marina/', cta:'Explore Oceania Marina' },
+      { line:'Oceania', title:'Insignia, around the world', why:'Long, far-flung voyages on an intimate 670-guest ship.', t:['couple','solo','far','long'], bg:('/assets/img/oc-insignia-118-7f20ce.webp'), href:'/oceania/insignia/', cta:'Explore Oceania Insignia' },
+      { line:'Seabourn', title:'Ovation, Mediterranean yacht harbors', why:'600 guests, a veranda in every suite and The Retreat on the top deck, in the smaller ports big ships skip.', t:['couple','friends','luxury','europe','week'], bg:('/assets/img/sb-ovation-19-ad56e8.webp'), href:'/seabourn/ovation/', cta:'Explore Seabourn Ovation' },
+      { line:'Seabourn', title:'Encore, Caribbean yacht harbors', why:'Seven-night Caribbean voyages on an all-suite ship, with caviar in the surf and drinks included.', t:['couple','solo','friends','luxury','caribbean','week'], bg:('/assets/img/sb-encore-34-0e7eb9.webp'), href:'/seabourn/encore/', cta:'Explore Seabourn Encore' },
+      { line:'Seabourn', title:'Quest, world cruise segments', why:'Long, far-flung voyages across the Pacific and beyond for 458 guests.', t:['couple','solo','luxury','far','long'], bg:('/assets/img/sb-quest-49-072087.webp'), href:'/seabourn/quest/', cta:'Explore Seabourn Quest' },
+      { line:'Seabourn', title:'Pursuit, Antarctica in ultra-luxury', why:'Zodiac landings, kayaks and submarines with an Expedition Team of 26, on a polar-class ship.', t:['couple','solo','friends','luxury','wild','far','week'], bg:('/assets/img/sb-pursuit-00-d0c098.webp'), href:'/seabourn/pursuit/', cta:'Explore Seabourn Pursuit' },
+      { line:'Seabourn', title:'Venture, polar expeditions', why:'Antarctica and the Arctic with expert naturalists, on Seabourn’s first expedition ship.', t:['couple','solo','friends','luxury','wild','far','long'], bg:('/assets/img/sb-venture-11-7a8ba7.webp'), href:'/seabourn/venture/', cta:'Explore Seabourn Venture' },
+      { line:'Ritz-Carlton', title:'Evrima, Mediterranean yachting', why:'An intimate superyacht for 298 guests, with a private terrace in every suite and the Marina at sea level.', t:['couple','friends','luxury','europe','week'], bg:('/assets/img/rc-evrima-08-086a3d.webp'), href:'/ritz-carlton/evrima/', cta:'Explore Evrima' },
+      { line:'Ritz-Carlton', title:'Ilma, Caribbean winter', why:'Short yacht voyages from San Juan and Miami, with Beach House and an expanded Marina.', t:['couple','solo','friends','multigen','luxury','caribbean','short','week'], bg:('/assets/img/rc-ilma-30-15a3d2.webp'), href:'/ritz-carlton/ilma/', cta:'Explore Ilma' },
+      { line:'Ritz-Carlton', title:'Luminara, Asia and beyond', why:'The newest yacht, with Residential Suites and voyages around Japan and the Pacific.', t:['couple','friends','luxury','far','week','long'], bg:('/assets/img/rc-luminara-43-0746e8.webp'), href:'/ritz-carlton/luminara/', cta:'Explore Luminara' },
+      { line:'Explora', title:'Explora II, Mediterranean', why:'Ocean-front suites with terraces and longer, slower days in Rome, Barcelona, Lisbon and Malta.', t:['couple','solo','friends','luxury','europe','week','long'], bg:('/assets/img/ex-004-a1b266.webp'), href:'/explora/explora-ii/', cta:'Explore Explora II' },
+      { line:'Explora', title:'Explora III, Caribbean winter', why:'Luxury island-hopping from Miami and San Juan on the newest Explora ship.', t:['couple','solo','friends','luxury','caribbean','week'], bg:('/assets/img/ex-147-1dbf23.webp'), href:'/explora/explora-iii/', cta:'Explore Explora III' },
+      { line:'Explora', title:'Explora III, Alaska 2027', why:'Glaciers and wildlife from a calm, all-suite ship in her first Alaska season.', t:['couple','friends','luxury','alaska','week','wild'], bg:('/assets/img/ex-070-191211.webp'), href:'/explora/explora-iii/', cta:'Explore Explora III' },
+      { line:'Viking', title:'Viking River, Rhine or Danube', why:'A new European town every day, with a guided tour in each port.', t:['couple','solo','friends','river','europe','week'], href:'/viking/river/longships/', cta:'Explore the Viking Longships', adults:true },
+      { line:'Viking', title:'Viking Ocean, Scandinavia & Northern Europe', why:'Small ocean ships, culture-rich ports and a quiet, adult atmosphere.', t:['couple','solo','friends','luxury','river','europe','long'], href:'/viking/', cta:'Explore Viking Ocean', adults:true },
+      { line:'Viking', title:'Viking Expedition, Antarctica or the Arctic', why:'Purpose-built expedition ships for the ends of the earth.', t:['couple','solo','wild','far','long'], href:'/viking/expedition/octantis/', cta:'Explore Viking Octantis', adults:true }
+    ];
+const esc=(s)=>String(s).replace(/[&<>"]/g,(c)=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const lab=(k)=>{const q=QQ.find((x)=>x[0]===k),o=q[4].find((x)=>x[0]===st[k]);return o?o[1]:'';};
+function matches(){const want=[st.who,st.style,st.where,st.len];return M.map((m)=>{let s=0;want.forEach((w,i)=>{if(m.t.includes(w))s+=[3,4,3,1][i];});if(m.adults&&st.who==='family')s-=10;return Object.assign({},m,{s});}).sort((a,b)=>b.s-a.s).slice(0,3);}
+function draw(){
+ const step=st.step,prog=document.getElementById('tvc-prog'),log=document.getElementById('tvc-log');
+ prog.innerHTML=QQ.map((q,i)=>'<div class="tvc-p'+(i<=step?' on':'')+'"><span></span>'+(i<step?'\u2713 ':'')+q[2]+'</div>').join('');
+ let h='';
+ QQ.forEach((q,i)=>{if(i<step)h+='<p class="tvc-r">'+esc(q[1])+'</p><p class="tvc-u">'+esc(lab(q[0]))+'</p>';else if(i===step)h+='<p class="tvc-r tvq">'+esc(q[1])+'</p>';});
+ if(step<4){const q=QQ[step];
+  if(q[3])h+='<div class="tvc-ph">'+q[4].map((o)=>'<button type="button" class="tvc-pc" data-v="'+o[0]+'"><i style="background-image:url('+I+o[3]+')"></i><span><b>'+esc(o[1])+'</b><small>'+esc(o[2])+'</small></span></button>').join('')+'</div>';
+  else h+='<div class="tvc-ch">'+q[4].map((o)=>'<button type="button" class="tvc-b" data-v="'+o[0]+'">'+esc(o[1])+'</button>').join('')+'</div>';
+ }else{const r=matches(),G='https://guides.travisotravel.com';
+  h+='<p class="tvc-r tvq">Here are your best matches:</p><div class="tvc-res">'+r.map((m,i)=>'<a class="tvc-rc" href="'+(m.href==='#'?G+'/cruises/':G+m.href)+'"><i style="'+(m.bg?'background-image:url('+m.bg+')':'')+'"></i><span><em>'+(i===0?'Best match \u00b7 ':'')+esc(m.line)+'</em><b>'+esc(m.title)+'</b><small>'+esc(m.why+(m.adults?' Adults only.':''))+'</small><u>'+esc(m.cta)+' \u2192</u></span></a>').join('')+'</div>';
+  const body='Hi Ryan,\n\nI used the Traviso Cruise Finder.\nWho: '+lab('who')+'\nStyle: '+lab('style')+'\nWhere: '+lab('where')+'\nHow long: '+lab('len')+'\n\nMy matches:\n'+r.map((m)=>'- '+m.title+' ('+m.line+')').join('\n')+'\n\nCould you check fares and the perks you can add?\n';
+  h+='<p class="tvc-r">Want me to check live fares and the perks I can add for you? I\u2019ll reply personally.</p><div class="tvc-end"><a class="btn" href="mailto:Ryan.Ali@fora.travel?subject='+encodeURIComponent('Cruise Finder matches')+'&body='+encodeURIComponent(body)+'">Send these to Ryan</a><a class="btn o" href="'+G+'/preview-site/cruises/#dates">Search sailings</a><button type="button" class="tvc-over">Start over</button></div>';
+ }
+ log.innerHTML=h;
+}
+document.getElementById('tvc-log').addEventListener('click',(e)=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.classList.contains('tvc-over')){st.step=0;draw();return;}
+ st[QQ[st.step][0]]=b.dataset.v;st.step++;draw();
+});
+draw();
+})();
+</script>
 
 <style>
 .offers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
