@@ -217,6 +217,17 @@ footer.tvf .fine{border-top:1px solid var(--line);margin-top:40px;padding-top:18
  .tvpf-q{grid-template-columns:1fr 1fr}
 }
 .tvh-bg div{background-position:center 72%}
+.tvq{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.tvq-n{margin:0;font:500 11px var(--cond);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-d)}
+.tvq-h{margin:2px 0 12px;font:500 20px var(--serif);color:var(--ink)}
+.tvq-o{display:flex;flex-wrap:wrap;gap:8px}
+.tvq-b{min-height:44px;padding:0 18px;border-radius:22px;border:1px solid #D8D1C3;background:var(--paper);font:500 14px 'Poppins',sans-serif;color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.tvq-b:hover,.tvq-b:focus-visible{background:var(--gold);border-color:var(--gold)}
+.tvq-next{margin:14px 0 0;font-size:14px;color:var(--muted)}
+.tvq-next a{color:var(--gold-d);font-weight:500;text-decoration:none}.tvq-next a:hover{text-decoration:underline}
+.tvqs{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+.tvqs .tvq-o{margin-top:10px}
+.tvq-a{display:inline-flex;align-items:center;text-decoration:none;background:var(--card)}
 body{margin:0;font-family:'Poppins',Arial,sans-serif;color:#1C1A17;background:#FDFBF6}
 a{color:#1b1b1b}a:hover{color:#8a6d2c}
 .hero{background-image:linear-gradient(90deg,rgba(14,14,14,.8) 0%,rgba(14,14,14,.4) 60%,rgba(14,14,14,.15) 100%),url(/assets/img/ship-53fe38.webp);background-size:cover;background-position:center}
@@ -229,12 +240,12 @@ a{color:#1b1b1b}a:hover{color:#8a6d2c}
  <div class="wrap bar">
   <a class="logo" href="/preview-site/home/" aria-label="Traviso Travel home"><img src="/preview-site/assets/img/logo-h.png" alt="Traviso Travel" width="137" height="48"></a>
   <ul class="nav" style="margin:0;padding:0">
-   <li><a href="/preview-site/destinations/">Destinations</a>
+   <li><a href="/preview-site/home/#destinations">Destinations</a>
     <div class="drop"><div class="wrap mega">
-     <div class="picks"><h4>Traviso picks</h4><a href="/preview-site/madeira/">Madeira</a><a href="/preview-site/azores/">The Azores</a><a href="/preview-site/portugal/">Portugal</a><p style="color:var(--muted);font-size:13px;margin:8px 0 0">The places I know best and send clients back to.</p><a href="../destinations/" style="margin-top:10px;font-weight:600;color:var(--gold-d)">All 36 destination guides →</a></div>
-     <div><h4>Europe</h4><a href="/preview-site/amalfi-coast/">Amalfi Coast &amp; Capri</a><a href="/preview-site/tuscany/">Tuscany &amp; Florence</a><a href="/preview-site/venice-dolomites/">Venice &amp; the Dolomites</a><a href="/preview-site/paris/">Paris</a><a href="/preview-site/french-riviera/">French Riviera &amp; Provence</a><a href="/preview-site/greek-islands/">Greek Islands</a><a href="/preview-site/mallorca-andalusia/">Mallorca &amp; Andalusia</a><a href="/preview-site/switzerland/">Switzerland</a><a href="/preview-site/iceland/">Iceland</a><a href="/preview-site/istanbul-turkiye/">Istanbul &amp; Türkiye</a><a href="/preview-site/croatia/">Croatia &amp; the Adriatic</a><a href="/preview-site/london/">London</a><a href="/preview-site/scotland/">Scotland</a><a href="/preview-site/ireland/">Ireland</a></div>
-     <div><h4>Asia &amp; Pacific</h4><a href="/preview-site/japan/">Japan</a><a href="/preview-site/bali/">Bali</a><a href="/preview-site/maldives/">The Maldives</a><a href="/preview-site/australia/">Australia</a><a href="/preview-site/french-polynesia/">French Polynesia</a><a href="/preview-site/hawaii/">Hawaii</a><a href="/preview-site/thailand/">Thailand</a><a href="/preview-site/new-zealand/">New Zealand</a><h4 style="margin-top:16px">Africa &amp; Middle East</h4><a href="/preview-site/morocco/">Morocco</a><a href="/preview-site/egypt-nile/">Egypt &amp; the Nile</a><a href="/preview-site/kenya-tanzania/">Kenya &amp; Tanzania safari</a><a href="/preview-site/cape-town-winelands/">Cape Town &amp; the Winelands</a></div>
-     <div><h4>The Americas</h4><a href="/preview-site/caribbean/">The Caribbean</a><a href="/preview-site/mexico/">Mexico</a><a href="/preview-site/costa-rica/">Costa Rica</a><a href="/preview-site/cartagena/">Cartagena</a><a href="/preview-site/alaska/">Alaska</a><a href="/preview-site/patagonia-peru/">Patagonia &amp; Peru</a><h4 style="margin-top:16px">Polar</h4><a href="/preview-site/antarctica/">Antarctica</a></div>
+     <div class="picks"><h4>Traviso picks</h4><a href="/preview-site/madeira/">Madeira</a><a href="/preview-site/azores/">The Azores</a><a href="/preview-site/portugal/">Portugal</a><p style="color:var(--muted);font-size:13px;margin:8px 0 0">The places I know best and send clients back to.</p></div>
+     <div><h4>Europe</h4><a href="/preview-site/amalfi-coast/">Amalfi Coast &amp; Capri</a><a href="/preview-site/tuscany/">Tuscany &amp; Florence</a><a href="/preview-site/venice-dolomites/">Venice &amp; the Dolomites</a><a href="/preview-site/paris/">Paris</a><a href="/preview-site/french-riviera/">French Riviera &amp; Provence</a><a href="/preview-site/greek-islands/">Greek Islands</a><a class="soon" href="/preview-site/home/#plan">Mallorca &amp; Andalusia</a><a class="soon" href="/preview-site/home/#plan">Switzerland</a><a class="soon" href="/preview-site/home/#plan">Iceland</a><a class="soon" href="/preview-site/home/#plan">Istanbul &amp; Türkiye</a></div>
+     <div><h4>Asia &amp; Pacific</h4><a href="/preview-site/japan/">Japan</a><a class="soon" href="/preview-site/home/#plan">Bali</a><a class="soon" href="/preview-site/home/#plan">The Maldives</a><a class="soon" href="/preview-site/home/#plan">Australia</a><a class="soon" href="/preview-site/home/#plan">French Polynesia</a><a class="soon" href="/preview-site/home/#plan">Hawaii</a><h4 style="margin-top:16px">Africa &amp; Middle East</h4><a class="soon" href="/preview-site/home/#plan">Morocco</a><a class="soon" href="/preview-site/home/#plan">Egypt &amp; the Nile</a><a class="soon" href="/preview-site/home/#plan">Kenya &amp; Tanzania safari</a><a class="soon" href="/preview-site/home/#plan">Cape Town &amp; the Winelands</a></div>
+     <div><h4>The Americas</h4><a href="/preview-site/caribbean/">The Caribbean</a><a class="soon" href="/preview-site/home/#plan">Mexico</a><a class="soon" href="/preview-site/home/#plan">Costa Rica</a><a class="soon" href="/preview-site/home/#plan">Cartagena</a><a class="soon" href="/preview-site/home/#plan">Alaska</a><a class="soon" href="/preview-site/home/#plan">Patagonia &amp; Peru</a><h4 style="margin-top:16px">Polar</h4><a class="soon" href="/preview-site/home/#plan">Antarctica</a></div>
      <div class="side"><b style="font:500 21px var(--serif)">Not sure where yet?</b><a class="card" href="/preview-site/home/#when"><b>Where to go when</b><br><span style="color:var(--muted)">The best places, month by month</span></a><a class="card" href="/preview-site/home/#styles"><b>Browse by trip style</b><br><span style="color:var(--muted)">Honeymoons, family, groups and more</span></a><a class="btn solid" href="/preview-site/home/#plan">Plan with Ryan</a></div>
     </div></div></li>
    <li><a href="/preview-site/home/#cruises">Cruises</a>
@@ -261,7 +272,7 @@ a{color:#1b1b1b}a:hover{color:#8a6d2c}
     </div></div></li>
   </ul>
   <div class="tools">
-   <details class="mm"><summary aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav><a href="/preview-site/destinations/">Destinations</a><a href="#top">Cruises</a><a href="/preview-site/home/#offers">Hotels &amp; Perks</a><a href="/preview-site/home/#styles">Trip Styles</a><a href="/preview-site/home/#about">About Ryan</a><a href="/preview-site/home/#plan">Plan my trip</a></nav></details>
+   <details class="mm"><summary aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav><a href="/preview-site/home/#destinations">Destinations</a><a href="#top">Cruises</a><a href="/preview-site/home/#offers">Hotels &amp; Perks</a><a href="/preview-site/home/#styles">Trip Styles</a><a href="/preview-site/home/#about">About Ryan</a><a href="/preview-site/home/#plan">Plan my trip</a></nav></details>
    <a class="btn solid" href="/preview-site/home/#plan">Plan my trip</a>
   </div>
  </div>
@@ -289,15 +300,20 @@ a{color:#1b1b1b}a:hover{color:#8a6d2c}
 <sc-if value="{{hShowL}}" hint-placeholder-val="{{ false }}"><div class="tvpop tvpop-l"><sc-for list="{{hLines}}" as="hl" hint-placeholder-count="10"><button type="button" class="{{hl.cls}}" onClick="{{hl.pick}}"><b>{{hl.l}}</b><span>{{hl.c}}</span></button></sc-for></div></sc-if></div>
 </div>
 <a class="tvsb-go" href="#dates" onClick="{{hGo}}">{{heroCta}}</a>
+<div class="tvqs"><p class="tvq-n">Popular searches</p><div class="tvq-o"><sc-for list="{{hQuick}}" as="qq" hint-placeholder-count="6"><a class="tvq-b tvq-a" href="#dates" onClick="{{qq.pick}}">{{qq.l}}</a></sc-for></div></div>
 <p class="tvps-b">Or <a href="#guides">browse ship guides and deck plans for every cruise line →</a></p>
 </div>
 <div class="tvblk-or" aria-hidden="true"><span>or</span></div>
 <div class="tvblk-f">
 <p class="tvblk-k">Not sure yet?</p>
 <h2>Let the Traviso Cruise Finder match you</h2>
-<p class="tvpf-l">Four quick questions, and your best-matched ships appear instantly.</p>
-<ol class="tvpf-q"><li>Who's going?</li><li>What feels like you?</li><li>Where to?</li><li>How long?</li></ol>
-<a class="btn tvpf-go" href="#finder">Start the cruise finder</a>
+<p class="tvpf-l">Answer four quick questions and see the ships that fit you best.</p>
+<div class="tvq">
+<p class="tvq-n">Question 1 of 4</p>
+<p class="tvq-h">Who's going?</p>
+<div class="tvq-o"><sc-for list="{{hWho}}" as="w" hint-placeholder-count="5"><button type="button" class="tvq-b" onClick="{{w.pick}}">{{w.l}}</button></sc-for></div>
+</div>
+<p class="tvq-next">Next: your style, where to and how long. <a href="#finder">Open the full finder →</a></p>
 </div>
 </div>
 </div></div></div>
@@ -911,7 +927,11 @@ class Component extends DCLogic {
       from: 'From $' + fmt(low(r)), night: '$' + fmt(Math.round(low(r) / r[2])),
       bg: md[0] && md[1] ? 'background-image:url(' + IMG + 'cruise/' + md[0] + '/' + md[1] + '/ship_375.jpg)' : '',
       go: () => { this.setState({ pin: kk(r), open: kk(r), cat: '', guests: 2, show: Math.max(st.show, 20) }); setTimeout(() => { const el = document.getElementById('sail-results'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60); } }; }) : [];
-    return { heroTotal: total ? fmt(total) : '50,000+', hMonths, hKinds, hLines, heroCta, hGo: () => this.setState({ show: 20, hOpen: '' }),
+    const WHO = [['couple', 'A couple'], ['family', 'Family with kids'], ['multigen', 'Grandparents too'], ['friends', 'Friends'], ['solo', 'Just me']];
+    const hWho = WHO.map(([v, l]) => ({ l, pick: () => { this.setState({ who: v }); setTimeout(() => { const el = document.getElementById('finder'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 40); } }));
+    const QS = [['River cruises in spring', '2027-04', 'river', ''], ['Caribbean this winter', '2027-01', '', 'Caribbean'], ['Alaska summer 2027', '2027-06', '', 'Alaska'], ['Antarctica expeditions', '2027-01', 'expedition', 'Antarctica'], ['Mediterranean in May', '2027-05', '', 'Barcelona'], ['Transatlantic crossings', '2027-04', 'ta', '']];
+    const hQuick = QS.map(([l, m, k, q]) => ({ l, pick: () => { this.setState({ sKind: k, q, sLine: '', sLen: '', sPrice: '', sOffer: false, show: 20, hOpen: '' }); this.pickMonth(m); } }));
+    return { hQuick, hWho, heroTotal: total ? fmt(total) : '50,000+', hMonths, hKinds, hLines, heroCta, hGo: () => this.setState({ show: 20, hOpen: '' }),
       hToggleM: tog('m'), hToggleK: tog('k'), hToggleL: tog('l'), hShowM: op === 'm', hShowK: op === 'k', hShowL: op === 'l',
       hOpenM: op === 'm' ? 'true' : 'false', hOpenK: op === 'k' ? 'true' : 'false', hOpenL: op === 'l' ? 'true' : 'false',
       hMonthLabel: mName || 'Any month', hKindLabel: kl ? kl[1] : 'Any style', hLineLabel: st.sLine === '' || !idx ? 'Any cruise line' : idx.lines[+st.sLine], hStyles, perkCards,
