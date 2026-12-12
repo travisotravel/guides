@@ -259,7 +259,7 @@ footer.tvf .fine{border-top:1px solid var(--line);margin-top:40px;padding-top:18
 .tvf a{color:#EDE7DC!important}.tvf a:hover{color:#C9A24D!important}
 .tvf h4{color:#C9A24D!important}
 .tvf p,.tvf .fine{color:#A8A196!important}
-.tvf img[src*="logo-stacked"]{content:url(/preview-site/assets/img/logo-stacked-white.png)}
+.tvf img[src*="logo-stacked"]{content:url(/preview-site/assets/img/logo-stacked-champagne.png)}
 /* ===== Design B hero v2: on the photo, no box ===== */
 .tvh{min-height:min(880px,100vh)!important}
 .tvh:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,.05) 30%,rgba(0,0,0,.35) 55%,rgba(0,0,0,.78) 100%);pointer-events:none}

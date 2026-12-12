@@ -70,7 +70,7 @@ s=s.replace("return { ...this.sailVals(), ...this.heroVals(), questions, results
 assert 'finderVals(results)' in s
 assert 'heroVals()' in s and 'class="tvh"' in s and 'class="top"' in s and 'tvf' in s
 
-s=s.replace('<link rel="stylesheet" href="/assets/mobile.css?v=1">','<link rel="stylesheet" href="/assets/mobile.css?v=1">\n<link rel="stylesheet" href="/preview-site/assets/theme-b.css?v=6">',1)
+s=s.replace('<link rel="stylesheet" href="/assets/mobile.css?v=1">','<link rel="stylesheet" href="/assets/mobile.css?v=1">\n<link rel="stylesheet" href="/preview-site/assets/theme-b.css?v=7">',1)
 s=s.replace('</body>','<script src="/preview-site/assets/theme-b.js?v=6"></script>\n</body>',1)
 
 s=s.replace('<div style="display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;border:1px solid #e4e0d8;border-radius:12px;padding:16px 18px;background:#ffffff">','<div class="sailrow" style="display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;border:1px solid #e4e0d8;border-radius:12px;padding:16px 18px;background:#ffffff">',1)
