@@ -208,6 +208,15 @@ footer.tvf .fine{border-top:1px solid var(--line);margin-top:40px;padding-top:18
  .tvpop-l{grid-template-columns:1fr 1fr}
  .tvslim-pop a{display:inline-block;margin:4px 12px 4px 0}
 }
+.tvpro{list-style:none;margin:0 0 18px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.tvpro li{display:flex;gap:12px;align-items:flex-start}
+.tvpro svg{flex:none;margin-top:2px}
+.tvpro b{display:block;font:500 19px/1.25 var(--serif);color:var(--ink);margin-bottom:2px}
+.tvpro span{font-size:13.5px;line-height:1.45;color:var(--muted)}
+.tvslim-h{margin-bottom:18px}
+.tvslim-h h1{font-size:clamp(30px,3.4vw,44px)}
+.tvslim-wrap{margin-top:-190px}
+@media (max-width:900px){.tvpro{grid-template-columns:1fr;gap:12px}.tvslim-wrap{margin-top:-40px}}
 body{margin:0;font-family:'Poppins',Arial,sans-serif;color:#1C1A17;background:#FDFBF6}
 a{color:#1b1b1b}a:hover{color:#8a6d2c}
 .hero{background-image:linear-gradient(90deg,rgba(14,14,14,.8) 0%,rgba(14,14,14,.4) 60%,rgba(14,14,14,.15) 100%),url(/assets/img/ship-53fe38.webp);background-size:cover;background-position:center}
@@ -264,7 +273,12 @@ a{color:#1b1b1b}a:hover{color:#8a6d2c}
 <span class="tvh-cap">Explora Journeys, Silversea and HX · photos courtesy of the cruise lines</span>
 </section>
 <div class="tvslim-wrap"><div class="tw"><div class="tvslim">
-<div class="tvslim-h"><p class="tv-k">Cruises with Traviso · {{heroTotal}} sailings, {{lineCount}} lines</p><h1>Find the sailing that feels like you.</h1></div>
+<div class="tvslim-h"><p class="tv-k">Cruises with Traviso</p><h1>Find the sailing that feels like you.</h1></div>
+<ul class="tvpro">
+<li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8A6420" stroke-width="1.6" aria-hidden="true"><path d="M3 17l2 3h14l2-3M5 17V11h14v6M8 11V7h8v4M12 3v4"/></svg><span><b>The world's top cruise lines</b>Explora, Silversea, Ritz-Carlton Yachts, Seabourn, Viking and more</span></li>
+<li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8A6420" stroke-width="1.6" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><span><b>Live fares on {{heroTotal}} sailings</b>Across {{lineCount}} lines, with ship guides and deck plans</span></li>
+<li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8A6420" stroke-width="1.6" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg><span><b>Traviso perks and amenities</b>Onboard credit, VIP extras and Ryan's personal service</span></li>
+</ul>
 <div class="tvsb" role="search" aria-label="Search sailings">
 <div class="tvsf"><button type="button" class="tvsf-b" aria-expanded="{{hOpenM}}" onClick="{{hToggleM}}"><span class="tvsf-l">When</span><span class="tvsf-v">{{hMonthLabel}}</span></button>
 <sc-if value="{{hShowM}}" hint-placeholder-val="{{ false }}"><div class="tvpop tvpop-m"><sc-for list="{{hMonths}}" as="hm" hint-placeholder-count="12"><button type="button" class="{{hm.cls}}" onClick="{{hm.pick}}"><b>{{hm.l}}</b><span>{{hm.c}}</span></button></sc-for></div></sc-if></div>
@@ -279,13 +293,6 @@ a{color:#1b1b1b}a:hover{color:#8a6d2c}
 <a class="tvslim-fin" href="#finder">Not sure? Let the Traviso Cruise Finder match you <span aria-hidden="true">→</span></a>
 </div>
 </div></div></div>
-
-<section class="tvs" aria-label="Why book cruises with Traviso"><div class="tw">
-<div><b>{{heroTotal}}</b><span>Sailings with live fares</span></div>
-<div><b>{{lineCount}} lines</b><span>From Disney to Ritz-Carlton Yachts</span></div>
-<div><b>160+ ship guides</b><span>With deck plans and photos</span></div>
-<div><b>$250</b><span>Onboard credit for new clients</span></div>
-</div></section>
 
 <section class="tvsec" aria-label="Cruise styles"><div class="tw">
 <div class="tvhead"><div><p class="tv-k">Pick your style</p><h2>Every way to cruise, in one place</h2></div></div>
