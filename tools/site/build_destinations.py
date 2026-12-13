@@ -73,7 +73,7 @@ def main():
  <div class="legend"><span><i style="background:#8A6D2C"></i>Countries with a guide</span><span><i style="background:#C9A24D;border-radius:6px"></i>Traviso pick</span><span><i style="background:#fff;border-radius:6px"></i>New guide</span><span><i style="background:#E8D5A8;border-radius:6px"></i>Island &amp; regional guides</span></div>
  <p class="hint" id="hint">Hover a country or pin. On a phone, tap.</p>
 </section>'''
-    fresh = sorted([g for g in G if is_new(g, today)], key=lambda g: g['added'], reverse=True)[:9]
+    fresh = sorted([g for g in G if is_new(g, today)], key=lambda g: g['added'], reverse=True)[:9]  # stable: published.json order breaks ties
     just = ''
     if fresh:
         just = ('<section id="new" class="cream"><div class="wrap"><div class="sec-h"><div><p class="eyebrow" style="color:var(--gold-d)">Just added</p>'
