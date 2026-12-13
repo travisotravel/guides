@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explore by map: Traviso destination guides | Traviso Travel</title>
+<meta name="description" content="Explore every Traviso destination guide on a map of the world.">
+<link rel="canonical" href="https://travisotravel.com/map/">
+<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/theme-b.css?v=9">
+<link rel="icon" href="../assets/img/icon.png">
+<style>
+.mhero{background:#161616;color:#fff;padding:150px 22px 34px;text-align:center}
+.mhero .k{font:400 13px 'Fjalla One',Arial,sans-serif;letter-spacing:.22em;color:#E9CF94;text-transform:uppercase}
+.mhero h1{font:400 clamp(38px,6vw,64px) 'Fjalla One',Arial,sans-serif;text-transform:uppercase;letter-spacing:.03em;margin:8px 0 10px}
+.mhero p{max-width:620px;margin:0 auto;color:#D9D1BF;font-size:17px}
+.mapsec{background:#161616;padding:0 0 46px}
+.mchips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:18px 16px 10px}
+.mchip{font:400 13px 'Fjalla One',Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:9px 16px;border-radius:999px;border:1px solid #5a5448;background:transparent;color:#E8D5A8;cursor:pointer}
+.mchip.on,.mchip:hover{background:#E8D5A8;color:#161616;border-color:#E8D5A8}
+.mwrap{position:relative;max-width:1320px;margin:0 auto}
+#world{display:block;width:100%;height:auto;touch-action:manipulation}
+#world .land{fill:#2B2A27;stroke:#161616;stroke-width:.6}
+#world .has{fill:#8A6D2C;cursor:pointer;transition:fill .15s}
+#world .has.hot{fill:#E8D5A8}
+#world .grat{fill:none;stroke:#24231f;stroke-width:.5}
+.pin{cursor:pointer}@media(max-width:700px){.pin circle.c{r:9}}.pin circle.c{fill:#E8D5A8;stroke:#161616;stroke-width:1.5}
+.pin.pick circle.c{fill:#C9A24D}
+.pin circle.r{fill:none;stroke:#C9A24D;stroke-width:1.5;opacity:.8;transform-box:fill-box;transform-origin:center;animation:pulse 2.2s ease-out infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.9}100%{transform:scale(2.8);opacity:0}}
+.pin.hot circle.c{fill:#fff}
+.legend{display:flex;gap:18px;justify-content:center;color:#B9B09D;font-size:13px;padding:8px 16px 0;flex-wrap:wrap}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.gcard{position:absolute;z-index:5;width:300px;background:#FDFBF6;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.45);pointer-events:none;opacity:0;transform:translateY(6px);transition:opacity .15s,transform .15s}
+.gcard.show{opacity:1;transform:none}.gcard.stuck{pointer-events:auto}
+.gcard .ph{height:150px;background:#2B2A27 center/cover}
+.gcard .bd{padding:14px 16px 16px}
+.gcard .eb{font:400 11px 'Fjalla One',Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#8A6D2C}
+.gcard h3{font:400 22px 'Fjalla One',Arial,sans-serif;text-transform:uppercase;letter-spacing:.03em;margin:4px 0 6px;color:#161616}
+.gcard p{font-size:14px;line-height:1.5;color:#3F3A33;margin:0 0 10px}
+.gcard a.go{display:inline-block;font:400 13px 'Fjalla One',Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:#161616;padding:9px 14px;border-radius:999px;text-decoration:none}
+.gcard .many a{display:flex;gap:10px;align-items:center;padding:8px 0;border-top:1px solid #EADFC6;text-decoration:none;color:#161616}
+.gcard .many a:first-child{border-top:0}
+.gcard .many span{width:46px;height:46px;border-radius:8px;background:#2B2A27 center/cover;flex:none}
+.gcard .many b{font:400 16px 'Fjalla One',Arial,sans-serif;text-transform:uppercase;letter-spacing:.03em;display:block}
+.gcard .many small{color:#8C8578;font-size:12px}
+.gcard .x{position:absolute;top:8px;right:8px;width:30px;height:30px;border-radius:15px;border:0;background:rgba(22,22,22,.7);color:#fff;font-size:16px;cursor:pointer;display:none}
+.gcard.stuck .x{display:block}
+.hint{color:#8C8578;text-align:center;font-size:13px;margin:10px 0 0}
+.mlist{max-width:1240px;margin:0 auto;padding:50px 22px 70px}
+.mlist h2{font:400 30px 'Fjalla One',Arial,sans-serif;text-transform:uppercase;margin:0 0 4px}
+.mlist .cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:26px;margin-top:22px}
+.mlist h4{font:400 14px 'Fjalla One',Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#8A6D2C;margin:0 0 8px}
+.mlist a{display:block;padding:4px 0;color:#161616;text-decoration:none}.mlist a:hover{color:#8A6D2C}
+@media(max-width:700px){.gcard{z-index:120;position:fixed;left:12px!important;right:12px;bottom:12px;top:auto!important;width:auto}.gcard .ph{height:120px}}
+</style>
+</head>
+<body>
+<div class="promo"><a href="../home/#offers"><b>New Insider Offers:</b> up to two free nights at Rosewood Little Dix Bay, plus yacht and cruise perks →</a></div>
+<header class="top">
+ <div class="wrap bar">
+  <a class="logo" href="../home/" aria-label="Traviso Travel home"><img src="../assets/img/logo-h.png" alt="Traviso Travel" width="137" height="48"></a>
+  <ul class="nav" style="margin:0;padding:0">
+   <li><a href="../destinations/">Destinations</a>
+    <div class="drop"><div class="wrap mega">
+     <div class="picks"><h4>Traviso picks</h4><a href="../madeira/">Madeira</a><a href="../azores/">The Azores</a><a href="../portugal/">Portugal</a><p style="color:var(--muted);font-size:13px;margin:8px 0 0">The places I know best and send clients back to.</p><a href="../destinations/" style="margin-top:10px;font-weight:600;color:var(--gold-d)">All 36 destination guides →</a></div>
+     <div><h4>Europe</h4><a href="../amalfi-coast/">Amalfi Coast &amp; Capri</a><a href="../tuscany/">Tuscany &amp; Florence</a><a href="../venice-dolomites/">Venice &amp; the Dolomites</a><a href="../paris/">Paris</a><a href="../french-riviera/">French Riviera &amp; Provence</a><a href="../greek-islands/">Greek Islands</a><a href="../mallorca-andalusia/">Mallorca &amp; Andalusia</a><a href="../switzerland/">Switzerland</a><a href="../iceland/">Iceland</a><a href="../istanbul-turkiye/">Istanbul &amp; Türkiye</a><a href="../croatia/">Croatia &amp; the Adriatic</a><a href="../london/">London</a><a href="../scotland/">Scotland</a><a href="../ireland/">Ireland</a></div>
+     <div><h4>Asia &amp; Pacific</h4><a href="../japan/">Japan</a><a href="../bali/">Bali</a><a href="../maldives/">The Maldives</a><a href="../australia/">Australia</a><a href="../french-polynesia/">French Polynesia</a><a href="../hawaii/">Hawaii</a><a href="../thailand/">Thailand</a><a href="../new-zealand/">New Zealand</a><h4 style="margin-top:16px">Africa &amp; Middle East</h4><a href="../morocco/">Morocco</a><a href="../egypt-nile/">Egypt &amp; the Nile</a><a href="../kenya-tanzania/">Kenya &amp; Tanzania safari</a><a href="../cape-town-winelands/">Cape Town &amp; the Winelands</a></div>
+     <div><h4>The Americas</h4><a href="../caribbean/">The Caribbean</a><a href="../mexico/">Mexico</a><a href="../costa-rica/">Costa Rica</a><a href="../cartagena/">Cartagena</a><a href="../alaska/">Alaska</a><a href="../patagonia-peru/">Patagonia &amp; Peru</a><h4 style="margin-top:16px">Polar</h4><a href="../antarctica/">Antarctica</a></div>
+     <div class="side"><b style="font:500 21px var(--serif)">Not sure where yet?</b><a class="card" href="../home/#when"><b>Where to go when</b><br><span style="color:var(--muted)">The best places, month by month</span></a><a class="card" href="../home/#styles"><b>Browse by trip style</b><br><span style="color:var(--muted)">Honeymoons, family, groups and more</span></a><a class="btn solid" href="#plan">Plan with Ryan</a></div>
+    </div></div></li>
+   <li><a href="../cruises/">Cruises</a>
+    <div class="drop"><div class="wrap mini">
+     <a href="https://guides.travisotravel.com/cruises/#dates"><b>Search by date</b><small>51,000+ sailings with live fares</small></a>
+     <a href="https://guides.travisotravel.com/cruises/"><b>Ship guides &amp; deck plans</b><small>160+ ships across 15 lines</small></a>
+     <a href="https://guides.travisotravel.com/cruises/#dates"><b>Compare sailings</b><small>Up to four side by side</small></a>
+     <a href="../home/#offers"><b>Cruise offers</b><small>Ryan's picks and line promotions</small></a>
+    </div></div></li>
+   <li><a href="../home/#offers">Hotels &amp; Perks</a>
+    <div class="drop"><div class="wrap mini">
+     <a href="https://travisotravel.com/insider-offers"><b>Insider Offers</b><small>250+ hotel and cruise offers</small></a>
+     <a href="https://go.travisotravel.com/book"><b>Book direct &amp; save</b><small>Your own client booking portal</small></a>
+     <a href="https://www.withfaye.com/quote/offer?utm_campaign=RyanAliForaTravel&amp;utm_source=ForaTravel&amp;utm_medium=bd-traveladvisors&amp;utm_term=glinda" target="_blank" rel="noopener"><b>Travel insurance</b><small>Instant quote with Faye</small></a>
+     <a href="../home/#faq"><b>What perks you get</b><small>Breakfast, credits, upgrades when available</small></a>
+     <a href="#plan"><b>Ryan's hotel reviews</b><small>Coming soon: 125+ stays this year</small></a>
+    </div></div></li>
+   <li><a href="../home/#styles">Trip Styles</a></li>
+   <li><a href="../home/#about">About</a>
+    <div class="drop"><div class="wrap mini">
+     <a href="../home/#about"><b>Meet Ryan</b><small>Your advisor</small></a>
+     <a href="../home/#how"><b>How it works</b><small>Process, perks and fees</small></a>
+     <a href="../home/#stories"><b>Client reviews</b><small>5.0 stars from client reviews</small></a>
+     <a href="../home/#faq"><b>FAQ</b><small>Quick answers</small></a>
+    </div></div></li>
+  </ul>
+  <div class="tools">
+   <details class="mm"><summary aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav><a href="../destinations/">Destinations</a><a href="../cruises/">Cruises</a><a href="../home/#offers">Hotels &amp; Perks</a><a href="../home/#styles">Trip Styles</a><a href="../home/#about">About Ryan</a><a href="#plan">Plan my trip</a></nav></details>
+   <a class="btn solid" href="#plan">Plan my trip</a>
+  </div>
+ </div>
+</header>
+<section class="mhero"><div class="k">Destination guides</div><h1>Explore the world with Ryan</h1><p>Hover over a highlighted country to preview its guide, or tap a pin. Gold pins are Traviso picks.</p></section>
+<section class="mapsec">
+ <div class="mchips" id="chips"><button class="mchip on" data-r="">Whole world</button><button class="mchip" data-r="Europe">Europe</button><button class="mchip" data-r="Africa &amp; Middle East">Africa &amp; Middle East</button><button class="mchip" data-r="Asia &amp; Pacific">Asia &amp; Pacific</button><button class="mchip" data-r="The Americas">The Americas</button><button class="mchip" data-r="Polar">Polar</button></div>
+ <div class="mwrap" id="mwrap"><svg id="world" viewBox="0 0 1320 660" role="img" aria-label="World map of Traviso destination guides"><g id="g"></g></svg>
+  <div class="gcard" id="card"><button class="x" aria-label="Close">×</button><div class="ph"></div><div class="bd"></div></div></div>
+ <div class="legend"><span><i style="background:#8A6D2C"></i>Countries with a guide</span><span><i style="background:#C9A24D;border-radius:6px"></i>Traviso pick</span><span><i style="background:#E8D5A8;border-radius:6px"></i>Island &amp; regional guides</span></div>
+ <p class="hint" id="hint">Prototype: hover a country or pin. On a phone, tap.</p>
+</section>
+<section class="mlist" id="list"><h2>All destination guides</h2><p style="color:#5E584F;margin:0">The same guides, listed by region.</p><div class="cols" id="cols"></div></section>
+<script src="../assets/map/d3-array.min.js"></script><script src="../assets/map/d3-geo.min.js"></script><script src="../assets/map/topojson-client.min.js"></script>
+<script>
+(async function(){
+var small=innerWidth<700,W=small?800:1320,H=small?620:660,G=await (await fetch('../assets/map/guides.json')).json(),topo=await (await fetch('../assets/map/countries-110m.json')).json();
+var feats=topojson.feature(topo,topo.objects.countries).features;
+var byC={};G.forEach(function(g){g.c.forEach(function(c){(byC[c]=byC[c]||[]).push(g)})});
+var proj=d3.geoNaturalEarth1(),path=d3.geoPath(proj),svg=document.getElementById('world'),g=document.getElementById('g'),card=document.getElementById('card'),wrap=document.getElementById('mwrap');
+var NS='http://www.w3.org/2000/svg',stuck=false,cur=null;svg.setAttribute('viewBox','0 0 '+W+' '+H);
+function fitTo(fs){proj.fitExtent([[20,20],[W-20,H-20]],{type:'FeatureCollection',features:fs});}
+var world=feats.filter(function(f){return f.properties.name!=='Antarctica'});
+fitTo(world);if(small){proj.scale(proj.scale()*1.55);proj.translate([W*0.52,H*0.55]);}
+var grat=document.createElementNS(NS,'path');grat.setAttribute('class','grat');g.appendChild(grat);
+var paths=feats.map(function(f){var p=document.createElementNS(NS,'path');var gs=byC[f.properties.name];p.setAttribute('class','land'+(gs?' has':''));p.__f=f;p.__g=gs;g.appendChild(p);
+ if(gs){p.addEventListener('mouseenter',function(e){if(!stuck)show(gs,e,p)});p.addEventListener('mousemove',function(e){if(!stuck)place(e)});p.addEventListener('mouseleave',function(){if(!stuck)hide()});p.addEventListener('click',function(e){e.stopPropagation();show(gs,e,p);stick()});}
+ return p});
+var pinG=document.createElementNS(NS,'g');g.appendChild(pinG);
+var pins=G.map(function(d){var a=document.createElementNS(NS,'g');a.setAttribute('class','pin'+(d.pick?' pick':''));a.innerHTML=(d.pick?'<circle class="r" r="5"></circle>':'')+'<circle class="c" r="5"></circle>';a.__d=d;pinG.appendChild(a);
+ a.addEventListener('mouseenter',function(e){if(!stuck)show([d],e,a)});a.addEventListener('mousemove',function(e){if(!stuck)place(e)});a.addEventListener('mouseleave',function(){if(!stuck)hide()});a.addEventListener('click',function(e){e.stopPropagation();show([d],e,a);stick()});return a});
+function draw(){grat.setAttribute('d',path(d3.geoGraticule10?d3.geoGraticule10():{type:'Sphere'}));paths.forEach(function(p){p.setAttribute('d',path(p.__f)||'')});pins.forEach(function(a){var xy=proj([a.__d.p[1],a.__d.p[0]]);a.setAttribute('transform','translate('+xy[0]+','+xy[1]+')')});}
+draw();
+function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function show(gs,e,el){if(cur&&cur!==el)cur.classList.remove('hot');cur=el;el.classList.add('hot');
+ card.querySelector('.ph').style.backgroundImage="url('"+gs[0].i+"')";
+ var bd=card.querySelector('.bd');
+ if(gs.length===1){var d=gs[0];bd.innerHTML='<div class="eb">'+esc(d.e)+'</div><h3>'+esc(d.n)+'</h3><p>'+esc(d.l)+'</p><a class="go" href="../'+d.s+'/">Open the guide →</a>';}
+ else{bd.innerHTML='<div class="eb">'+esc(el.__f?el.__f.properties.name:'')+' · '+gs.length+' guides</div><div class="many">'+gs.map(function(d){return '<a href="../'+d.s+'/"><span style="background-image:url(\''+d.i+'\')"></span><div><b>'+esc(d.n)+'</b><small>Open the guide →</small></div></a>'}).join('')+'</div>';card.querySelector('.ph').style.backgroundImage="url('"+gs[0].i+"')";}
+ card.classList.add('show');place(e);}
+function place(e){var r=wrap.getBoundingClientRect(),x=e.clientX-r.left+18,y=e.clientY-r.top+18;var cw=card.offsetWidth,ch=card.offsetHeight;if(x+cw>r.width)x=e.clientX-r.left-cw-18;if(y+ch>r.height)y=Math.max(8,r.height-ch-8);card.style.left=Math.max(8,x)+'px';card.style.top=y+'px';}
+function hide(){card.classList.remove('show','stuck');if(cur)cur.classList.remove('hot');cur=null;stuck=false}
+function stick(){stuck=true;card.classList.add('stuck')}
+card.querySelector('.x').addEventListener('click',function(e){e.stopPropagation();hide()});
+card.addEventListener('click',function(e){e.stopPropagation()});
+document.addEventListener('click',function(){if(stuck)hide()});
+// region zoom with a smooth transition
+document.getElementById('chips').addEventListener('click',function(e){var b=e.target.closest('.mchip');if(!b)return;[].forEach.call(this.children,function(c){c.classList.toggle('on',c===b)});hide();
+ var r=b.dataset.r,from={s:proj.scale(),t:proj.translate()};
+ if(!r){fitTo(world);if(small){proj.scale(proj.scale()*1.55);proj.translate([W*0.52,H*0.55]);}}else{var pts=G.filter(function(d){return d.r===r}).map(function(d){return [d.p[1],d.p[0]]});var fs=feats.filter(function(f){return (byC[f.properties.name]||[]).some(function(d){return d.r===r})});
+  fitTo(fs.concat([{type:'Feature',geometry:{type:'MultiPoint',coordinates:pts}}]));proj.scale(proj.scale()*.92);}
+ var to={s:proj.scale(),t:proj.translate()},t0=performance.now();
+ (function step(now){var k=Math.min(1,(now-t0)/700),e2=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;proj.scale(from.s+(to.s-from.s)*e2).translate([from.t[0]+(to.t[0]-from.t[0])*e2,from.t[1]+(to.t[1]-from.t[1])*e2]);draw();if(k<1)requestAnimationFrame(step)})(t0);});
+// list below the map
+var order=['Europe','Africa & Middle East','Asia & Pacific','The Americas','Polar'];
+document.getElementById('cols').innerHTML=order.map(function(r){return '<div><h4>'+esc(r)+'</h4>'+G.filter(function(d){return d.r===r}).map(function(d){return '<a href="../'+d.s+'/">'+esc(d.n)+'</a>'}).join('')+'</div>'}).join('');
+if(matchMedia('(hover:none)').matches)document.getElementById('hint').textContent='Prototype: tap a highlighted country or pin.';
+})();
+</script>
+<footer><div class="wrap">
+ <div class="cols">
+  <div><a href="../home/" aria-label="Traviso Travel home"><img src="../assets/img/logo-stacked.png" alt="Traviso Travel" width="92" height="121"></a><p style="margin:14px 0 0">Luxury travel advisor for hotels, cruises and custom trips worldwide. Based in Jacksonville, Florida, planning trips for clients across the U.S.</p></div>
+  <div><h4>Destinations</h4><a href="../madeira/">Madeira</a><a href="../azores/">The Azores</a><a href="../portugal/">Portugal</a><a href="../amalfi-coast/">Amalfi Coast</a><a href="../japan/">Japan</a><a href="../caribbean/">The Caribbean</a></div>
+  <div><h4>Cruises</h4><a href="https://guides.travisotravel.com/cruises/#dates">Search by date</a><a href="https://guides.travisotravel.com/cruises/">Ship guides</a><a href="https://guides.travisotravel.com/viking/">River cruises</a><a href="https://guides.travisotravel.com/hx/">Expedition cruises</a></div>
+  <div><h4>Hotels &amp; perks</h4><a href="https://travisotravel.com/insider-offers">Insider Offers</a><a href="https://go.travisotravel.com/book">Book direct &amp; save</a><a href="https://www.withfaye.com/quote/offer?utm_campaign=RyanAliForaTravel&amp;utm_source=ForaTravel&amp;utm_medium=bd-traveladvisors&amp;utm_term=glinda" target="_blank" rel="noopener">Travel insurance quote</a></div>
+  <div><h4>Traviso</h4><a href="../home/#about">About Ryan</a><a href="../home/#how">How it works</a><a href="../home/#stories">Client reviews</a><a href="#plan">Contact</a><a href="https://www.instagram.com/travisotravel/">Instagram</a></div>
+ </div>
+ <div class="fine">© 2026 Traviso Travel LLC. Fora Travel affiliate. · <a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a> · Destination photos via Unsplash.</div>
+</div></footer>
+<script src="../assets/theme-b.js?v=6"></script><script src="../assets/leads.js?v=2" defer></script>
+</body>
+</html>
