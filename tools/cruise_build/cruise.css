@@ -336,3 +336,5 @@ header.top .tools .btn:hover{background:#fff!important;color:#161616!important}
 @keyframes tvnp{0%{transform:scale(.9);opacity:.9}100%{transform:scale(1.35);opacity:0}}
 @media(prefers-reduced-motion:reduce){.tvn-av:before{animation:none;display:none}}
 .tvn-go span{color:#E8D5A8!important}
+/* mobile: card sits flush under the photo, no white corners */
+@media(max-width:900px){.tvh{background:#161616!important}.tvh-bg{top:0!important;bottom:0!important;height:auto!important}.tvslim-wrap{background:#161616}.tvslim{border-radius:0!important;border:0!important}}
