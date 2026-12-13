@@ -1,0 +1,303 @@
+{
+  "slug": "new-york-city",
+  "name": "New York City",
+  "short": "New York",
+  "eyebrow": "New York, USA",
+  "country": "United States of America",
+  "region": "The Americas",
+  "map": {
+    "countries": [
+      "United States of America"
+    ],
+    "lat": 40.758,
+    "lng": -73.9855
+  },
+  "title": "New York City Guide: Neighborhoods, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan New York City: the best neighborhoods to stay in, what to see and do, when to go, sample itineraries and the top luxury hotels, from Central Park to Brooklyn.",
+  "og_description": "Neighborhoods, museums, Broadway and the best hotels in New York City.",
+  "ld_description": "New York City is the largest city in the United States, made up of five boroughs at the mouth of the Hudson River, with Manhattan at its center.",
+  "attractions": [
+    "Central Park",
+    "The Metropolitan Museum of Art",
+    "The High Line",
+    "Statue of Liberty",
+    "Broadway"
+  ],
+  "hero": "photo-1499092346589-b9b6be3e94b2",
+  "lede": "World-class museums, Broadway, landmark restaurants and neighborhoods that each feel like their own city, best seen from the right hotel.",
+  "about": [
+    "New York City spreads across five boroughs, but most visits center on Manhattan, with a day or evening in Brooklyn. Within a few miles you can see the Met and MoMA, walk Central Park and the High Line, catch a Broadway show and eat at some of the best restaurants in the world. Where you stay shapes the trip as much as what you do, so choosing the right neighborhood is the first decision.",
+    "It suits couples, families, culture lovers, shoppers and food lovers, for a long weekend or a full week. New York pairs naturally with the Hudson Valley or the Hamptons, a transatlantic crossing or a cruise to New England and Canada."
+  ],
+  "tips": [
+    "Pick your hotel by neighborhood: the Upper East Side for museums and calm, Midtown for Broadway, SoHo or Tribeca for shopping and dining.",
+    "Book timed entry for the Statue of Liberty's pedestal or crown, the 9/11 Memorial Museum and observation decks well in advance.",
+    "Walk the High Line from Gansevoort Street north to Hudson Yards in the morning, then lunch in Chelsea or the West Village."
+  ],
+  "glance": [
+    [
+      "Country",
+      "United States"
+    ],
+    [
+      "Main area",
+      "Manhattan"
+    ],
+    [
+      "Airports",
+      "JFK, LaGuardia (LGA), Newark (EWR)"
+    ],
+    [
+      "From Miami",
+      "About 3 hours by air"
+    ],
+    [
+      "Best for",
+      "Culture, food, shopping, couples"
+    ],
+    [
+      "Ideal stay",
+      "3–6 nights"
+    ],
+    [
+      "Pair with",
+      "Hudson Valley, the Hamptons, a cruise"
+    ]
+  ],
+  "regions": [
+    {
+      "name": "Midtown & Fifth Avenue",
+      "text": "The Empire State Building, Rockefeller Center, MoMA and Fifth Avenue's flagship stores, with the Broadway theaters of the Theater District just west.",
+      "photo": "photo-1485871981521-5b1fd3805eee"
+    },
+    {
+      "name": "Central Park & the Upper East Side",
+      "text": "843 acres of park between the Upper East and Upper West sides, and Museum Mile along Fifth Avenue: the Met, the Guggenheim and the Frick. Quiet, elegant and home to The Mark.",
+      "photo": "photo-1782061817697-67a58a6df3e6"
+    },
+    {
+      "name": "The Villages, SoHo & Tribeca",
+      "text": "Tree-lined West Village streets, Washington Square Park, SoHo's cast-iron shopping blocks and Tribeca's converted warehouses. The best area for dining and boutique hotels.",
+      "photo": "photo-1775996960565-5a1d977eb75e"
+    },
+    {
+      "name": "Chelsea, the High Line & Hudson Yards",
+      "text": "The elevated High Line park runs from the Meatpacking District past Chelsea's galleries to Hudson Yards, with Little Island on the river nearby.",
+      "photo": "photo-1624553348093-ed95c718f37b"
+    },
+    {
+      "name": "Lower Manhattan",
+      "text": "The 9/11 Memorial & Museum, One World Observatory, Wall Street and the ferries to the Statue of Liberty and Ellis Island.",
+      "photo": "photo-1765187275519-547fb2d0bb6a"
+    },
+    {
+      "name": "Brooklyn",
+      "text": "Walk the Brooklyn Bridge to DUMBO's waterfront park and its Manhattan skyline views, then explore Williamsburg's restaurants and shops.",
+      "photo": "photo-1573261658953-8b29e144d1af"
+    }
+  ],
+  "when_intro": "New York is a year-round city. Spring and fall have the best walking weather, and the holiday season is the most magical and the busiest.",
+  "seasons": [
+    {
+      "months": "Jan – Mar",
+      "title": "Winter value",
+      "text": "Cold, quieter and the best hotel availability. Broadway, museums and restaurants are in full swing."
+    },
+    {
+      "months": "Apr – Jun",
+      "title": "Spring",
+      "text": "Blossoms in Central Park, outdoor dining and the Tribeca Festival in June. One of the best times to visit."
+    },
+    {
+      "months": "Jul – Aug",
+      "title": "Summer",
+      "text": "Hot and humid, with rooftop bars, outdoor concerts and Shakespeare in the Park. Many New Yorkers head to the Hamptons."
+    },
+    {
+      "months": "Sep – Nov",
+      "title": "Fall",
+      "text": "Crisp weather, the US Open, the New York City Marathon and Thanksgiving Day Parade. Hotels book up quickly."
+    },
+    {
+      "months": "Late Nov – Dec",
+      "title": "The holidays",
+      "text": "The Rockefeller Center tree, Fifth Avenue windows, skating and the Rockettes. Peak rates; book months ahead."
+    }
+  ],
+  "itineraries": [
+    {
+      "nights": "3 nights",
+      "title": "New York long weekend",
+      "photo": "photo-1518235506717-e1ed3306a89b",
+      "days": [
+        [
+          "Day 1",
+          "Arrive, walk Central Park, dinner and a Broadway show"
+        ],
+        [
+          "Day 2",
+          "The Met, Fifth Avenue, evening in the West Village"
+        ],
+        [
+          "Day 3",
+          "The High Line, Chelsea galleries, Hudson Yards, dinner in SoHo"
+        ]
+      ],
+      "points": [
+        [
+          40.7812,
+          -73.9665,
+          "Central Park"
+        ],
+        [
+          40.7794,
+          -73.9632,
+          "The Met"
+        ],
+        [
+          40.759,
+          -73.9845,
+          "Broadway"
+        ],
+        [
+          40.748,
+          -74.0048,
+          "The High Line"
+        ],
+        [
+          40.7233,
+          -74.003,
+          "SoHo"
+        ]
+      ]
+    },
+    {
+      "nights": "5 nights",
+      "title": "New York in depth",
+      "photo": "photo-1767749579917-905ac300b512",
+      "days": [
+        [
+          "Days 1–3",
+          "The long weekend above"
+        ],
+        [
+          "Day 4",
+          "Statue of Liberty and Ellis Island, the 9/11 Memorial, Lower Manhattan"
+        ],
+        [
+          "Day 5",
+          "Walk the Brooklyn Bridge to DUMBO, Williamsburg, a sunset observation deck"
+        ]
+      ],
+      "points": [
+        [
+          40.758,
+          -73.9855,
+          "Midtown"
+        ],
+        [
+          40.6892,
+          -74.0445,
+          "Statue of Liberty"
+        ],
+        [
+          40.7115,
+          -74.0134,
+          "9/11 Memorial"
+        ],
+        [
+          40.7033,
+          -73.9881,
+          "DUMBO"
+        ]
+      ]
+    },
+    {
+      "nights": "7–8 nights",
+      "title": "New York & the Hudson Valley",
+      "photo": "photo-1612210701697-9db3d8d6c5c5",
+      "days": [
+        [
+          "Nights 1–4",
+          "New York City, based on the Upper East Side or in SoHo"
+        ],
+        [
+          "Nights 5–7",
+          "Drive north to the Hudson Valley: Dia Beacon, Storm King Art Center, farm-to-table dining"
+        ],
+        [
+          "",
+          "Option: summer swap for 3 nights in the Hamptons"
+        ]
+      ],
+      "points": [
+        [
+          40.758,
+          -73.9855,
+          "New York City"
+        ],
+        [
+          41.4255,
+          -74.0597,
+          "Storm King"
+        ],
+        [
+          41.5048,
+          -73.9696,
+          "Beacon"
+        ],
+        [
+          41.927,
+          -73.9126,
+          "Rhinebeck"
+        ]
+      ]
+    }
+  ],
+  "hotels": [
+    {
+      "name": "The Mark",
+      "text": "An Upper East Side favorite steps from Central Park and Museum Mile, with a lively bar and restaurant and a residential feel."
+    },
+    {
+      "name": "The Peninsula New York",
+      "text": "A Beaux-Arts landmark on Fifth Avenue with a rooftop bar and one of the city's best hotel spas and pools."
+    },
+    {
+      "name": "Aman New York",
+      "text": "A calm sanctuary in the historic Crown Building at Fifth Avenue and 57th Street, with a three-floor spa and indoor pool."
+    }
+  ],
+  "ports": [
+    "New York",
+    "Cape Liberty"
+  ],
+  "cruise_name": "New York",
+  "cruise_intro": "New York is a year-round cruise port, with sailings to Bermuda, the Caribbean, New England and Canada, and Atlantic crossings to Southampton.",
+  "faq": [
+    [
+      "Where should I stay in New York City?",
+      "For first visits, Midtown puts you near Broadway and the main sights, while the Upper East Side is quieter and close to Central Park and the museums. SoHo, Tribeca and the West Village suit travelers who want to eat, shop and walk."
+    ],
+    [
+      "When is the best time to visit New York?",
+      "April to June and September to early November have the best weather for walking the city. The holidays are festive but crowded and expensive, and January to March offers the best hotel availability."
+    ],
+    [
+      "How many days do I need in New York?",
+      "Three nights covers the highlights at a comfortable pace; five lets you add Lower Manhattan, the Statue of Liberty and Brooklyn. Add the Hudson Valley or the Hamptons for a longer trip."
+    ]
+  ],
+  "photo_credits": [
+    "impatrickt",
+    "mdisc",
+    "knowacki",
+    "jlnstrk",
+    "wack8767",
+    "therawhunter",
+    "joshmillerdp",
+    "mikechv",
+    "yileijerrybao",
+    "gillenha"
+  ]
+}

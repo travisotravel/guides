@@ -1,0 +1,234 @@
+{
+ "slug": "celebrations",
+ "name": "Milestone celebrations",
+ "short": "milestone trips",
+ "h1": "Milestone celebrations",
+ "title": "Milestone Birthday, Anniversary & Bucket-List Trips | Traviso Travel",
+ "meta_description": "How Traviso Travel plans milestone trips: big birthdays, anniversaries and bucket-list journeys like a Serengeti safari, Japan or Machu Picchu, with perks.",
+ "card": "Big birthdays, landmark anniversaries and the bucket-list trip you have been talking about for years.",
+ "hero": "photo-1707410436230-d4b2fba910e7",
+ "lede": "A 50th birthday, a 25th anniversary, a retirement: some trips deserve more than a nice hotel. Traviso plans the once-in-a-lifetime version, with the details right.",
+ "intro_heading": "Bucket-list trips, planned properly",
+ "intro": [
+  "Milestone trips are the ones people talk about for years: a safari for a 60th birthday, Japan for a 30th anniversary, Machu Picchu for a retirement, or a trip with grown children to mark a big year. With Traviso, they start with what the milestone means to you and what you have always wanted to see.",
+  "These are often complex journeys with several countries, internal flights, specialist guides and camps or lodges that have only a handful of rooms. Ryan works with trusted on-the-ground partners, builds the route around the right season, and paces it so the big moments land when you are rested, not jet-lagged.",
+  "Using an advisor matters here because the best options are limited and timing is everything: the right safari camp for the migration month, the ryokan that takes bookings months out, permits for the Inca Trail or the morning slots at Machu Picchu. Booking through Traviso also means the occasion is flagged with every hotel along the way."
+ ],
+ "tips": [
+  "Plan safaris and Japan's cherry blossom and autumn seasons 9 to 12 months ahead; the smallest camps and ryokans fill first.",
+  "Place the signature moment (a balloon flight, a private dinner, a sunrise at the ruins) in the second half of the trip, once everyone has adjusted.",
+  "Mark the milestone with one private experience rather than many small extras; it is what guests remember."
+ ],
+ "perks": [
+  "Fora Reserve hotel perks where available: upgrades when available, daily breakfast and a hotel credit (perks vary by property)",
+  "The occasion shared with each hotel and lodge, with help arranging a private celebration",
+  "Complex routing handled: international and internal flights, light aircraft and rail",
+  "Specialist guides and trusted local partners chosen for the destination",
+  "One point of contact before and during the trip, with help if plans change",
+  "A free itinerary review if you have already started planning on your own"
+ ],
+ "how_intro": "Bucket-list trips take more planning. This is how Traviso approaches them.",
+ "how": [
+  {
+   "title": "The wish list",
+   "text": "We talk about the milestone, who is coming and the experiences you have always wanted, then match them to the right season and destination."
+  },
+  {
+   "title": "The route",
+   "text": "Ryan designs the journey with trusted local partners, choosing lodges, hotels and guides and showing how the days flow."
+  },
+  {
+   "title": "The moments",
+   "text": "Signature experiences, from balloon flights to private dinners, are booked early, along with flights and transfers."
+  },
+  {
+   "title": "Travel with support",
+   "text": "You leave with one detailed itinerary and local contacts, and Ryan stays in touch throughout the trip."
+  }
+ ],
+ "where_heading": "Where milestones are marked",
+ "where_intro": "Safaris, ancient wonders and journeys that reward careful planning.",
+ "destinations": [
+  "kenya-tanzania",
+  "japan",
+  "patagonia-peru",
+  "antarctica",
+  "egypt-nile",
+  "maldives",
+  "galapagos",
+  "bhutan"
+ ],
+ "itin_heading": "Sample milestone itineraries",
+ "itineraries": [
+  {
+   "nights": "9 nights",
+   "title": "Tanzania safari",
+   "photo": "photo-1564101160531-4838e8a5f4e7",
+   "days": [
+    [
+     "Night 1",
+     "Arusha: rest after the long flight in a garden lodge"
+    ],
+    [
+     "Nights 2–3",
+     "Ngorongoro Crater: a full day on the crater floor for lions, rhino and flamingos"
+    ],
+    [
+     "Nights 4–8",
+     "Serengeti: game drives timed to the migration, a balloon flight at dawn and a bush dinner"
+    ],
+    [
+     "Night 9",
+     "Fly back to Arusha, or add the beaches of Zanzibar"
+    ]
+   ],
+   "points": [
+    [
+     -3.3869,
+     36.683,
+     "Arusha"
+    ],
+    [
+     -3.175,
+     35.5878,
+     "Ngorongoro Crater"
+    ],
+    [
+     -2.4333,
+     34.8333,
+     "Central Serengeti"
+    ]
+   ]
+  },
+  {
+   "nights": "11 nights",
+   "title": "Japan: Tokyo, Hakone & Kyoto",
+   "photo": "photo-1528164344705-47542687000d",
+   "days": [
+    [
+     "Nights 1–4",
+     "Tokyo: a private guide for neighborhoods and markets, plus a special sushi counter dinner"
+    ],
+    [
+     "Nights 5–6",
+     "Hakone: a ryokan with a private onsen and views toward Mount Fuji"
+    ],
+    [
+     "Nights 7–11",
+     "Kyoto: temples early in the morning, a tea ceremony and a day in Nara"
+    ],
+    [
+     "",
+     "Best in late March–early April or November"
+    ]
+   ],
+   "points": [
+    [
+     35.6762,
+     139.6503,
+     "Tokyo"
+    ],
+    [
+     35.2324,
+     139.1069,
+     "Hakone"
+    ],
+    [
+     35.0116,
+     135.7681,
+     "Kyoto"
+    ],
+    [
+     34.6851,
+     135.8048,
+     "Nara"
+    ]
+   ]
+  },
+  {
+   "nights": "8 nights",
+   "title": "Lima, the Sacred Valley & Machu Picchu",
+   "photo": "photo-1587595431973-160d0d94add1",
+   "days": [
+    [
+     "Nights 1–2",
+     "Lima: a tasting menu in one of the city's acclaimed restaurants and the colonial center"
+    ],
+    [
+     "Nights 3–5",
+     "Sacred Valley: markets, Inca terraces and time to adjust to the altitude"
+    ],
+    [
+     "Nights 6–7",
+     "Machu Picchu: the scenic train, a guided visit and a second morning at the ruins"
+    ],
+    [
+     "Night 8",
+     "Cusco: the old town and Sacsayhuamán before flying home"
+    ]
+   ],
+   "points": [
+    [
+     -12.0464,
+     -77.0428,
+     "Lima"
+    ],
+    [
+     -13.3047,
+     -72.1158,
+     "Sacred Valley"
+    ],
+    [
+     -13.1631,
+     -72.545,
+     "Machu Picchu"
+    ],
+    [
+     -13.532,
+     -71.9675,
+     "Cusco"
+    ]
+   ]
+  }
+ ],
+ "hotels_heading": "Milestone stays to know",
+ "hotels": [
+  {
+   "name": "Four Seasons Safari Lodge Serengeti",
+   "text": "A lodge in the central Serengeti with an infinity pool overlooking a watering hole that draws elephants."
+  },
+  {
+   "name": "Aman Kyoto",
+   "text": "A secluded retreat set in a forested garden at the foot of Kyoto's northern hills, near Kinkaku-ji."
+  },
+  {
+   "name": "Sanctuary Lodge, A Belmond Hotel, Machu Picchu",
+   "text": "The only hotel at the entrance to Machu Picchu, so you can visit early and late when it's quietest."
+  }
+ ],
+ "faq": [
+  [
+   "How far ahead should we plan a bucket-list trip?",
+   "Nine to twelve months is ideal for safaris, Japan in peak season, Antarctica and Machu Picchu, where the best lodges and permits sell out early."
+  ],
+  [
+   "Can you plan a surprise trip?",
+   "Yes. Ryan can plan around a surprise, coordinate with a co-planner and keep details discreet until the reveal."
+  ],
+  [
+   "Can our grown children or friends join for part of the trip?",
+   "Yes. Guests can join for a section, such as the safari or the Kyoto leg, with their own flights coordinated to meet you."
+  ],
+  [
+   "Is a safari suitable for older travelers?",
+   "Yes, with the right pace. Lodges with comfortable rooms, shorter drives between camps and light-aircraft transfers make a safari very manageable."
+  ]
+ ],
+ "cta": "Ready to plan your milestone trip?",
+ "photo_credits": [
+  "Tanzania Wild Sky",
+  "Jorge Tung",
+  "Manuel Cosentino",
+  "Eddie Kiszka"
+ ]
+}

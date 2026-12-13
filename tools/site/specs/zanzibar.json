@@ -1,0 +1,300 @@
+{
+  "slug": "zanzibar",
+  "name": "Zanzibar",
+  "short": "Zanzibar",
+  "eyebrow": "Tanzania",
+  "country": "Tanzania",
+  "region": "Africa & Middle East",
+  "map": {
+    "countries": [],
+    "lat": -6.1659,
+    "lng": 39.2026
+  },
+  "title": "Zanzibar Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan a Zanzibar trip: Stone Town, Nungwi, the Mnemba Atoll and the east coast, the best months to go, safari-and-beach itineraries and the top luxury hotels.",
+  "og_description": "Swahili history in Stone Town and white-sand beaches on the Indian Ocean, a short hop from safari.",
+  "ld_description": "Zanzibar is a semi-autonomous archipelago off the coast of Tanzania, known for Stone Town, a UNESCO World Heritage site, its spice farms and its Indian Ocean beaches.",
+  "attractions": [
+    "Stone Town",
+    "Mnemba Atoll",
+    "Jozani Chwaka Bay National Park",
+    "Nungwi",
+    "Prison Island"
+  ],
+  "hero": "photo-1621583628955-42fbc37bf424",
+  "lede": "Carved doors and spice-scented lanes in Stone Town, then dhows, coral reefs and white sand on the Indian Ocean: the natural end to a Tanzania safari.",
+  "about": [
+    "Zanzibar is an archipelago off the coast of Tanzania; most visitors mean Unguja, the main island, about 20 miles offshore. Its historic heart is Stone Town, a UNESCO-listed maze of coral-stone houses, mosques and markets shaped by centuries of Swahili, Arab, Indian and European trade. Around the coast are long white beaches, coral reefs and fishing villages where dhows still sail at dusk. Inland are spice farms and the forest of Jozani, home to the rare red colobus monkey.",
+    "It suits couples and families ending a safari, honeymooners and anyone who wants culture alongside the beach. It pairs naturally with the Serengeti, Ngorongoro and Kenya's Masai Mara, all a short flight away."
+  ],
+  "tips": [
+    "Spend at least one night in Stone Town so you can walk its lanes in the early morning and at dusk, when the day visitors have gone.",
+    "The east coast has a large tidal range, so the sea can retreat far from the beach at low tide; the north around Nungwi and Kendwa stays swimmable at all tides.",
+    "Coming from safari, fly directly from the Serengeti or Arusha to Zanzibar, and pack in soft bags to meet light-aircraft luggage limits."
+  ],
+  "glance": [
+    [
+      "Country",
+      "Tanzania"
+    ],
+    [
+      "Main town",
+      "Stone Town"
+    ],
+    [
+      "Airport",
+      "Abeid Amani Karume (ZNZ)"
+    ],
+    [
+      "From safari",
+      "Short direct flights from Arusha and the Serengeti"
+    ],
+    [
+      "Best for",
+      "Beach after safari, culture, honeymoons"
+    ],
+    [
+      "Ideal stay",
+      "4–7 nights"
+    ],
+    [
+      "Pair with",
+      "Serengeti, Ngorongoro, Masai Mara"
+    ]
+  ],
+  "regions": [
+    {
+      "name": "Stone Town",
+      "text": "The old trading town: carved wooden doors, the Old Fort, the Darajani market and the Anglican cathedral built on the site of the former slave market. Forodhani Gardens fills with food stalls at sunset.",
+      "photo": "photo-1628531895969-df353541bafe"
+    },
+    {
+      "name": "Nungwi & Kendwa",
+      "text": "The northern tip, with beaches that stay swimmable at all tides, sunset dhow cruises and a traditional boatbuilding yard in Nungwi. Livelier than the east coast.",
+      "photo": "photo-1575999502951-4ab25b5ca889"
+    },
+    {
+      "name": "Matemwe & the Mnemba Atoll",
+      "text": "A quieter northeast coast of fishing villages and seaweed farms, facing the protected Mnemba Atoll. The atoll has some of the island's best snorkeling and diving, often with dolphins and turtles.",
+      "photo": "photo-1607444807093-eefb769187da"
+    },
+    {
+      "name": "The southeast coast",
+      "text": "Paje and Jambiani are known for kitesurfing over a wide, shallow lagoon, and for The Rock, a restaurant on a rock in the sea at Michamvi. Kizimkazi in the south is a base for dolphin trips.",
+      "photo": "photo-1646668072507-b2215b873c70"
+    },
+    {
+      "name": "Jozani & the spice farms",
+      "text": "Jozani Chwaka Bay National Park protects forest and mangroves and the endemic red colobus monkey. Nearby spice farms show how cloves, nutmeg, vanilla and cinnamon are grown.",
+      "photo": "photo-1576421743113-775600630fb7"
+    },
+    {
+      "name": "Pemba Island",
+      "text": "Zanzibar's greener, far less visited northern island, a short flight away. It's known for deep-water diving, mangroves and a slower pace.",
+      "photo": "photo-1758040216601-11b67d868066"
+    }
+  ],
+  "when_intro": "Zanzibar is warm all year. The long dry season from June to October lines up with the best safari months, and December to February is hot with calm seas.",
+  "seasons": [
+    {
+      "months": "Jun – Oct",
+      "title": "Dry & breezy",
+      "text": "Sunny, slightly cooler and the most popular time, matching the Serengeti's best months. Book well ahead for July and August."
+    },
+    {
+      "months": "Nov",
+      "title": "Short rains",
+      "text": "Brief showers, green landscapes and fewer visitors. Usually still very good for the beach."
+    },
+    {
+      "months": "Dec – Feb",
+      "title": "Hot & calm",
+      "text": "Hot and mostly dry, with calm, clear water for diving and snorkeling. The holiday weeks are peak season."
+    },
+    {
+      "months": "Mar – May",
+      "title": "Long rains",
+      "text": "The wettest months, heaviest in April and May. Some smaller lodges close, so this is the one period to avoid."
+    }
+  ],
+  "itineraries": [
+    {
+      "nights": "5 nights",
+      "title": "Zanzibar essentials",
+      "photo": "photo-1575992042651-e35f5a391252",
+      "days": [
+        [
+          "Nights 1–2",
+          "Stone Town: guided walk, spice farm and sunset dhow"
+        ],
+        [
+          "Day 3",
+          "Jozani forest on the way to the coast"
+        ],
+        [
+          "Nights 3–5",
+          "Northeast coast, with a snorkeling trip to the Mnemba Atoll"
+        ]
+      ],
+      "points": [
+        [
+          -6.1622,
+          39.1921,
+          "Stone Town"
+        ],
+        [
+          -6.26,
+          39.41,
+          "Jozani"
+        ],
+        [
+          -5.8667,
+          39.35,
+          "Matemwe"
+        ],
+        [
+          -5.818,
+          39.383,
+          "Mnemba Atoll"
+        ]
+      ]
+    },
+    {
+      "nights": "10 nights",
+      "title": "Serengeti & Zanzibar",
+      "photo": "photo-1632751334597-b26a1435ac2d",
+      "days": [
+        [
+          "Night 1",
+          "Arrive at Kilimanjaro, overnight near Arusha"
+        ],
+        [
+          "Nights 2–3",
+          "Ngorongoro Crater"
+        ],
+        [
+          "Nights 4–6",
+          "The Serengeti, by season for the Great Migration"
+        ],
+        [
+          "Nights 7–10",
+          "Fly to Zanzibar: Stone Town, then the coast"
+        ]
+      ],
+      "points": [
+        [
+          -3.3869,
+          36.683,
+          "Arusha"
+        ],
+        [
+          -3.175,
+          35.587,
+          "Ngorongoro"
+        ],
+        [
+          -2.4333,
+          34.8333,
+          "Serengeti"
+        ],
+        [
+          -6.1622,
+          39.1921,
+          "Stone Town"
+        ],
+        [
+          -5.7264,
+          39.2981,
+          "Nungwi"
+        ]
+      ]
+    },
+    {
+      "nights": "12–14 nights",
+      "title": "Southern Tanzania & Zanzibar",
+      "photo": "photo-1758040216495-5bbaefe6e4c6",
+      "days": [
+        [
+          "Nights 1–4",
+          "Ruaha National Park for big cats and elephants"
+        ],
+        [
+          "Nights 5–8",
+          "Nyerere National Park: boat safaris on the Rufiji River"
+        ],
+        [
+          "Nights 9–13",
+          "Fly to Zanzibar for Stone Town and a beach stay"
+        ],
+        [
+          "",
+          "Option: add Pemba for diving"
+        ]
+      ],
+      "points": [
+        [
+          -7.6667,
+          34.9167,
+          "Ruaha"
+        ],
+        [
+          -7.8,
+          38.1,
+          "Nyerere"
+        ],
+        [
+          -6.1622,
+          39.1921,
+          "Stone Town"
+        ],
+        [
+          -5.8667,
+          39.35,
+          "Matemwe"
+        ]
+      ]
+    }
+  ],
+  "hotels": [
+    {
+      "name": "&Beyond Mnemba Island",
+      "text": "A barefoot private-island lodge with a handful of beach bandas, set inside the protected Mnemba Atoll."
+    },
+    {
+      "name": "Park Hyatt Zanzibar",
+      "text": "A seafront hotel in Stone Town that incorporates the historic Mambo Msiige building, steps from the old town's lanes."
+    },
+    {
+      "name": "Zuri Zanzibar",
+      "text": "A design-led resort on Kendwa beach in the north, with bungalows and villas, a spice garden and swimmable water at all tides."
+    }
+  ],
+  "ports": [
+    "Zanzibar"
+  ],
+  "cruise_intro": "Expedition and Indian Ocean voyages between East Africa and the Seychelles sometimes anchor off Stone Town.",
+  "faq": [
+    [
+      "When is the best time to visit Zanzibar?",
+      "June to October is dry and sunny and pairs perfectly with a Serengeti safari. December to February is hot with calm seas. The long rains from March to May are the time to avoid."
+    ],
+    [
+      "How do I get to Zanzibar from the US?",
+      "Most travelers connect once through a hub such as Doha, Istanbul, Addis Ababa or Nairobi. On a safari trip, it's easiest to fly in directly from Arusha or a Serengeti airstrip at the end."
+    ],
+    [
+      "Can I combine Zanzibar with a safari?",
+      "Yes, that's the classic way to see it. Three to five nights on the coast after the Serengeti, Ngorongoro or Kenya's Masai Mara makes an ideal end to the trip."
+    ]
+  ],
+  "photo_credits": [
+    "budkoolga",
+    "limonov",
+    "mulberrydigital",
+    "subpath",
+    "danaetsoutreli",
+    "jack_balke",
+    "nunchakouy",
+    "pietyo"
+  ]
+}

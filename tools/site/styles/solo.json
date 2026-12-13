@@ -1,0 +1,231 @@
+{
+ "slug": "solo",
+ "name": "Solo travel",
+ "short": "solo trips",
+ "h1": "Solo travel",
+ "title": "Luxury Solo Travel: Japan, Iceland & Portugal | Traviso Travel",
+ "meta_description": "How Traviso Travel plans luxury solo trips: safe, well-located hotels, private guides, solo-friendly dining and cruise cabins, and support throughout the trip.",
+ "card": "Well-located hotels, private guides and a safety net, for travelers who like their own company.",
+ "hero": "photo-1585208798174-6cedd86e019a",
+ "lede": "Traveling solo means doing it exactly your way. Traviso handles the parts that are harder alone, so you can enjoy the freedom.",
+ "intro_heading": "Your trip, your pace",
+ "intro": [
+  "Solo travel with Traviso is for anyone traveling on their own: recently retired travelers ticking off a dream list, professionals extending a work trip, widowed travelers getting back out there, or people whose partner simply doesn't share their passion for walking Kyoto at dawn. The trip is built entirely around your interests and pace.",
+  "Hotel choice matters more when you are on your own. Ryan looks for central, walkable locations, attentive service, a good bar or chef's counter where eating alone feels natural, and properties where staff know your name. Private guides and drivers fill in where navigating alone would be stressful, and a small-group tour or cooking class can add company when you want it.",
+  "Using an advisor gives solo travelers a safety net: someone who knows your itinerary, can rebook a missed connection and is reachable if anything goes wrong. It also helps with costs specific to solo travel, such as finding cruise lines and tours with reduced or waived single supplements."
+ ],
+ "tips": [
+  "Choose hotels in walkable, well-lit neighborhoods with a 24-hour front desk, and arrive in daylight on your first day.",
+  "Book a counter seat at the best restaurants (sushi bars, tapas bars, chef's tables); they are often easier to get for one and are more social.",
+  "Ask about solo cabins and single-supplement promotions on cruises and small-group journeys; several lines run them on selected sailings."
+ ],
+ "perks": [
+  "Fora Reserve hotel perks where available: upgrades when available, daily breakfast and a hotel credit (perks vary by property)",
+  "Hotels chosen for location, safety and a welcoming feel for solo guests",
+  "Private guides, drivers and airport meet-and-greet arranged where they help most",
+  "Solo-friendly restaurant bookings and small-group experiences when you want company",
+  "Help finding cruise and tour offers with reduced single supplements",
+  "One point of contact before and during the trip, and a free itinerary review"
+ ],
+ "how_intro": "A plan that gives you freedom, with backup.",
+ "how": [
+  {
+   "title": "Your interests",
+   "text": "We talk about what you want from the trip, how social you want it to be, your comfort level and any safety concerns."
+  },
+  {
+   "title": "The right base",
+   "text": "Ryan chooses central, well-reviewed hotels with good service and spaces where dining alone feels easy."
+  },
+  {
+   "title": "Smart support",
+   "text": "Airport pickups, private guides, rail tickets and solo-friendly dinner reservations are arranged in advance."
+  },
+  {
+   "title": "Someone on call",
+   "text": "Your full itinerary is shared with you, and Ryan is reachable throughout the trip if plans change."
+  }
+ ],
+ "where_heading": "Where to go solo",
+ "where_intro": "Safe, easy-to-navigate places with great food and plenty to do on your own.",
+ "destinations": [
+  "japan",
+  "portugal",
+  "iceland",
+  "london",
+  "scotland",
+  "ireland",
+  "kenya-tanzania",
+  "copenhagen-stockholm"
+ ],
+ "itin_heading": "Sample solo itineraries",
+ "itineraries": [
+  {
+   "nights": "10 nights",
+   "title": "Japan: Tokyo, Kanazawa & Kyoto",
+   "photo": "photo-1624253321171-1be53e12f5f4",
+   "days": [
+    [
+     "Nights 1–4",
+     "Tokyo: a private guide on day one, then depachika food halls, museums and counter dinners"
+    ],
+    [
+     "Nights 5–6",
+     "Kanazawa by bullet train: Kenroku-en garden, the geisha district and the fish market"
+    ],
+    [
+     "Nights 7–10",
+     "Kyoto: early temple visits, a cooking class and a day trip to Nara"
+    ]
+   ],
+   "points": [
+    [
+     35.6762,
+     139.6503,
+     "Tokyo"
+    ],
+    [
+     36.5613,
+     136.6562,
+     "Kanazawa"
+    ],
+    [
+     35.0116,
+     135.7681,
+     "Kyoto"
+    ]
+   ]
+  },
+  {
+   "nights": "6 nights",
+   "title": "Iceland's south coast",
+   "photo": "photo-1473654729523-203e25dfda10",
+   "days": [
+    [
+     "Nights 1–2",
+     "Reykjavík: the old harbor, food tours and a Golden Circle day with a private guide"
+    ],
+    [
+     "Nights 3–4",
+     "South coast: waterfalls, black-sand beaches near Vík and a glacier walk"
+    ],
+    [
+     "Night 5",
+     "Jökulsárlón glacier lagoon and Diamond Beach"
+    ],
+    [
+     "Night 6",
+     "The Blue Lagoon on the way back to the airport"
+    ]
+   ],
+   "points": [
+    [
+     64.1466,
+     -21.9426,
+     "Reykjavík"
+    ],
+    [
+     64.2559,
+     -21.1299,
+     "Þingvellir"
+    ],
+    [
+     63.4186,
+     -19.006,
+     "Vík"
+    ],
+    [
+     64.0784,
+     -16.2306,
+     "Jökulsárlón"
+    ],
+    [
+     63.8804,
+     -22.4495,
+     "Blue Lagoon"
+    ]
+   ]
+  },
+  {
+   "nights": "8 nights",
+   "title": "Lisbon, Sintra, Porto & the Douro",
+   "photo": "photo-1765100779127-21c1e986caeb",
+   "days": [
+    [
+     "Nights 1–4",
+     "Lisbon: Alfama by tram, a fado dinner and a private day in Sintra"
+    ],
+    [
+     "Nights 5–7",
+     "Porto by train: port lodges, Ribeira and the bookshops"
+    ],
+    [
+     "Night 8",
+     "The Douro Valley: a quinta stay and a river cruise between vineyards"
+    ]
+   ],
+   "points": [
+    [
+     38.7223,
+     -9.1393,
+     "Lisbon"
+    ],
+    [
+     38.8029,
+     -9.3817,
+     "Sintra"
+    ],
+    [
+     41.1579,
+     -8.6291,
+     "Porto"
+    ],
+    [
+     41.188,
+     -7.547,
+     "Pinhão"
+    ]
+   ]
+  }
+ ],
+ "hotels_heading": "Solo-friendly hotels to know",
+ "hotels": [
+  {
+   "name": "The Peninsula Tokyo",
+   "text": "Across from the Imperial Palace gardens, with direct access to the subway and a concierge team known for securing hard-to-get tables."
+  },
+  {
+   "name": "The Retreat at Blue Lagoon Iceland",
+   "text": "Suites set into the lava field next to a private lagoon, an easy first or last night close to Keflavík airport."
+  },
+  {
+   "name": "The Yeatman",
+   "text": "A wine hotel on the hillside in Vila Nova de Gaia, with views over Porto's river and old town and a wine-focused restaurant."
+  }
+ ],
+ "faq": [
+  [
+   "Do I have to pay a single supplement?",
+   "Hotels price by room, so a solo traveler usually pays the full room rate. Some cruise lines and tour operators offer solo cabins or reduced supplements on selected departures, and Ryan can look for those."
+  ],
+  [
+   "Which destinations are best for a first solo trip?",
+   "Japan, Portugal, Iceland, Scotland and Ireland are easy places to start: safe, easy to navigate, with good transport and plenty to do alone."
+  ],
+  [
+   "Can you add some group experiences?",
+   "Yes. Small-group food tours, cooking classes and day trips mix well with private time, and a small-ship cruise is a social way to travel solo."
+  ],
+  [
+   "What if something goes wrong while I'm away?",
+   "You have Ryan's contact details and a full itinerary with local contacts. If a flight is canceled or plans change, he helps rebook and adjust the rest of the trip."
+  ]
+ ],
+ "cta": "Ready to plan your solo trip?",
+ "photo_credits": [
+  "Aayush Gupta",
+  "Roméo A.",
+  "Emma Francis",
+  "Vitalii Kyktov"
+ ]
+}

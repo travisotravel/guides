@@ -1,0 +1,64 @@
+{
+  "slug": "nepal",
+  "name": "Nepal",
+  "short": "Nepal",
+  "eyebrow": "Himalayas",
+  "country": "Nepal",
+  "region": "Asia & Pacific",
+  "map": {"countries": ["Nepal"], "lat": 27.7172, "lng": 85.3240},
+  "title": "Nepal Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan Nepal: Kathmandu's temples, Pokhara and the Annapurnas, Everest by helicopter and rhino safaris in Chitwan, with seasons, sample itineraries and top hotels.",
+  "og_description": "Kathmandu's temples, Himalayan views from Pokhara, Everest by air and rhino safaris in Chitwan.",
+  "ld_description": "Nepal is a Himalayan country between India and China, home to eight of the world's ten highest mountains, including Everest, and the historic temples of the Kathmandu Valley.",
+  "attractions": ["Boudhanath Stupa", "Bhaktapur Durbar Square", "Phewa Lake", "Mount Everest", "Chitwan National Park"],
+  "hero": "photo-1544735716-392fe2489ffa",
+  "lede": "Living temple cities, sunrise over the Annapurnas, Everest from a helicopter window and one-horned rhinos in the jungle lowlands, all within one well-paced trip.",
+  "about": [
+    "Nepal runs from the jungle plains of the Terai to the summit of Everest, all in a country roughly the size of Arkansas. The Kathmandu Valley alone holds seven UNESCO-listed monument zones, from the great stupa of Boudhanath to the royal squares of Patan and Bhaktapur. Beyond it, Pokhara sits on a lake beneath the Annapurna range, and Chitwan National Park protects rhinos, elephants and Bengal tigers.",
+    "It suits curious travelers, hikers, photographers and families with older children. You don't need to trek for weeks: short lodge-based walks, mountain flights and helicopter landings bring the high Himalaya within reach. Nepal pairs naturally with Bhutan, India's Golden Triangle or a beach stay in Thailand."
+  ],
+  "tips": [
+    "Book an early-morning helicopter flight to the Everest region for a landing with a view of the summit, weather permitting, and keep a spare day in case of cloud.",
+    "Stay in Bhaktapur until late afternoon, after the day-trippers leave, when the squares fill with locals and the light turns gold on the pagodas.",
+    "In Pokhara, head up to Sarangkot at dawn for sunrise over Machapuchare and the Annapurnas, then go back for a quiet boat on Phewa Lake."
+  ],
+  "glance": [["Country", "Nepal"], ["Main town", "Kathmandu"], ["Airport", "Kathmandu (KTM)"], ["To Pokhara", "About 25 minutes by air"], ["Best for", "Culture, mountains, wildlife"], ["Ideal stay", "8–12 nights"], ["Pair with", "Bhutan, India, Thailand"]],
+  "regions": [
+    {"name": "Kathmandu", "text": "The capital's old core of shrines and courtyards, the Boudhanath and Swayambhunath stupas, and Pashupatinath on the Bagmati River. The best hotels make it a calm base.", "photo": "photo-1529733905113-027ed85d7e33"},
+    {"name": "Patan & Bhaktapur", "text": "Two former royal cities in the valley with intact Newari architecture: Patan's Durbar Square and museum, Bhaktapur's pottery square and five-tiered Nyatapola temple.", "photo": "photo-1623492702657-59f1486e0cad"},
+    {"name": "Pokhara & the Annapurnas", "text": "A relaxed lakeside town with the Annapurna range on its doorstep. Boat on Phewa Lake, paraglide from Sarangkot or take easy day hikes into the foothills.", "photo": "photo-1771692573327-a354fb9607dd"},
+    {"name": "The Everest region", "text": "The Khumbu, home of the Sherpa people, reached by a short flight to Lukla or by helicopter. Short treks, monastery visits and flightseeing offer Everest views without an expedition.", "photo": "photo-1778003586047-69c68f764af5"},
+    {"name": "Chitwan National Park", "text": "Subtropical forest and grassland in the southern lowlands, with one of the largest populations of greater one-horned rhinos. Jeep safaris, canoe trips and birding fill the days.", "photo": "photo-1647679147029-508c62f35c33"},
+    {"name": "Hill villages & Lumbini", "text": "Bandipur and other Newari hill towns between Kathmandu and Pokhara, and Lumbini, the birthplace of the Buddha, near the Indian border.", "photo": "photo-1718179634911-8551f8b0cccf"}
+  ],
+  "when_intro": "October and November are the classic months for clear Himalayan views. Spring is a close second, and the summer monsoon is best avoided for mountain trips.",
+  "seasons": [
+    {"months": "Oct – Nov", "title": "Peak clarity", "text": "Clear skies after the monsoon, comfortable temperatures and the Dashain and Tihar festivals. The busiest season, so book early."},
+    {"months": "Dec – Feb", "title": "Cool & clear", "text": "Cold at altitude but often crystal clear, with quiet trails and pleasant days in Kathmandu and Chitwan."},
+    {"months": "Mar – May", "title": "Rhododendron season", "text": "Warmer days and hillsides in bloom. Haze can soften mountain views by May, and Chitwan gets hot."},
+    {"months": "Jun – Sep", "title": "Monsoon", "text": "Green landscapes and few visitors, but heavy rain, clouded peaks and flight delays. Better for culture than mountains."}
+  ],
+  "itineraries": [
+    {"nights": "7 nights", "title": "Nepal essentials", "photo": "photo-1765272792722-32b547665c55",
+     "days": [["Nights 1–3", "Kathmandu: Boudhanath, Pashupatinath, Patan and Bhaktapur"], ["", "Option: an Everest mountain flight or helicopter landing one morning"], ["Nights 4–7", "Fly to Pokhara: Sarangkot sunrise, Phewa Lake, a foothills hike"]],
+     "points": [[27.7172, 85.3240, "Kathmandu"], [27.6710, 85.4298, "Bhaktapur"], [28.2096, 83.9856, "Pokhara"]]},
+    {"nights": "10 nights", "title": "Mountains & rhinos", "photo": "photo-1776565878579-79a35d85fc9d",
+     "days": [["Nights 1–3", "Kathmandu Valley temples and old royal squares"], ["Nights 4–6", "Pokhara and the Annapurna foothills"], ["Nights 7–9", "Chitwan: jeep safaris, canoe trips and birding"], ["Night 10", "Back to Kathmandu for a final night before flying home"]],
+     "points": [[27.7172, 85.3240, "Kathmandu"], [28.2096, 83.9856, "Pokhara"], [27.5790, 84.2280, "Chitwan (Meghauli)"]]},
+    {"nights": "12–14 nights", "title": "Nepal & Bhutan", "photo": "photo-1777445213416-b0c49243297e",
+     "days": [["Nights 1–4", "Kathmandu, with an Everest helicopter morning"], ["Nights 5–7", "Pokhara and the Annapurnas"], ["Nights 8–13", "Fly to Paro for Bhutan: Thimphu, Punakha and the Tiger's Nest"]],
+     "points": [[27.7172, 85.3240, "Kathmandu"], [27.8069, 86.7140, "Everest region"], [28.2096, 83.9856, "Pokhara"], [27.4305, 89.4133, "Paro, Bhutan"]]}
+  ],
+  "hotels": [
+    {"name": "Dwarika's Hotel", "text": "Kathmandu's landmark heritage hotel, built from centuries-old carved Newari woodwork rescued from the valley, with courtyards and a fine spa."},
+    {"name": "Tiger Mountain Pokhara Lodge", "text": "A ridge-top lodge outside Pokhara with stone cottages, an infinity pool and a sweeping view of the Annapurna range."},
+    {"name": "Meghauli Serai, A Taj Safari - Chitwan National Park", "text": "A Taj and &Beyond safari lodge on the Rapti River, facing Chitwan National Park, with guided jeep, canoe and walking safaris."}
+  ],
+  "ports": [],
+  "faq": [
+    ["When is the best time to visit Nepal?", "October and November bring the clearest mountain views and pleasant weather, with March to May a close second. June to September is monsoon season, with heavy rain and cloud over the peaks."],
+    ["How do I get to Nepal from the US?", "There are no nonstop flights from the US, so most travelers connect through Doha, Dubai, Istanbul or Delhi to Kathmandu's Tribhuvan International Airport. Pokhara and the Everest region are reached by short domestic flights or helicopter."],
+    ["Do I have to trek to see the Himalaya?", "No. Mountain flights from Kathmandu, helicopter landings near Everest, and hotels with Annapurna views in Pokhara put the peaks within reach without a multi-day trek. Easy day hikes are easy to add."]
+  ],
+  "photo_credits": ["sebaspenalambarri", "Bikalpa Pokhrel", "raimondklavins", "kamishgc", "auchynnikau", "shreyashka", "skrivan", "Edmund Lou", "santosh_ghimire2021", "thomas_de_fretes"]
+}

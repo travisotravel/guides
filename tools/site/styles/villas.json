@@ -1,0 +1,222 @@
+{
+ "slug": "villas",
+ "name": "Villas & private rentals",
+ "short": "villa trips",
+ "h1": "Villas & private rentals",
+ "title": "Luxury Villas & Private Rentals | Traviso Travel",
+ "meta_description": "How Traviso Travel books luxury villas and private rentals in Tuscany, Mallorca and St. Barts: vetted homes, chefs and housekeeping, and local support.",
+ "card": "Vetted private homes with chefs, staff and concierge support, for families and friends traveling together.",
+ "hero": "photo-1543489822-c49534f3271f",
+ "lede": "A private villa gives a family or group room to spread out and time together. Traviso finds vetted homes and arranges the staff and services that make them run smoothly.",
+ "intro_heading": "Your own home, fully looked after",
+ "intro": [
+  "Villas suit families, multigenerational groups and friends who want shared space: a kitchen and long table for dinners, a private pool, bedrooms of similar size and no hotel corridors between you. With Traviso, villa stays are booked through trusted villa partners and resort residence programs, so the home is vetted and there is a local team on the ground.",
+  "The difference between a good villa stay and a great one is the service around it. Ryan arranges the pieces that make a villa feel like a hotel when you want it to: a private chef for some or all meals, daily housekeeping, pre-stocked groceries, a driver, babysitters, in-villa massages and guided days out.",
+  "An advisor helps with the questions that matter before you sign: how the bedrooms compare, how steep the driveway is, how far it is to the nearest village and restaurant, what the security deposit and cancellation terms are, and whether a resort villa with hotel services would be a better fit than a standalone home."
+ ],
+ "tips": [
+  "Compare bedrooms, not just the count; ask for a floor plan so couples get rooms of similar size and grandparents avoid stairs.",
+  "In the Mediterranean, the best villas book Saturday to Saturday in July and August; plan 9 to 12 months ahead for summer.",
+  "Consider a resort villa or residence if you want a private home with the hotel's restaurants, spa and kids' club close by."
+ ],
+ "perks": [
+  "Vetted villas through trusted partners, plus resort villas with Fora Reserve perks where available (perks vary by property)",
+  "Private chefs, housekeeping, grocery stocking, babysitting and in-villa spa arranged",
+  "Clear comparisons of bedrooms, location, deposits and cancellation terms",
+  "Flights, private transfers and a driver for days out",
+  "Guided tours, tastings and experiences booked around the villa",
+  "One point of contact, with local support on the ground during your stay"
+ ],
+ "how_intro": "From finding the right house to arranging everything around it.",
+ "how": [
+  {
+   "title": "Who's coming",
+   "text": "We talk about the group, bedrooms needed, the style of home, location preferences and how much service you want."
+  },
+  {
+   "title": "Shortlist homes",
+   "text": "Ryan shortlists vetted villas and resort residences, with floor plans, photos and honest notes on location and access."
+  },
+  {
+   "title": "Staff and services",
+   "text": "Chefs, housekeeping, groceries, drivers and experiences are arranged before you arrive, along with flights and transfers."
+  },
+  {
+   "title": "Settle in",
+   "text": "A local team greets you at the villa, and Ryan stays in touch throughout the stay if anything needs attention."
+  }
+ ],
+ "where_heading": "Where to rent a villa",
+ "where_intro": "Countryside estates, island hideaways and coastal homes with room for everyone.",
+ "destinations": [
+  "tuscany",
+  "mallorca-andalusia",
+  "caribbean",
+  "french-riviera",
+  "amalfi-coast",
+  "greek-islands",
+  "puglia",
+  "hawaii"
+ ],
+ "itin_heading": "Sample villa itineraries",
+ "itineraries": [
+  {
+   "nights": "7 nights",
+   "title": "A Tuscan farmhouse week",
+   "photo": "photo-1516108317508-6788f6a160e4",
+   "days": [
+    [
+     "Day 1",
+     "Arrive via Florence; a driver takes you to a restored farmhouse in the Val d'Orcia"
+    ],
+    [
+     "Days 2–4",
+     "Pienza and Montepulciano, a Brunello tasting in Montalcino and a truffle hunt"
+    ],
+    [
+     "Days 5–7",
+     "A pasta class with the villa's chef, pool days and a final long dinner on the terrace"
+    ]
+   ],
+   "points": [
+    [
+     43.7696,
+     11.2558,
+     "Florence"
+    ],
+    [
+     43.0766,
+     11.6787,
+     "Pienza"
+    ],
+    [
+     43.0927,
+     11.7808,
+     "Montepulciano"
+    ],
+    [
+     43.0586,
+     11.4892,
+     "Montalcino"
+    ]
+   ]
+  },
+  {
+   "nights": "7 nights",
+   "title": "A Mallorca sea-view villa",
+   "photo": "photo-1537042145424-98c3022ed567",
+   "days": [
+    [
+     "Day 1",
+     "Fly into Palma and settle into a villa on the Serra de Tramuntana coast"
+    ],
+    [
+     "Days 2–4",
+     "Deià, Valldemossa and the vintage train to Sóller"
+    ],
+    [
+     "Days 5–7",
+     "A private boat day to hidden coves, then an evening in Palma's old town"
+    ]
+   ],
+   "points": [
+    [
+     39.5696,
+     2.6502,
+     "Palma"
+    ],
+    [
+     39.7104,
+     2.6227,
+     "Valldemossa"
+    ],
+    [
+     39.748,
+     2.649,
+     "Deià"
+    ],
+    [
+     39.7667,
+     2.7149,
+     "Sóller"
+    ]
+   ]
+  },
+  {
+   "nights": "7 nights",
+   "title": "St. Barts villa",
+   "photo": "photo-1723842161736-647233a1a8a1",
+   "days": [
+    [
+     "Day 1",
+     "Connect via St. Maarten with a short flight to St. Barts"
+    ],
+    [
+     "Days 2–6",
+     "A hillside villa with an ocean-view pool, beach days at Saline and Gouverneur, dinners in Gustavia"
+    ],
+    [
+     "Day 7",
+     "A private boat around the island before heading home"
+    ]
+   ],
+   "points": [
+    [
+     18.041,
+     -63.1089,
+     "St. Maarten (SXM)"
+    ],
+    [
+     17.8962,
+     -62.8498,
+     "Gustavia"
+    ],
+    [
+     17.903,
+     -62.84,
+     "St. Jean"
+    ]
+   ]
+  }
+ ],
+ "hotels_heading": "Resort villas to know",
+ "hotels": [
+  {
+   "name": "Il Borro",
+   "text": "A Ferragamo family estate in the Tuscan Valdarno, with villas, a restored medieval village, vineyards and restaurants."
+  },
+  {
+   "name": "La Residencia, A Belmond Hotel, Mallorca",
+   "text": "A hillside hotel in Deià with suites and private-pool rooms set among olive and citrus groves, between the mountains and the sea."
+  },
+  {
+   "name": "Eden Rock - St Barths",
+   "text": "A landmark hotel on St. Jean Bay with beachfront suites and private villas, plus the full resort services next door."
+  }
+ ],
+ "faq": [
+  [
+   "Is a villa better than a hotel for a group?",
+   "For families and groups of six or more, a villa often gives more space and privacy for a similar cost to several hotel rooms. Hotels win when you want daily service, restaurants and a kids' club on site."
+  ],
+  [
+   "What's typically included in a villa rental?",
+   "Usually the house, utilities, a pool and some housekeeping. Chefs, daily cleaning, groceries and drivers are usually extra, and Ryan arranges them in advance."
+  ],
+  [
+   "How are villas vetted?",
+   "Ryan books through established villa partners and resort residence programs that inspect their homes and have a local team on call during your stay."
+  ],
+  [
+   "Are there security deposits?",
+   "Most private villas require a refundable security deposit, and cancellation terms are often stricter than hotels. Ryan explains these terms before you book."
+  ]
+ ],
+ "cta": "Ready to find your villa?",
+ "photo_credits": [
+  "big.tiny.belly",
+  "Giuseppe Mondì",
+  "Marc Schadegg",
+  "Natasha"
+ ]
+}

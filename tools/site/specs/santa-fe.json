@@ -1,0 +1,64 @@
+{
+  "slug": "santa-fe",
+  "name": "Santa Fe & Northern New Mexico",
+  "short": "Santa Fe",
+  "eyebrow": "New Mexico, USA",
+  "country": "United States of America",
+  "region": "The Americas",
+  "map": {"countries": ["United States of America"], "lat": 35.6870, "lng": -105.9378},
+  "title": "Santa Fe Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan Santa Fe and northern New Mexico: the Plaza, Canyon Road galleries, Taos, Bandelier and Georgia O'Keeffe country, with seasons, itineraries and hotels.",
+  "og_description": "Adobe, art, green chile and high-desert light in Santa Fe and northern New Mexico.",
+  "ld_description": "Santa Fe is the capital of New Mexico, a high-desert city founded in 1610 at the foot of the Sangre de Cristo Mountains, known for its adobe architecture and art scene.",
+  "attractions": ["Santa Fe Plaza", "Canyon Road", "Georgia O'Keeffe Museum", "Bandelier National Monument", "Taos Pueblo"],
+  "hero": "photo-1777931407549-86d4771c9063",
+  "lede": "Adobe lanes, more than a hundred galleries, green chile and clear high-desert light, with Taos and Georgia O'Keeffe's Abiquiú a scenic drive away.",
+  "about": [
+    "Santa Fe, founded in 1610, is the oldest state capital in the United States, set at about 7,000 feet beneath the Sangre de Cristo Mountains. Its low adobe buildings, centuries-old churches and Pueblo, Spanish and Anglo traditions give it a look and culture unlike anywhere else in the country. It is also one of America's great art cities, from the galleries of Canyon Road to the Georgia O'Keeffe Museum and the Santa Fe Opera.",
+    "It suits couples, art and culture lovers, food lovers and spa seekers. Santa Fe pairs naturally with Taos, the Abiquiú and Ghost Ranch landscapes O'Keeffe painted, or a few days in Albuquerque for the Balloon Fiesta."
+  ],
+  "tips": [
+    "Walk Canyon Road in the late afternoon, when the light warms the adobe and many galleries are still open.",
+    "Book the Santa Fe Opera early for a summer evening, and arrive in time for a tailgate picnic before the curtain.",
+    "Drive the High Road to Taos one way, through Chimayó and the mountain villages, and the faster river road back."
+  ],
+  "glance": [["Country", "United States"], ["Main town", "Santa Fe"], ["Airport", "Albuquerque (ABQ) or Santa Fe (SAF)"], ["From Albuquerque", "About 1 hour by car"], ["Best for", "Couples, art, food & wellness"], ["Ideal stay", "4–7 nights"], ["Pair with", "Taos, Abiquiú, Albuquerque"]],
+  "regions": [
+    {"name": "The Plaza & downtown", "text": "The heart of the city since 1610: the Palace of the Governors, where Native American artists sell jewelry under the portal, the Cathedral Basilica of St. Francis and the Loretto Chapel's spiral staircase.", "photo": "photo-1518105779142-d975f22f1b0a"},
+    {"name": "Canyon Road", "text": "Half a mile of galleries, studios and sculpture gardens in old adobe homes, with long-standing restaurants such as The Compound and Geronimo.", "photo": "photo-1675794211956-390073d3ba3b"},
+    {"name": "The Railyard & Museum Hill", "text": "The Railyard has the farmers' market, contemporary galleries and SITE Santa Fe. Museum Hill groups the Museum of International Folk Art and the Museum of Indian Arts & Culture.", "photo": "photo-1777823811065-90e02265a1c6"},
+    {"name": "Bandelier & the Jemez", "text": "Ancestral Pueblo cliff dwellings carved into canyon walls at Bandelier National Monument, about an hour west, with ladders up to the alcoves and hot springs in the Jemez Mountains beyond.", "photo": "photo-1714765657621-230ab76eb246"},
+    {"name": "Taos & the High Road", "text": "About 90 minutes north: Taos Pueblo, lived in for about a thousand years, the art colony around Taos Plaza, the Rio Grande Gorge Bridge and Taos Ski Valley in winter.", "photo": "photo-1695596254299-c541eee4eef7"},
+    {"name": "Abiquiú & Ghost Ranch", "text": "The red cliffs and mesas Georgia O'Keeffe painted for decades. Tour her Abiquiú home and studio, then see the landscapes at Ghost Ranch.", "photo": "photo-1634093732105-9abb5ef09930"}
+  ],
+  "when_intro": "Santa Fe has sunshine most of the year and four distinct seasons. At 7,000 feet, days are warm and nights are cool, even in summer.",
+  "seasons": [
+    {"months": "Dec – Feb", "title": "Winter & farolitos", "text": "Snowy adobe, Christmas Eve's farolito walk on Canyon Road, and skiing at Ski Santa Fe and Taos Ski Valley."},
+    {"months": "Mar – May", "title": "Spring", "text": "Quieter, sunny and good value, though often windy. A fine time for galleries, spas and hiking."},
+    {"months": "Jun – Aug", "title": "Summer of art & opera", "text": "The Santa Fe Opera season, the International Folk Art Market in July and Santa Fe Indian Market in August. Afternoon monsoon storms are common; book early."},
+    {"months": "Sep – Nov", "title": "Chile & gold", "text": "Roasting green chile, golden aspens in the mountains and the Albuquerque International Balloon Fiesta in early October. Many consider it the best season."}
+  ],
+  "itineraries": [
+    {"nights": "4 nights", "title": "Santa Fe essentials", "photo": "photo-1777930682878-b54dd2efbe87",
+     "days": [["Day 1", "Arrive via Albuquerque, evening on the Plaza"], ["Day 2", "Palace of the Governors, the Georgia O'Keeffe Museum, Canyon Road galleries"], ["Day 3", "Museum Hill, the Railyard, dinner and a cooking class"], ["Day 4", "Day trip to Bandelier National Monument, Japanese-style spa at Ten Thousand Waves"]],
+     "points": [[35.0844, -106.6504, "Albuquerque"], [35.6873, -105.9384, "Santa Fe Plaza"], [35.6820, -105.9300, "Canyon Road"], [35.7789, -106.2706, "Bandelier"]]},
+    {"nights": "7 nights", "title": "Santa Fe & Taos", "photo": "photo-1599856544659-714ba884ea7a",
+     "days": [["Nights 1–4", "Santa Fe: the essentials above"], ["Nights 5–7", "The High Road to Taos via Chimayó: Taos Pueblo, the Rio Grande Gorge, the art colony"], ["", "Option: winter ski days at Taos Ski Valley"]],
+     "points": [[35.6873, -105.9384, "Santa Fe"], [35.9897, -105.9319, "Chimayó"], [36.4392, -105.5450, "Taos Pueblo"], [36.4072, -105.5731, "Taos"]]},
+    {"nights": "9–10 nights", "title": "Northern New Mexico loop", "photo": "photo-1752067431003-3bd05ba9d20d",
+     "days": [["Nights 1–4", "Santa Fe"], ["Nights 5–6", "Abiquiú and Ghost Ranch: the O'Keeffe Home & Studio tour, hiking the red-rock country"], ["Nights 7–9", "Taos, returning via the Rio Grande river road"], ["", "Optional: time it for the Balloon Fiesta in Albuquerque"]],
+     "points": [[35.6873, -105.9384, "Santa Fe"], [36.2086, -106.3175, "Abiquiú"], [36.3302, -106.4728, "Ghost Ranch"], [36.4072, -105.5731, "Taos"]]}
+  ],
+  "hotels": [
+    {"name": "Rosewood Inn of the Anasazi", "text": "An intimate adobe hotel a block off the Plaza, with kiva fireplaces and a warm, residential feel."},
+    {"name": "Bishop's Lodge, Auberge Resorts Collection", "text": "A historic ranch retreat in the foothills just north of town, with a 19th-century chapel, a spa and horseback riding."},
+    {"name": "Four Seasons Resort Rancho Encantado Santa Fe", "text": "Adobe casitas in the Sangre de Cristo foothills with sunset views, a spa and a short drive into town."}
+  ],
+  "ports": [],
+  "faq": [
+    ["When is the best time to visit Santa Fe?", "September and October are ideal, with warm days, golden aspens, green chile season and the Balloon Fiesta nearby. Summer brings the opera and the big art markets, and December has farolitos and skiing."],
+    ["How do I get to Santa Fe?", "Most travelers fly into Albuquerque (ABQ) and drive about an hour north. Santa Fe Regional Airport (SAF) also has a few nonstop flights from hubs such as Dallas, Denver and Phoenix."],
+    ["Can I combine Santa Fe with Taos?", "Yes. Taos is about 90 minutes north on the river road, or longer via the scenic High Road through Chimayó. Two or three nights in Taos adds Taos Pueblo, the Rio Grande Gorge and, in winter, Taos Ski Valley."]
+  ],
+  "photo_credits": ["cameramandan83", "jezar", "steve_barb_sande", "jesseapaul", "lauren__lester", "fortuitousfoto", "raychelsnr", "robertharknessart", "gertminiac"]
+}

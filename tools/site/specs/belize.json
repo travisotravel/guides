@@ -1,0 +1,66 @@
+{
+  "slug": "belize",
+  "name": "Belize",
+  "short": "Belize",
+  "eyebrow": "Central America",
+  "country": "Belize",
+  "region": "The Americas",
+  "map": {"countries": ["Belize"], "lat": 17.2500, "lng": -88.7500},
+  "title": "Belize Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan a Belize trip: Ambergris Caye, the Great Blue Hole, Maya ruins and jungle lodges in Cayo, and Placencia, with the best months to go, itineraries and hotels.",
+  "og_description": "Jungle, Maya temples and one of the largest barrier reefs in the world, in one small English-speaking country.",
+  "ld_description": "Belize is a small English-speaking country on the Caribbean coast of Central America, known for its barrier reef, the Great Blue Hole, Maya ruins and rainforest.",
+  "attractions": ["Great Blue Hole", "Hol Chan Marine Reserve", "Xunantunich", "Caracol", "Actun Tunichil Muknal"],
+  "hero": "photo-1722761478075-720dc58e63d1",
+  "lede": "Maya temples and rainforest lodges in the west, cayes and a vast barrier reef in the east, all about two hours' flight from the southern US.",
+  "about": [
+    "Belize is a small, English-speaking country on the Caribbean coast of Central America, between Mexico and Guatemala. Offshore lies the Belize Barrier Reef, part of the largest reef system in the Western Hemisphere and a UNESCO World Heritage Site, dotted with cayes and atolls including the famous Great Blue Hole. Inland, the Cayo District has jungle rivers, waterfalls, caves and Maya cities such as Xunantunich and Caracol. Short domestic flights link it all, so it's easy to combine the jungle and the sea in one trip.",
+    "It suits active couples, families with older children, divers and anyone who wants adventure with comfortable, often intimate lodges. It pairs well with Tikal in Guatemala, just over the border from Cayo, or Mexico's Yucatán."
+  ],
+  "tips": [
+    "Do the jungle first and the beach second: three nights in Cayo for ruins, caves and rivers, then a caye or Placencia to unwind.",
+    "Book the Actun Tunichil Muknal cave with a licensed guide well ahead; it's a swim-and-scramble adventure into a Maya ceremonial site.",
+    "For the Great Blue Hole, a scenic flight shows its shape best; divers should plan a full day trip to Lighthouse Reef from Ambergris Caye."
+  ],
+  "glance": [["Country", "Belize"], ["Main town", "San Pedro (Ambergris Caye)"], ["Airport", "Belize City (BZE)"], ["From Miami", "About 2 hours by air"], ["Best for", "Adventure, diving, families"], ["Ideal stay", "7–10 nights"], ["Pair with", "Tikal (Guatemala), the Yucatán"]],
+  "regions": [
+    {"name": "Ambergris Caye", "text": "Belize's largest island and its main beach base, with the town of San Pedro, golf carts and boat-in restaurants. Hol Chan Marine Reserve and Shark Ray Alley are a short ride away.", "photo": "photo-1585541115010-5ea9833eacfe"},
+    {"name": "Caye Caulker", "text": "A small, car-free island south of Ambergris with a slow pace, sandy lanes and a motto of 'go slow.' An easy day trip by water taxi.", "photo": "photo-1585546250005-83b887856883"},
+    {"name": "The reef & the atolls", "text": "The barrier reef runs the length of the coast, with three atolls beyond it. Lighthouse Reef holds the Great Blue Hole and Half Moon Caye's bird colony.", "photo": "photo-1585540036061-a57122a5aa3f"},
+    {"name": "Cayo & the Maya sites", "text": "The western jungle around San Ignacio: the hilltop temple of Xunantunich, the vast city of Caracol, cave tubing and the Actun Tunichil Muknal cave.", "photo": "photo-1606257770147-9af6c8e7e081"},
+    {"name": "Mountain Pine Ridge", "text": "A cooler upland of pine forest and granite above Cayo, with waterfalls, swimming holes and some of the country's best jungle lodges.", "photo": "photo-1788033104721-3f938d5d3306"},
+    {"name": "Placencia & the south", "text": "A long, quiet peninsula of beaches and small resorts, near the Garifuna village of Hopkins, the Cockscomb jaguar preserve and whale-shark season at Gladden Spit.", "photo": "photo-1731020992821-6e01f2bf54d2"}
+  ],
+  "when_intro": "Belize is warm year-round. The dry season, roughly February to May, is the best time; the rainy season brings green jungle and lower demand.",
+  "seasons": [
+    {"months": "Dec – Jan", "title": "Holiday season", "text": "Pleasant temperatures and the start of high season, with some lingering showers. Holiday weeks book up early."},
+    {"months": "Feb – May", "title": "Dry season", "text": "The best weather for ruins, caves and the reef. March to June brings whale sharks to Gladden Spit around the full moon."},
+    {"months": "Jun – Aug", "title": "Green season", "text": "Hot, with afternoon rains and lush jungle. Good diving and fewer visitors."},
+    {"months": "Sep – Nov", "title": "Rainy season", "text": "The wettest months and the peak of hurricane season. Some lodges close for part of September and October."}
+  ],
+  "itineraries": [
+    {"nights": "6 nights", "title": "Jungle & reef", "photo": "photo-1652000689970-17f8e1f789f9",
+     "days": [["Nights 1–3", "Cayo: Xunantunich, cave tubing, Mountain Pine Ridge waterfalls"], ["Day 4", "Fly from the Cayo area or Belize City to San Pedro"], ["Nights 4–6", "Ambergris Caye: Hol Chan snorkel, a day on Caye Caulker"]],
+     "points": [[17.0890, -89.1410, "Xunantunich"], [17.1561, -89.0714, "San Ignacio"], [17.9214, -87.9611, "San Pedro"], [17.7420, -88.0250, "Caye Caulker"]]},
+    {"nights": "8 nights", "title": "Belize & Tikal", "photo": "photo-1788043785783-5da1a7dc509d",
+     "days": [["Nights 1–3", "Cayo lodge: caves, rivers and Caracol"], ["Day 4", "Cross the border for a guided day at Tikal"], ["Nights 5–8", "Placencia: beaches, Hopkins and a jungle day in Cockscomb"]],
+     "points": [[17.1561, -89.0714, "San Ignacio"], [17.2220, -89.6237, "Tikal"], [16.7740, -88.4600, "Cockscomb"], [16.5144, -88.3667, "Placencia"]]},
+    {"nights": "10 nights", "title": "The best of Belize", "photo": "photo-1585541115293-82dcce3d1a1b",
+     "days": [["Nights 1–3", "Cayo and Mountain Pine Ridge"], ["Nights 4–6", "Placencia and the south"], ["Nights 7–10", "Ambergris Caye or a private island, with a day trip to the Blue Hole"]],
+     "points": [[17.1561, -89.0714, "San Ignacio"], [16.5144, -88.3667, "Placencia"], [17.9214, -87.9611, "San Pedro"], [17.3161, -87.5347, "Great Blue Hole"]]}
+  ],
+  "hotels": [
+    {"name": "Blancaneaux Lodge", "text": "Francis Ford Coppola's jungle lodge in Mountain Pine Ridge, with thatched cabanas and villas beside a river and waterfalls."},
+    {"name": "Turtle Inn", "text": "Coppola's beachfront sister resort in Placencia, with Balinese-style thatched villas, many with private pools."},
+    {"name": "Cayo Espanto", "text": "A private island off Ambergris Caye with a handful of villas, each with its own plunge pool, dock and butler."}
+  ],
+  "ports": ["Belize City", "Harvest Caye"],
+  "cruise_name": "Belize",
+  "cruise_intro": "Ships anchor off Belize City and tender guests ashore, while Harvest Caye near Placencia is Norwegian's private island in the south.",
+  "faq": [
+    ["When is the best time to visit Belize?", "The dry season, roughly February to May, is ideal for both the jungle and the reef. December and January are pleasant but can be showery. September and October are the wettest months and the peak of hurricane season."],
+    ["How do I get around Belize?", "Fly into Belize City (BZE), about two hours from Miami, Houston or Dallas. Short domestic flights reach Ambergris Caye in about 15 minutes and Placencia in under an hour, while Cayo is about two hours by road. Private transfers and charters keep it simple."],
+    ["Can I visit Tikal from Belize?", "Yes. Tikal in Guatemala is a long but manageable day trip from the Cayo District with a guide who handles the border crossing, or you can stay a night nearby for sunrise at the temples."]
+  ],
+  "photo_credits": ["leesiugyun", "merittthomas", "sklepacki", "traveleroohlala", "kimstaite", "ghost_cat"]
+}

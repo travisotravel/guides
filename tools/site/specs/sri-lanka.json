@@ -1,0 +1,73 @@
+{
+  "slug": "sri-lanka",
+  "name": "Sri Lanka",
+  "short": "Sri Lanka",
+  "eyebrow": "South Asia",
+  "country": "Sri Lanka",
+  "region": "Asia & Pacific",
+  "map": {"countries": ["Sri Lanka"], "lat": 7.8731, "lng": 80.7718},
+  "title": "Sri Lanka Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan a Sri Lanka trip: Sigiriya, Kandy, tea country, the Ella railway, Yala and Galle, the best months by coast, sample itineraries and the top luxury hotels.",
+  "og_description": "Ancient rock fortresses, misty tea country, leopards and a colonial fort on the sea, all on one island.",
+  "ld_description": "Sri Lanka is an island nation in the Indian Ocean off southern India, known for Sigiriya, the Temple of the Tooth in Kandy, its hill-country tea estates, Yala National Park and Galle Fort.",
+  "attractions": ["Sigiriya", "Temple of the Sacred Tooth Relic", "Galle Fort", "Yala National Park", "Nine Arches Bridge"],
+  "hero": "photo-1612862862126-865765df2ded",
+  "lede": "A fifth-century rock fortress above the jungle, tea estates in the clouds, leopards in the dry south and a Dutch fort town on the Indian Ocean, all within a few hours' drive.",
+  "about": [
+    "Sri Lanka is an island about the size of West Virginia, off the southern tip of India, with eight UNESCO World Heritage sites. In a single trip you can climb the rock fortress of Sigiriya, see the Temple of the Tooth in Kandy, ride the hill-country railway through tea estates, look for leopards in Yala and end on the beaches of the south coast around Galle. Distances are short but roads are slow, so a private driver-guide is the best way to travel.",
+    "It suits couples, families and repeat Asia travelers who want culture, wildlife and beach in one trip. It pairs naturally with the Maldives, a short flight from Colombo, or with southern India."
+  ],
+  "tips": [
+    "Climb Sigiriya right at opening to beat the heat and the crowds, or climb nearby Pidurangala at sunrise for the classic view of the rock itself.",
+    "Ride the hill-country train between Nanu Oya and Ella in reserved seats and have your driver meet you at the other end with the luggage.",
+    "For leopards, spend two nights near Yala and take early-morning game drives, when the cats are most active."
+  ],
+  "glance": [
+    ["Country", "Sri Lanka"],
+    ["Main city", "Colombo"],
+    ["Airport", "Bandaranaike International (CMB)"],
+    ["From the US", "One stop via Doha, Dubai or Istanbul"],
+    ["Best for", "Culture, wildlife, tea country"],
+    ["Ideal stay", "10–14 nights"],
+    ["Pair with", "The Maldives, southern India"]
+  ],
+  "regions": [
+    {"name": "The Cultural Triangle", "text": "The ancient heartland: the rock fortress of Sigiriya, the cave temples of Dambulla and the ruined royal cities of Polonnaruwa and Anuradhapura. Minneriya National Park nearby hosts large gatherings of elephants in the dry season.", "photo": "photo-1580794749460-76f97b7180d8"},
+    {"name": "Kandy", "text": "The last royal capital, set around a lake in the hills, and home to the Temple of the Sacred Tooth Relic, Sri Lanka's most revered Buddhist shrine. The Royal Botanic Gardens at Peradeniya are just outside town.", "photo": "photo-1665849050430-5e8c16bacf7e"},
+    {"name": "Tea country", "text": "Cool, green highlands of tea estates around Hatton and Nuwara Eliya, with planters' bungalows, factory visits and walks between the bushes. Adam's Peak rises above the region.", "photo": "photo-1544015759-237f87d55ef3"},
+    {"name": "Ella & the hill railway", "text": "A relaxed hill town at the end of one of the world's most scenic train rides. Walk to Little Adam's Peak or see a train cross the Nine Arches Bridge.", "photo": "photo-1566296314736-6eaac1ca0cb9"},
+    {"name": "Yala & the wild south", "text": "Yala National Park has one of the highest densities of leopards anywhere, plus elephants, sloth bears and crocodiles. Udawalawe, to the west, is known for its elephant herds.", "photo": "photo-1621847473222-d85c022cbf07"},
+    {"name": "Galle & the south coast", "text": "Galle Fort is a UNESCO-listed walled town of ramparts, churches, boutiques and cafés. East along the coast are the beaches of Weligama, Mirissa and Tangalle, and whale-watching trips in season.", "photo": "photo-1579989197111-928f586796a3"}
+  ],
+  "when_intro": "Two monsoons hit opposite sides of the island at different times, so there's usually a good coast somewhere. For a classic loop of the Cultural Triangle, hill country and south coast, aim for December to April.",
+  "seasons": [
+    {"months": "Dec – Mar", "title": "Peak season", "text": "Dry, sunny weather on the south and west coasts and in the hills. Whale watching off Mirissa is at its best."},
+    {"months": "Apr", "title": "Warm transition", "text": "Hot and generally good across the island, with Sinhala and Tamil New Year celebrations in mid-April."},
+    {"months": "May – Sep", "title": "East coast season", "text": "The southwest monsoon brings rain to the west and south, while the east coast around Trincomalee is sunny. Kandy's Esala Perahera procession takes place in July or August."},
+    {"months": "Oct – Nov", "title": "Green & quiet", "text": "Inter-monsoon showers can fall anywhere, usually in the afternoon. Fewer visitors and lush landscapes."}
+  ],
+  "itineraries": [
+    {"nights": "8 nights", "title": "Classic Sri Lanka", "photo": "photo-1760020052045-d1ab1631b3a1",
+     "days": [["Nights 1–3", "Sigiriya: the rock fortress, Dambulla and Polonnaruwa"], ["Night 4", "Kandy and the Temple of the Tooth"], ["Nights 5–6", "Tea country in a planter's bungalow"], ["Nights 7–8", "Galle Fort and the south coast"]],
+     "points": [[7.9570, 80.7603, "Sigiriya"], [7.2936, 80.6413, "Kandy"], [6.8906, 80.5960, "Hatton"], [6.0269, 80.2170, "Galle"]]},
+    {"nights": "12 nights", "title": "Culture, tea & leopards", "photo": "photo-1559038300-07cb5d6c3d27",
+     "days": [["Nights 1–3", "Sigiriya and the Cultural Triangle"], ["Night 4", "Kandy"], ["Nights 5–6", "Tea country, then the train to Ella"], ["Nights 7–8", "Yala for leopard drives"], ["Nights 9–12", "The south coast, with a day in Galle Fort"]],
+     "points": [[7.9570, 80.7603, "Sigiriya"], [7.2936, 80.6413, "Kandy"], [6.9497, 80.7891, "Nuwara Eliya"], [6.8667, 81.0466, "Ella"], [6.3700, 81.5200, "Yala"], [6.0269, 80.2170, "Galle"]]},
+    {"nights": "14–16 nights", "title": "Sri Lanka & the Maldives", "photo": "photo-1767710048839-4bead77ab4a5",
+     "days": [["Nights 1–9", "Sigiriya, Kandy, tea country and the south coast"], ["Nights 10–14", "Fly from Colombo to the Maldives for an overwater villa"], ["", "Option: swap the south coast for Trincomalee between May and September"]],
+     "points": [[7.9570, 80.7603, "Sigiriya"], [7.2936, 80.6413, "Kandy"], [6.0269, 80.2170, "Galle"], [4.1755, 73.5093, "Malé"]]}
+  ],
+  "hotels": [
+    {"name": "Amangalla", "text": "A 17th-century colonial building inside the walls of Galle Fort, with a deep veranda, a garden pool and a fine spa."},
+    {"name": "Amanwella", "text": "Pool suites under coconut palms on a sheltered crescent beach near Tangalle on the south coast."},
+    {"name": "Ceylon Tea Trails", "text": "Restored tea planters' bungalows above Castlereagh Lake in the Dickoya hills, with butlers, walks and estate visits."}
+  ],
+  "ports": ["Colombo", "Galle", "Hambantota", "Trincomalee"],
+  "cruise_intro": "World and Asia voyages call at Colombo and sometimes at Hambantota or Trincomalee, often between India, the Maldives and Southeast Asia.",
+  "faq": [
+    ["When is the best time to visit Sri Lanka?", "December to April is best for the classic route through the Cultural Triangle, hill country and south coast. From May to September, the east coast around Trincomalee is the sunny side of the island."],
+    ["How do I get to Sri Lanka from the US?", "Most travelers connect once through Doha, Dubai or Istanbul to Colombo's Bandaranaike International Airport. A private driver-guide meets you on arrival, and helicopter or seaplane transfers can shorten the longer drives."],
+    ["Can I combine Sri Lanka with the Maldives?", "Yes, easily. Flights from Colombo to Malé are short, so many travelers end a Sri Lanka tour with four or five nights on a Maldives island."]
+  ],
+  "photo_credits": ["dylanshaw", "shashankm19", "chathuraanuradha", "jerrykavan", "the_bracketeer", "itsmepodda", "frshmn", "__elisa__", "egle_sidaraviciute", "suhasdissa"]
+}

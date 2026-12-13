@@ -1,0 +1,73 @@
+{
+  "slug": "hong-kong",
+  "name": "Hong Kong",
+  "short": "Hong Kong",
+  "eyebrow": "China",
+  "country": "China",
+  "region": "Asia & Pacific",
+  "map": {"countries": [], "lat": 22.2855, "lng": 114.1577},
+  "title": "Hong Kong Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan a Hong Kong trip: Victoria Peak, the harbor, Kowloon, Lantau and Sai Kung, the best months to go, city and cruise itineraries and the top luxury hotels.",
+  "og_description": "Skyline, harbor, dim sum and mountain trails, all a ferry ride apart.",
+  "ld_description": "Hong Kong is a Special Administrative Region of China on the Pearl River Delta, known for Victoria Harbour, Victoria Peak, its Cantonese food and its country parks and outlying islands.",
+  "attractions": ["Victoria Peak", "Star Ferry", "Tian Tan Buddha", "M+ museum", "Sai Kung"],
+  "hero": "photo-1620015092538-e33c665fc181",
+  "lede": "One of the world's great skylines across Victoria Harbour, dim sum and Michelin stars, grand hotels, and green mountains and beaches a short drive from downtown.",
+  "about": [
+    "Hong Kong is a Special Administrative Region of China at the mouth of the Pearl River, made up of Hong Kong Island, the Kowloon peninsula, the New Territories and more than 200 outlying islands. The harbor between Central and Tsim Sha Tsui is its center, crossed by the Star Ferry since the 19th century. Beyond the towers, about three-quarters of the territory is countryside, with hiking trails, beaches and fishing villages, and its museums, including M+ and the Hong Kong Palace Museum, have made it an arts capital.",
+    "It suits food lovers, city travelers, families and cruise passengers starting or ending a voyage. It pairs well with Macau, Japan, Vietnam or Singapore."
+  ],
+  "tips": [
+    "Ride the Star Ferry across the harbor at dusk, then watch the skyline light up from the Tsim Sha Tsui promenade.",
+    "Go up Victoria Peak early on a clear morning, and walk the shaded Peak Circle trail before the crowds arrive.",
+    "Book the famous dim sum and Cantonese restaurants well ahead, and plan at least one meal of seafood in Sai Kung."
+  ],
+  "glance": [
+    ["Country", "China (Hong Kong SAR)"],
+    ["Main areas", "Central, Tsim Sha Tsui, Causeway Bay"],
+    ["Airport", "Hong Kong International (HKG)"],
+    ["Airport to Central", "About 25 minutes on the Airport Express"],
+    ["Best for", "Food, city breaks, cruise stays"],
+    ["Ideal stay", "3–5 nights"],
+    ["Pair with", "Macau, Japan, Vietnam, Singapore"]
+  ],
+  "regions": [
+    {"name": "Central & Sheung Wan", "text": "The heart of Hong Kong Island: trams, skyscrapers, the Mid-Levels escalator and the Tai Kwun arts center in a former police station. Sheung Wan has antique shops, dried-seafood streets and Man Mo Temple.", "photo": "photo-1542189412744-bfabf27522ee"},
+    {"name": "Victoria Peak", "text": "The Peak Tram climbs to the classic view over the harbor and Kowloon. Easy walking trails circle the summit, and the view is just as good after dark.", "photo": "photo-1678110721308-a08ed05a7938"},
+    {"name": "Kowloon", "text": "Tsim Sha Tsui's waterfront promenade, grand hotels and shopping; the markets and neon of Mong Kok; and the West Kowloon Cultural District with M+ and the Hong Kong Palace Museum.", "photo": "photo-1616394158624-a2ba9cfe2994"},
+    {"name": "Lantau Island", "text": "Ride the Ngong Ping 360 cable car to the giant Tian Tan Buddha and Po Lin Monastery, then visit Tai O, a fishing village of stilt houses. Hong Kong Disneyland is on the island too.", "photo": "photo-1708569382496-dcabe1543640"},
+    {"name": "Sai Kung", "text": "The 'back garden of Hong Kong': a seafood town on the water, boat trips to islands and the volcanic rock formations of the UNESCO Global Geopark, and some of the best beaches in the territory.", "photo": "photo-1586184550978-be9dd62816db"},
+    {"name": "The South Side", "text": "Repulse Bay's beach, the market and waterfront of Stanley and the Dragon's Back ridge hike, a short drive from Central but a world away from the towers.", "photo": "photo-1549165668-e60232aac641"}
+  ],
+  "when_intro": "Autumn is the classic season, with clear skies and comfortable temperatures. Summers are hot, humid and stormy, but the city is built to be enjoyed indoors.",
+  "seasons": [
+    {"months": "Oct – Dec", "title": "Best weather", "text": "Dry, clear and comfortable, ideal for hiking and harbor views. Christmas brings lights along both sides of the harbor."},
+    {"months": "Jan – Mar", "title": "Cool & festive", "text": "Mild and sometimes gray. Lunar New Year brings parades and fireworks, and Art Basel Hong Kong takes place in March."},
+    {"months": "Apr – May", "title": "Warm & humid", "text": "Warming up, with misty days and festivals such as the Cheung Chau Bun Festival in spring."},
+    {"months": "Jun – Sep", "title": "Hot & stormy", "text": "Hot and humid, with heavy rain and typhoon season. Dragon Boat races take place in early summer."}
+  ],
+  "itineraries": [
+    {"nights": "3 nights", "title": "Hong Kong essentials", "photo": "photo-1577871598838-a543ee47cd79",
+     "days": [["Day 1", "Star Ferry, the Tsim Sha Tsui promenade and the evening skyline"], ["Day 2", "Victoria Peak, Central, Sheung Wan and Tai Kwun"], ["Day 3", "Lantau: cable car, the Big Buddha and Tai O"], ["", "Option: a day in Sai Kung instead of Lantau"]],
+     "points": [[22.2940, 114.1690, "Tsim Sha Tsui"], [22.2759, 114.1455, "Victoria Peak"], [22.2820, 114.1580, "Central"], [22.2540, 113.9050, "Tian Tan Buddha"], [22.2530, 113.8620, "Tai O"]]},
+    {"nights": "6 nights", "title": "Hong Kong & Macau", "photo": "photo-1554688597-fcfe2b26073c",
+     "days": [["Nights 1–4", "Hong Kong, with a day in Sai Kung or on the South Side"], ["Nights 5–6", "Macau by ferry or across the bridge: the old Portuguese town and Macanese food"]],
+     "points": [[22.2820, 114.1580, "Central"], [22.3820, 114.2730, "Sai Kung"], [22.1987, 113.5439, "Macau"]]},
+    {"nights": "10–14 nights", "title": "Hong Kong & an Asia cruise", "photo": "photo-1761986356020-3aaf1f475d57",
+     "days": [["Nights 1–3", "Hong Kong before the cruise"], ["Nights 4–13", "A cruise from Hong Kong to Vietnam and Singapore, or to Taiwan and Japan"], ["", "Option: a hotel stay at the end of the voyage"]],
+     "points": [[22.2855, 114.1577, "Hong Kong"], [20.9101, 107.1839, "Ha Long Bay"], [10.7769, 106.7009, "Ho Chi Minh City"], [1.2903, 103.8520, "Singapore"]]}
+  ],
+  "hotels": [
+    {"name": "The Peninsula Hong Kong", "text": "The 1928 grande dame of Tsim Sha Tsui, famous for its lobby afternoon tea, harbor views and fleet of green Rolls-Royces."},
+    {"name": "Rosewood Hong Kong", "text": "A tower on the Kowloon waterfront at Victoria Dockside, with residential-style rooms and wide harbor views."},
+    {"name": "Mandarin Oriental, Hong Kong", "text": "A Central landmark since 1963, known for its service, its spa and its restaurants."}
+  ],
+  "ports": ["Hong Kong"],
+  "cruise_intro": "Hong Kong is a major Asia homeport, with ships docking at Ocean Terminal in Tsim Sha Tsui or the Kai Tak Cruise Terminal.",
+  "faq": [
+    ["When is the best time to visit Hong Kong?", "October to December is the best time, with clear, dry, comfortable weather. Spring is mild but humid, and June to September is hot, rainy and typhoon season."],
+    ["How do I get to Hong Kong from the US?", "Cathay Pacific and other airlines fly nonstop from several US cities. From the airport, the Airport Express reaches Central in about 25 minutes, or a hotel car can meet you."],
+    ["Can I combine Hong Kong with Macau or a cruise?", "Yes. Macau is about an hour by ferry or across the bridge, and Hong Kong is a major port for cruises to Vietnam, Singapore, Taiwan and Japan."]
+  ],
+  "photo_credits": ["mansonyms", "florianwehde", "henrylaiphotography", "chwong97", "andybridge", "carrykung", "jcotten", "andresgarcia", "camerale", "xue_zheng"]
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "puerto-rico",
+  "name": "Puerto Rico",
+  "short": "Puerto Rico",
+  "eyebrow": "Caribbean",
+  "country": "Puerto Rico",
+  "region": "The Americas",
+  "map": {"countries": ["Puerto Rico"], "lat": 18.4655, "lng": -66.1057},
+  "title": "Puerto Rico Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan a Puerto Rico trip: Old San Juan, El Yunque rainforest, Dorado, Vieques and Culebra, the best months to go, sample itineraries and the top luxury resorts.",
+  "og_description": "A 500-year-old walled city, a rainforest and glowing bays, with no passport needed for US citizens.",
+  "ld_description": "Puerto Rico is a US territory in the northeastern Caribbean, known for the colonial forts of Old San Juan, El Yunque National Forest and the islands of Vieques and Culebra.",
+  "attractions": ["Castillo San Felipe del Morro", "Old San Juan", "El Yunque National Forest", "Mosquito Bay, Vieques", "Flamenco Beach, Culebra"],
+  "hero": "photo-1773904594917-091eaadc851d",
+  "lede": "Colonial forts and cobblestone streets, a tropical rainforest and island beaches, all without a passport for US travelers.",
+  "about": [
+    "Puerto Rico is a US territory in the northeastern Caribbean, about two and a half hours by air from Miami. Old San Juan, founded in the early 1500s, is one of the oldest cities in the Americas, with pastel streets inside massive Spanish forts that are now a UNESCO World Heritage Site. Within an hour of the city are El Yunque, the only tropical rainforest in the US National Forest system, and the resort coasts of Dorado and Río Grande. Off the east coast, Vieques and Culebra add quiet beaches and one of the brightest bioluminescent bays in the world.",
+    "It suits food lovers, families, golfers and anyone who wants Caribbean beaches with a real city attached, and it's an easy long weekend from the East Coast. San Juan is also one of the main Caribbean cruise ports, so it pairs well with a pre- or post-cruise stay."
+  ],
+  "tips": [
+    "Stay at least one night in Old San Juan or Condado before heading to the beach resorts; the city is best explored on foot in the early evening.",
+    "Book a guided kayak or electric-boat trip on Mosquito Bay in Vieques on a night near the new moon, when the bioluminescence is brightest.",
+    "Reserve El Yunque's road access ahead in high season and go early, before the afternoon rain and the crowds at the waterfalls."
+  ],
+  "glance": [["Country", "Puerto Rico (US territory)"], ["Capital", "San Juan"], ["Airport", "San Juan (SJU)"], ["From Miami", "About 2.5 hours by air"], ["Best for", "Families, food, history & beaches"], ["Ideal stay", "4–7 nights"], ["Pair with", "A Caribbean cruise, the US Virgin Islands"]],
+  "regions": [
+    {"name": "Old San Juan", "text": "Blue cobblestones, pastel houses and two great Spanish forts, El Morro and San Cristóbal, on a small peninsula guarding the harbor. Excellent restaurants, cocktail bars and walking.", "photo": "photo-1769139929850-8af316575f0d"},
+    {"name": "Condado & the city beaches", "text": "San Juan's oceanfront districts, with hotels, restaurants and shopping on Ashford Avenue and the long beach at Isla Verde near the airport.", "photo": "photo-1579687196544-08ae57ab5c11"},
+    {"name": "El Yunque", "text": "A mountain rainforest about an hour east of San Juan, with waterfalls, lookout towers and trails through tree ferns and the call of the tiny coquí frog.", "photo": "photo-1635179050929-819cff22b577"},
+    {"name": "Dorado & the resort coasts", "text": "Dorado, 30 to 40 minutes west of the airport, and Río Grande, east toward El Yunque, hold the island's grandest beach resorts and golf courses.", "photo": "photo-1603472257805-b3c87f4cc23f"},
+    {"name": "Vieques & Culebra", "text": "Two small islands off the east coast, reached by short flights or ferries: wild beaches, Culebra's Flamenco Beach and Vieques' glowing Mosquito Bay.", "photo": "photo-1562446126-e755fc77fa42"},
+    {"name": "Ponce & the west", "text": "Ponce, the south coast's stately second city, with a fine art museum, and the surf town of Rincón on the west coast, known for winter waves and sunsets.", "photo": "photo-1762787862991-26655814371b"}
+  ],
+  "when_intro": "Puerto Rico is warm all year, with highs in the 80s. The dry winter months are high season; spring and early summer are good value.",
+  "seasons": [
+    {"months": "Dec – Apr", "title": "High season", "text": "Dry, sunny and lively, with the San Sebastián Street Festival in Old San Juan in January. Book resorts well ahead for holidays."},
+    {"months": "May – Jul", "title": "Warm & good value", "text": "Hotter, with short afternoon showers, warm seas and better availability. A good time for families."},
+    {"months": "Aug – Oct", "title": "Quiet season", "text": "The heart of hurricane season, with the most rain and the fewest visitors. Travel insurance is essential."},
+    {"months": "Nov", "title": "Shoulder", "text": "The rains ease and the season starts again, with quieter beaches before the holiday rush."}
+  ],
+  "itineraries": [
+    {"nights": "4 nights", "title": "San Juan & El Yunque", "photo": "photo-1782197581525-3276aa2c577c",
+     "days": [["Day 1", "Arrive, evening walk and dinner in Old San Juan"], ["Day 2", "El Morro, San Cristóbal and the old city's museums"], ["Day 3", "El Yunque morning hike, Luquillo kiosks for lunch"], ["Day 4", "Beach and pool day in Condado or Dorado"]],
+     "points": [[18.4655, -66.1057, "Old San Juan"], [18.4570, -66.0730, "Condado"], [18.3000, -65.7900, "El Yunque"]]},
+    {"nights": "7 nights", "title": "City, rainforest & Vieques", "photo": "photo-1752517973211-3e395b917f33",
+     "days": [["Nights 1–2", "Old San Juan or Condado"], ["Nights 3–5", "Río Grande resort, El Yunque and a day sail from Fajardo"], ["Nights 6–7", "Vieques: wild beaches and a night on Mosquito Bay"], ["", "Option: a day trip to Culebra's Flamenco Beach"]],
+     "points": [[18.4655, -66.1057, "Old San Juan"], [18.4090, -65.7890, "Bahía Beach"], [18.3258, -65.6524, "Fajardo"], [18.1000, -65.4440, "Mosquito Bay"]]},
+    {"nights": "9–10 nights", "title": "Puerto Rico & a Caribbean cruise", "photo": "photo-1643296634102-b516a6d24720",
+     "days": [["Nights 1–3", "Dorado Beach: golf, spa and a day in Old San Juan"], ["Nights 4–10", "Board in San Juan for a week in the eastern or southern Caribbean"], ["", "Option: two nights in Old San Juan after the cruise"]],
+     "points": [[18.4780, -66.2930, "Dorado"], [18.4655, -66.1057, "San Juan"], [18.3381, -64.9307, "St. Thomas"], [18.0237, -63.0458, "St. Maarten"]]}
+  ],
+  "hotels": [
+    {"name": "Dorado Beach, a Ritz-Carlton Reserve", "text": "One of only a handful of Ritz-Carlton Reserves, on the Rockefeller-era Dorado Beach estate, with beachfront rooms and championship golf."},
+    {"name": "Four Seasons Resort and Residences Puerto Rico", "text": "The former St. Regis Bahia Beach, reopened in 2025 on a 483-acre beachfront estate in Río Grande between El Yunque and the sea."},
+    {"name": "Condado Vanderbilt Hotel", "text": "A restored 1919 landmark on the Condado oceanfront, the best base for exploring San Juan and Old San Juan."}
+  ],
+  "ports": ["San Juan", "Ponce"],
+  "cruise_name": "Puerto Rico",
+  "cruise_intro": "San Juan is one of the busiest home ports in the Caribbean, with ships docking beside Old San Juan, so it's easy to add a few nights before or after a cruise.",
+  "faq": [
+    ["When is the best time to visit Puerto Rico?", "December to April is the driest and most popular time. May to July is hotter with brief showers but quieter and good value. August to October is the peak of hurricane season and the wettest stretch."],
+    ["Do I need a passport for Puerto Rico?", "No, not for US citizens: Puerto Rico is a US territory, so flights from the mainland are domestic and the US dollar is the currency. Nonstop flights reach San Juan (SJU) from many US cities, about 2.5 hours from Miami and under 4 hours from New York."],
+    ["How do I get to Vieques and Culebra?", "Short flights from San Juan or Ceiba take 30 minutes or less, and ferries run from Ceiba on the east coast. Flights are the easier choice for most travelers, especially with luggage."]
+  ],
+  "photo_credits": ["ejmoralesoyola", "guetrazik", "fotowei", "paularturotorres", "amnatsak", "raymesh", "angelicateranp", "profepabloo", "landino44", "angelrivera3"]
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "copenhagen-stockholm",
+  "name": "Copenhagen & Stockholm",
+  "short": "Copenhagen & Stockholm",
+  "eyebrow": "Denmark & Sweden",
+  "country": "",
+  "region": "Europe",
+  "map": {"countries": ["Denmark", "Sweden"], "lat": 55.6761, "lng": 12.5683},
+  "title": "Copenhagen & Stockholm Travel Guide: When to Go & Hotels | Traviso",
+  "meta_description": "Plan Copenhagen and Stockholm: Nyhavn, Tivoli and New Nordic dining, Gamla Stan, the Vasa Museum and the archipelago, plus when to go and the best hotels.",
+  "og_description": "Two Scandinavian capitals on the water, with design, dining and islands, planned by Traviso.",
+  "ld_description": "Copenhagen, the capital of Denmark, and Stockholm, the capital of Sweden, are waterfront Scandinavian cities known for design, dining, royal history and island scenery.",
+  "attractions": ["Nyhavn", "Tivoli Gardens", "Louisiana Museum of Modern Art", "Gamla Stan", "Vasa Museum"],
+  "hero": "photo-1513622470522-26c3c8a854bc",
+  "lede": "Two design-obsessed capitals built on water: Copenhagen's canals, bikes and New Nordic tables, and Stockholm's medieval old town spread across islands at the edge of a vast archipelago.",
+  "about": [
+    "Copenhagen is compact, flat and easy to love, with the painted townhouses of Nyhavn, Tivoli Gardens, royal palaces and a restaurant scene that changed how the world thinks about Nordic food. Stockholm, about an hour away by air or five hours by train, is grander and spread over 14 islands, with the cobbled lanes of Gamla Stan, the Vasa Museum and boats out to an archipelago of tens of thousands of islands.",
+    "The pair suits couples, families, food lovers and design fans, and makes an easy first trip to Scandinavia. Both cities are popular embarkation ports for Baltic and Northern Europe cruises, and they pair well with Norway's fjords, Helsinki or a winter trip to Lapland."
+  ],
+  "tips": [
+    "In Copenhagen, take the train up the coast to the Louisiana Museum of Modern Art in Humlebæk and continue to Kronborg Castle in Helsingør for a full day.",
+    "In Stockholm, see the Vasa Museum right at opening, then walk across Djurgården to Skansen or the ABBA Museum.",
+    "Book a private boat into the Stockholm archipelago for lunch on an island such as Sandhamn or Vaxholm in summer."
+  ],
+  "glance": [["Countries", "Denmark & Sweden"], ["Main cities", "Copenhagen, Stockholm"], ["Airports", "Copenhagen (CPH), Stockholm Arlanda (ARN)"], ["Between them", "About 1 hour by air, 5 hours by train"], ["Best for", "Design, food, couples & families"], ["Ideal stay", "6–8 nights"], ["Pair with", "Norway's fjords, Helsinki, Lapland"]],
+  "regions": [
+    {"name": "Copenhagen: Nyhavn & the old town", "text": "Nyhavn's canal, Strøget's shopping streets, Rosenborg Castle and the crown jewels, Amalienborg Palace and canal tours past the Opera House. Walk or cycle everything.", "photo": "photo-1757669865618-3a50b8452685"},
+    {"name": "Tivoli, Vesterbro & Christianshavn", "text": "Tivoli Gardens, opened in 1843, is magical in summer and at Christmas. Nearby, Vesterbro's Meatpacking District and canal-side Christianshavn hold some of the city's best restaurants and bars.", "photo": "photo-1789955245255-a5666639ce94"},
+    {"name": "North Zealand & the Danish Riviera", "text": "The coast north of the city: the Louisiana Museum of Modern Art, Kronborg Castle at Helsingør (Hamlet's Elsinore) and the royal Frederiksborg Castle in Hillerød.", "photo": "photo-1748814670185-ae3f3b8fee7d"},
+    {"name": "Stockholm: Gamla Stan", "text": "The medieval old town on its own island, with the Royal Palace, the changing of the guard, Stortorget's painted gables and narrow lanes of cafés and antique shops.", "photo": "photo-1775503297743-79cbf6aca396"},
+    {"name": "Djurgården, Östermalm & the waterfront", "text": "Museum island Djurgården has the Vasa Museum, Skansen and the ABBA Museum. Across the water, Östermalm has the food hall, chic shopping and the grand hotels along the quays.", "photo": "photo-1775740292697-3ac95680c087"},
+    {"name": "The Stockholm archipelago", "text": "Tens of thousands of islands reach out into the Baltic, with red cottages, sailing harbors and summer restaurants. Vaxholm is an easy half-day; Sandhamn and Grinda make a full day or an overnight.", "photo": "photo-1508738102835-f1fe48178e7b"}
+  ],
+  "when_intro": "Late spring and summer bring long, bright days and life on the water. December is the other high point, with Christmas markets, Tivoli lit up and cozy candlelit restaurants.",
+  "seasons": [
+    {"months": "May – Jun", "title": "Light returns", "text": "Fresh green parks, outdoor dining and very long evenings, with Midsummer celebrations in late June."},
+    {"months": "Jul – Aug", "title": "Summer on the water", "text": "The warmest weather, harbor swimming, archipelago boats and busy cruise ports. Book hotels early."},
+    {"months": "Sep – Oct", "title": "Crisp & cultural", "text": "Autumn color, fewer visitors and the cultural season starting. A good value window."},
+    {"months": "Nov – Dec", "title": "Hygge & Christmas", "text": "Christmas markets, Tivoli's holiday season, Lucia celebrations on December 13 and the Nobel Prize ceremonies in Stockholm."},
+    {"months": "Jan – Apr", "title": "Quiet winter", "text": "Short days and cold weather, but easy restaurant bookings and museum-focused city breaks. A natural lead-in to a Lapland aurora trip."}
+  ],
+  "itineraries": [
+    {"nights": "4 nights", "title": "Copenhagen essentials", "photo": "photo-1552560880-2482cef14240",
+     "days": [["Day 1", "Arrive, canal tour and dinner in Nyhavn"], ["Day 2", "Rosenborg, Amalienborg and Christianshavn by bike"], ["Day 3", "Louisiana Museum and Kronborg Castle up the coast"], ["Day 4", "Design shopping, Tivoli and a New Nordic tasting menu"]],
+     "points": [[55.6761, 12.5683, "Copenhagen"], [55.969, 12.5428, "Louisiana Museum"], [56.0389, 12.6213, "Kronborg Castle"]]},
+    {"nights": "7 nights", "title": "Two capitals by train", "photo": "photo-1692909420589-9e75dfdb66fd",
+     "days": [["Nights 1–3", "Copenhagen, as above"], ["Nights 4–7", "High-speed train to Stockholm: Gamla Stan, Vasa Museum, City Hall, a day in the archipelago"], ["", "Option: fly between the two cities in about an hour"]],
+     "points": [[55.6761, 12.5683, "Copenhagen"], [59.3293, 18.0686, "Stockholm"], [59.4024, 18.3515, "Vaxholm"]]},
+    {"nights": "10–12 nights", "title": "Scandinavia's capitals & fjords", "photo": "photo-1543139465-aa8dc66dc427",
+     "days": [["Nights 1–3", "Copenhagen"], ["Nights 4–6", "Stockholm and the archipelago"], ["Nights 7–8", "Oslo"], ["Nights 9–12", "Bergen and the fjords by the Bergen Railway"], ["", "Option: replace the fjords with a winter add-on in Lapland"]],
+     "points": [[55.6761, 12.5683, "Copenhagen"], [59.3293, 18.0686, "Stockholm"], [59.9139, 10.7522, "Oslo"], [60.3913, 5.3221, "Bergen"]]}
+  ],
+  "hotels": [
+    {"name": "Hotel d'Angleterre", "text": "Copenhagen's grand hotel since the 18th century, on Kongens Nytorv at the top of Nyhavn, with an elegant spa, a champagne bar and refined French-Nordic dining."},
+    {"name": "Nimb Hotel", "text": "An intimate, Moorish-style palace hotel inside Tivoli Gardens, with individually designed rooms and fireplaces, many with views over the gardens."},
+    {"name": "Grand Hôtel Stockholm", "text": "Stockholm's grande dame since 1874, on the waterfront facing the Royal Palace and Gamla Stan, and the traditional home of Nobel laureates."}
+  ],
+  "ports": ["Copenhagen", "Stockholm", "Nynashamn"],
+  "cruise_name": "Copenhagen & Stockholm",
+  "cruise_intro": "Both cities are major embarkation ports for Baltic, Norwegian fjord and Northern Europe cruises, so a few nights here before or after a sailing is easy to arrange.",
+  "faq": [
+    ["When is the best time to visit Copenhagen and Stockholm?", "May through September brings long days, outdoor dining and boat trips, with June the brightest month. December is the best winter window, with Christmas markets and Tivoli's holiday season."],
+    ["How do I get between Copenhagen and Stockholm?", "Flights take about an hour, and the high-speed train takes about five hours through the Swedish countryside, city center to city center. There are nonstop flights from the US to both cities."],
+    ["Can I combine Copenhagen and Stockholm with a cruise or Norway?", "Yes. Both are major cruise embarkation ports for the Baltic and Norway, and Oslo and Bergen connect easily by air or rail for a longer Scandinavia trip."]
+  ],
+  "photo_credits": ["nickkarvounis", "vincent_61", "frankhme", "tannis", "mai_sthlm", "xamh", "rolandsvarsbergs", "philipmyr", "bonko86"]
+}

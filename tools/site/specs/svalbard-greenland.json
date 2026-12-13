@@ -1,0 +1,290 @@
+{
+ "slug": "svalbard-greenland",
+ "name": "Svalbard & Greenland",
+ "short": "Svalbard & Greenland",
+ "eyebrow": "Arctic expeditions",
+ "country": "",
+ "region": "Polar",
+ "map": {
+  "countries": [
+   "Greenland"
+  ],
+  "lat": 78.2232,
+  "lng": 15.6267
+ },
+ "title": "Svalbard & Greenland Travel Guide: Arctic Expeditions | Traviso",
+ "meta_description": "Plan an Arctic expedition: polar bears and walrus in Svalbard, Greenland's Ilulissat Icefjord and East Greenland fjords, with seasons, sample trips and hotels.",
+ "og_description": "Polar bears, walrus, icebergs and the midnight sun on small-ship expeditions to Svalbard and Greenland.",
+ "ld_description": "Svalbard is a Norwegian Arctic archipelago known for polar bears and glaciers, and Greenland is the world's largest island, known for the Ilulissat Icefjord and its Inuit towns.",
+ "attractions": [
+  "Ilulissat Icefjord",
+  "Longyearbyen",
+  "Ny-Ålesund",
+  "Scoresby Sund",
+  "Disko Bay"
+ ],
+ "hero": "photo-1713703482002-3ebf6e62b534",
+ "lede": "Polar bears on the pack ice, walrus on the beaches, icebergs the size of city blocks and twenty-four hours of daylight, reached on small expedition ships with Zodiacs and naturalist guides.",
+ "about": [
+  "Svalbard is a Norwegian archipelago halfway between mainland Norway and the North Pole, where glaciers cover more than half the land and polar bears roam free. Expedition ships sail from Longyearbyen to circle the islands, landing by Zodiac to look for walrus, reindeer and Arctic foxes and cruising the pack ice for bears. Greenland, the world's largest island, offers a different Arctic: brightly painted Inuit towns, the iceberg-choked Ilulissat Icefjord and the vast fjord systems of the east coast.",
+  "These are trips for curious, active travelers, photographers and wildlife lovers, often as a second polar trip after Antarctica or as a first. Most people travel on small expedition ships with naturalists, while Longyearbyen, Ilulissat and Nuuk have comfortable hotels for a few nights before or after. The Arctic pairs well with Norway, Iceland or Copenhagen."
+ ],
+ "tips": [
+  "For polar bears, choose a full Svalbard circumnavigation of 10 nights or more that reaches the northern pack ice, rather than a short west-coast trip.",
+  "In Ilulissat, take a small-boat cruise among the icebergs late in the evening, when the low midnight-sun light turns the ice gold and pink.",
+  "Spend at least one night in Longyearbyen or Ilulissat before your ship sails, so a delayed flight doesn't mean a missed departure."
+ ],
+ "glance": [
+  [
+   "Countries",
+   "Norway (Svalbard), Greenland"
+  ],
+  [
+   "Main towns",
+   "Longyearbyen, Nuuk, Ilulissat"
+  ],
+  [
+   "Airports",
+   "Longyearbyen (LYR), Nuuk (GOH)"
+  ],
+  [
+   "To Longyearbyen",
+   "About 3 hours by air from Oslo"
+  ],
+  [
+   "Best for",
+   "Wildlife, photography, expeditions"
+  ],
+  [
+   "Ideal stay",
+   "8–14 nights"
+  ],
+  [
+   "Pair with",
+   "Norway, Iceland, Copenhagen"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Longyearbyen",
+   "text": "Svalbard's main town and expedition gateway, a former coal-mining settlement with the Svalbard Museum, the North Pole Expedition Museum and good restaurants for a town of its size.",
+   "photo": "photo-1766699622488-5a8f75452250"
+  },
+  {
+   "name": "Northwest Spitsbergen",
+   "text": "Glacier-filled fjords such as Krossfjorden and Magdalenefjorden, the research village of Ny-Ålesund and seabird cliffs alive with little auks and kittiwakes.",
+   "photo": "photo-1707670384653-3842e8918cd4"
+  },
+  {
+   "name": "Nordaustlandet & the pack ice",
+   "text": "Svalbard's remote northeast, where the Austfonna ice cap meets the sea in a long wall of ice and ships search the pack ice for polar bears and walrus.",
+   "photo": "photo-1695367649478-4ec0ac45cc51"
+  },
+  {
+   "name": "Ilulissat & Disko Bay",
+   "text": "The UNESCO-listed Ilulissat Icefjord, fed by one of the world's fastest-moving glaciers, fills Disko Bay with enormous icebergs. Humpback whales feed here in summer.",
+   "photo": "photo-1517865474025-d923a5d95172"
+  },
+  {
+   "name": "Nuuk & West Greenland",
+   "text": "Greenland's small, lively capital, home to the national museum, fjord trips and whale watching, plus colorful settlements up the west coast.",
+   "photo": "photo-1537267013710-d7b37fa331b3"
+  },
+  {
+   "name": "East Greenland & Scoresby Sund",
+   "text": "The world's largest fjord system, with towering icebergs, basalt cliffs, musk oxen and the remote settlement of Ittoqqortoormiit, reached mainly by expedition ship.",
+   "photo": "photo-1705830667500-07dd6a10db19"
+  }
+ ],
+ "when_intro": "The expedition season runs from about late May to September, under the midnight sun. Winter brings the polar night and the northern lights, with snowmobile and dog-sled trips in late winter and spring.",
+ "seasons": [
+  {
+   "months": "Jun – Jul",
+   "title": "Midnight sun",
+   "text": "Sea ice is still breaking up, giving the best chance of polar bears in Svalbard, with 24-hour daylight and nesting seabirds."
+  },
+  {
+   "months": "Aug – Sep",
+   "title": "Greenland season",
+   "text": "The most open water for reaching East Greenland and Scoresby Sund, autumn colors on the tundra and the first dark nights for the northern lights."
+  },
+  {
+   "months": "Oct – Feb",
+   "title": "Polar night",
+   "text": "Dark months for the northern lights, from a Longyearbyen or Ilulissat hotel. Very cold and few ships."
+  },
+  {
+   "months": "Mar – May",
+   "title": "Spring light",
+   "text": "Snowmobile and dog-sled expeditions across frozen Svalbard and Greenland, with returning daylight and snowy landscapes."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "10 nights",
+   "title": "Svalbard circumnavigation",
+   "photo": "photo-1629206881868-cb28914973d9",
+   "days": [
+    [
+     "Nights 1–2",
+     "Oslo, then fly to Longyearbyen"
+    ],
+    [
+     "Nights 3–9",
+     "Expedition ship around Svalbard: northwest fjords, Ny-Ålesund, the pack ice and Nordaustlandet"
+    ],
+    [
+     "Night 10",
+     "Back in Longyearbyen, then fly home through Oslo"
+    ]
+   ],
+   "points": [
+    [
+     59.9139,
+     10.7522,
+     "Oslo"
+    ],
+    [
+     78.2232,
+     15.6267,
+     "Longyearbyen"
+    ],
+    [
+     78.925,
+     11.922,
+     "Ny-Ålesund"
+    ],
+    [
+     79.56,
+     11.0,
+     "Magdalenefjorden"
+    ],
+    [
+     79.588,
+     18.472,
+     "Alkefjellet"
+    ]
+   ]
+  },
+  {
+   "nights": "8 nights",
+   "title": "Ilulissat & Disko Bay",
+   "photo": "photo-1768927160751-f0f1e3c75671",
+   "days": [
+    [
+     "Nights 1–2",
+     "Nuuk: the national museum and a fjord cruise"
+    ],
+    [
+     "Nights 3–6",
+     "Fly to Ilulissat: the Icefjord trails, a midnight iceberg cruise and a whale-watching trip"
+    ],
+    [
+     "Nights 7–8",
+     "Ilimanaq across the bay for a quiet lodge stay"
+    ]
+   ],
+   "points": [
+    [
+     64.1814,
+     -51.6941,
+     "Nuuk"
+    ],
+    [
+     69.2198,
+     -51.0986,
+     "Ilulissat"
+    ],
+    [
+     69.08,
+     -51.112,
+     "Ilimanaq"
+    ]
+   ]
+  },
+  {
+   "nights": "14 nights",
+   "title": "Svalbard to Greenland by ship",
+   "photo": "photo-1768943555081-fa5802db470a",
+   "days": [
+    [
+     "Nights 1–2",
+     "Longyearbyen"
+    ],
+    [
+     "Nights 3–12",
+     "Expedition voyage across the Greenland Sea to Scoresby Sund and the east coast"
+    ],
+    [
+     "",
+     "Option: finish with a few nights in Reykjavik and Iceland's south coast"
+    ]
+   ],
+   "points": [
+    [
+     78.2232,
+     15.6267,
+     "Longyearbyen"
+    ],
+    [
+     70.485,
+     -21.967,
+     "Scoresby Sund"
+    ],
+    [
+     64.1466,
+     -21.9426,
+     "Reykjavik"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Funken Lodge",
+   "text": "Longyearbyen's finest hotel, a boutique lodge above town with warm Nordic design, a serious wine cellar and views over the valley."
+  },
+  {
+   "name": "Hotel Arctic",
+   "text": "Ilulissat's leading hotel, on a rise overlooking Disko Bay and the icebergs, with a well-regarded restaurant and aluminum igloo cabins."
+  },
+  {
+   "name": "Ilimanaq Lodge",
+   "text": "Cabins set along the shore of a tiny settlement across from Ilulissat, with floor-to-ceiling views of passing icebergs."
+  }
+ ],
+ "ports": [
+  "Longyearbyen",
+  "Ny-Ålesund",
+  "Ny-Alesund",
+  "Ilulissat",
+  "Nuuk",
+  "Kangerlussuaq",
+  "Qaqortoq"
+ ],
+ "cruise_name": "Svalbard & Greenland",
+ "cruise_intro": "Expedition lines such as Ponant, Lindblad, HX, Quark and Silversea sail from Longyearbyen, Kangerlussuaq and Reykjavik each summer, landing by Zodiac.",
+ "faq": [
+  [
+   "When is the best time to visit Svalbard and Greenland?",
+   "Expedition cruises run from about late May to September. June and July offer the best polar bear sightings in Svalbard, while August and September are best for East Greenland's fjords. Winter is for the northern lights and spring for dog sledding."
+  ],
+  [
+   "How do I get to Svalbard and Greenland from the US?",
+   "Fly to Oslo, then on to Longyearbyen in about three hours. For Greenland, Air Greenland flies from Copenhagen, Icelandair from Reykjavik, and United has flown a seasonal summer nonstop from Newark to Nuuk."
+  ],
+  [
+   "Will I see polar bears?",
+   "In Svalbard, sightings are likely on a longer circumnavigation that reaches the pack ice, though never guaranteed. Expedition teams keep a safe distance, often watching from Zodiacs or the ship."
+  ]
+ ],
+ "photo_credits": [
+  "jacek24",
+  "gunnarridder",
+  "sergiopereez",
+  "trolf",
+  "anniespratt",
+  "nickruss",
+  "lloydwoodham"
+ ]
+}

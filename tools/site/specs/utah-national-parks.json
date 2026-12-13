@@ -1,0 +1,64 @@
+{
+  "slug": "utah-national-parks",
+  "name": "Utah's National Parks",
+  "short": "Utah's parks",
+  "eyebrow": "Utah, USA",
+  "country": "United States",
+  "region": "The Americas",
+  "map": {"countries": ["United States of America"], "lat": 37.8, "lng": -111.0},
+  "title": "Utah National Parks Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan Utah's national parks: Zion, Bryce Canyon, Capitol Reef, Arches, Canyonlands and Lake Powell, the best seasons, sample road trips and luxury desert stays.",
+  "og_description": "Red-rock canyons, hoodoos and arches across Utah's five national parks.",
+  "ld_description": "Southern Utah is home to five national parks, Zion, Bryce Canyon, Capitol Reef, Arches and Canyonlands, plus Lake Powell on the Arizona border.",
+  "attractions": ["Zion National Park", "Bryce Canyon National Park", "Arches National Park", "Canyonlands National Park", "Lake Powell"],
+  "hero": "photo-1524274165673-750e79bf7e2e",
+  "lede": "Slot canyons, hoodoo amphitheaters and stone arches across five national parks, with some of the most striking desert hotels in the country.",
+  "about": [
+    "Southern Utah holds five national parks within a day's drive of each other, often called the Mighty Five. Zion has towering sandstone walls and the Virgin River, Bryce Canyon an amphitheater of orange hoodoos, Capitol Reef a long wrinkle in the earth with old orchards, and Arches and Canyonlands, both near Moab, the arches, mesas and river canyons of the Colorado Plateau. On the Arizona border, Lake Powell and the slot canyons around Page round out the region.",
+    "It suits active couples, families with kids old enough to hike, and photographers, and it works as a road trip or as a slower stay at one standout desert resort. It pairs naturally with Las Vegas, the Grand Canyon and Sedona."
+  ],
+  "tips": [
+    "Start hikes at first light in Zion and Arches: the light is best, the trails are quieter and you avoid the afternoon heat.",
+    "Apply early for permits where they apply, such as the Angels Landing lottery in Zion, and check whether Arches is running timed-entry reservations for your dates.",
+    "Drive Scenic Byway 12 between Bryce Canyon and Capitol Reef instead of the interstate; it is one of the most beautiful roads in the West."
+  ],
+  "glance": [["State", "Utah"], ["Gateway towns", "Springdale, Moab"], ["Airports", "Las Vegas (LAS), Salt Lake City (SLC)"], ["Zion from Las Vegas", "About 2.5 hours by car"], ["Best for", "Hiking, families, photography"], ["Ideal stay", "5–10 nights"], ["Pair with", "Las Vegas, Grand Canyon, Sedona"]],
+  "regions": [
+    {"name": "Zion", "text": "Sheer canyon walls above the Virgin River. Hike The Narrows through the river itself or the Emerald Pools, and ride the park shuttle along Zion Canyon Scenic Drive in the busy months.", "photo": "photo-1443632864897-14973fa006cf"},
+    {"name": "Bryce Canyon", "text": "Thousands of orange hoodoos in natural amphitheaters, best at sunrise from Sunrise or Sunset Point. The Navajo Loop and Queen's Garden trail takes you down among them.", "photo": "photo-1765871321366-c2b86bd243b0"},
+    {"name": "Capitol Reef & Scenic Byway 12", "text": "The quietest of the five parks, with petroglyphs, historic Fruita orchards and canyon drives. Scenic Byway 12 links it to Bryce through Escalante country.", "photo": "photo-1638529243620-abfc7d2e07d8"},
+    {"name": "Arches & Moab", "text": "More than 2,000 natural stone arches, including Delicate Arch at sunset. Moab is the base for river trips, off-road tours and dinners after the park.", "photo": "photo-1763793927737-4773ecd0f29f"},
+    {"name": "Canyonlands", "text": "Vast canyons carved by the Colorado and Green rivers. The Island in the Sky district has Mesa Arch at sunrise, and neighboring Dead Horse Point State Park has the classic overlook.", "photo": "photo-1718820284026-2e75f68fe2ca"},
+    {"name": "Lake Powell & Amangiri", "text": "Turquoise water among red cliffs on the Utah-Arizona border, with boat trips to Rainbow Bridge, Antelope Canyon and Horseshoe Bend near Page, and Amangiri in the desert nearby.", "photo": "photo-1675706454474-c9656706f039"}
+  ],
+  "when_intro": "Spring and fall are ideal. Summer is very hot in Zion and Moab, while winter brings snow to Bryce and empty trails elsewhere.",
+  "seasons": [
+    {"months": "Mar – May", "title": "Spring", "text": "Mild days for hiking and running rivers. Spring break and late spring are busy, so book hotels and permits early."},
+    {"months": "Jun – Aug", "title": "Summer heat", "text": "Zion and Moab often reach 100°F, with afternoon storms in late summer. Bryce, at around 8,000 feet, stays pleasant."},
+    {"months": "Sep – Oct", "title": "Best of the year", "text": "Warm days, cool nights and golden cottonwoods. The most popular time for good reason."},
+    {"months": "Nov – Feb", "title": "Quiet winter", "text": "Snow on Bryce's hoodoos and few visitors anywhere. Some roads and trails close, and nights are cold."}
+  ],
+  "itineraries": [
+    {"nights": "5 nights", "title": "Zion & Bryce essentials", "photo": "photo-1541369365036-f89621243703",
+     "days": [["Day 1", "Fly into Las Vegas, drive about 2.5 hours to Zion"], ["Days 2–3", "Zion: The Narrows, Emerald Pools, a guided canyon hike"], ["Day 4", "Drive to Bryce Canyon, sunset at the rim"], ["Day 5", "Sunrise hike among the hoodoos, then return toward Las Vegas"]],
+     "points": [[36.1699, -115.1398, "Las Vegas"], [37.1889, -112.9986, "Zion"], [37.6283, -112.1677, "Bryce Canyon"]]},
+    {"nights": "7 nights", "title": "Canyon country & Amangiri", "photo": "photo-1758533969065-64f336c7e667",
+     "days": [["Nights 1–2", "Zion"], ["Night 3", "Bryce Canyon"], ["Nights 4–7", "Amangiri: slot canyons, Lake Powell by boat, Horseshoe Bend, spa days"], ["", "Fly home via Page or drive back to Las Vegas"]],
+     "points": [[36.1699, -115.1398, "Las Vegas"], [37.1889, -112.9986, "Zion"], [37.6283, -112.1677, "Bryce Canyon"], [37.0157, -111.6127, "Amangiri"]]},
+    {"nights": "10 nights", "title": "Utah's Mighty Five", "photo": "photo-1785300168599-862002d3a7f2",
+     "days": [["Nights 1–3", "Zion"], ["Night 4", "Bryce Canyon"], ["Night 5", "Capitol Reef, via Scenic Byway 12"], ["Nights 6–10", "Moab for Arches, Canyonlands and a Colorado River trip"], ["", "Fly home from Salt Lake City, about four hours north"]],
+     "points": [[37.1889, -112.9986, "Zion"], [37.6283, -112.1677, "Bryce Canyon"], [38.2836, -111.2471, "Capitol Reef"], [38.7331, -109.5925, "Arches"], [38.4597, -109.8210, "Canyonlands"]]}
+  ],
+  "hotels": [
+    {"name": "Amangiri", "text": "A minimalist desert sanctuary of stone and concrete set into the canyons near Lake Powell, with a pool built around a rock outcrop."},
+    {"name": "Camp Sarika by Amangiri", "text": "Amangiri's tented pavilions, each with a private plunge pool and wide views across the desert plateau."},
+    {"name": "Sorrel River Ranch Resort & Spa", "text": "A riverside ranch resort on the Colorado River outside Moab, surrounded by red-rock cliffs and close to Arches."}
+  ],
+  "ports": [],
+  "faq": [
+    ["When is the best time to visit Utah's national parks?", "April to May and September to October, when days are warm and nights cool. Summer is very hot at lower elevations, and winter brings snow to Bryce Canyon."],
+    ["How do I get to Utah's national parks?", "Fly into Las Vegas for Zion and Bryce, about two and a half hours to Zion by car, or Salt Lake City for Moab, Arches and Canyonlands. Page, Arizona, is the closest airport to Amangiri and Lake Powell."],
+    ["Can I see all five Utah national parks in one trip?", "Yes, in about ten nights. Start in Zion, continue to Bryce and Capitol Reef on Scenic Byway 12, and finish in Moab for Arches and Canyonlands."]
+  ],
+  "photo_credits": ["thekaranchawla", "dearjamie", "robshumski", "mariolagr", "samuelqyx", "sleepless_explorer", "ema_90", "feeltoep", "ramaccess", "bmeliti"]
+}

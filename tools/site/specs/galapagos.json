@@ -1,0 +1,66 @@
+{
+  "slug": "galapagos",
+  "name": "Galápagos & Ecuador",
+  "short": "Galápagos",
+  "eyebrow": "Ecuador",
+  "country": "Ecuador",
+  "region": "The Americas",
+  "map": {"countries": ["Ecuador"], "lat": -0.7433, "lng": -90.3133},
+  "title": "Galápagos Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan a Galápagos trip: small-ship cruises or lodges, Santa Cruz, Isabela and Española, Quito and the cloud forest, the best months to go and top hotels.",
+  "og_description": "Fearless wildlife on volcanic islands, plus colonial Quito and the Andes.",
+  "ld_description": "The Galápagos Islands are a volcanic archipelago belonging to Ecuador, about 600 miles off the mainland, famous for wildlife found nowhere else and for inspiring Charles Darwin.",
+  "attractions": ["Charles Darwin Research Station", "Kicker Rock", "Bartolomé Island", "Española Island", "Quito's Historic Center"],
+  "hero": "photo-1706957614198-8d2e5f0ed6ea",
+  "lede": "Sea lions on the beach, giant tortoises in the highlands and boobies that barely look up as you pass, on islands that still feel like a living field trip.",
+  "about": [
+    "The Galápagos are a chain of volcanic islands about 600 miles off the coast of Ecuador, straddling the equator. Isolation produced wildlife found nowhere else, from giant tortoises and marine iguanas to flightless cormorants, and because the animals have little fear of people, encounters are remarkably close. Most of the archipelago is a national park, and visits to its landing sites are made with certified naturalist guides. You can explore by small expedition ship, which reaches the more remote islands, or from a land-based lodge with day trips by boat.",
+    "It suits curious families, nature lovers, photographers and snorkelers, and it's a once-in-a-lifetime trip for many. Every itinerary passes through mainland Ecuador, so it pairs naturally with colonial Quito, the Andes and the cloud forest, or with Machu Picchu in Peru."
+  ],
+  "tips": [
+    "Choose a small ship of 100 guests or fewer and look closely at the route: the outer islands such as Española and Genovesa hold some of the best wildlife.",
+    "Spend at least two nights in Quito before flying to the islands; it helps with the altitude and gives you a buffer for the flight.",
+    "Pack a shorty wetsuit or plan to rent one: the water is cool from June to November, and snorkeling is half the experience."
+  ],
+  "glance": [["Country", "Ecuador"], ["Main town", "Puerto Ayora (Santa Cruz)"], ["Airports", "Baltra (GPS), San Cristóbal (SCY)"], ["From Quito", "About 3 hours by air via Guayaquil"], ["Best for", "Wildlife, families, snorkeling"], ["Ideal stay", "7–11 nights including Quito"], ["Pair with", "Quito, the cloud forest, Machu Picchu"]],
+  "regions": [
+    {"name": "Santa Cruz & the highlands", "text": "The central hub, with the town of Puerto Ayora and the Charles Darwin Research Station. In the green highlands, giant tortoises roam free on private reserves and you can walk through lava tubes.", "photo": "photo-1780371966957-4bf368033f87"},
+    {"name": "San Cristóbal", "text": "The easternmost inhabited island, with a sea lion colony on the town waterfront and Kicker Rock offshore, a classic snorkel with sea turtles and rays.", "photo": "photo-1709053927514-35877fa158ee"},
+    {"name": "Isabela & Fernandina", "text": "The young, volcanic west: Isabela's huge calderas and flamingo lagoons, and Fernandina's lava fields covered in marine iguanas. Penguins and flightless cormorants live in these cooler waters.", "photo": "photo-1762067642399-814b744d5fcc"},
+    {"name": "Española & Genovesa", "text": "Outer islands reached only by ship: Española for nesting waved albatross and blue-footed boobies, Genovesa for frigatebirds, red-footed boobies and great seabird colonies.", "photo": "photo-1523949543713-a9731aa90d72"},
+    {"name": "Quito", "text": "Ecuador's capital, high in the Andes, with one of the best-preserved colonial centers in Latin America, a UNESCO World Heritage Site, and gilded churches like La Compañía.", "photo": "photo-1628004581461-13dd6f81ed07"},
+    {"name": "The Andes & the cloud forest", "text": "Snowcapped volcanoes such as Cotopaxi south of Quito, and the misty, bird-rich cloud forest to the northwest, home to Mashpi Lodge.", "photo": "photo-1606591808963-8fc3c63fa6a2"}
+  ],
+  "when_intro": "The Galápagos are a year-round destination. The question is what you want: calmer, warmer water or cooler seas with richer marine life.",
+  "seasons": [
+    {"months": "Dec – Feb", "title": "Warm season begins", "text": "Warmer water and calmer seas, the islands turn green and sea turtles start nesting. Holiday departures sell out early."},
+    {"months": "Mar – May", "title": "Calmest seas", "text": "Warm, sunny days with brief showers, the best snorkeling visibility and waved albatross returning to Española in April."},
+    {"months": "Jun – Aug", "title": "Cool & lively", "text": "The cool Humboldt Current brings misty skies, rougher seas and abundant marine life. Blue-footed booby courtship is in full swing, and it's a popular family season."},
+    {"months": "Sep – Nov", "title": "Cool season", "text": "Cool water and plenty of wildlife activity, with sea lion pups on the beaches. Quieter outside US holidays."}
+  ],
+  "itineraries": [
+    {"nights": "7 nights", "title": "Quito & a Galápagos cruise", "photo": "photo-1595517930215-d2778a56ac93",
+     "days": [["Nights 1–2", "Quito: the historic center and the Mitad del Mundo"], ["Day 3", "Fly to Baltra and board a small expedition ship"], ["Nights 3–6", "Four nights at sea: Santa Cruz, Bartolomé and the central islands"], ["Night 7", "Back to Guayaquil or Quito"]],
+     "points": [[-0.2203, -78.5126, "Quito"], [-0.4538, -90.2659, "Baltra"], [-0.2830, -90.5500, "Bartolomé"], [-0.7433, -90.3133, "Puerto Ayora"]]},
+    {"nights": "9 nights", "title": "Galápagos by land", "photo": "photo-1509747129352-c4244f0b9bf9",
+     "days": [["Nights 1–2", "Quito"], ["Nights 3–6", "Santa Cruz highlands lodge, with day boats to nearby islands"], ["Nights 7–8", "Isabela: Sierra Negra volcano, penguins and lava tunnels"], ["Night 9", "Fly home via Guayaquil"]],
+     "points": [[-0.2203, -78.5126, "Quito"], [-0.7433, -90.3133, "Santa Cruz"], [-0.9560, -90.9670, "Isabela"], [-2.1710, -79.9224, "Guayaquil"]]},
+    {"nights": "11–12 nights", "title": "Andes, cloud forest & islands", "photo": "photo-1641312960722-368313c42d10",
+     "days": [["Nights 1–2", "Quito"], ["Nights 3–4", "Mashpi Lodge in the cloud forest"], ["Nights 5–11", "A week-long small-ship cruise, including Española or Genovesa"], ["", "Option: add Cotopaxi and an Andean hacienda, or Machu Picchu in Peru"]],
+     "points": [[-0.2203, -78.5126, "Quito"], [0.1660, -78.8710, "Mashpi"], [-0.9017, -89.6100, "San Cristóbal"], [-1.3700, -89.7400, "Española"], [-0.3200, -89.9600, "Genovesa"]]}
+  ],
+  "hotels": [
+    {"name": "Pikaia Lodge", "text": "A modern eco-lodge on the rim of an extinct volcanic crater in the Santa Cruz highlands, with its own yacht for island day trips."},
+    {"name": "Casa Gangotena", "text": "A restored mansion on Plaza San Francisco in Quito's old town, with a rooftop terrace over the domes and plazas."},
+    {"name": "Mashpi Lodge", "text": "A glass-walled lodge deep in a private cloud-forest reserve northwest of Quito, with guided walks, waterfalls and an aerial 'Dragonfly' gondola."}
+  ],
+  "ports": ["Galapagos", "Baltra", "Puerto Ayora"],
+  "cruise_name": "the Galápagos",
+  "cruise_intro": "Small expedition ships are the classic way to see the islands, sailing between landing sites at night so each day starts somewhere new.",
+  "faq": [
+    ["When is the best time to visit the Galápagos?", "Any time of year. December to May brings warmer water, calmer seas and green landscapes; June to November is cooler and rougher, with more marine life and active seabird colonies. The best time depends on the wildlife you want to see and how you handle the sea."],
+    ["Is a cruise or a land-based trip better?", "A small expedition ship reaches the outer islands and covers more ground, with naturalists on board. A land-based stay suits families, travelers prone to seasickness and those who want more comfort, using day boats to visit nearby islands. Some trips combine the two."],
+    ["How do I get to the Galápagos?", "Fly to Quito or Guayaquil on the mainland, with nonstops from Miami and other US gateways, then take a domestic flight to Baltra or San Cristóbal, about two hours from Guayaquil. Most travelers spend a night or two in Quito or Guayaquil on the way."]
+  ],
+  "photo_credits": ["ruusa", "probablyrobin", "red_dot_nick", "igalness", "andy_brunner", "kiyoshi_jpg", "jaimedantas", "amyperez", "dustinhaney", "jorgeoandres"]
+}

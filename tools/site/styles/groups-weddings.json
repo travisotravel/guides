@@ -1,0 +1,230 @@
+{
+ "slug": "groups-weddings",
+ "name": "Groups & destination weddings",
+ "short": "group trips and weddings",
+ "h1": "Groups & destination weddings",
+ "title": "Group Travel & Destination Weddings | Traviso Travel",
+ "meta_description": "How Traviso Travel plans group trips and destination weddings: room blocks, guest bookings and payments, villas and resorts, transfers and on-trip support.",
+ "card": "Room blocks, guest bookings, transfers and welcome dinners, coordinated so you can enjoy your own event.",
+ "hero": "photo-1758810744028-689670b0877c",
+ "lede": "A destination wedding or group trip has a lot of moving parts. Traviso handles the guests, rooms, payments and transfers, so the hosts can be guests too.",
+ "intro_heading": "Group trips and weddings, without the spreadsheet",
+ "intro": [
+  "Traviso plans trips for groups of friends, extended families, milestone celebrations and destination weddings, from a long weekend for twelve to a full wedding week at a Tuscan estate. The work starts with the host: the vision, the budget range, the guest list and how much of the trip guests pay for themselves.",
+  "From there Ryan sources the right setting, whether that is a resort with a negotiated room block, a private villa estate, or a hotel buyout for a smaller group, and works alongside your wedding planner or venue coordinator on the travel side. Each guest gets help booking their own room and flights, with clear deadlines and one place to ask questions.",
+  "This is where an advisor makes the biggest difference. Room-block contracts, attrition clauses, deposit schedules, airport transfers for dozens of arrivals and guests who want to add a few nights before or after are all handled for you, and tracked so nothing slips."
+ ],
+ "tips": [
+  "For weddings, secure the venue and room block 12 to 18 months out; popular Italian and Mexican venues book a year or more ahead for May, June and September.",
+  "Read the room-block contract for attrition terms before signing, and set the guest booking deadline well before the hotel's release date.",
+  "Plan one shared welcome event and one farewell, then leave the days in between open so guests can explore on their own."
+ ],
+ "perks": [
+  "Fora Reserve hotel perks where available, such as upgrades when available, daily breakfast and a hotel credit (perks vary by property)",
+  "Room-block and villa sourcing, with contract terms reviewed before you sign",
+  "Booking help for every guest, plus tracking of rooms, deposits and final payments",
+  "Group airport transfers, welcome dinners, excursions and pre- or post-trip extensions",
+  "One point of contact for the hosts and a clear channel for guests' questions",
+  "Help before and during the trip, working alongside your wedding planner or venue"
+ ],
+ "how_intro": "A clear process for the hosts and an easy one for guests.",
+ "how": [
+  {
+   "title": "Vision and budget",
+   "text": "We talk through the occasion, the guest count, dates, the budget range and who pays for what, then shortlist destinations and venues that fit."
+  },
+  {
+   "title": "Venue and rooms",
+   "text": "Ryan sources resorts, villa estates or hotel blocks, compares the terms and secures the space once you choose."
+  },
+  {
+   "title": "Guest bookings",
+   "text": "Guests get a simple booking path and deadlines; Ryan books their rooms and flights, tracks payments and handles extensions."
+  },
+  {
+   "title": "Arrival to farewell",
+   "text": "Transfers, group dinners and excursions are scheduled, and Ryan stays on hand through the trip for changes and late arrivals."
+  }
+ ],
+ "where_heading": "Where groups gather",
+ "where_intro": "Villa estates, beach resorts with room to spread out, and places with easy flights for guests.",
+ "destinations": [
+  "tuscany",
+  "mexico",
+  "portugal",
+  "greek-islands",
+  "amalfi-coast",
+  "caribbean",
+  "lake-como",
+  "puglia"
+ ],
+ "itin_heading": "Sample group and wedding itineraries",
+ "itineraries": [
+  {
+   "nights": "7 nights",
+   "title": "A Tuscan wedding week",
+   "photo": "photo-1619387897882-56cedf760e42",
+   "days": [
+    [
+     "Nights 1–2",
+     "Guests arrive via Florence; welcome aperitivo at the estate"
+    ],
+    [
+     "Nights 3–4",
+     "Optional group day trips: Siena, a Brunello tasting in Montalcino, a cooking class"
+    ],
+    [
+     "Night 5",
+     "Wedding day at the estate, with a vineyard ceremony and dinner under the stars"
+    ],
+    [
+     "Nights 6–7",
+     "Farewell brunch, then guests extend to Florence, Rome or the coast"
+    ]
+   ],
+   "points": [
+    [
+     43.7696,
+     11.2558,
+     "Florence"
+    ],
+    [
+     43.3188,
+     11.3308,
+     "Siena"
+    ],
+    [
+     43.0586,
+     11.4892,
+     "Montalcino"
+    ],
+    [
+     43.0766,
+     11.6787,
+     "Pienza"
+    ]
+   ]
+  },
+  {
+   "nights": "5 nights",
+   "title": "Los Cabos celebration weekend",
+   "photo": "photo-1562095241-8c6714fd4178",
+   "days": [
+    [
+     "Night 1",
+     "Arrivals into San José del Cabo (SJD) and a sunset welcome party"
+    ],
+    [
+     "Night 2",
+     "A private yacht to El Arco and snorkeling in Santa María Bay"
+    ],
+    [
+     "Night 3",
+     "The main event on the beach, followed by dinner and dancing"
+    ],
+    [
+     "Nights 4–5",
+     "Spa and pool time, an optional day trip to Todos Santos, then farewell brunch"
+    ]
+   ],
+   "points": [
+    [
+     23.0597,
+     -109.6967,
+     "San José del Cabo"
+    ],
+    [
+     22.933,
+     -109.825,
+     "Santa María Bay"
+    ],
+    [
+     22.8905,
+     -109.9167,
+     "Cabo San Lucas"
+    ],
+    [
+     23.4464,
+     -110.2265,
+     "Todos Santos"
+    ]
+   ]
+  },
+  {
+   "nights": "6 nights",
+   "title": "Porto & the Douro Valley with friends",
+   "photo": "photo-1638664370752-8188076afbab",
+   "days": [
+    [
+     "Nights 1–3",
+     "Porto: port lodge tastings in Gaia, a Ribeira dinner and a private walking tour"
+    ],
+    [
+     "Nights 4–6",
+     "Douro Valley: a private boat on the river, quinta lunches and a harvest experience in September"
+    ],
+    [
+     "",
+     "Option: finish with two nights in Lisbon"
+    ]
+   ],
+   "points": [
+    [
+     41.1579,
+     -8.6291,
+     "Porto"
+    ],
+    [
+     41.1364,
+     -7.815,
+     "Douro Valley"
+    ],
+    [
+     41.188,
+     -7.547,
+     "Pinhão"
+    ]
+   ]
+  }
+ ],
+ "hotels_heading": "Group and wedding settings to know",
+ "hotels": [
+  {
+   "name": "Rosewood Castiglion del Bosco",
+   "text": "A 5,000-acre estate in Montalcino with suites, private villas, a winery and a medieval chapel, suited to a full wedding week."
+  },
+  {
+   "name": "Montage Los Cabos",
+   "text": "A beachfront resort on swimmable Santa María Bay, with residences and lawns that work well for welcome parties and receptions."
+  },
+  {
+   "name": "Six Senses Douro Valley",
+   "text": "A restored 19th-century manor above the Douro with vineyard views, a large spa and space for group dinners."
+  }
+ ],
+ "faq": [
+  [
+   "How many guests do you need for a room block?",
+   "Hotels typically offer group terms from about eight to ten rooms. Smaller groups often do better with a private villa or by booking rooms individually with perks."
+  ],
+  [
+   "Do guests book through Traviso individually?",
+   "Yes. Each guest can book their own room and flights with Ryan, and pay for their own stay, while the hosts see one overview of who has booked."
+  ],
+  [
+   "Do you replace our wedding planner?",
+   "No. Traviso handles the travel side: rooms, guests, flights, transfers and group activities. Ryan works alongside your planner or the venue's events team, who run the event itself."
+  ],
+  [
+   "What happens if guests don't fill the room block?",
+   "That depends on the contract's attrition terms, which is why they are reviewed before signing and why guest deadlines are set well ahead of the hotel's release date."
+  ]
+ ],
+ "cta": "Ready to plan your group trip?",
+ "photo_credits": [
+  "Bruno Ngarukiye",
+  "Michael Kroul",
+  "Christopher Kuzman",
+  "Rach Sam"
+ ]
+}

@@ -1,0 +1,291 @@
+{
+  "slug": "montreal",
+  "name": "Montréal & Québec City",
+  "short": "Montréal",
+  "eyebrow": "Québec, Canada",
+  "country": "Canada",
+  "region": "The Americas",
+  "map": {
+    "countries": [
+      "Canada"
+    ],
+    "lat": 45.5017,
+    "lng": -73.5673
+  },
+  "title": "Montréal Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan Montréal and a Québec City side trip: Old Montréal, the Plateau, Mount Royal, festivals and food, with seasons, sample itineraries and the best hotels.",
+  "og_description": "French-speaking Montréal's food and festivals, with walled Québec City nearby.",
+  "ld_description": "Montréal is the largest city in the Canadian province of Québec, a French-speaking island city on the St. Lawrence River known for its old town, food and festivals.",
+  "attractions": [
+    "Notre-Dame Basilica",
+    "Old Montréal",
+    "Mount Royal Park",
+    "Jean-Talon Market",
+    "Château Frontenac"
+  ],
+  "hero": "photo-1786541846114-cbfd01f7803d",
+  "lede": "European charm a short flight from the East Coast: cobbled Old Montréal, a serious food scene and summer festivals, with walled Québec City three hours away.",
+  "about": [
+    "Montréal sits on an island in the St. Lawrence River, a French-speaking city with a 17th-century old town, a mountain park at its center and neighborhoods built for walking. It is one of North America's best food cities, from bagels and smoked meat to tasting menus, and summer brings a near-constant run of festivals. Québec City, about three hours northeast, has the only remaining fortified city walls north of Mexico and a UNESCO-listed old town.",
+    "It suits couples, food lovers and families looking for a European feel without the long flight. Montréal pairs naturally with Québec City, the Charlevoix region on the St. Lawrence, or a fall-foliage drive to Mont-Tremblant or the Eastern Townships."
+  ],
+  "tips": [
+    "Reserve the city's best-known tables, such as Toqué! and Joe Beef, several weeks ahead, especially in summer and on Grand Prix weekend.",
+    "See Notre-Dame Basilica twice: by day for the carved interior, and in the evening for the AURA light and sound show.",
+    "Take the train to Québec City rather than driving, and stay inside the walls so you can walk everywhere."
+  ],
+  "glance": [
+    [
+      "Country",
+      "Canada"
+    ],
+    [
+      "Main city",
+      "Montréal"
+    ],
+    [
+      "Airport",
+      "Montréal-Trudeau (YUL)"
+    ],
+    [
+      "From New York",
+      "About 1.5 hours by air"
+    ],
+    [
+      "Best for",
+      "Couples, food, festivals"
+    ],
+    [
+      "Ideal stay",
+      "3–7 nights"
+    ],
+    [
+      "Pair with",
+      "Québec City, Charlevoix, Mont-Tremblant"
+    ]
+  ],
+  "regions": [
+    {
+      "name": "Old Montréal",
+      "text": "Cobbled lanes, stone warehouses turned into boutique hotels and restaurants, and Notre-Dame Basilica on Place d'Armes. The most atmospheric place to stay.",
+      "photo": "photo-1767290444122-5230a7fefef7"
+    },
+    {
+      "name": "The Old Port & Parc Jean-Drapeau",
+      "text": "The riverfront promenade, with a Ferris wheel, the Montréal Science Centre and boat trips. Across the water, Parc Jean-Drapeau has the Biosphère and the Formula 1 circuit.",
+      "photo": "photo-1781563870962-9cab99da6060"
+    },
+    {
+      "name": "Downtown & the Golden Square Mile",
+      "text": "Sainte-Catherine Street shopping, the Montréal Museum of Fine Arts and the grand Victorian mansions of the Golden Square Mile. The underground city links much of it in winter.",
+      "photo": "photo-1470181942237-78ce33fec141"
+    },
+    {
+      "name": "The Plateau & Mile End",
+      "text": "Colorful row houses with outdoor staircases, cafés, boutiques and Montréal's famous bagel bakeries. Little Italy and Jean-Talon Market are just north.",
+      "photo": "photo-1576375801517-45814f908aa4"
+    },
+    {
+      "name": "Mount Royal",
+      "text": "The park designed by Frederick Law Olmsted, who also designed Central Park. Walk up to the Kondiaronk Belvedere for the city view, and visit Saint Joseph's Oratory on its slopes.",
+      "photo": "photo-1723921027116-c6bb4914a0fb"
+    },
+    {
+      "name": "Québec City",
+      "text": "About three hours away by car or train: the walled old town, the Château Frontenac above the river, and Petit-Champlain's shops below. Montmorency Falls and Île d'Orléans are close by.",
+      "photo": "photo-1764911866769-bc27bb312c6f"
+    }
+  ],
+  "when_intro": "Montréal has four real seasons. Summer and early fall are the most popular; winter is cold but festive, with the big winter carnivals.",
+  "seasons": [
+    {
+      "months": "Dec – Feb",
+      "title": "Winter festivals",
+      "text": "Snow, Christmas markets, Igloofest and MONTRÉAL EN LUMIÈRE, plus Québec City's Winter Carnival. Dress for serious cold."
+    },
+    {
+      "months": "Mar – May",
+      "title": "Spring thaw",
+      "text": "Sugar shack season for maple syrup in March and April, then terraces reopening in May. Quieter and good value."
+    },
+    {
+      "months": "Jun – Aug",
+      "title": "Festival summer",
+      "text": "The Canadian Grand Prix, the Montréal International Jazz Festival and Just for Laughs. Busy and lively; book early."
+    },
+    {
+      "months": "Sep – Nov",
+      "title": "Fall colors",
+      "text": "Mount Royal and the Laurentians turn red and gold from late September to mid-October. The St. Lawrence cruise season peaks."
+    }
+  ],
+  "itineraries": [
+    {
+      "nights": "3 nights",
+      "title": "Montréal long weekend",
+      "photo": "photo-1711015929328-9b301de36693",
+      "days": [
+        [
+          "Day 1",
+          "Arrive, walk Old Montréal, dinner in the old town"
+        ],
+        [
+          "Day 2",
+          "Notre-Dame Basilica, the Old Port, AURA show in the evening"
+        ],
+        [
+          "Day 3",
+          "Mount Royal, the Plateau, Mile End bagels and Jean-Talon Market"
+        ]
+      ],
+      "points": [
+        [
+          45.5045,
+          -73.5562,
+          "Old Montréal"
+        ],
+        [
+          45.5048,
+          -73.5877,
+          "Mount Royal"
+        ],
+        [
+          45.5236,
+          -73.5826,
+          "The Plateau"
+        ],
+        [
+          45.5363,
+          -73.6146,
+          "Jean-Talon Market"
+        ]
+      ]
+    },
+    {
+      "nights": "6 nights",
+      "title": "Montréal & Québec City",
+      "photo": "photo-1783456026561-1c8a6aa4e4ca",
+      "days": [
+        [
+          "Nights 1–3",
+          "Montréal: the long weekend above"
+        ],
+        [
+          "Nights 4–6",
+          "Train to Québec City: the walled old town, Montmorency Falls, Île d'Orléans"
+        ],
+        [
+          "",
+          "Option: fly home from Québec City (YQB)"
+        ]
+      ],
+      "points": [
+        [
+          45.5017,
+          -73.5673,
+          "Montréal"
+        ],
+        [
+          46.8122,
+          -71.205,
+          "Québec City"
+        ],
+        [
+          46.8906,
+          -71.1478,
+          "Montmorency Falls"
+        ]
+      ]
+    },
+    {
+      "nights": "9–10 nights",
+      "title": "Montréal, Québec City & Charlevoix",
+      "photo": "photo-1764911866779-eb31067c0e5f",
+      "days": [
+        [
+          "Nights 1–3",
+          "Montréal"
+        ],
+        [
+          "Nights 4–6",
+          "Québec City"
+        ],
+        [
+          "Nights 7–9",
+          "Charlevoix on the St. Lawrence: Baie-Saint-Paul galleries, farm-to-table food and summer whale-watching cruises from Baie-Sainte-Catherine"
+        ],
+        [
+          "",
+          "Optional: swap Charlevoix for Mont-Tremblant in fall or winter"
+        ]
+      ],
+      "points": [
+        [
+          45.5017,
+          -73.5673,
+          "Montréal"
+        ],
+        [
+          46.8122,
+          -71.205,
+          "Québec City"
+        ],
+        [
+          47.4419,
+          -70.4985,
+          "Baie-Saint-Paul"
+        ],
+        [
+          47.6537,
+          -70.1529,
+          "La Malbaie"
+        ]
+      ]
+    }
+  ],
+  "hotels": [
+    {
+      "name": "The Ritz-Carlton, Montréal",
+      "text": "The 1912 grande dame of the Golden Square Mile, with a courtyard garden and a classic afternoon tea."
+    },
+    {
+      "name": "Four Seasons Hotel Montreal",
+      "text": "A contemporary hotel in the Golden Square Mile, connected to the Holt Renfrew Ogilvy department store, with a full spa."
+    },
+    {
+      "name": "Fairmont Le Château Frontenac",
+      "text": "Québec City's castle-like landmark above the St. Lawrence, the classic place to stay inside the old walls."
+    }
+  ],
+  "ports": [
+    "Montreal",
+    "Quebec City"
+  ],
+  "cruise_name": "Montréal & Québec City",
+  "cruise_intro": "Canada and New England cruises often begin or end in Montréal or Québec City, especially in the fall-foliage season.",
+  "faq": [
+    [
+      "When is the best time to visit Montréal?",
+      "June to early October is most popular, with festivals, terraces and fall colors in late September and early October. Winter is cold but festive, and a good time for Québec City's Winter Carnival."
+    ],
+    [
+      "How do I get from Montréal to Québec City?",
+      "VIA Rail trains take about three and a half hours between the two city centers, and the drive is about three hours. A private driver lets you stop along the way."
+    ],
+    [
+      "Do I need to speak French?",
+      "No. French is the official language and it's polite to start with \"Bonjour,\" but English is widely spoken in Montréal's hotels, restaurants and shops, and in Québec City's tourist areas."
+    ]
+  ],
+  "photo_credits": [
+    "giuliogabrieli",
+    "allizzieus",
+    "storybyphil",
+    "marcojodoin",
+    "bialons",
+    "thefenilpatel",
+    "shotfromdeep",
+    "filipephotographs",
+    "arpitamukh1"
+  ]
+}

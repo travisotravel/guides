@@ -1,0 +1,328 @@
+{
+  "slug": "austria",
+  "name": "Austria: Salzburg, Tyrol & the Alps",
+  "short": "Austria",
+  "eyebrow": "Austria",
+  "country": "Austria",
+  "region": "Europe",
+  "map": {
+    "countries": [
+      "Austria"
+    ],
+    "lat": 47.8095,
+    "lng": 13.055
+  },
+  "title": "Austria Travel Guide: Salzburg, Hallstatt, Tyrol & Hotels | Traviso",
+  "meta_description": "Plan Austria beyond Vienna: Salzburg, Hallstatt and the lakes, Innsbruck and Tyrol, ski resorts like Lech and Kitzbühel, the best time to go and top hotels.",
+  "og_description": "Mozart's Salzburg, alpine lakes and Tyrolean peaks, planned by Traviso.",
+  "ld_description": "Western Austria is an alpine region of lakes and mountains, home to Salzburg, the lakeside village of Hallstatt, Innsbruck and ski resorts such as Lech and Kitzbühel.",
+  "attractions": [
+    "Salzburg Old Town",
+    "Hallstatt",
+    "Hohensalzburg Fortress",
+    "Innsbruck's Golden Roof",
+    "Grossglockner High Alpine Road"
+  ],
+  "hero": "photo-1786260507956-c63171e68520",
+  "lede": "Mozart's baroque Salzburg, lake villages beneath limestone peaks and the high Alps of Tyrol, with some of Europe's most elegant skiing in winter.",
+  "about": [
+    "West of Vienna, Austria becomes a country of mountains and lakes. Salzburg, Mozart's birthplace, is a compact baroque city under a clifftop fortress, and an hour away the Salzkammergut's lakes include Hallstatt, Wolfgangsee and Fuschlsee. Farther west, Innsbruck is a real city ringed by peaks, and the Tyrol and Vorarlberg hold famous ski towns such as Kitzbühel, St. Anton and Lech.",
+    "It suits couples, families, music lovers and skiers, and it works in every season: lakes and hiking in summer, Christmas markets in December, powder from December to April. It pairs naturally with Vienna, Munich and Bavaria, the Swiss Alps or a Danube river cruise."
+  ],
+  "tips": [
+    "Visit Hallstatt early in the morning or stay overnight, after the day-trippers leave, and ride the funicular up to the Skywalk viewpoint above the village.",
+    "Book Salzburg Festival tickets and hotels as soon as the program is announced; summer festival weeks fill months ahead.",
+    "Ride the Nordkette cable car from central Innsbruck to over 2,000 meters for lunch with a view of the whole Inn Valley."
+  ],
+  "glance": [
+    [
+      "Country",
+      "Austria"
+    ],
+    [
+      "Main town",
+      "Salzburg"
+    ],
+    [
+      "Airports",
+      "Salzburg (SZG), Innsbruck (INN), Munich (MUC)"
+    ],
+    [
+      "From Munich",
+      "About 1.5–2 hours to Salzburg by train"
+    ],
+    [
+      "Best for",
+      "Couples, families, music, skiing"
+    ],
+    [
+      "Ideal stay",
+      "6–10 nights"
+    ],
+    [
+      "Pair with",
+      "Vienna, Munich, Switzerland"
+    ]
+  ],
+  "regions": [
+    {
+      "name": "Salzburg",
+      "text": "A UNESCO-listed baroque old town on the Salzach River, with the Hohensalzburg Fortress, Mozart's birthplace, the Mirabell Gardens and Sound of Music sites. Home to the Salzburg Festival every summer.",
+      "photo": "photo-1785739126002-40508d654e74"
+    },
+    {
+      "name": "Hallstatt & the Salzkammergut lakes",
+      "text": "Hallstatt's lakeside village and ancient salt mine, plus St. Wolfgang and the Schafberg cog railway on the Wolfgangsee and the quiet shores of Fuschlsee, all within about an hour of Salzburg.",
+      "photo": "photo-1666365860702-8e05048c4bab"
+    },
+    {
+      "name": "Innsbruck",
+      "text": "The Tyrolean capital, with the Golden Roof, the imperial Hofburg, Ambras Castle and cable cars from the center to the Nordkette. Swarovski Crystal Worlds is just outside town.",
+      "photo": "photo-1762440118272-538c4288368b"
+    },
+    {
+      "name": "Kitzbühel",
+      "text": "A medieval walled town turned chic ski resort, home of the Hahnenkamm downhill race each January, with good hiking, golf and lakes in summer.",
+      "photo": "photo-1700142571812-21097b1f635a"
+    },
+    {
+      "name": "Lech, Zürs & the Arlberg",
+      "text": "The cradle of alpine skiing and one of the most exclusive winter destinations in the Alps, part of the vast Ski Arlberg area with St. Anton. Quiet, upscale and snow-sure.",
+      "photo": "photo-1677709678853-4249ead4eac0"
+    },
+    {
+      "name": "The Wachau Valley",
+      "text": "A UNESCO-listed stretch of the Danube between Melk and Krems, with Melk's baroque abbey, Dürnstein's castle ruins, apricot orchards and Grüner Veltliner vineyards. A favorite river cruise stop.",
+      "photo": "photo-1794262692583-bb2b4b8e710e"
+    }
+  ],
+  "when_intro": "Austria is a true two-season destination: summer for lakes, hiking and festivals, winter for skiing and Christmas markets. Spring and autumn are quieter shoulder seasons, and some ski-resort hotels close between them.",
+  "seasons": [
+    {
+      "months": "Dec",
+      "title": "Christmas markets",
+      "text": "Salzburg's Christkindlmarkt, candlelit villages and the start of ski season. Festive and busy around the holidays."
+    },
+    {
+      "months": "Jan – Apr",
+      "title": "Ski season",
+      "text": "Peak skiing in Lech, St. Anton and Kitzbühel, with the Hahnenkamm races in January and long, sunny spring skiing into April at high resorts."
+    },
+    {
+      "months": "May – Jun",
+      "title": "Alpine spring",
+      "text": "Wildflowers, green valleys, waterfalls and fewer visitors; high mountain roads and huts open from late spring."
+    },
+    {
+      "months": "Jul – Aug",
+      "title": "Lakes & festivals",
+      "text": "Swimming in the lakes, hiking, the Grossglockner road and the Salzburg Festival. The busiest summer months."
+    },
+    {
+      "months": "Sep – Nov",
+      "title": "Golden autumn",
+      "text": "Harvest in the Wachau, autumn color and quiet lake towns. Many ski hotels close in October and November."
+    }
+  ],
+  "itineraries": [
+    {
+      "nights": "5 nights",
+      "title": "Salzburg & the lakes",
+      "photo": "photo-1786286672871-a5511f7b8319",
+      "days": [
+        [
+          "Day 1",
+          "Arrive in Salzburg, evening walk through the old town"
+        ],
+        [
+          "Day 2",
+          "Hohensalzburg Fortress, Mozart sites and a concert"
+        ],
+        [
+          "Day 3",
+          "Lake District: St. Wolfgang and the Schafberg railway"
+        ],
+        [
+          "Day 4",
+          "Hallstatt, the salt mine and the Skywalk"
+        ],
+        [
+          "Day 5",
+          "Sound of Music sites or Berchtesgaden's Eagle's Nest"
+        ]
+      ],
+      "points": [
+        [
+          47.8095,
+          13.055,
+          "Salzburg"
+        ],
+        [
+          47.7389,
+          13.4469,
+          "St. Wolfgang"
+        ],
+        [
+          47.5622,
+          13.6493,
+          "Hallstatt"
+        ]
+      ]
+    },
+    {
+      "nights": "8 nights",
+      "title": "Salzburg, Hallstatt & Tyrol",
+      "photo": "photo-1784471394927-e90ca9bc1c73",
+      "days": [
+        [
+          "Nights 1–3",
+          "Salzburg, with a day at the lakes"
+        ],
+        [
+          "Night 4",
+          "Hallstatt, overnight after the crowds leave"
+        ],
+        [
+          "Nights 5–6",
+          "Kitzbühel or the Zillertal for mountain hikes"
+        ],
+        [
+          "Nights 7–8",
+          "Innsbruck: Nordkette, Golden Roof, Swarovski Crystal Worlds"
+        ],
+        [
+          "",
+          "Option: drive the Grossglockner High Alpine Road in summer"
+        ]
+      ],
+      "points": [
+        [
+          47.8095,
+          13.055,
+          "Salzburg"
+        ],
+        [
+          47.5622,
+          13.6493,
+          "Hallstatt"
+        ],
+        [
+          47.4467,
+          12.3925,
+          "Kitzbühel"
+        ],
+        [
+          47.2692,
+          11.4041,
+          "Innsbruck"
+        ]
+      ]
+    },
+    {
+      "nights": "10–12 nights",
+      "title": "Danube to the Alps",
+      "photo": "photo-1757449576828-facbc52bc270",
+      "days": [
+        [
+          "Nights 1–2",
+          "The Wachau Valley: Melk Abbey, Dürnstein and wine tastings"
+        ],
+        [
+          "Nights 3–5",
+          "Salzburg and the lakes"
+        ],
+        [
+          "Nights 6–8",
+          "Innsbruck and Tyrol"
+        ],
+        [
+          "Nights 9–11",
+          "Lech am Arlberg for skiing in winter or hiking in summer, then on to Zurich"
+        ],
+        [
+          "",
+          "Option: start with a Danube river cruise from Passau"
+        ]
+      ],
+      "points": [
+        [
+          48.3714,
+          15.4148,
+          "Dürnstein"
+        ],
+        [
+          47.8095,
+          13.055,
+          "Salzburg"
+        ],
+        [
+          47.2692,
+          11.4041,
+          "Innsbruck"
+        ],
+        [
+          47.2083,
+          10.1417,
+          "Lech"
+        ],
+        [
+          47.3769,
+          8.5417,
+          "Zurich"
+        ]
+      ]
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Rosewood Schloss Fuschl",
+      "text": "A 15th-century hunting castle on the shore of the Fuschlsee, about 25 minutes from Salzburg, reimagined by Rosewood with a lakefront spa and serene lake views."
+    },
+    {
+      "name": "Hotel Sacher Salzburg",
+      "text": "Salzburg's classic grand hotel on the Salzach River, facing the old town and fortress, and sister to Vienna's Hotel Sacher, home of the famous Sacher-Torte."
+    },
+    {
+      "name": "Post Lech Arlberg",
+      "text": "A Relais & Châteaux chalet hotel in the heart of Lech, with family-run hospitality, a refined spa and ski-in access to the Arlberg."
+    }
+  ],
+  "ports": [
+    "Melk",
+    "Durnstein",
+    "Dürnstein",
+    "Krems",
+    "Linz",
+    "Grein",
+    "Spitz",
+    "Wachau"
+  ],
+  "cruise_name": "Austria's Danube",
+  "cruise_intro": "Danube river cruises sail through the Wachau Valley, calling at Melk, Dürnstein, Krems and Linz, with excursions from Linz to Salzburg.",
+  "faq": [
+    [
+      "When is the best time to visit Austria's Alps and lakes?",
+      "June through September is best for the lakes, hiking and the Salzburg Festival, while December through March is prime ski season. December adds Christmas markets in Salzburg and the mountain villages."
+    ],
+    [
+      "How do I get to Salzburg and Tyrol from the US?",
+      "Many travelers fly into Munich, about 1.5 to 2 hours from Salzburg by train, or connect to Salzburg or Innsbruck through a European hub. Vienna is about 2.5 hours from Salzburg by train, and Zurich is about 2 hours from the Arlberg."
+    ],
+    [
+      "Can I combine Salzburg with Vienna or a river cruise?",
+      "Yes. Vienna is an easy train ride away, Danube river cruises often include a Salzburg excursion from Linz, and Munich and the Bavarian Alps are just over the border."
+    ]
+  ],
+  "photo_credits": [
+    "chocolate_milk_denmark",
+    "mr_hell",
+    "alexciland",
+    "sinthu",
+    "kitzbuehel",
+    "tinorischawy",
+    "kojak78",
+    "traveleroohlala",
+    "alexander_kaufmann",
+    "scornpion"
+  ]
+}

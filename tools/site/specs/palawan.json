@@ -1,0 +1,66 @@
+{
+  "slug": "palawan",
+  "name": "Palawan, Philippines",
+  "short": "Palawan",
+  "eyebrow": "Philippines",
+  "country": "Philippines",
+  "region": "Asia & Pacific",
+  "map": {"countries": ["Philippines"], "lat": 10.4060, "lng": 119.1640},
+  "title": "Palawan Travel Guide: El Nido, Coron & Island Resorts | Traviso",
+  "meta_description": "Plan Palawan: El Nido's limestone lagoons, Coron's wreck dives and lakes, the Underground River and private-island resorts like Amanpulo, with seasons and itineraries.",
+  "og_description": "Limestone lagoons, shipwreck dives and private-island resorts in the western Philippines.",
+  "ld_description": "Palawan is a long island province in the western Philippines, known for the limestone islands of El Nido and Coron, the Puerto Princesa Underground River and its coral reefs.",
+  "attractions": ["Bacuit Bay, El Nido", "Kayangan Lake, Coron", "Puerto Princesa Subterranean River", "Tubbataha Reefs", "Nacpan Beach"],
+  "hero": "photo-1531761535209-180857e963b9",
+  "lede": "Sheer limestone islands, emerald lagoons you paddle into by kayak, World War II wrecks under clear water and some of Asia's most private island resorts.",
+  "about": [
+    "Palawan is the Philippines' long western island province, stretching about 280 miles between the South China Sea and the Sulu Sea. Its north holds the famous scenery: the karst islands and hidden lagoons of El Nido's Bacuit Bay, and the lakes and wrecks around Coron. Farther south, the Puerto Princesa Underground River flows through a cave system listed by UNESCO, and the remote Tubbataha Reefs are among the richest dive sites in the world.",
+    "It suits couples, honeymooners, divers and families who like days on the water. The best way to see it is from a private boat, with a resort that handles the logistics. Palawan pairs well with a few nights in Manila, a stay on Boracay or Siargao, or a trip on to Singapore or Bali."
+  ],
+  "tips": [
+    "Charter a private boat in El Nido and leave early, so you reach the Big Lagoon and Small Lagoon before the group tours arrive mid-morning.",
+    "In Coron, combine Kayangan Lake and Barracuda Lake with a snorkel or dive on the Japanese wrecks from 1944, many of which lie in shallow, clear water.",
+    "Fly between the islands where you can: the Manila to El Nido and Coron flights save hours over road and ferry transfers."
+  ],
+  "glance": [["Country", "Philippines"], ["Main town", "Puerto Princesa"], ["Airport", "El Nido (ENI), Busuanga (USU)"], ["From Manila", "About 1–1.5 hours by air"], ["Best for", "Islands, diving, honeymoons"], ["Ideal stay", "6–10 nights"], ["Pair with", "Manila, Siargao, Singapore"]],
+  "regions": [
+    {"name": "El Nido & Bacuit Bay", "text": "Dozens of limestone islands, lagoons and white-sand coves in a protected bay. Island-hopping and kayaking fill the days, with resorts on their own private islands.", "photo": "photo-1758782551890-a2729fb8beee"},
+    {"name": "Coron & Busuanga", "text": "Jagged karst cliffs, the clear freshwater Kayangan and Barracuda lakes, Twin Lagoon and a fleet of World War II shipwrecks that draws divers from around the world.", "photo": "photo-1637401637454-dc64f49a38ce"},
+    {"name": "Puerto Princesa & the Underground River", "text": "The provincial capital and gateway to the Puerto Princesa Subterranean River National Park, where boats paddle into a navigable underground river beneath limestone hills.", "photo": "photo-1593994603115-deaa40043bae"},
+    {"name": "Port Barton & San Vicente", "text": "A slower stretch of the west coast with quiet beaches, island-hopping and San Vicente's Long Beach, one of the longest white-sand beaches in the Philippines.", "photo": "photo-1567335991483-fc7088c63506"},
+    {"name": "Northern beaches", "text": "Nacpan Beach and the coast north of El Nido town, with long golden sands, coconut palms and surf, far quieter than the bay.", "photo": "photo-1695051702427-1c24ce3682e7"},
+    {"name": "Cuyo & the private islands", "text": "The Cuyo Islands in the Sulu Sea, home to Amanpulo on Pamalican Island, reached only by private flight from Manila.", "photo": "photo-1771533679967-1b6f3a10be02"}
+  ],
+  "when_intro": "The dry season, roughly November to May, is the time to go. The southwest monsoon brings rain, rough seas and typhoon risk from June to October.",
+  "seasons": [
+    {"months": "Dec – Feb", "title": "Dry & breezy", "text": "Sunny, slightly cooler days and calm seas on the east side. Holiday weeks book out early."},
+    {"months": "Mar – May", "title": "Hot & calm", "text": "The hottest, flattest-water months, ideal for snorkeling, diving and boat days. Tubbataha's short dive season runs from about mid-March to mid-June."},
+    {"months": "Jun – Sep", "title": "Wet season", "text": "Frequent rain, rougher seas and possible typhoons, with some boat tours cancelled. Some resorts close or offer quiet low-season stays."},
+    {"months": "Oct – Nov", "title": "Shoulder", "text": "Rain eases and seas settle as the dry season returns, with fewer visitors before the holidays."}
+  ],
+  "itineraries": [
+    {"nights": "5 nights", "title": "El Nido escape", "photo": "photo-1518509562904-e7ef99cdcc86",
+     "days": [["Day 1", "Fly Manila to El Nido, boat transfer to your island resort"], ["Day 2", "Private boat to the Big Lagoon, Small Lagoon and Secret Lagoon"], ["Day 3", "Kayaking, snorkeling and a beach picnic"], ["Day 4", "Nacpan Beach and the northern coast"], ["Day 5", "Spa morning and a sunset sail"]],
+     "points": [[14.5995, 120.9842, "Manila"], [11.1797, 119.3897, "El Nido"], [11.2930, 119.4380, "Nacpan Beach"]]},
+    {"nights": "8 nights", "title": "Coron & El Nido", "photo": "photo-1690462758002-d976200d4ada",
+     "days": [["Nights 1–3", "Coron: Kayangan Lake, Barracuda Lake, Twin Lagoon and wreck snorkeling"], ["Nights 4–8", "Boat or flight to El Nido for lagoons, beaches and island resort time"], ["", "Option: a private multi-day boat expedition between the two"]],
+     "points": [[12.0000, 120.2040, "Coron"], [11.1797, 119.3897, "El Nido"]]},
+    {"nights": "10–12 nights", "title": "Palawan in full", "photo": "photo-1583685173048-342a162bb888",
+     "days": [["Nights 1–2", "Puerto Princesa and the Underground River"], ["Nights 3–4", "Port Barton for quiet beaches and island-hopping"], ["Nights 5–8", "El Nido and Bacuit Bay"], ["Nights 9–11", "Fly to Manila, then a private flight to Amanpulo"]],
+     "points": [[9.7392, 118.7353, "Puerto Princesa"], [10.1925, 118.9265, "Underground River"], [10.4060, 119.1640, "Port Barton"], [11.1797, 119.3897, "El Nido"], [11.3600, 120.7275, "Amanpulo"]]}
+  ],
+  "hotels": [
+    {"name": "Amanpulo", "text": "Aman's private-island retreat on Pamalican, with casitas on a long white-sand beach, a house reef and its own flights from Manila."},
+    {"name": "El Nido Resorts Pangulasian Island", "text": "The most refined of El Nido's island resorts, with villas along a white-sand beach in Bacuit Bay and a strong focus on marine conservation."},
+    {"name": "El Nido Resorts Lagen Island", "text": "Overwater and forest rooms in a sheltered cove beneath limestone cliffs, a calm base for kayaking and lagoon trips."}
+  ],
+  "ports": ["Puerto Princesa", "El Nido", "Coron"],
+  "cruise_name": "Palawan",
+  "cruise_intro": "Small-ship and expedition voyages in the Philippines often call at Puerto Princesa, El Nido and Coron, anchoring off the islands for tender landings.",
+  "faq": [
+    ["When is the best time to visit Palawan?", "November to May is the dry season, with the calmest seas from March to May. June to October brings rain, rougher water and occasional typhoons."],
+    ["How do I get to Palawan from the US?", "Fly to Manila, then take a short domestic flight to El Nido, Busuanga for Coron, or Puerto Princesa. Amanpulo runs its own private flights from Manila."],
+    ["Can I combine El Nido and Coron?", "Yes. They're linked by a fast ferry of a few hours or by private boat, and many trips split their nights between the two before flying home from either end."]
+  ],
+  "photo_credits": ["zilch", "cjtagupa", "florian_delee", "junelmujar", "_extramile", "ggabella91", "mariovr", "jareddrice", "julesbss"]
+}

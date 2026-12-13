@@ -1,0 +1,66 @@
+{
+  "slug": "malta",
+  "name": "Malta & Gozo",
+  "short": "Malta",
+  "eyebrow": "Mediterranean",
+  "country": "Malta",
+  "region": "Europe",
+  "map": {"countries": [], "lat": 35.8989, "lng": 14.5146},
+  "title": "Malta & Gozo Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan a Malta trip: Valletta's baroque streets, Mdina, Gozo and Comino's Blue Lagoon, prehistoric temples, the best months to go, sample itineraries and hotels.",
+  "og_description": "Baroque Valletta, 5,000-year-old temples and clear Mediterranean coves, south of Sicily.",
+  "ld_description": "Malta is a small island nation in the central Mediterranean, south of Sicily, made up of Malta, Gozo and Comino, with a fortified baroque capital at Valletta.",
+  "attractions": ["St. John's Co-Cathedral", "Mdina", "Ħal Saflieni Hypogeum", "Ġgantija Temples", "The Blue Lagoon, Comino"],
+  "hero": "photo-1760874565647-4a3625022222",
+  "lede": "A fortified baroque capital, temples older than the pyramids and clear blue coves, packed into three small islands south of Sicily.",
+  "about": [
+    "Malta is an English-speaking island nation of three inhabited islands, about 60 miles south of Sicily. Its capital, Valletta, was built by the Knights of St. John after the Great Siege of 1565 and is a UNESCO World Heritage city of honey-colored limestone, harbor views and baroque churches. Distances are short, so you can see a walled medieval city, Neolithic temples and a boat-only lagoon in the same few days.",
+    "It suits history lovers, couples and families who want Mediterranean warmth with easy logistics, and it works well in the shoulder seasons when much of southern Europe is cooler. It pairs naturally with Sicily, Rome or a Mediterranean cruise that calls at Valletta."
+  ],
+  "tips": [
+    "Book the Ħal Saflieni Hypogeum weeks ahead: entry is limited to small groups each hour and it sells out quickly.",
+    "Visit the Blue Lagoon on Comino by private boat early in the morning or late in the afternoon, after the day-trip crowds leave.",
+    "Be at Valletta's Upper Barrakka Gardens at noon to watch the Saluting Battery fire its cannon over the Grand Harbour."
+  ],
+  "glance": [["Country", "Malta"], ["Capital", "Valletta"], ["Airport", "Malta International (MLA)"], ["From London", "About 3 hours by air"], ["Best for", "History, couples, boating"], ["Ideal stay", "4–7 nights"], ["Pair with", "Sicily, Rome, the Amalfi Coast"]],
+  "regions": [
+    {"name": "Valletta", "text": "The walled capital, compact enough to walk end to end. St. John's Co-Cathedral holds Caravaggio's Beheading of Saint John the Baptist, and the streets are lined with painted wooden balconies.", "photo": "photo-1669294841689-0ceb34ad40c1"},
+    {"name": "The Grand Harbour & the Three Cities", "text": "Across the harbor from Valletta, Birgu, Senglea and Cospicua predate the capital and are quieter to explore. Fort St. Angelo and a traditional dgħajsa boat ride across the water are highlights.", "photo": "photo-1546638004-a1ec1e8f1494"},
+    {"name": "Mdina & Rabat", "text": "Mdina, the hilltop former capital known as the Silent City, has narrow lanes, palaces and views across the island. Next door, Rabat has early Christian catacombs and St. Paul's Grotto.", "photo": "photo-1736971624947-2d2caf2d5bb3"},
+    {"name": "Marsaxlokk & the south", "text": "A fishing village of brightly painted luzzu boats, with seafood restaurants along the harbor and a Sunday market. The Blue Grotto sea caves and the Ħaġar Qim and Mnajdra temples are close by.", "photo": "photo-1704735353321-c14fbe43dbea"},
+    {"name": "Gozo", "text": "Malta's greener, slower sister island, a short ferry ride north. Highlights include the Citadella in Victoria, the Ġgantija Temples, Ramla Bay's red sand and the cliffs and Inland Sea at Dwejra.", "photo": "photo-1668647184912-67da07256e3e"},
+    {"name": "Comino & the Blue Lagoon", "text": "A tiny, nearly uninhabited island between Malta and Gozo, famous for the Blue Lagoon's shallow turquoise water. Best seen from a private boat, with stops at nearby caves and coves.", "photo": "photo-1713722122973-bfa5e9ebca82"}
+  ],
+  "when_intro": "Malta has one of the sunniest climates in Europe. Spring and autumn are the sweet spot; summer is hot and lively, and winter is mild enough for sightseeing.",
+  "seasons": [
+    {"months": "Apr – Jun", "title": "Warm & green", "text": "Comfortable sightseeing weather, wildflowers on Gozo and the sea warming up by June."},
+    {"months": "Jul – Aug", "title": "Hot & festive", "text": "Beach and boat days, with village festas and fireworks most weekends. The hottest and busiest months."},
+    {"months": "Sep – Oct", "title": "Warm sea", "text": "The sea is at its warmest, crowds thin out, and evenings are pleasant for dining outdoors."},
+    {"months": "Nov – Mar", "title": "Mild winter", "text": "Cool, sunny days ideal for Valletta, Mdina and the temples, with Carnival in February. Some boat trips run less often."}
+  ],
+  "itineraries": [
+    {"nights": "4 nights", "title": "Malta essentials", "photo": "photo-1584348059301-bb1d44173050",
+     "days": [["Day 1", "Arrive in Valletta, sunset at the Upper Barrakka Gardens"], ["Day 2", "St. John's Co-Cathedral, the Grand Harbour and the Three Cities"], ["Day 3", "Mdina and Rabat, then the Hypogeum"], ["Day 4", "Private boat to Comino's Blue Lagoon"]],
+     "points": [[35.8989, 14.5146, "Valletta"], [35.8879, 14.5225, "Birgu"], [35.8860, 14.4030, "Mdina"], [36.0153, 14.3225, "Blue Lagoon, Comino"]]},
+    {"nights": "7 nights", "title": "Malta, Gozo & Comino", "photo": "photo-1786520557003-55ea19ac42b7",
+     "days": [["Nights 1–4", "Valletta base: the capital, Mdina, Marsaxlokk and the Blue Grotto"], ["Nights 5–7", "Ferry to Gozo: the Citadella, Ġgantija, Ramla Bay and Dwejra"], ["", "Option: a boat day to Comino on the way between islands"]],
+     "points": [[35.8989, 14.5146, "Valletta"], [35.8419, 14.5431, "Marsaxlokk"], [35.8205, 14.4566, "Blue Grotto"], [36.0153, 14.3225, "Comino"], [36.0444, 14.2397, "Victoria, Gozo"]]},
+    {"nights": "10 nights", "title": "Malta & Sicily", "photo": "photo-1767106998412-d14606dc589f",
+     "days": [["Nights 1–5", "Malta and a day on Gozo"], ["Nights 6–7", "Fast ferry to Sicily, then Ortigia in Syracuse"], ["Nights 8–10", "Taormina, with a day on Mount Etna"]],
+     "points": [[35.8989, 14.5146, "Valletta"], [36.0444, 14.2397, "Gozo"], [36.7266, 14.8469, "Pozzallo"], [37.0597, 15.2932, "Ortigia"], [37.8516, 15.2853, "Taormina"]]}
+  ],
+  "hotels": [
+    {"name": "The Phoenicia Malta", "text": "Valletta's grande dame since 1947, just outside the city gates, with gardens and a pool on the old bastions."},
+    {"name": "Iniala Harbour House", "text": "A boutique hotel in restored townhouses on Valletta's bastions, with Grand Harbour views and a rooftop restaurant."},
+    {"name": "The Xara Palace Relais & Châteaux", "text": "A 17th-century palazzo built into Mdina's walls, with views across the island from its terraces."}
+  ],
+  "ports": ["Valletta"],
+  "cruise_name": "Malta",
+  "cruise_intro": "Sailing into Valletta's Grand Harbour is one of the great Mediterranean arrivals, and Malta makes an easy pre- or post-cruise stay.",
+  "faq": [
+    ["When is the best time to visit Malta?", "April to June and September to October bring warm weather, a swimmable sea and fewer crowds. July and August are hot and festive, and winter is mild enough for sightseeing."],
+    ["How do I get to Malta from the US?", "There are no nonstop flights from the US, so most travelers connect through a European hub such as London, Rome, Frankfurt or Istanbul to Malta International Airport, about 20 minutes from Valletta. Many Mediterranean cruises also call at Valletta."],
+    ["How do I get to Gozo and Comino?", "A car ferry runs from Ċirkewwa in the north of Malta to Mġarr on Gozo in about 25 minutes, and a fast ferry links Valletta and Gozo. Comino is reached by boat, ideally a private charter."]
+  ],
+  "photo_credits": ["beyondxphotography", "mtsap", "pigleting", "stotzer", "yevheniiaz", "noturee", "emmanuelcassar", "karlpb", "noeljyoung", "olli_mn"]
+}

@@ -42,12 +42,18 @@ def cruises(spec, idx, rows):
 
     def price(r):
         return min((f[1] for f in r[7] if f[1]), default=10**9)
+    # premium and luxury lines first, one card per line, 5+ nights preferred
+    rank = {n: i for i, n in enumerate(['Explora Journeys', 'Regent Seven Seas', 'Silversea', 'Seabourn', 'Ritz-Carlton Yachts',
+            'Four Seasons Yachts', 'Oceania', 'Viking Ocean', 'Viking River', 'Viking Expeditions', 'Ponant', 'AmaWaterways',
+            'Uniworld', 'Scenic', 'Windstar', 'Crystal', 'Lindblad–National Geographic', 'HX Expeditions', 'Cunard',
+            'Celebrity', 'Virgin Voyages', 'Holland America', 'Princess'])}
+    hits = [r for r in hits if not re.search(r'-Night\s*$', r[5].strip() + ' ') and r[5].strip()]
+    pool = [r for r in hits if r[2] >= 5 and price(r) < 10**9] or [r for r in hits if price(r) < 10**9]
     best, seen = [], set()
-    for r in sorted(hits, key=lambda r: (price(r), r[0])):
-        key = (r[3], r[4])
-        if key in seen or price(r) >= 10**9:
+    for r in sorted(pool, key=lambda r: (rank.get(lines[r[3]] if r[3] < len(lines) else '', 99), price(r), r[0])):
+        if r[3] in seen:
             continue
-        seen.add(key); best.append(r)
+        seen.add(r[3]); best.append(r)
         if len(best) == 4:
             break
     best.sort(key=lambda r: r[0])
@@ -60,7 +66,7 @@ def cruises(spec, idx, rows):
     name = spec['name']
     return f'''<section id="cruises">
  <div class="wrap">
-  <div class="sec-h"><div><p class="eyebrow" style="color:var(--gold-d)">Prefer to arrive by sea?</p><h2>Cruises that call at {e(spec.get('cruise_name', name))}</h2><p>{e(spec.get('cruise_intro', ''))} A few 2027 options with live Fora fares from the Traviso cruise finder ({len(hits):,} sailings in 2027). Fares are per person, double occupancy, including taxes and fees, as of {e(idx['asof'])}.</p></div><a class="more" href="/cruises/#dates">See all sailings →</a></div>
+  <div class="sec-h"><div><p class="eyebrow" style="color:var(--gold-d)">Prefer to arrive by sea?</p><h2>Cruises that call at {e(spec.get('cruise_name', name))}</h2><p>{e(spec.get('cruise_intro', ''))} A few 2027 options with live Fora fares from the Traviso cruise finder ({len(hits):,} sailing{'' if len(hits) == 1 else 's'} in 2027). Fares are per person, double occupancy, including taxes and fees, as of {e(idx['asof'])}.</p></div><a class="more" href="/cruises/#dates">See all sailings →</a></div>
   <div style="display:flex;flex-direction:column;gap:12px">
 {chr(10).join(out)}
   </div>

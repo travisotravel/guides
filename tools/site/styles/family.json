@@ -1,0 +1,217 @@
+{
+ "slug": "family",
+ "name": "Family travel",
+ "short": "family trips",
+ "h1": "Family travel",
+ "title": "Luxury Family Vacations & Multigenerational Trips | Traviso Travel",
+ "meta_description": "How Traviso Travel plans family vacations: kid-friendly luxury hotels, connecting rooms, private guides and paced itineraries for Hawaii, Costa Rica and Europe.",
+ "card": "Connecting rooms, kids' clubs, private guides and a pace that works for every age.",
+ "hero": "photo-1760532889978-c0168d2a4bbc",
+ "lede": "Family trips work best when the logistics disappear. Traviso plans the rooms, the transfers and the pace, so parents get a vacation too.",
+ "intro_heading": "Family trips that work for every age",
+ "intro": [
+  "Family travel with Traviso covers everything from a long weekend with young kids to a multigenerational trip with grandparents, teenagers and cousins. The planning starts with who is traveling and what each person needs: nap schedules and pool time for little ones, real adventure for teens, step-free access and shorter days for older travelers.",
+  "From there, the right hotel does most of the work. Ryan looks for resorts with genuine connecting rooms or two-bedroom suites, good kids' clubs, shallow beaches or family pools, and restaurants where children are welcome. In cities, that often means a suite or apartment-style room near a park, and private guides who know how to keep kids interested.",
+  "An advisor saves families the most time on the pieces that are hard to coordinate yourself: confirming that rooms are actually adjoining, timing flights around school breaks, booking a driver with car seats, and spacing out the big days so nobody melts down. If something changes mid-trip, there is one person to call."
+ ],
+ "tips": [
+  "Ask for connecting rooms in writing and confirm them again before arrival; adjoining requests are only guaranteed when the hotel confirms them.",
+  "For spring break and the winter holidays, book resorts nine to twelve months ahead, since family suites are the first room types to sell out.",
+  "Build in one unscheduled day for every three busy ones, and plan the biggest outing for the morning when kids have the most energy."
+ ],
+ "perks": [
+  "Fora Reserve hotel perks where available: upgrades when available, daily breakfast and a hotel credit (perks vary by property)",
+  "Room planning for families: connecting rooms, suites and villas confirmed with the hotel",
+  "Flights, private transfers with car seats, and touring with family-friendly guides",
+  "One point of contact for the whole group, including grandparents traveling from other cities",
+  "A free itinerary review if you have already started planning on your own",
+  "Help before and during the trip if flights change or plans need to shift"
+ ],
+ "how_intro": "Planning for a family means planning for several travelers at once. Here's how it comes together.",
+ "how": [
+  {
+   "title": "Who's coming",
+   "text": "We start with ages, interests, school dates and any mobility or dietary needs, so the destination and hotels suit everyone, not just the adults."
+  },
+  {
+   "title": "The right rooms",
+   "text": "Ryan shortlists hotels with real family room options and kids' programs, and confirms the room layout before you commit."
+  },
+  {
+   "title": "A paced plan",
+   "text": "Active days, pool days and travel days are balanced, with private guides and drivers booked where they make the biggest difference."
+  },
+  {
+   "title": "On-trip support",
+   "text": "You travel with a clear itinerary and contacts, and Ryan is on hand if a flight is delayed or someone needs a change of plan."
+  }
+ ],
+ "where_heading": "Where families go",
+ "where_intro": "Easy flights, gentle beaches, wildlife and cities that keep kids curious.",
+ "destinations": [
+  "hawaii",
+  "costa-rica",
+  "alaska",
+  "london",
+  "iceland",
+  "caribbean",
+  "mexico",
+  "utah-national-parks"
+ ],
+ "itin_heading": "Sample family itineraries",
+ "itineraries": [
+  {
+   "nights": "8 nights",
+   "title": "Costa Rica: volcano & beach",
+   "photo": "photo-1745208746272-8d3b979d5f92",
+   "days": [
+    [
+     "Nights 1–3",
+     "Arenal: hot springs, hanging bridges through the rainforest and a gentle zip line"
+    ],
+    [
+     "Nights 4–8",
+     "Papagayo Peninsula: beach days, snorkeling, kids' club and a catamaran sail"
+    ],
+    [
+     "",
+     "Fly in and out of Liberia (LIR), with a private driver between regions"
+    ]
+   ],
+   "points": [
+    [
+     10.5933,
+     -85.5444,
+     "Liberia"
+    ],
+    [
+     10.4678,
+     -84.6427,
+     "La Fortuna & Arenal"
+    ],
+    [
+     10.6375,
+     -85.6694,
+     "Peninsula Papagayo"
+    ]
+   ]
+  },
+  {
+   "nights": "9 nights",
+   "title": "Hawaii: Oahu & Maui",
+   "photo": "photo-1542259009477-d625272157b7",
+   "days": [
+    [
+     "Nights 1–3",
+     "Oahu: Pearl Harbor, a surf lesson in Waikiki and a North Shore day"
+    ],
+    [
+     "Nights 4–9",
+     "Maui: Wailea beaches, snorkeling at Molokini and sunrise at Haleakalā"
+    ],
+    [
+     "",
+     "Winter option: whale watching off Maui from December to April"
+    ]
+   ],
+   "points": [
+    [
+     21.3069,
+     -157.8583,
+     "Honolulu"
+    ],
+    [
+     21.3649,
+     -157.9499,
+     "Pearl Harbor"
+    ],
+    [
+     20.6847,
+     -156.4414,
+     "Wailea"
+    ],
+    [
+     20.7097,
+     -156.2533,
+     "Haleakalā"
+    ]
+   ]
+  },
+  {
+   "nights": "8 nights",
+   "title": "London & Paris",
+   "photo": "photo-1488747279002-c8523379faaa",
+   "days": [
+    [
+     "Nights 1–4",
+     "London: the Tower, a Thames boat, the Natural History Museum and the Harry Potter studio tour"
+    ],
+    [
+     "Nights 5–8",
+     "Paris by Eurostar: a family Louvre tour, a picnic at the Eiffel Tower and the Luxembourg Gardens"
+    ],
+    [
+     "",
+     "Option: add Disneyland Paris for a day or two"
+    ]
+   ],
+   "points": [
+    [
+     51.5074,
+     -0.1278,
+     "London"
+    ],
+    [
+     51.6903,
+     -0.4183,
+     "Warner Bros. Studio Tour"
+    ],
+    [
+     48.8566,
+     2.3522,
+     "Paris"
+    ]
+   ]
+  }
+ ],
+ "hotels_heading": "Family hotels to know",
+ "hotels": [
+  {
+   "name": "Four Seasons Resort Costa Rica at Peninsula Papagayo",
+   "text": "Two beaches, a well-run kids' club and suites and residences that suit families of every size."
+  },
+  {
+   "name": "Four Seasons Resort Maui at Wailea",
+   "text": "A beachfront resort with a strong kids' program, a family pool and easy access to Wailea's calm beaches."
+  },
+  {
+   "name": "Rosewood London",
+   "text": "A grand Holborn courtyard hotel with spacious rooms and suites and an easy base for London's museums and theaters."
+  }
+ ],
+ "faq": [
+  [
+   "What age is best for a big family trip?",
+   "Any age can work with the right plan. Under-fives do best with one base and short transfers; from about eight, kids get a lot out of cities, wildlife and guided activities."
+  ],
+  [
+   "Can you plan for grandparents flying from a different city?",
+   "Yes. Ryan coordinates flights from each home airport so everyone arrives close together, and plans rooms and activities around each person's needs."
+  ],
+  [
+   "Do luxury hotels really welcome kids?",
+   "Many do, with kids' clubs, family pools and children's menus. Others are quieter or adults-focused, so choosing the right one for your family is a key part of the planning."
+  ],
+  [
+   "How far ahead should we book for school holidays?",
+   "Nine to twelve months ahead for spring break, summer and the winter holidays, when family suites and connecting rooms sell out first."
+  ]
+ ],
+ "cta": "Ready to plan your family trip?",
+ "photo_credits": [
+  "Merve Kalafat Yılmaz",
+  "Abhi Verma",
+  "Ganapathy Kumar",
+  "Aron Van de Pol"
+ ]
+}

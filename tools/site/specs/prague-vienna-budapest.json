@@ -1,0 +1,308 @@
+{
+  "slug": "prague-vienna-budapest",
+  "name": "Prague, Vienna & Budapest",
+  "short": "Prague, Vienna & Budapest",
+  "eyebrow": "Czechia, Austria & Hungary",
+  "country": "",
+  "region": "Europe",
+  "map": {
+    "countries": [
+      "Czechia",
+      "Austria",
+      "Hungary"
+    ],
+    "lat": 48.2082,
+    "lng": 16.3738
+  },
+  "title": "Prague, Vienna & Budapest Travel Guide: Itineraries & Hotels | Traviso",
+  "meta_description": "Plan Prague, Vienna and Budapest: castles, palaces, coffeehouses and thermal baths, by train or Danube river cruise, with the best time to go and top hotels.",
+  "og_description": "Three imperial capitals linked by rail and the Danube, planned by Traviso.",
+  "ld_description": "Prague, Vienna and Budapest are the historic capitals of Czechia, Austria and Hungary, linked by rail and the Danube and known for castles, palaces, music and thermal baths.",
+  "attractions": [
+    "Charles Bridge",
+    "Prague Castle",
+    "Schönbrunn Palace",
+    "Hungarian Parliament Building",
+    "Széchenyi Thermal Bath"
+  ],
+  "hero": "photo-1600623471616-8c1966c91ff6",
+  "lede": "Three imperial capitals a few hours apart by train: Gothic Prague, grand and musical Vienna, and Budapest's palaces and thermal baths on the Danube.",
+  "about": [
+    "Prague, Vienna and Budapest were the great cities of central Europe's empires, and they make the classic first trip to the region. Prague has a remarkably intact Gothic and baroque old town under a hilltop castle; Vienna has the Habsburg palaces, world-class museums, the opera and its famous coffeehouses; Budapest straddles the Danube, with the castle district on the Buda hills, the Parliament on the Pest bank and thermal baths across the city.",
+    "The trio suits first-time Europe travelers, couples, families and music and history lovers. Fast trains link all three, and Vienna and Budapest are two of the most popular stops on Danube river cruises, so the route pairs perfectly with a river sailing, Salzburg or the Wachau Valley."
+  ],
+  "tips": [
+    "Cross Prague's Charles Bridge at sunrise, before the crowds, then climb to Prague Castle while it is still quiet.",
+    "In Vienna, book a performance at the State Opera or the Musikverein, and see Klimt's The Kiss at the Upper Belvedere early in the day.",
+    "In Budapest, book a private Danube cruise at dusk to see the Parliament and Buda Castle lit up, and soak at Széchenyi Baths on a weekday morning."
+  ],
+  "glance": [
+    [
+      "Countries",
+      "Czechia, Austria, Hungary"
+    ],
+    [
+      "Main cities",
+      "Prague, Vienna, Budapest"
+    ],
+    [
+      "Airports",
+      "PRG, VIE, BUD"
+    ],
+    [
+      "By train",
+      "Prague–Vienna about 4 hrs, Vienna–Budapest about 2.5 hrs"
+    ],
+    [
+      "Best for",
+      "First trips to Europe, music, history"
+    ],
+    [
+      "Ideal stay",
+      "8–12 nights"
+    ],
+    [
+      "Pair with",
+      "Salzburg, the Wachau, a Danube cruise"
+    ]
+  ],
+  "regions": [
+    {
+      "name": "Prague: Old Town & Josefov",
+      "text": "Old Town Square with its astronomical clock and Týn Church, the Jewish Quarter's synagogues and cemetery, and Charles Bridge leading over the Vltava.",
+      "photo": "photo-1777993058159-9a602e1dda07"
+    },
+    {
+      "name": "Prague Castle & Malá Strana",
+      "text": "One of the largest castle complexes in the world, with St. Vitus Cathedral and Golden Lane, above the baroque palaces, gardens and churches of the Lesser Town.",
+      "photo": "photo-1763274939541-04068c68c803"
+    },
+    {
+      "name": "Vienna: the Innere Stadt & the Ring",
+      "text": "St. Stephen's Cathedral, the Hofburg and the Spanish Riding School, the State Opera and the great museums along the Ringstrasse, plus coffeehouses such as Café Central.",
+      "photo": "photo-1653384889067-7376de3b167d"
+    },
+    {
+      "name": "Schönbrunn & the Belvedere",
+      "text": "The Habsburgs' summer palace and gardens at Schönbrunn, and the baroque Belvedere palaces, home to Klimt's The Kiss. Plan a full day for both.",
+      "photo": "photo-1779799598227-ccfe2ec73cbd"
+    },
+    {
+      "name": "Budapest: Buda & the Castle District",
+      "text": "Buda Castle, Matthias Church and the Fisherman's Bastion on Castle Hill, with views across the Danube. Below, the Rudas and Gellért Hill side of the river.",
+      "photo": "photo-1581684395079-85c26f8f69f0"
+    },
+    {
+      "name": "Budapest: Pest & the Danube",
+      "text": "The neo-Gothic Parliament, St. Stephen's Basilica, Andrássy Avenue and the State Opera, the Great Market Hall and the Széchenyi Baths in City Park.",
+      "photo": "photo-1616432902940-b7a1acbc60b3"
+    }
+  ],
+  "when_intro": "Spring and early autumn are the sweet spots for walking these cities. December is the other favorite, when Christmas markets fill all three capitals.",
+  "seasons": [
+    {
+      "months": "Apr – Jun",
+      "title": "Spring",
+      "text": "Blossoming parks, café terraces and the start of the river cruise season. Comfortable temperatures for long walking days."
+    },
+    {
+      "months": "Jul – Aug",
+      "title": "Summer",
+      "text": "Long, warm and sometimes hot days, outdoor concerts and riverside bars. Busy, and some Vienna venues take a summer break."
+    },
+    {
+      "months": "Sep – Oct",
+      "title": "Autumn",
+      "text": "Harvest season in the vineyards around Vienna and Budapest, golden parks and the new opera and concert season."
+    },
+    {
+      "months": "Nov – Dec",
+      "title": "Christmas markets",
+      "text": "Markets on Prague's Old Town Square, in front of Vienna's City Hall and at Budapest's Vörösmarty Square, plus festive Danube cruises."
+    },
+    {
+      "months": "Jan – Mar",
+      "title": "Ball season",
+      "text": "Cold and quiet, but Vienna's ball season peaks in January and February, and thermal baths are at their most atmospheric."
+    }
+  ],
+  "itineraries": [
+    {
+      "nights": "6 nights",
+      "title": "Vienna & Budapest",
+      "photo": "photo-1734607525154-6820ab2b50e9",
+      "days": [
+        [
+          "Nights 1–3",
+          "Vienna: Hofburg, Schönbrunn, the Belvedere and an evening at the opera"
+        ],
+        [
+          "Nights 4–6",
+          "Train to Budapest: Castle Hill, Parliament, a Danube cruise and the thermal baths"
+        ],
+        [
+          "",
+          "Option: a day trip from Vienna to the Wachau Valley"
+        ]
+      ],
+      "points": [
+        [
+          48.2082,
+          16.3738,
+          "Vienna"
+        ],
+        [
+          47.4979,
+          19.0402,
+          "Budapest"
+        ]
+      ]
+    },
+    {
+      "nights": "9 nights",
+      "title": "Three capitals by rail",
+      "photo": "photo-1555958493-1380d49ac1ef",
+      "days": [
+        [
+          "Nights 1–3",
+          "Prague: Old Town, Josefov, Prague Castle"
+        ],
+        [
+          "Nights 4–6",
+          "First-class train to Vienna"
+        ],
+        [
+          "Nights 7–9",
+          "Train to Budapest"
+        ],
+        [
+          "",
+          "Option: private transfers with a stop in Český Krumlov or Bratislava"
+        ]
+      ],
+      "points": [
+        [
+          50.0755,
+          14.4378,
+          "Prague"
+        ],
+        [
+          48.2082,
+          16.3738,
+          "Vienna"
+        ],
+        [
+          47.4979,
+          19.0402,
+          "Budapest"
+        ]
+      ]
+    },
+    {
+      "nights": "12–14 nights",
+      "title": "Capitals, Krumlov & the Danube",
+      "photo": "photo-1634842543395-1f502123e081",
+      "days": [
+        [
+          "Nights 1–3",
+          "Prague"
+        ],
+        [
+          "Night 4",
+          "Český Krumlov, the castle town on the Vltava"
+        ],
+        [
+          "Nights 5–6",
+          "Salzburg"
+        ],
+        [
+          "Nights 7–13",
+          "Danube river cruise from Passau through the Wachau to Vienna and Budapest"
+        ],
+        [
+          "",
+          "Option: replace the cruise with hotel stays in Vienna and Budapest"
+        ]
+      ],
+      "points": [
+        [
+          50.0755,
+          14.4378,
+          "Prague"
+        ],
+        [
+          48.8127,
+          14.3175,
+          "Český Krumlov"
+        ],
+        [
+          47.8095,
+          13.055,
+          "Salzburg"
+        ],
+        [
+          48.5665,
+          13.4319,
+          "Passau"
+        ],
+        [
+          48.2082,
+          16.3738,
+          "Vienna"
+        ],
+        [
+          47.4979,
+          19.0402,
+          "Budapest"
+        ]
+      ]
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Four Seasons Hotel Prague",
+      "text": "On the Vltava riverbank in the Old Town, with views of Charles Bridge and Prague Castle from the best rooms."
+    },
+    {
+      "name": "Rosewood Vienna",
+      "text": "A restored historic landmark in the heart of the Innere Stadt, steps from St. Stephen's Cathedral, with a rooftop restaurant and bar looking over Vienna's rooftops."
+    },
+    {
+      "name": "Four Seasons Hotel Gresham Palace Budapest",
+      "text": "An Art Nouveau landmark at the foot of the Chain Bridge, with Danube views to Buda Castle and a top-floor spa."
+    }
+  ],
+  "ports": [
+    "Vienna",
+    "Budapest",
+    "Prague"
+  ],
+  "cruise_name": "Vienna & Budapest",
+  "cruise_intro": "Vienna and Budapest are highlights of almost every Danube river cruise, and many sailings add hotel nights in Prague before or after.",
+  "faq": [
+    [
+      "When is the best time to visit Prague, Vienna and Budapest?",
+      "April to June and September to October bring the best walking weather and the river cruise season. Late November and December are magical for Christmas markets, while summer is warm and busy."
+    ],
+    [
+      "How do I travel between Prague, Vienna and Budapest?",
+      "Fast trains link them: about 4 hours from Prague to Vienna and about 2.5 hours from Vienna to Budapest. A private driver adds stops such as Český Krumlov or Bratislava, and a Danube river cruise connects Vienna and Budapest by water."
+    ],
+    [
+      "Should I see these cities by river cruise or by land?",
+      "A Danube river cruise is the easiest way to see Vienna, Budapest and the Wachau with one unpack, but Prague is not on the river, so add hotel nights there. A land trip gives more time in each city and the best hotels."
+    ]
+  ],
+  "photo_credits": [
+    "ceye2eye",
+    "seric_",
+    "blazearth",
+    "lnlnln",
+    "auroras13",
+    "mihaly_koles",
+    "lukerv4",
+    "mazatrazz",
+    "jasonblackeye",
+    "nicknight"
+  ]
+}

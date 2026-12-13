@@ -16,7 +16,7 @@ import os, re, glob, datetime, json
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 P = os.path.join(ROOT, 'preview-site')
 SITE = 'https://travisotravel.com'
-SPECIAL = {'home': '/', 'destinations': '/destinations/', 'insider-offers': '/insider-offers/',
+SPECIAL = {'home': '/', 'destinations': '/destinations/', 'insider-offers': '/insider-offers/', 'trip-styles': '/trip-styles/',
            'privacy': '/privacy/', 'terms': '/terms/', 'cruises': '/cruises/'}
 SKIP = {'assets', 'home-b', 'cruises', 'map'}
 _PUB = os.path.join(ROOT, 'tools', 'site', 'published.json')
@@ -63,6 +63,8 @@ def out_path(name):
 
 def main():
     pages = ['home', 'destinations', 'insider-offers', 'privacy', 'terms'] + GUIDES
+    if os.path.exists(os.path.join(P, 'trip-styles', 'index.html')):
+        pages.append('trip-styles')
     urls = []
     for name in pages:
         html = rewrite(open(os.path.join(P, name, 'index.html')).read(), name)
@@ -70,6 +72,15 @@ def main():
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         open(dst, 'w').write(html)
         urls.append(SITE + target(name))
+    # trip-style pages: preview-site/trip-styles/<slug>/ -> /trip-styles/<slug>/
+    for f in glob.glob(os.path.join(P, 'trip-styles', '*', 'index.html')):
+        slug = os.path.basename(os.path.dirname(f))
+        h = open(f).read().replace('../../', '../').replace('href="../"', 'href="/trip-styles/"')
+        h = rewrite(h, slug)
+        dst = os.path.join(ROOT, 'trip-styles', slug, 'index.html')
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        open(dst, 'w').write(h)
+        urls.append(f'{SITE}/trip-styles/{slug}/')
     # old GoDaddy addresses
     for old, new in {'disney-cruise-ships': '/disney/', 'current-trips': '/'}.items():
         os.makedirs(os.path.join(ROOT, old), exist_ok=True)

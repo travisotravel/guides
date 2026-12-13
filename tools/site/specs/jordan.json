@@ -1,0 +1,328 @@
+{
+  "slug": "jordan",
+  "name": "Jordan: Petra, Wadi Rum & the Dead Sea",
+  "short": "Jordan",
+  "eyebrow": "Middle East",
+  "country": "Jordan",
+  "region": "Africa & Middle East",
+  "map": {
+    "countries": [
+      "Jordan"
+    ],
+    "lat": 30.3222,
+    "lng": 35.4516
+  },
+  "title": "Jordan Travel Guide: Petra, Wadi Rum, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan a Jordan trip: Petra's Treasury and Monastery, a night in Wadi Rum, floating in the Dead Sea, Jerash and Amman, the best months to go and sample itineraries.",
+  "og_description": "Petra's rose-red city, red desert camps in Wadi Rum and a float in the Dead Sea.",
+  "ld_description": "Jordan is a Middle Eastern kingdom home to the ancient Nabataean city of Petra, the Wadi Rum desert, the Dead Sea and the Roman ruins of Jerash.",
+  "attractions": [
+    "Petra",
+    "Wadi Rum",
+    "The Dead Sea",
+    "Jerash",
+    "Mount Nebo"
+  ],
+  "hero": "photo-1580834341580-8c17a3a630ca",
+  "lede": "The rose-red city of Petra, a night under the stars in Wadi Rum and a float in the Dead Sea, in one compact, welcoming country.",
+  "about": [
+    "Jordan is a small kingdom where much of the Middle East's history can be seen in a week. Petra, the Nabataean city carved into sandstone cliffs more than 2,000 years ago, is the headline, but the country also holds the Roman city of Jerash, the desert valley of Wadi Rum, the Dead Sea at the lowest point on land and the Red Sea coral reefs at Aqaba. Distances are manageable, with the main sights strung along a single north–south route.",
+    "It suits history lovers, adventurous couples and families with older children, and the hospitality is famously warm. It pairs naturally with Egypt, Dubai or Oman, or a Red Sea cruise that calls at Aqaba."
+  ],
+  "tips": [
+    "Give Petra two full days: walk the Siq to the Treasury at opening time, and save the 800-plus steps to the Monastery for the second morning.",
+    "Stay overnight in a Wadi Rum camp and take a sunset jeep tour; the desert is at its best after the day visitors leave.",
+    "At the Dead Sea, float in the late afternoon, then use the mineral mud and watch the sun set over the water toward the West Bank hills."
+  ],
+  "glance": [
+    [
+      "Country",
+      "Jordan"
+    ],
+    [
+      "Capital",
+      "Amman"
+    ],
+    [
+      "Airport",
+      "Amman Queen Alia (AMM)"
+    ],
+    [
+      "Amman to Petra",
+      "About 3 hours by car"
+    ],
+    [
+      "Best for",
+      "History, adventure, couples"
+    ],
+    [
+      "Ideal stay",
+      "6–9 nights"
+    ],
+    [
+      "Pair with",
+      "Egypt, Dubai, Oman"
+    ]
+  ],
+  "regions": [
+    {
+      "name": "Amman",
+      "text": "The hilly capital, with the Citadel and its Temple of Hercules, a Roman theater downtown and a lively food scene in Jabal Amman and Rainbow Street. Most trips start and end here.",
+      "photo": "photo-1768451673681-7e793a7f4900"
+    },
+    {
+      "name": "Jerash & the north",
+      "text": "Jerash, under an hour north of Amman, is one of the best-preserved Roman provincial cities anywhere, with colonnaded streets, theaters and an oval plaza. Ajloun Castle and its forests are nearby.",
+      "photo": "photo-1680423139832-49a9b706fb00"
+    },
+    {
+      "name": "Petra",
+      "text": "The Nabataean capital, entered through the narrow Siq gorge to the Treasury. Beyond lie royal tombs, the Monastery high above the valley and Little Petra a short drive north.",
+      "photo": "photo-1548786811-dd6e453ccca7"
+    },
+    {
+      "name": "Wadi Rum",
+      "text": "A protected desert of red sand and sandstone mountains, known from Lawrence of Arabia and many films. Explore by jeep, camel or on foot with Bedouin guides, then sleep in a desert camp.",
+      "photo": "photo-1558985040-ed4d5029dd50"
+    },
+    {
+      "name": "The Dead Sea",
+      "text": "About an hour from Amman and the lowest point on land, where the water is so salty you float effortlessly. Resorts line the shore, and Mount Nebo and Madaba's mosaic map are close by.",
+      "photo": "photo-1635686900258-b85e14a988d0"
+    },
+    {
+      "name": "Aqaba & the Red Sea",
+      "text": "Jordan's only port, with warm water year-round and coral reefs for snorkeling and diving. About an hour from Wadi Rum, it makes an easy beach finish.",
+      "photo": "photo-1613778916205-4834433f0047"
+    }
+  ],
+  "when_intro": "Spring and autumn are best, with warm days for walking Petra and comfortable nights in the desert. Summer is hot in the south, and winter can be cold and rainy in Amman and Petra.",
+  "seasons": [
+    {
+      "months": "Mar – May",
+      "title": "Spring",
+      "text": "Wildflowers, warm days and cool nights. The best time for Petra and Wadi Rum, and the busiest, so book early."
+    },
+    {
+      "months": "Jun – Aug",
+      "title": "Summer",
+      "text": "Very hot in Petra, Wadi Rum and Aqaba. Start early and plan pool time in the afternoons."
+    },
+    {
+      "months": "Sep – Nov",
+      "title": "Autumn",
+      "text": "Warm, settled weather and clear desert skies. A second peak season."
+    },
+    {
+      "months": "Dec – Feb",
+      "title": "Winter",
+      "text": "Cool and sometimes rainy, with cold nights in the desert. Quieter at Petra, and mild at the Dead Sea and Aqaba."
+    }
+  ],
+  "itineraries": [
+    {
+      "nights": "6 nights",
+      "title": "Jordan essentials",
+      "photo": "photo-1672656026234-250302c8672c",
+      "days": [
+        [
+          "Day 1",
+          "Arrive in Amman, dinner in Jabal Amman"
+        ],
+        [
+          "Day 2",
+          "Jerash, then the drive south to Petra"
+        ],
+        [
+          "Days 3–4",
+          "Petra: the Siq, the Treasury, the Monastery and Little Petra"
+        ],
+        [
+          "Day 5",
+          "Wadi Rum by jeep and a night in a desert camp"
+        ],
+        [
+          "Day 6",
+          "The Dead Sea for a final night"
+        ]
+      ],
+      "points": [
+        [
+          31.9547,
+          35.9349,
+          "Amman"
+        ],
+        [
+          32.2722,
+          35.8911,
+          "Jerash"
+        ],
+        [
+          30.3222,
+          35.4516,
+          "Petra"
+        ],
+        [
+          29.5764,
+          35.4206,
+          "Wadi Rum"
+        ],
+        [
+          31.718,
+          35.588,
+          "Dead Sea"
+        ]
+      ]
+    },
+    {
+      "nights": "8 nights",
+      "title": "Jordan in depth",
+      "photo": "photo-1705628078563-966777473473",
+      "days": [
+        [
+          "Nights 1–2",
+          "Amman and Jerash"
+        ],
+        [
+          "Night 3",
+          "Madaba, Mount Nebo and the Dead Sea"
+        ],
+        [
+          "Nights 4–5",
+          "Petra, with Little Petra"
+        ],
+        [
+          "Night 6",
+          "Wadi Rum camp"
+        ],
+        [
+          "Nights 7–8",
+          "Aqaba for snorkeling on the Red Sea"
+        ]
+      ],
+      "points": [
+        [
+          31.9547,
+          35.9349,
+          "Amman"
+        ],
+        [
+          31.768,
+          35.7253,
+          "Mount Nebo"
+        ],
+        [
+          31.718,
+          35.588,
+          "Dead Sea"
+        ],
+        [
+          30.3222,
+          35.4516,
+          "Petra"
+        ],
+        [
+          29.5764,
+          35.4206,
+          "Wadi Rum"
+        ],
+        [
+          29.5321,
+          35.0063,
+          "Aqaba"
+        ]
+      ]
+    },
+    {
+      "nights": "11 nights",
+      "title": "Jordan & Egypt",
+      "photo": "photo-1781833511046-d85704215210",
+      "days": [
+        [
+          "Nights 1–6",
+          "Jordan essentials: Amman, Petra, Wadi Rum and the Dead Sea"
+        ],
+        [
+          "Nights 7–8",
+          "Fly to Cairo for the Pyramids and the Grand Egyptian Museum"
+        ],
+        [
+          "Nights 9–11",
+          "Luxor or a short Nile cruise"
+        ]
+      ],
+      "points": [
+        [
+          31.9547,
+          35.9349,
+          "Amman"
+        ],
+        [
+          30.3222,
+          35.4516,
+          "Petra"
+        ],
+        [
+          29.5764,
+          35.4206,
+          "Wadi Rum"
+        ],
+        [
+          29.9792,
+          31.1342,
+          "Giza, Cairo"
+        ],
+        [
+          25.6872,
+          32.6396,
+          "Luxor"
+        ]
+      ]
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Four Seasons Hotel Amman",
+      "text": "A polished base on a hilltop in west Amman, with city views and a good spa after the drive from Petra."
+    },
+    {
+      "name": "The St. Regis Amman",
+      "text": "An elegant hotel in the Abdoun neighborhood, with butler service and some of the city's best restaurants."
+    },
+    {
+      "name": "Kempinski Hotel Ishtar Dead Sea",
+      "text": "A resort on the Dead Sea shore, built around tiered pools and a large spa, ideal for a restful final night or two."
+    }
+  ],
+  "ports": [
+    "Aqaba"
+  ],
+  "cruise_name": "Jordan",
+  "cruise_intro": "Occasional Red Sea and Suez Canal voyages call at Aqaba, the port for day trips to Petra and Wadi Rum.",
+  "faq": [
+    [
+      "When is the best time to visit Jordan?",
+      "March to May and September to November bring warm days and cool nights, ideal for Petra and Wadi Rum. Summer is very hot in the south, and winter is cool and occasionally wet in Amman and Petra."
+    ],
+    [
+      "How do I get to Jordan from the US?",
+      "Royal Jordanian flies nonstop from several US cities to Amman's Queen Alia International Airport, and many other airlines connect through Europe or the Gulf. Petra is about three hours south of Amman by car."
+    ],
+    [
+      "Can I combine Jordan with Egypt?",
+      "Yes. Cairo is a short flight from Amman, so Petra and the Pyramids fit easily into one trip, with Luxor or a Nile cruise as a longer extension."
+    ]
+  ],
+  "photo_credits": [
+    "alexrvasey",
+    "miyagi123",
+    "pierave",
+    "emilegt",
+    "juoda_morka",
+    "sandertraa",
+    "mhammadnaser00",
+    "tommasoubezio",
+    "baifaheipi",
+    "alexmellado1974"
+  ]
+}

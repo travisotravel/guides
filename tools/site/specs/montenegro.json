@@ -1,0 +1,66 @@
+{
+  "slug": "montenegro",
+  "name": "Montenegro: Bay of Kotor & Budva",
+  "short": "Montenegro",
+  "eyebrow": "Adriatic coast",
+  "country": "Montenegro",
+  "region": "Europe",
+  "map": {"countries": ["Montenegro"], "lat": 42.4247, "lng": 18.7712},
+  "title": "Montenegro Travel Guide: Kotor, Budva, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan a Montenegro trip: the fjord-like Bay of Kotor, Perast, Budva and Sveti Stefan, Lovćen and Durmitor, the best months to go, itineraries and top hotels.",
+  "og_description": "A fjord-like bay ringed by mountains, Venetian towns and an island hotel on the Adriatic.",
+  "ld_description": "Montenegro is a small Balkan country on the Adriatic coast, known for the UNESCO-listed Bay of Kotor, the Budva Riviera and mountain national parks.",
+  "attractions": ["Kotor Old Town", "Our Lady of the Rocks, Perast", "Sveti Stefan", "Lovćen National Park", "Durmitor National Park"],
+  "hero": "photo-1614122027743-50a9e6e8002f",
+  "lede": "A fjord-like bay ringed by limestone mountains, Venetian stone towns and an island village turned hotel, just down the coast from Dubrovnik.",
+  "about": [
+    "Montenegro is a small Adriatic country between Croatia and Albania, where steep mountains drop straight into the sea. The Bay of Kotor winds deep inland, with the walled, UNESCO-listed town of Kotor at its far end and Venetian-era villages such as Perast along its shores. South of the bay, the Budva Riviera has beaches, the old town of Budva and the island village of Sveti Stefan.",
+    "It suits couples, active travelers and anyone who has seen Dubrovnik and wants more of the Adriatic with fewer crowds. It pairs naturally with Dubrovnik, a Croatian island-hopping trip or a yacht week along the coast."
+  ],
+  "tips": [
+    "Climb Kotor's city walls to the San Giovanni Fortress at first light, before the heat and the cruise passengers arrive.",
+    "Take a small boat from Perast to Our Lady of the Rocks, the man-made island church, then lunch on Perast's waterfront.",
+    "Drive the Kotor Serpentine, a road of 25 hairpin bends, up to Njeguši for local ham and cheese, then on to Lovćen and Cetinje."
+  ],
+  "glance": [["Country", "Montenegro"], ["Main towns", "Kotor, Budva, Tivat"], ["Airport", "Tivat (TIV); Dubrovnik (DBV) is about 2 hours"], ["From Dubrovnik", "About 2 hours by car to Kotor, including the border"], ["Best for", "Couples, scenery, yachting"], ["Ideal stay", "4–6 nights"], ["Pair with", "Dubrovnik, Croatia, Albania"]],
+  "regions": [
+    {"name": "Kotor", "text": "A walled medieval town at the innermost point of the bay, with marble lanes, Romanesque churches and fortifications climbing the mountain behind it. The whole area is a UNESCO World Heritage site.", "photo": "photo-1615352895133-6b491c40309c"},
+    {"name": "Perast & the inner bay", "text": "A small baroque town of captains' palaces facing two islets: Our Lady of the Rocks and St. George. It is the most beautiful stretch of the bay and much quieter than Kotor.", "photo": "photo-1719587612807-5a58ca8afcf1"},
+    {"name": "Tivat & Porto Montenegro", "text": "A superyacht marina town near the airport, with waterfront restaurants and boutiques. Boats leave from here to explore the bay, the Blue Cave and the Luštica Peninsula.", "photo": "photo-1700547314357-4babf0e98d93"},
+    {"name": "Budva", "text": "A compact walled old town on the open Adriatic, surrounded by beaches. The liveliest spot on the coast, best enjoyed outside July and August.", "photo": "photo-1761403871992-578c8a9a7222"},
+    {"name": "Sveti Stefan & the Budva Riviera", "text": "A 15th-century fishing village on an islet joined to the shore by a causeway, now the Aman resort. The nearby Miločer Park and pink-sand beaches are the most elegant part of the coast.", "photo": "photo-1607625901435-5f896ba02bf5"},
+    {"name": "Mountains & lakes", "text": "Inland, Lovćen National Park and the old royal capital of Cetinje sit above the coast, Skadar Lake is a wild freshwater lake with boat trips, and Durmitor in the north has glacial lakes and the Tara River Canyon.", "photo": "photo-1503147943191-8935764b7a68"}
+  ],
+  "when_intro": "Late spring and early autumn are ideal: warm, sunny days, a swimmable sea and thinner crowds. High summer is hot and busy, especially in Kotor on cruise days.",
+  "seasons": [
+    {"months": "Apr – May", "title": "Spring", "text": "Green mountains, mild temperatures and quiet towns. Good for walking, driving and sightseeing."},
+    {"months": "Jun – Aug", "title": "Peak summer", "text": "Hot, sunny beach weather and busy old towns. Book hotels and boats well ahead."},
+    {"months": "Sep – Oct", "title": "Golden autumn", "text": "Warm sea, calmer towns and the best balance of weather and space."},
+    {"months": "Nov – Mar", "title": "Quiet season", "text": "Cool and often rainy on the coast, with some hotels closed. Kotor's winter carnival brings life in February."}
+  ],
+  "itineraries": [
+    {"nights": "4 nights", "title": "Bay of Kotor essentials", "photo": "photo-1672225460441-6eb1561fc977",
+     "days": [["Day 1", "Arrive in Tivat, sunset over the bay"], ["Day 2", "Kotor Old Town and the walk up the city walls"], ["Day 3", "Perast and a boat to Our Lady of the Rocks"], ["Day 4", "The Kotor Serpentine, Njeguši and Lovćen"]],
+     "points": [[42.4352, 18.6950, "Tivat"], [42.4247, 18.7712, "Kotor"], [42.4866, 18.6986, "Perast"], [42.3990, 18.8380, "Lovćen"]]},
+    {"nights": "7 nights", "title": "Dubrovnik & Montenegro", "photo": "photo-1582099704633-352b712cfe9d",
+     "days": [["Nights 1–3", "Dubrovnik: the walls, Old Town and a day on the islands"], ["Nights 4–5", "Drive to the Bay of Kotor: Perast and Kotor"], ["Nights 6–7", "Sveti Stefan and the Budva Riviera"]],
+     "points": [[42.6507, 18.0944, "Dubrovnik"], [42.4866, 18.6986, "Perast"], [42.4247, 18.7712, "Kotor"], [42.2779, 18.8380, "Budva"], [42.2557, 18.8918, "Sveti Stefan"]]},
+    {"nights": "9 nights", "title": "Coast & mountains", "photo": "photo-1679510124337-f720719f4e7a",
+     "days": [["Nights 1–3", "The Bay of Kotor"], ["Nights 4–6", "Sveti Stefan, with a day at Skadar Lake and Cetinje"], ["Nights 7–9", "Durmitor: glacial lakes, hiking and the Tara River Canyon"]],
+     "points": [[42.4247, 18.7712, "Kotor"], [42.2557, 18.8918, "Sveti Stefan"], [42.3906, 18.9142, "Cetinje"], [42.2456, 19.0916, "Skadar Lake"], [43.1546, 19.1229, "Žabljak, Durmitor"]]}
+  ],
+  "hotels": [
+    {"name": "Aman Sveti Stefan", "text": "The 15th-century island village turned resort, reopened in 2026, with cottages, beaches and the gardens of the Villa Miločer."},
+    {"name": "One&Only Portonovi", "text": "A resort on the shore of the Bay of Kotor near Herceg Novi, with Venetian-inspired architecture and a large Chenot Espace spa."},
+    {"name": "Regent Porto Montenegro", "text": "A waterfront hotel in Tivat's superyacht marina, close to the airport and well placed for boat days on the bay."}
+  ],
+  "ports": ["Kotor", "Tivat"],
+  "cruise_name": "Montenegro",
+  "cruise_intro": "Sailing through the Bay of Kotor is one of the most dramatic cruise arrivals in the Mediterranean, and many Adriatic itineraries call at Kotor.",
+  "faq": [
+    ["When is the best time to visit Montenegro?", "May, June, September and early October offer warm weather, a swimmable sea and fewer crowds. July and August are hot and busy, and winter is quiet and often rainy on the coast."],
+    ["How do I get to Montenegro from the US?", "Most travelers connect through a European hub to Tivat, which is minutes from Kotor, or fly into Dubrovnik and drive about two hours south, including the border crossing. Many Adriatic cruises also call at Kotor."],
+    ["Can I combine Montenegro with Croatia?", "Yes. Dubrovnik is the natural partner: spend a few nights there, then drive or take a private boat down the coast to the Bay of Kotor. It also pairs well with a Croatian island-hopping trip."]
+  ],
+  "photo_credits": ["olga brajnovic", "radya", "benjamin_nilsen", "lsgerbec", "smitik", "kennethsonntag", "shantdotme", "eugene_rus", "gratilo", "laurynaszi"]
+}

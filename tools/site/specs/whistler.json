@@ -1,0 +1,294 @@
+{
+  "slug": "whistler",
+  "name": "Whistler",
+  "short": "Whistler",
+  "eyebrow": "British Columbia, Canada",
+  "country": "Canada",
+  "region": "The Americas",
+  "map": {
+    "countries": [
+      "Canada"
+    ],
+    "lat": 50.1163,
+    "lng": -122.9574
+  },
+  "title": "Whistler Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan Whistler in winter or summer: skiing Whistler Blackcomb, the Peak 2 Peak Gondola, the Sea-to-Sky Highway, lakes and spas, with seasons, itineraries and hotels.",
+  "og_description": "North America's biggest ski resort in winter, lakes and alpine trails in summer.",
+  "ld_description": "Whistler is a mountain resort town in British Columbia's Coast Mountains, home to the Whistler Blackcomb ski area, about two hours north of Vancouver.",
+  "attractions": [
+    "Whistler Blackcomb",
+    "Peak 2 Peak Gondola",
+    "Sea-to-Sky Highway",
+    "Squamish Lil'wat Cultural Centre",
+    "Audain Art Museum"
+  ],
+  "hero": "photo-1767516110158-3681e327da44",
+  "lede": "Two great ski mountains joined by a record-setting gondola, a car-free village at their feet, and lakes and alpine trails once the snow melts.",
+  "about": [
+    "Whistler sits in British Columbia's Coast Mountains, about two hours north of Vancouver along the Sea-to-Sky Highway. Whistler and Blackcomb mountains together make up one of the largest ski areas in North America, linked at the top by the Peak 2 Peak Gondola. Below, a pedestrian village of restaurants, shops and spas makes it easy to spend a week without a car.",
+    "It suits ski families, couples and active travelers in winter, and hikers, mountain bikers and golfers in summer. Whistler pairs naturally with a few nights in Vancouver, and in summer with Vancouver Island or the Canadian Rockies."
+  ],
+  "tips": [
+    "Stay ski-in, ski-out in the Upper Village at the base of Blackcomb, where the Four Seasons and Fairmont Chateau Whistler sit steps from the lifts.",
+    "Book a private instructor or guide for the first day to learn which runs are best for the day's snow and weather.",
+    "Stop at the Sea to Sky Gondola in Squamish on the drive up for the suspension bridge and views over Howe Sound."
+  ],
+  "glance": [
+    [
+      "Country",
+      "Canada"
+    ],
+    [
+      "Main town",
+      "Whistler Village"
+    ],
+    [
+      "Airport",
+      "Vancouver (YVR)"
+    ],
+    [
+      "From Vancouver",
+      "About 2 hours by car"
+    ],
+    [
+      "Best for",
+      "Ski families, couples, outdoors"
+    ],
+    [
+      "Ideal stay",
+      "4–7 nights"
+    ],
+    [
+      "Pair with",
+      "Vancouver, Vancouver Island, Banff"
+    ]
+  ],
+  "regions": [
+    {
+      "name": "Whistler Village",
+      "text": "The car-free heart of the resort: stroll-able streets of restaurants, après bars and shops, with the Whistler Village Gondola at the edge. Most activities start here.",
+      "photo": "photo-1720033029110-72e22fe5e1c0"
+    },
+    {
+      "name": "Whistler & Blackcomb mountains",
+      "text": "Two mountains with more than 200 marked runs, alpine bowls and glaciers, joined by the Peak 2 Peak Gondola. In summer the lifts serve hiking trails and the famous bike park.",
+      "photo": "photo-1599148874821-a3aa38f27ede"
+    },
+    {
+      "name": "Upper Village & Blackcomb base",
+      "text": "Quieter and more residential, with the resort's top hotels and direct lift access to Blackcomb. A short walk along Fitzsimmons Creek to the main village.",
+      "photo": "photo-1778084963938-964161ceb8bc"
+    },
+    {
+      "name": "The lakes & Creekside",
+      "text": "Alta, Lost and Green lakes for paddleboarding, swimming and lakeside trails in summer. Creekside, to the south, is the resort's original base, with its own gondola.",
+      "photo": "photo-1640221401771-6275c5e4b76d"
+    },
+    {
+      "name": "Garibaldi Provincial Park",
+      "text": "Glacier-fed lakes, wildflower meadows and volcanic peaks just south of town. The hike to Garibaldi Lake is one of the best-known day hikes in British Columbia.",
+      "photo": "photo-1555204057-c9828fa945e7"
+    },
+    {
+      "name": "The Sea-to-Sky Highway & Squamish",
+      "text": "The coastal drive from Vancouver along Howe Sound, with stops at Shannon and Brandywine falls. Squamish has the Sea to Sky Gondola and the granite Stawamus Chief.",
+      "photo": "photo-1662672418544-cea9bf12d61a"
+    }
+  ],
+  "when_intro": "Whistler is a two-season resort. Ski season runs from late November into April; summer, from late June to September, is just as busy.",
+  "seasons": [
+    {
+      "months": "Dec – Feb",
+      "title": "Peak ski season",
+      "text": "Reliable snow, holiday weeks and the festive village. Christmas, New Year's and Presidents' Day book up first."
+    },
+    {
+      "months": "Mar – Apr",
+      "title": "Spring skiing",
+      "text": "Longer, sunnier days, softer snow and lively après. Spring break weeks fill early."
+    },
+    {
+      "months": "May – Jun",
+      "title": "Shoulder season",
+      "text": "Quieter, with lower snow melting and valley trails opening. The bike park and hotel spas reopen fully as summer arrives."
+    },
+    {
+      "months": "Jul – Aug",
+      "title": "Summer in the mountains",
+      "text": "Alpine hiking, the bike park, lake days and golf. Crankworx brings mountain-bike competitions in August."
+    },
+    {
+      "months": "Sep – Nov",
+      "title": "Fall colors",
+      "text": "Quiet trails and lakes in September as the valley turns gold, then Cornucopia, Whistler's food and drink festival, in November."
+    }
+  ],
+  "itineraries": [
+    {
+      "nights": "5 nights",
+      "title": "Whistler ski week",
+      "photo": "photo-1640126600937-44da59952e62",
+      "days": [
+        [
+          "Day 1",
+          "Fly to Vancouver, private transfer up the Sea-to-Sky Highway"
+        ],
+        [
+          "Day 2",
+          "Ski Whistler with a private guide, après in the village"
+        ],
+        [
+          "Day 3",
+          "Peak 2 Peak Gondola to Blackcomb, lunch on the mountain"
+        ],
+        [
+          "Day 4",
+          "Morning on the slopes, afternoon at the Scandinave Spa"
+        ],
+        [
+          "Day 5",
+          "Snowshoe or dog-sled tour, dinner in the Upper Village"
+        ]
+      ],
+      "points": [
+        [
+          49.1967,
+          -123.1815,
+          "Vancouver Airport"
+        ],
+        [
+          49.7016,
+          -123.1558,
+          "Squamish"
+        ],
+        [
+          50.1163,
+          -122.9574,
+          "Whistler"
+        ]
+      ]
+    },
+    {
+      "nights": "7 nights",
+      "title": "Vancouver & Whistler in summer",
+      "photo": "photo-1620841260954-65ceaa8dbee7",
+      "days": [
+        [
+          "Nights 1–3",
+          "Vancouver: Stanley Park, Granville Island, the North Shore"
+        ],
+        [
+          "Nights 4–7",
+          "Drive the Sea-to-Sky to Whistler: alpine hiking, lake days, the Audain Art Museum"
+        ],
+        [
+          "",
+          "Option: a floatplane flightseeing tour over the glaciers"
+        ]
+      ],
+      "points": [
+        [
+          49.2827,
+          -123.1207,
+          "Vancouver"
+        ],
+        [
+          49.7016,
+          -123.1558,
+          "Squamish"
+        ],
+        [
+          50.1163,
+          -122.9574,
+          "Whistler"
+        ]
+      ]
+    },
+    {
+      "nights": "10–12 nights",
+      "title": "Whistler, Vancouver Island & Vancouver",
+      "photo": "photo-1565367267466-29c9004fc71f",
+      "days": [
+        [
+          "Nights 1–4",
+          "Whistler, based in the Upper Village"
+        ],
+        [
+          "Nights 5–7",
+          "Vancouver: neighborhoods, dining and the seawall"
+        ],
+        [
+          "Nights 8–10",
+          "Seaplane to Victoria, then on to Tofino for the beaches"
+        ],
+        [
+          "",
+          "Optional: add the Rocky Mountaineer to Banff instead"
+        ]
+      ],
+      "points": [
+        [
+          50.1163,
+          -122.9574,
+          "Whistler"
+        ],
+        [
+          49.2827,
+          -123.1207,
+          "Vancouver"
+        ],
+        [
+          48.4222,
+          -123.3693,
+          "Victoria"
+        ],
+        [
+          49.153,
+          -125.9066,
+          "Tofino"
+        ]
+      ]
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Four Seasons Resort and Residences Whistler",
+      "text": "A quiet Upper Village retreat with spacious rooms, a heated outdoor pool and ski valets who handle everything."
+    },
+    {
+      "name": "Fairmont Chateau Whistler",
+      "text": "The resort's landmark hotel at the foot of Blackcomb, with ski-in, ski-out access, a large spa and an outdoor pool."
+    },
+    {
+      "name": "Nita Lake Lodge",
+      "text": "A boutique lakeside lodge in Creekside with a lakefront spa, close to the Creekside Gondola."
+    }
+  ],
+  "ports": [],
+  "faq": [
+    [
+      "When is the best time to visit Whistler?",
+      "For skiing, January to March has the most reliable snow; December holidays and spring break are busiest. For hiking, lakes and the bike park, come from July to mid-September."
+    ],
+    [
+      "How do I get to Whistler?",
+      "Fly into Vancouver (YVR), then drive or take a private transfer about two hours north on the Sea-to-Sky Highway. Floatplane and helicopter transfers are also possible."
+    ],
+    [
+      "Can I combine Whistler with Vancouver?",
+      "Yes, and most clients do. Spend two or three nights in Vancouver before or after Whistler; in summer, add Vancouver Island or the Rocky Mountaineer train to Banff."
+    ]
+  ],
+  "photo_credits": [
+    "axelgarcia",
+    "prphotography262",
+    "thenoblecolon",
+    "zpk",
+    "notoriousbj",
+    "lderksen",
+    "adityachinchure",
+    "brendanobrien1",
+    "lui_and_nic"
+  ]
+}

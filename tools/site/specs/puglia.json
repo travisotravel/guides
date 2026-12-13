@@ -1,0 +1,318 @@
+{
+ "slug": "puglia",
+ "name": "Puglia",
+ "short": "Puglia",
+ "eyebrow": "Italy",
+ "country": "Italy",
+ "region": "Europe",
+ "map": {
+  "countries": [
+   "Italy"
+  ],
+  "lat": 40.78,
+  "lng": 17.4
+ },
+ "title": "Puglia Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+ "meta_description": "Plan a Puglia trip: Polignano a Mare, the trulli of Alberobello, Ostuni, baroque Lecce, Salento beaches and Matera, with the best months, itineraries and masserie.",
+ "og_description": "Whitewashed hill towns, olive groves and masseria stays in Italy's heel.",
+ "ld_description": "Puglia is a region in southern Italy forming the heel of the boot, known for its trulli houses in Alberobello, the baroque city of Lecce, fortified farm estates called masserie and a long Adriatic and Ionian coastline.",
+ "attractions": [
+  "Trulli of Alberobello",
+  "Polignano a Mare",
+  "Ostuni",
+  "Lecce",
+  "Sassi di Matera"
+ ],
+ "hero": "photo-1597517298141-403444cefbca",
+ "lede": "Whitewashed hill towns, ancient olive groves and the sea on two sides, with long lunches in restored masserie and some of Italy's best seafood.",
+ "about": [
+  "Puglia is the heel of Italy's boot, a long, sunny region stretching between the Adriatic and Ionian seas. Inland, the Valle d'Itria is dotted with cone-roofed trulli and white hill towns like Ostuni and Locorotondo; on the coast, Polignano a Mare and Monopoli sit above clear coves, and the Salento peninsula runs south to Lecce, Otranto and Santa Maria di Leuca. Many of the best stays are masserie: fortified farmhouses turned into country hotels among the olive trees.",
+  "It suits couples, food and wine lovers, families and groups who want a slower, warmer Italy with fewer crowds than the Amalfi Coast. It pairs naturally with Matera, just across the border in Basilicata, and with the Amalfi Coast or Sicily for a longer southern Italy trip."
+ ],
+ "tips": [
+  "Base yourself in a masseria near Fasano or Savelletri; it is central to Polignano, Alberobello and Ostuni and gives you the pool, gardens and farm-to-table dinners.",
+  "Spend a night in Matera rather than a day trip; the Sassi are at their most striking at dusk and early morning, before the tour groups.",
+  "Book a private boat along the coast from Polignano or Monopoli to see the sea caves and swim in coves you can't reach by road."
+ ],
+ "glance": [
+  [
+   "Country",
+   "Italy"
+  ],
+  [
+   "Main towns",
+   "Lecce, Ostuni, Polignano a Mare"
+  ],
+  [
+   "Airports",
+   "Bari (BRI) and Brindisi (BDS)"
+  ],
+  [
+   "From Rome",
+   "About 1 hour by air to Bari"
+  ],
+  [
+   "Best for",
+   "Food & wine, couples, families"
+  ],
+  [
+   "Ideal stay",
+   "5–8 nights"
+  ],
+  [
+   "Pair with",
+   "Matera, Amalfi Coast, Sicily"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Bari, Polignano & Monopoli",
+   "text": "Bari's old town is a maze of lanes where women still make orecchiette in doorways. Just south, Polignano a Mare sits on cliffs above a famous cove, and Monopoli has a pretty harbor and old town.",
+   "photo": "photo-1584992007191-540ee94cc2b9"
+  },
+  {
+   "name": "The Valle d'Itria",
+   "text": "Rolling countryside of trulli, vineyards and stone walls. Alberobello's UNESCO-listed trulli districts are the best known, while Locorotondo and Martina Franca are quieter and full of character.",
+   "photo": "photo-1742665764542-aff4f4bc064e"
+  },
+  {
+   "name": "Ostuni & the masseria coast",
+   "text": "Ostuni, the White City, rises on a hill above olive groves running to the sea. The coast around Fasano and Savelletri holds many of Puglia's finest masserie and resorts.",
+   "photo": "photo-1742281325875-7df165d53a46"
+  },
+  {
+   "name": "Lecce",
+   "text": "Known for its ornate baroque churches carved from honey-colored local stone, Lecce has a lively evening passeggiata, good restaurants and a Roman amphitheater in the main square.",
+   "photo": "photo-1711994017317-248a53304fa7"
+  },
+  {
+   "name": "The Salento coast",
+   "text": "The far south has turquoise water, sea stacks and beach clubs, from Otranto's walled old town on the Adriatic to Gallipoli on the Ionian side and the cape at Santa Maria di Leuca.",
+   "photo": "photo-1614323777193-379d5e6797f7"
+  },
+  {
+   "name": "Matera",
+   "text": "Across the border in Basilicata, Matera's Sassi are ancient cave dwellings carved into a ravine, now restored into hotels and restaurants. It is about an hour from Bari.",
+   "photo": "photo-1499174549139-68d3f37243b4"
+  }
+ ],
+ "when_intro": "Puglia is best from May to October, with the sea warm enough for swimming from June. Many masserie and beach clubs close in winter.",
+ "seasons": [
+  {
+   "months": "Apr – May",
+   "title": "Spring",
+   "text": "Wildflowers, green olive groves and mild days for touring towns before the summer heat."
+  },
+  {
+   "months": "Jun – Jul",
+   "title": "Early summer",
+   "text": "Warm seas, long evenings and lively towns. Ideal for a beach-and-masseria stay."
+  },
+  {
+   "months": "Aug",
+   "title": "Peak summer",
+   "text": "Hot and busy with Italian holidaymakers, plus festivals such as the Notte della Taranta. Book well ahead."
+  },
+  {
+   "months": "Sep – Oct",
+   "title": "Harvest",
+   "text": "Grape and olive harvests, warm water and thinner crowds; one of the best times to go."
+  },
+  {
+   "months": "Nov – Mar",
+   "title": "Quiet season",
+   "text": "Many resorts close. Lecce, Bari and Matera are pleasant for a city-focused trip."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "5 nights",
+   "title": "Puglia essentials",
+   "photo": "photo-1779816568475-a83ee6cbd673",
+   "days": [
+    [
+     "Day 1",
+     "Arrive in Bari, settle into a masseria near Fasano"
+    ],
+    [
+     "Day 2",
+     "Polignano a Mare and Monopoli, boat trip along the coast"
+    ],
+    [
+     "Day 3",
+     "Alberobello's trulli and Locorotondo"
+    ],
+    [
+     "Day 4",
+     "Ostuni, lunch among the olive groves"
+    ],
+    [
+     "Day 5",
+     "Day trip to Lecce's baroque old town"
+    ]
+   ],
+   "points": [
+    [
+     41.1171,
+     16.8719,
+     "Bari"
+    ],
+    [
+     40.996,
+     17.2186,
+     "Polignano a Mare"
+    ],
+    [
+     40.7845,
+     17.2376,
+     "Alberobello"
+    ],
+    [
+     40.729,
+     17.5774,
+     "Ostuni"
+    ],
+    [
+     40.3515,
+     18.175,
+     "Lecce"
+    ]
+   ]
+  },
+  {
+   "nights": "8 nights",
+   "title": "Puglia & Matera",
+   "photo": "photo-1769627149303-b78fee56bd88",
+   "days": [
+    [
+     "Nights 1–2",
+     "Matera: the Sassi at dusk and a cave-hotel stay"
+    ],
+    [
+     "Nights 3–6",
+     "A masseria in the Valle d'Itria for the essentials above"
+    ],
+    [
+     "Nights 7–8",
+     "Lecce, with a day on the Salento coast at Otranto"
+    ]
+   ],
+   "points": [
+    [
+     40.6664,
+     16.6043,
+     "Matera"
+    ],
+    [
+     40.7845,
+     17.2376,
+     "Alberobello"
+    ],
+    [
+     40.729,
+     17.5774,
+     "Ostuni"
+    ],
+    [
+     40.3515,
+     18.175,
+     "Lecce"
+    ],
+    [
+     40.144,
+     18.491,
+     "Otranto"
+    ]
+   ]
+  },
+  {
+   "nights": "11–12 nights",
+   "title": "Amalfi Coast to Puglia",
+   "photo": "photo-1787058129877-676d1ef93b41",
+   "days": [
+    [
+     "Nights 1–4",
+     "Amalfi Coast, based in Positano or Ravello"
+    ],
+    [
+     "Nights 5–6",
+     "Drive east to Matera"
+    ],
+    [
+     "Nights 7–11",
+     "Puglia: a masseria near Ostuni, with days in Polignano, Alberobello and Lecce"
+    ]
+   ],
+   "points": [
+    [
+     40.6281,
+     14.485,
+     "Positano"
+    ],
+    [
+     40.6664,
+     16.6043,
+     "Matera"
+    ],
+    [
+     40.729,
+     17.5774,
+     "Ostuni"
+    ],
+    [
+     40.3515,
+     18.175,
+     "Lecce"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Borgo Egnazia",
+   "text": "A village-style resort near Savelletri built in local stone, with beach and golf clubs, a large spa and plenty for families."
+  },
+  {
+   "name": "Rocco Forte Masseria Torre Maizza",
+   "text": "A 16th-century fortified masseria near Savelletri set among olive groves, with a spa, a beach club and San Domenico Golf next door."
+  },
+  {
+   "name": "Masseria San Domenico",
+   "text": "A 15th-century watchtower estate between Savelletri and Fasano with a seawater pool, thalassotherapy spa and its own olive oil."
+  }
+ ],
+ "ports": [
+  "Bari",
+  "Brindisi",
+  "Monopoli",
+  "Otranto",
+  "Taranto"
+ ],
+ "cruise_name": "Puglia",
+ "cruise_intro": "Eastern Mediterranean and Adriatic voyages call at Bari and Brindisi, and small ships stop at Monopoli and Otranto.",
+ "faq": [
+  [
+   "When is the best time to visit Puglia?",
+   "May through early October. June and September have warm seas without the August crowds; many masserie and beach clubs close from November to March."
+  ],
+  [
+   "How do I get to Puglia from the US?",
+   "Connect through Rome, Milan or another European hub to Bari or Brindisi; the flight from Rome is about an hour. A car with driver is the best way to get around, as towns are spread out."
+  ],
+  [
+   "Can I combine Puglia with Matera or the Amalfi Coast?",
+   "Yes. Matera is about an hour from Bari, and the Amalfi Coast is roughly four hours' drive west, making a natural southern Italy loop."
+  ]
+ ],
+ "photo_credits": [
+  "vincydesy",
+  "leachmar",
+  "max_boehme",
+  "shanavaro",
+  "massimovirgilio",
+  "yogidan2012",
+  "krzysztof_h",
+  "gabyygar",
+  "denisgsv"
+ ]
+}

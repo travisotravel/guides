@@ -1,0 +1,64 @@
+{
+  "slug": "botswana-victoria-falls",
+  "name": "Botswana & Victoria Falls",
+  "short": "Botswana",
+  "eyebrow": "Southern Africa",
+  "country": "",
+  "region": "Africa & Middle East",
+  "map": {"countries": ["Botswana", "Zimbabwe", "Zambia"], "lat": -19.2500, "lng": 22.9000},
+  "title": "Botswana & Victoria Falls Safari Guide: When to Go & Lodges | Traviso",
+  "meta_description": "Plan a Botswana safari: the Okavango Delta by mokoro, Moremi, Chobe's elephants, the Makgadikgadi Pans and Victoria Falls, the best months to go and top lodges.",
+  "og_description": "Mokoro safaris in the Okavango Delta, Chobe's elephant herds and the roar of Victoria Falls.",
+  "ld_description": "Botswana is a southern African country known for the Okavango Delta, Chobe National Park and the Makgadikgadi Pans, close to Victoria Falls on the Zambia–Zimbabwe border.",
+  "attractions": ["Okavango Delta", "Moremi Game Reserve", "Chobe National Park", "Makgadikgadi Pans", "Victoria Falls"],
+  "hero": "photo-1531208853003-c1ec1b8a81d7",
+  "lede": "Gliding through the Okavango Delta by mokoro, elephant herds on the Chobe River and the thunder of Victoria Falls, with some of Africa's most exclusive safari camps.",
+  "about": [
+    "Botswana is Africa's great wilderness safari destination. Most of its best wildlife areas are run on a low-volume, high-value model, so camps are small, vehicles are few and private concessions allow night drives and walking safaris. The Okavango Delta, a UNESCO-listed inland delta that floods each winter, is the heart of it, with Chobe's elephant herds in the north and the vast salt pans of the Makgadikgadi to the east.",
+    "It suits honeymooners, families with older children and anyone who has done a first safari and wants something wilder and more exclusive. Victoria Falls, about 90 minutes by road from Kasane, makes a natural start or finish, and Cape Town pairs well for a city and winelands ending."
+  ],
+  "tips": [
+    "Combine a water camp and a land camp in the Delta so you get both mokoro and boat excursions and classic game drives.",
+    "Fly between camps by light aircraft; the views of the Delta's channels and islands from the air are a highlight in themselves.",
+    "See Victoria Falls from both sides if you can: the Zimbabwe side has the broadest views, and the Zambia side has Devil's Pool when water levels are low."
+  ],
+  "glance": [["Countries", "Botswana, Zimbabwe, Zambia"], ["Gateways", "Maun, Kasane, Victoria Falls"], ["Airports", "Maun (MUB), Victoria Falls (VFA)"], ["From Johannesburg", "About 2 hours by air to Maun"], ["Best for", "Safari, honeymoons, photography"], ["Ideal stay", "7–12 nights"], ["Pair with", "Cape Town, Namibia, South Africa"]],
+  "regions": [
+    {"name": "The Okavango Delta", "text": "A maze of channels, lagoons and palm islands, explored by mokoro dugout canoe, boat, on foot and by vehicle. Private concessions such as Chief's Island, Vumbura and Jao hold the most exclusive camps.", "photo": "photo-1759252973843-957dc1b5e0e5"},
+    {"name": "Moremi Game Reserve", "text": "The protected eastern part of the Delta, where floodplains meet dry woodland. Known for leopard, lion and African wild dog, with Khwai on its northern edge.", "photo": "photo-1516799175873-1d0a42e4a668"},
+    {"name": "Chobe & the Chobe River", "text": "Home to one of Africa's largest elephant populations. Boat safaris on the Chobe River at sunset are the classic experience, and Kasane is close to Victoria Falls.", "photo": "photo-1590214820030-5da5f4e7f94e"},
+    {"name": "Linyanti & Savuti", "text": "Remote private reserves between the Delta and Chobe, with big elephant herds in the dry season and strong predator sightings in exclusive camps.", "photo": "photo-1759215290881-cc6a8ccbb37e"},
+    {"name": "The Makgadikgadi Pans", "text": "Vast salt pans that are white and empty in the dry season and attract a zebra migration after the rains. Known for habituated meerkats and quad-bike trips onto the pans.", "photo": "photo-1759221947500-fa0d5d4e0e1d"},
+    {"name": "Victoria Falls", "text": "On the Zimbabwe–Zambia border, the Zambezi drops more than 300 feet into a narrow gorge along a front more than a mile wide. Walk the rainforest trails, take a helicopter flight or a sunset cruise on the upper Zambezi.", "photo": "photo-1759164882609-58b00ec3b09a"}
+  ],
+  "when_intro": "The dry winter months are peak safari season, when the Delta is flooded and animals gather at water. The green season brings lower rates, newborn animals and birdlife.",
+  "seasons": [
+    {"months": "Jun – Aug", "title": "Peak flood", "text": "The Delta's waters are at their highest, days are mild and nights cold. Prime time for mokoro trips and game viewing."},
+    {"months": "Sep – Oct", "title": "Dry & hot", "text": "The best big-game viewing as animals gather at the rivers, especially in Chobe and Linyanti. Hot by October."},
+    {"months": "Nov – Mar", "title": "Green season", "text": "Rains, newborn animals, migrant birds and the zebra migration in the Makgadikgadi, with lower rates at many camps."},
+    {"months": "Apr – May", "title": "Floods arrive", "text": "The flood starts to push into the Delta and Victoria Falls is at peak flow, with dramatic spray and rainbows."}
+  ],
+  "itineraries": [
+    {"nights": "7 nights", "title": "Okavango Delta & Victoria Falls", "photo": "photo-1760512559343-aa2ec0abf85c",
+     "days": [["Nights 1–3", "A water camp in the Okavango Delta"], ["Nights 4–5", "A land camp in Moremi or a private concession"], ["Nights 6–7", "Victoria Falls: the falls and a Zambezi sunset cruise"]],
+     "points": [[-19.9833, 23.4167, "Maun"], [-19.3000, 22.9000, "Okavango Delta"], [-19.1800, 23.4200, "Moremi"], [-17.9243, 25.8572, "Victoria Falls"]]},
+    {"nights": "10 nights", "title": "Botswana classic safari", "photo": "photo-1618811308896-d279d72fdf4d",
+     "days": [["Nights 1–2", "Victoria Falls"], ["Nights 3–4", "Chobe River by boat and vehicle"], ["Nights 5–7", "Linyanti or Savuti for elephants and predators"], ["Nights 8–10", "The Okavango Delta, then fly out via Maun"]],
+     "points": [[-17.9243, 25.8572, "Victoria Falls"], [-17.8000, 25.1500, "Kasane, Chobe"], [-18.2500, 23.9000, "Linyanti"], [-19.3000, 22.9000, "Okavango Delta"], [-19.9833, 23.4167, "Maun"]]},
+    {"nights": "13 nights", "title": "Cape Town, Botswana & the Falls", "photo": "photo-1598338332181-c7a78afa1198",
+     "days": [["Nights 1–3", "Cape Town and the Winelands"], ["Nights 4–9", "Two Okavango Delta camps and the Makgadikgadi Pans"], ["Nights 10–11", "Chobe"], ["Nights 12–13", "Victoria Falls"]],
+     "points": [[-33.9249, 18.4241, "Cape Town"], [-19.3000, 22.9000, "Okavango Delta"], [-20.7000, 25.4000, "Makgadikgadi Pans"], [-17.8000, 25.1500, "Chobe"], [-17.9243, 25.8572, "Victoria Falls"]]}
+  ],
+  "hotels": [
+    {"name": "Wilderness Mombo", "text": "One of Africa's most celebrated safari camps, in the Moremi Game Reserve at the tip of Chief's Island, with outstanding year-round game viewing."},
+    {"name": "andBeyond Sandibe Okavango Safari Lodge", "text": "A sculptural lodge of woven timber suites on the edge of Moremi, with plunge pools and both land and water activities."},
+    {"name": "Belmond Eagle Island Lodge", "text": "Tented suites with plunge pools on a private island in the Delta, with mokoro trips and helicopter flights over the waterways."}
+  ],
+  "ports": [],
+  "faq": [
+    ["When is the best time to visit Botswana?", "June to October is peak safari season, with the Okavango Delta flooded and animals concentrated around water. November to March is the green season, with newborn animals, the Makgadikgadi zebra migration and lower rates."],
+    ["How do I get to Botswana from the US?", "Fly to Johannesburg, then connect to Maun or Kasane in about two hours; Victoria Falls also has direct flights from Johannesburg. Between camps, guests fly by light aircraft, with strict soft-bag luggage limits."],
+    ["Can I combine Botswana with Victoria Falls and Cape Town?", "Yes, it is the classic combination. Victoria Falls is about 90 minutes by road from Kasane, and Cape Town is an easy flight from Johannesburg for a city and winelands finish."]
+  ],
+  "photo_credits": ["wynand_uys", "ed_wingate", "colinwatts", "snapmund", "vr2ysl", "sp003"]
+}

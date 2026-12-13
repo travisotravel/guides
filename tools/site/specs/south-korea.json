@@ -1,0 +1,66 @@
+{
+  "slug": "south-korea",
+  "name": "South Korea: Seoul, Busan & Jeju",
+  "short": "South Korea",
+  "eyebrow": "South Korea",
+  "country": "South Korea",
+  "region": "Asia & Pacific",
+  "map": {"countries": ["South Korea"], "lat": 37.5665, "lng": 126.9780},
+  "title": "South Korea Travel Guide: Seoul, Busan & Jeju | Traviso",
+  "meta_description": "Plan South Korea: Seoul's palaces and food, Gyeongju's temples, Busan's beaches and Jeju's volcanic coast, with the best seasons, itineraries and top hotels.",
+  "og_description": "Seoul's palaces and dining, Gyeongju's royal tombs, Busan by the sea and volcanic Jeju.",
+  "ld_description": "South Korea is an East Asian country on the southern half of the Korean Peninsula, known for Seoul's Joseon-era palaces, its food culture, Busan's coastline and the volcanic island of Jeju.",
+  "attractions": ["Gyeongbokgung Palace", "Bukchon Hanok Village", "Bulguksa Temple", "Gamcheon Culture Village", "Seongsan Ilchulbong"],
+  "hero": "photo-1638964663550-e2123ac8900b",
+  "lede": "Royal palaces beside glass towers, some of Asia's most exciting dining, temple stays in the mountains and a volcanic island in the sea, linked by fast trains and short flights.",
+  "about": [
+    "South Korea packs a lot into a compact, easy-to-travel country. Seoul mixes five Joseon-dynasty palaces with design-forward neighborhoods, galleries and a serious fine-dining scene. The KTX bullet train reaches the ancient capital of Gyeongju and the port city of Busan in a couple of hours, and Jeju, a volcanic island with UNESCO-listed lava tubes and craters, is a short flight away.",
+    "It suits food lovers, design and culture fans, families and repeat Asia travelers looking for something new. Many US cities have nonstop flights to Seoul, which makes it an easy first stop in Asia. Korea pairs naturally with Japan, and Busan is a common port on Asia cruises."
+  ],
+  "tips": [
+    "Visit Changdeokgung early and book the guided Secret Garden tour ahead; entry is by timed tour with limited spaces.",
+    "Plan Seoul around neighborhoods, such as Bukchon and Samcheong-dong for hanok houses, Seongsu for cafés and design, and Hannam-dong for galleries and dining, rather than ticking off sights.",
+    "On Jeju, climb Seongsan Ilchulbong for sunrise, then look for the haenyeo, the island's female free divers, who often perform demonstrations near its base."
+  ],
+  "glance": [["Country", "South Korea"], ["Main town", "Seoul"], ["Airport", "Seoul Incheon (ICN)"], ["Seoul to Busan", "About 2.5 hours by KTX train"], ["Best for", "Food, culture, design"], ["Ideal stay", "8–12 nights"], ["Pair with", "Japan, Taiwan, an Asia cruise"]],
+  "regions": [
+    {"name": "Seoul's palaces & old quarters", "text": "Gyeongbokgung and Changdeokgung palaces, the hanok houses of Bukchon, and the shops and teahouses of Insadong. Guided palace walks bring the court history to life.", "photo": "photo-1599033769063-fcd3ef816810"},
+    {"name": "Modern Seoul", "text": "The Han River, N Seoul Tower, the Leeum Museum of Art and the boutiques of Gangnam and Seongsu. The city's best hotels and restaurants are spread across both banks.", "photo": "photo-1765375783767-6f48d65d336c"},
+    {"name": "Gyeongju", "text": "The capital of the Silla kingdom for nearly a thousand years, often called a museum without walls: Bulguksa Temple, the Seokguram grotto, royal burial mounds and Donggung Palace lit at night.", "photo": "photo-1784270291266-24d708dfb287"},
+    {"name": "Busan", "text": "Korea's second city and biggest port: Haeundae Beach, the hillside Gamcheon Culture Village, Jagalchi Fish Market and Haedong Yonggungsa, a temple on the sea rocks.", "photo": "photo-1672671187899-a10f547341f1"},
+    {"name": "Jeju Island", "text": "A volcanic island off the south coast with Hallasan, Korea's highest peak, the Seongsan Ilchulbong crater, lava tubes, tangerine groves and the Olle coastal trails.", "photo": "photo-1579282276647-5ba2566d5914"},
+    {"name": "Mountains & temple stays", "text": "Seoraksan National Park on the east coast for autumn color, and mountain temples such as Haeinsa that offer overnight temple stays with monks.", "photo": "photo-1632908782949-9460f0776347"}
+  ],
+  "when_intro": "Spring and autumn are the standout seasons. Summer is hot, humid and rainy, and winter is cold but clear and good for city trips.",
+  "seasons": [
+    {"months": "Mar – May", "title": "Cherry blossoms", "text": "Blossoms reach Jeju and Busan in late March and Seoul in early April, followed by mild, sunny weeks."},
+    {"months": "Jun – Aug", "title": "Hot & wet", "text": "The monsoon rains of late June and July give way to heat and humidity in August. Beaches and the mountains are busiest."},
+    {"months": "Sep – Nov", "title": "Autumn color", "text": "The best weather of the year, with clear skies and fall foliage peaking in the mountains in October and in Seoul by early November."},
+    {"months": "Dec – Feb", "title": "Crisp winter", "text": "Cold, dry and often sunny: good for food, palaces and museums, plus skiing in Gangwon Province."}
+  ],
+  "itineraries": [
+    {"nights": "6 nights", "title": "Seoul in depth", "photo": "photo-1532649097480-b67d52743b69",
+     "days": [["Day 1", "Arrive at Incheon, dinner in Hannam-dong"], ["Day 2", "Gyeongbokgung, Bukchon and Insadong"], ["Day 3", "Changdeokgung and the Secret Garden, then a market food tour"], ["Day 4", "A guided DMZ day trip"], ["Day 5", "Leeum Museum, Seongsu and a tasting-menu dinner"]],
+     "points": [[37.5796, 126.9770, "Gyeongbokgung"], [37.5826, 126.9832, "Bukchon"], [37.8893, 126.7400, "Imjingak (DMZ)"], [37.5380, 126.9990, "Hannam-dong"]]},
+    {"nights": "9 nights", "title": "Seoul, Gyeongju & Busan", "photo": "photo-1595185515922-9b79af1ef52d",
+     "days": [["Nights 1–4", "Seoul: palaces, neighborhoods and dining"], ["Nights 5–6", "KTX to Gyeongju: Bulguksa, Seokguram and the royal tombs"], ["Nights 7–9", "Busan: Haeundae, Gamcheon Village and the seaside temple"]],
+     "points": [[37.5665, 126.9780, "Seoul"], [35.8562, 129.2247, "Gyeongju"], [35.1796, 129.0756, "Busan"]]},
+    {"nights": "12 nights", "title": "Korea grand tour with Jeju", "photo": "photo-1562680802-9cf8b15f419d",
+     "days": [["Nights 1–4", "Seoul"], ["Nights 5–6", "Gyeongju"], ["Nights 7–8", "Busan"], ["Nights 9–12", "Fly to Jeju: Seongsan sunrise, lava tubes, Olle trail walks and the south coast"], ["", "Option: add a temple stay or a few days in Tokyo or Kyoto"]],
+     "points": [[37.5665, 126.9780, "Seoul"], [35.8562, 129.2247, "Gyeongju"], [35.1796, 129.0756, "Busan"], [33.4580, 126.9425, "Seongsan, Jeju"], [33.2541, 126.5600, "Seogwipo, Jeju"]]}
+  ],
+  "hotels": [
+    {"name": "Four Seasons Hotel Seoul", "text": "Steps from Gyeongbokgung and the palace district, with excellent restaurants and a speakeasy bar, and one of the city's most polished services."},
+    {"name": "Josun Palace, a Luxury Collection Hotel, Seoul Gangnam", "text": "A sleek, art-filled tower hotel in Gangnam, from the group behind Seoul's historic Westin Josun."},
+    {"name": "Park Hyatt Busan", "text": "A glass tower on the Marine City waterfront in Haeundae, with sweeping views of the Gwangan Bridge and the sea."}
+  ],
+  "ports": ["Busan", "Jeju", "Incheon"],
+  "cruise_name": "South Korea",
+  "cruise_intro": "Busan and Jeju are regular stops on Japan and Asia cruises, and some itineraries begin or end at Incheon for Seoul.",
+  "faq": [
+    ["When is the best time to visit South Korea?", "April to early June and September to November offer the best weather, with cherry blossoms in early April and autumn foliage in October and November. July is the rainy season, and winters are cold but clear."],
+    ["How do I get to South Korea from the US?", "Korean Air, Asiana and US carriers fly nonstop to Seoul's Incheon Airport from many US cities. From Seoul, the KTX train reaches Gyeongju and Busan, and Jeju is about an hour's flight from Gimpo Airport."],
+    ["Can I combine South Korea with Japan?", "Yes. Seoul and Busan have short flights to Tokyo, Osaka and Fukuoka, and many Asia cruises call at both countries. A week in each is a popular first trip to the region."]
+  ],
+  "photo_credits": ["nardly", "alexandretrouve", "jinhan_photo", "minkus", "luke_ow", "ironstagram", "chrmbak", "pingsterz", "hideandseek96", "lightscape"]
+}

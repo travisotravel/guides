@@ -1,0 +1,308 @@
+{
+  "slug": "banff",
+  "name": "Banff & the Canadian Rockies",
+  "short": "Banff",
+  "eyebrow": "Alberta, Canada",
+  "country": "Canada",
+  "region": "The Americas",
+  "map": {
+    "countries": [
+      "Canada"
+    ],
+    "lat": 51.1784,
+    "lng": -115.5708
+  },
+  "title": "Banff Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan Banff and the Canadian Rockies: Lake Louise, Moraine Lake, the Icefields Parkway and Jasper, with seasons, sample itineraries and the best mountain hotels.",
+  "og_description": "Turquoise lakes, glaciers and grand railway hotels in the Canadian Rockies.",
+  "ld_description": "Banff National Park is Canada's oldest national park, in the Rocky Mountains of Alberta, known for Lake Louise, Moraine Lake and the Icefields Parkway.",
+  "attractions": [
+    "Lake Louise",
+    "Moraine Lake",
+    "Icefields Parkway",
+    "Banff Gondola",
+    "Johnston Canyon"
+  ],
+  "hero": "photo-1781210455404-b4af3858a858",
+  "lede": "Glacier-fed turquoise lakes, rugged peaks and wildlife, with two of the world's great railway-era hotels as your base.",
+  "about": [
+    "Banff National Park, founded in 1885, is Canada's oldest national park, about 90 minutes west of Calgary in the Rocky Mountains. The town of Banff sits in the Bow Valley beneath Cascade Mountain, with hot springs, a gondola and good restaurants, while Lake Louise and Moraine Lake lie about 45 minutes farther west. The Icefields Parkway then runs north past glaciers and lakes to Jasper National Park.",
+    "It suits couples, families, hikers and anyone who loves big scenery from a comfortable base. Banff pairs naturally with Jasper, Vancouver via the Rocky Mountaineer train, or a ski week in winter."
+  ],
+  "tips": [
+    "Reserve the Parks Canada shuttle or a private guide for Moraine Lake: the road is closed to personal vehicles, and sunrise departures sell out.",
+    "At Fairmont Chateau Lake Louise, book a lake-view room and take a canoe out early, before the day visitors arrive.",
+    "Drive the Icefields Parkway in daylight and allow a full day, with stops at Peyto Lake, Bow Lake and the Columbia Icefield."
+  ],
+  "glance": [
+    [
+      "Country",
+      "Canada"
+    ],
+    [
+      "Main town",
+      "Banff"
+    ],
+    [
+      "Airport",
+      "Calgary (YYC)"
+    ],
+    [
+      "From Calgary",
+      "About 1.5 hours by car"
+    ],
+    [
+      "Best for",
+      "Couples, families, hiking"
+    ],
+    [
+      "Ideal stay",
+      "4–8 nights"
+    ],
+    [
+      "Pair with",
+      "Jasper, Vancouver, Whistler"
+    ]
+  ],
+  "regions": [
+    {
+      "name": "Banff town & Sulphur Mountain",
+      "text": "A walkable mountain town with shops, restaurants and the Fairmont Banff Springs. The Banff Gondola climbs Sulphur Mountain, and the Banff Upper Hot Springs are nearby.",
+      "photo": "photo-1760546070855-cacf7cf8cf51"
+    },
+    {
+      "name": "Lake Louise",
+      "text": "The emerald lake below Victoria Glacier, with the Fairmont Chateau on its shore. Canoe the lake or hike to the Lake Agnes and Plain of Six Glaciers teahouses.",
+      "photo": "photo-1501114676295-bbbcc7a12466"
+    },
+    {
+      "name": "Moraine Lake",
+      "text": "The blue lake beneath the Valley of the Ten Peaks, open from about June to mid-October. Reached by shuttle or guided tour, with the Larch Valley hike above it.",
+      "photo": "photo-1539667547529-84c607280d20"
+    },
+    {
+      "name": "Bow Valley Parkway & Johnston Canyon",
+      "text": "The slower scenic road between Banff and Lake Louise, good for wildlife sightings. Catwalks lead through Johnston Canyon to its lower and upper falls.",
+      "photo": "photo-1662657268121-271ec07a2c4c"
+    },
+    {
+      "name": "The Icefields Parkway",
+      "text": "About 230 kilometers of mountain highway from Lake Louise to Jasper, past Peyto Lake, Bow Lake and the Athabasca Glacier at the Columbia Icefield.",
+      "photo": "photo-1696206331347-b922074175b5"
+    },
+    {
+      "name": "Jasper National Park",
+      "text": "Larger and wilder than Banff, with Maligne Lake's Spirit Island, Maligne Canyon and dark-sky stargazing. Fairmont Jasper Park Lodge is the classic base.",
+      "photo": "photo-1785288073203-697a07c9facf"
+    }
+  ],
+  "when_intro": "Summer is peak season, when every lake and road is open. September brings golden larches, and winter turns Banff into a ski and snow destination.",
+  "seasons": [
+    {
+      "months": "Dec – Mar",
+      "title": "Ski & snow",
+      "text": "Skiing at Lake Louise, Sunshine Village and Mt Norquay, skating on frozen Lake Louise and sleigh rides. Moraine Lake is closed."
+    },
+    {
+      "months": "Apr – May",
+      "title": "Spring thaw",
+      "text": "Spring skiing and quiet trails, but the high lakes stay frozen into late May or June. Good value at the hotels."
+    },
+    {
+      "months": "Jun – Aug",
+      "title": "Peak summer",
+      "text": "Turquoise lakes, open roads, long days and wildflowers. Book hotels and Moraine Lake shuttles well ahead."
+    },
+    {
+      "months": "Sep – Oct",
+      "title": "Golden larches",
+      "text": "Larch trees turn gold in mid to late September, crowds thin and early snow dusts the peaks. Moraine Lake closes in October."
+    }
+  ],
+  "itineraries": [
+    {
+      "nights": "5 nights",
+      "title": "Banff & Lake Louise essentials",
+      "photo": "photo-1757997878422-e6abac9fb400",
+      "days": [
+        [
+          "Day 1",
+          "Fly to Calgary, drive to Banff, dinner in town"
+        ],
+        [
+          "Day 2",
+          "Banff Gondola, hot springs, Bow Valley Parkway and Johnston Canyon"
+        ],
+        [
+          "Day 3",
+          "Move to Lake Louise: canoe, then hike to the Lake Agnes Tea House"
+        ],
+        [
+          "Day 4",
+          "Early shuttle or private tour to Moraine Lake, afternoon at Emerald Lake in Yoho"
+        ],
+        [
+          "Day 5",
+          "Morning on the Icefields Parkway to Peyto Lake, back for dinner"
+        ]
+      ],
+      "points": [
+        [
+          51.0447,
+          -114.0719,
+          "Calgary"
+        ],
+        [
+          51.1784,
+          -115.5708,
+          "Banff"
+        ],
+        [
+          51.2453,
+          -115.8396,
+          "Johnston Canyon"
+        ],
+        [
+          51.4254,
+          -116.1773,
+          "Lake Louise"
+        ],
+        [
+          51.3217,
+          -116.186,
+          "Moraine Lake"
+        ]
+      ]
+    },
+    {
+      "nights": "8 nights",
+      "title": "Banff to Jasper",
+      "photo": "photo-1781212893105-796e0e6f5ed6",
+      "days": [
+        [
+          "Nights 1–3",
+          "Banff: town, gondola and hot springs"
+        ],
+        [
+          "Nights 4–5",
+          "Lake Louise and Moraine Lake"
+        ],
+        [
+          "Nights 6–8",
+          "Drive the Icefields Parkway to Jasper: Columbia Icefield, Maligne Lake cruise, Maligne Canyon"
+        ],
+        [
+          "",
+          "Fly home from Edmonton or loop back to Calgary"
+        ]
+      ],
+      "points": [
+        [
+          51.1784,
+          -115.5708,
+          "Banff"
+        ],
+        [
+          51.4254,
+          -116.1773,
+          "Lake Louise"
+        ],
+        [
+          52.2207,
+          -117.2246,
+          "Columbia Icefield"
+        ],
+        [
+          52.8737,
+          -118.0814,
+          "Jasper"
+        ]
+      ]
+    },
+    {
+      "nights": "10–12 nights",
+      "title": "Vancouver to the Rockies by rail",
+      "photo": "photo-1514183053185-29269af4aec3",
+      "days": [
+        [
+          "Nights 1–3",
+          "Vancouver: Stanley Park, Granville Island, the North Shore"
+        ],
+        [
+          "Night 4",
+          "Rocky Mountaineer through the Fraser Canyon, overnight in Kamloops"
+        ],
+        [
+          "Nights 5–10",
+          "Arrive in Banff, then Lake Louise and Jasper"
+        ],
+        [
+          "",
+          "Optional: add 3 nights in Whistler at the start"
+        ]
+      ],
+      "points": [
+        [
+          49.2827,
+          -123.1207,
+          "Vancouver"
+        ],
+        [
+          50.6745,
+          -120.3273,
+          "Kamloops"
+        ],
+        [
+          51.1784,
+          -115.5708,
+          "Banff"
+        ],
+        [
+          51.4254,
+          -116.1773,
+          "Lake Louise"
+        ]
+      ]
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Fairmont Banff Springs",
+      "text": "The 1888 \"Castle in the Rockies\" above the Bow River, with a renowned spa, a championship golf course and a wide choice of restaurants."
+    },
+    {
+      "name": "Fairmont Chateau Lake Louise",
+      "text": "On the shore of Lake Louise facing Victoria Glacier; lake-view rooms are the ones to book."
+    },
+    {
+      "name": "Post Hotel & Spa",
+      "text": "A Relais & Châteaux lodge in Lake Louise village, known for its riverside setting, cozy rooms and one of Canada's great wine cellars."
+    }
+  ],
+  "ports": [],
+  "faq": [
+    [
+      "When is the best time to visit Banff?",
+      "July and August are best for turquoise lakes, open roads and hiking, and mid to late September for golden larches and fewer crowds. Lake Louise and Moraine Lake are often still frozen until early June."
+    ],
+    [
+      "How do I get to Moraine Lake?",
+      "The Moraine Lake road is closed to personal vehicles. Go on the Parks Canada shuttle (reserve ahead), Roam Transit, or with a private guide or licensed tour, which can also reach the lake for sunrise."
+    ],
+    [
+      "Can I combine Banff with Vancouver?",
+      "Yes. Fly between Calgary and Vancouver in about 90 minutes, or ride the Rocky Mountaineer, a two-day daylight rail journey with an overnight in Kamloops, from April to October."
+    ]
+  ],
+  "photo_credits": [
+    "rafaelpeier",
+    "annabelcoope",
+    "mattyfours",
+    "souvenirpixels",
+    "andrewdarlington",
+    "stuartdavies",
+    "pmantha",
+    "trail_mix_mike",
+    "neilrst"
+  ]
+}

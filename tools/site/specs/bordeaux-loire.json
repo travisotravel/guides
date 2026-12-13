@@ -1,0 +1,66 @@
+{
+  "slug": "bordeaux-loire",
+  "name": "Bordeaux & the Loire Valley",
+  "short": "Bordeaux & the Loire",
+  "eyebrow": "France",
+  "country": "France",
+  "region": "Europe",
+  "map": {"countries": ["France"], "lat": 44.8378, "lng": -0.5792},
+  "title": "Bordeaux & Loire Valley Travel Guide: When to Go & Hotels | Traviso",
+  "meta_description": "Plan Bordeaux and the Loire Valley: Saint-Émilion and Médoc wineries, Chambord and Chenonceau, river cruises, the best time to go and top château hotels.",
+  "og_description": "Grand cru vineyards, Renaissance châteaux and river cruises, planned by Traviso.",
+  "ld_description": "Bordeaux is a UNESCO-listed port city in southwest France at the heart of a famous wine region, and the Loire Valley to the north is known for its Renaissance châteaux.",
+  "attractions": ["Place de la Bourse", "Saint-Émilion", "Château de Chambord", "Château de Chenonceau", "Dune du Pilat"],
+  "hero": "photo-1701421876390-da3fcbae4e04",
+  "lede": "Grand cru vineyards, an 18th-century riverside city and the Renaissance châteaux of the Loire, linked by fast trains through the heart of France's wine country.",
+  "about": [
+    "Bordeaux is an elegant, walkable city of honey-colored stone on the Garonne River, listed by UNESCO for its 18th-century riverfront, and the gateway to the most famous vineyards in the world: the Médoc, Graves, Saint-Émilion and Pomerol. A couple of hours north by TGV, the Loire Valley is the France of fairy tales, with Chambord, Chenonceau, Amboise and Villandry strung along a gentle river lined with vineyards of its own.",
+    "It suits wine lovers, couples, families who like history and anyone who prefers a slower, countryside France to Paris crowds. The two regions pair naturally with each other, with Paris at either end, the Basque coast to the south or a river cruise on the Gironde, Garonne and Dordogne."
+  ],
+  "tips": [
+    "Book château tastings in the Médoc and Saint-Émilion through a specialist guide, since many top estates only receive visitors by private appointment.",
+    "Visit Chenonceau right at opening or late in the day, and see Chambord's double-helix staircase before the tour groups arrive from Paris.",
+    "Ride the Loire à Vélo cycle path between Amboise and Chenonceau or along the river for an easy, flat half-day between châteaux."
+  ],
+  "glance": [["Country", "France"], ["Main town", "Bordeaux"], ["Airport", "Bordeaux-Mérignac (BOD)"], ["From Paris", "About 2 hours to Bordeaux by TGV"], ["Best for", "Wine lovers, couples, history"], ["Ideal stay", "6–9 nights"], ["Pair with", "Paris, the Basque Country, a river cruise"]],
+  "regions": [
+    {"name": "Bordeaux city", "text": "The Place de la Bourse and its Miroir d'Eau, the Saint-Pierre old quarter, the Chartrons wine merchants' district and La Cité du Vin, a striking museum of wine on the river. The best base for day trips to the vineyards.", "photo": "photo-1576762846960-c6f1dcffade1"},
+    {"name": "Saint-Émilion & the Right Bank", "text": "A UNESCO-listed medieval village of limestone lanes, a monolithic church carved into the rock and Merlot-led estates all around, with Pomerol next door. About 45 minutes from Bordeaux.", "photo": "photo-1674902949243-66e798ce94d6"},
+    {"name": "The Médoc", "text": "The Left Bank's famous route of the châteaux runs north through Margaux, Saint-Julien and Pauillac, home to first growths such as Château Margaux, Lafite Rothschild and Mouton Rothschild. Plan tastings by appointment.", "photo": "photo-1729166576437-c162a2152f4d"},
+    {"name": "Arcachon Bay & the Dune du Pilat", "text": "About an hour west, Europe's tallest sand dune looks over the oyster beds of Arcachon Bay and the pine-backed beaches of Cap Ferret. A favorite summer escape from the city.", "photo": "photo-1749040457273-807a75fee9cc"},
+    {"name": "Chambord & Blois", "text": "François I's vast hunting château at Chambord, with its rooftop of towers and double-helix staircase, sits in a walled forest park near the royal town of Blois and the châteaux of Cheverny.", "photo": "photo-1571301092535-61a418b457dd"},
+    {"name": "Chenonceau, Amboise & Touraine", "text": "Chenonceau spans the Cher River on arches; Amboise has its royal château and Clos Lucé, Leonardo da Vinci's last home. Add Villandry's gardens and Vouvray's wine caves, with Tours as the rail hub.", "photo": "photo-1759419048549-99fa92e37b9c"}
+  ],
+  "when_intro": "Spring through autumn is the season for both regions, when châteaux gardens are at their best and wineries are working. Harvest in late September and October is the most atmospheric time for wine lovers.",
+  "seasons": [
+    {"months": "Apr – May", "title": "Gardens & primeurs", "text": "Château gardens bloom, vines bud and the Bordeaux trade tastes the new vintage. Mild and uncrowded."},
+    {"months": "Jun – Aug", "title": "Long summer days", "text": "Warm weather, outdoor dining, sound-and-light shows at the Loire châteaux and beach days at Arcachon. Busiest season, so book early."},
+    {"months": "Sep – Oct", "title": "Harvest", "text": "The vendanges bring the vineyards to life and autumn color to the Loire. The top window for wine-focused trips."},
+    {"months": "Nov – Mar", "title": "Quiet season", "text": "Cool and gray, with some châteaux on shorter hours, but easy restaurant bookings, Christmas decorations at Chenonceau and cozy cellar visits."}
+  ],
+  "itineraries": [
+    {"nights": "5 nights", "title": "Bordeaux wine essentials", "photo": "photo-1759405981306-ece48c1dae8a",
+     "days": [["Day 1", "Arrive in Bordeaux, evening walk to the Miroir d'Eau"], ["Day 2", "Old town, Chartrons and La Cité du Vin"], ["Day 3", "Private Médoc tour: Margaux and Pauillac tastings"], ["Day 4", "Saint-Émilion and Pomerol, lunch in the village"], ["Day 5", "Arcachon oysters and the Dune du Pilat"]],
+     "points": [[44.8378, -0.5792, "Bordeaux"], [45.1997, -0.7465, "Pauillac"], [44.8943, -0.1557, "Saint-Émilion"], [44.5893, -1.2146, "Dune du Pilat"]]},
+    {"nights": "8 nights", "title": "Loire châteaux & Bordeaux", "photo": "photo-1526813885396-5a02a6bfba24",
+     "days": [["Nights 1–3", "Loire Valley near Blois or Amboise: Chambord, Chenonceau, Clos Lucé, Villandry"], ["Nights 4–8", "TGV from Tours to Bordeaux for the wine essentials above"], ["", "Option: start with two nights in Paris, an hour by train from Tours"]],
+     "points": [[47.6162, 1.5170, "Chambord"], [47.5861, 1.3359, "Blois"], [47.4129, 0.9870, "Amboise"], [47.3249, 1.0703, "Chenonceau"], [44.8378, -0.5792, "Bordeaux"]]},
+    {"nights": "10–12 nights", "title": "Paris, the Loire & a Bordeaux river cruise", "photo": "photo-1702311009028-4bc992bb1ebd",
+     "days": [["Nights 1–3", "Paris"], ["Nights 4–5", "Loire Valley château stay"], ["Nights 6–12", "Bordeaux river cruise on the Gironde, Garonne and Dordogne: Saint-Émilion, Blaye, Pauillac, Cadillac"], ["", "Option: replace the cruise with a Bordeaux hotel stay and two nights in San Sebastián"]],
+     "points": [[48.8566, 2.3522, "Paris"], [47.5861, 1.3359, "Blois"], [44.8378, -0.5792, "Bordeaux"], [45.1276, -0.6622, "Blaye"], [44.6372, -0.3175, "Cadillac"]]}
+  ],
+  "hotels": [
+    {"name": "Les Sources de Caudalie", "text": "A Relais & Châteaux wine-country retreat among the Château Smith Haut Lafitte vineyards south of Bordeaux, with the original Caudalie vinothérapie spa."},
+    {"name": "Hostellerie de Plaisance", "text": "A Relais & Châteaux hotel at the top of Saint-Émilion, with terrace views over the village rooftops and vineyards and a gastronomic restaurant."},
+    {"name": "Fleur de Loire", "text": "Chef Christophe Hay's Relais & Châteaux hotel on the Loire riverbank in Blois, with a Sisley spa and Chambord a short drive away."}
+  ],
+  "ports": ["Bordeaux", "Pauillac", "Blaye", "Cadillac", "Libourne"],
+  "cruise_name": "Bordeaux",
+  "cruise_intro": "River ships sail the Gironde, Garonne and Dordogne from Bordeaux to Saint-Émilion, Blaye, Pauillac and Cadillac, and some ocean cruises call at the city's quay, so a vineyard cruise is one of the easiest ways to see the region.",
+  "faq": [
+    ["When is the best time to visit Bordeaux and the Loire Valley?", "May through October is best for both, with June and September the sweet spots for weather and crowds. Late September and October bring the grape harvest, the most atmospheric time for wine lovers."],
+    ["How do I get to Bordeaux and the Loire from the US?", "Fly into Paris and take the TGV: about an hour to Tours for the Loire, and roughly two hours to Bordeaux. Bordeaux-Mérignac also has connections through other European hubs."],
+    ["Can I combine Bordeaux with a river cruise or the Basque Country?", "Yes. Bordeaux river cruises usually run seven nights from the city, so a few hotel nights before or after fit neatly. San Sebastián and Biarritz are about two to two and a half hours south by car."]
+  ],
+  "photo_credits": ["edo_bor", "clement_roy", "axel_delansorne", "ben_esteves", "ksulazypie", "wsanter", "reskp", "_dorian_", "michmeul"]
+}

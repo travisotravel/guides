@@ -1,0 +1,320 @@
+{
+  "slug": "basque-country",
+  "name": "San Sebastián & the Basque Country",
+  "short": "the Basque Country",
+  "eyebrow": "Spain",
+  "country": "Spain",
+  "region": "Europe",
+  "map": {
+    "countries": [
+      "Spain"
+    ],
+    "lat": 43.3183,
+    "lng": -1.9812
+  },
+  "title": "San Sebastián & Basque Country Guide: When to Go & Hotels | Traviso",
+  "meta_description": "Plan San Sebastián and the Basque Country: pintxos bars, Michelin dining, Bilbao's Guggenheim, Txakoli and Rioja wine, the best time to go and top hotels.",
+  "og_description": "Pintxos, Michelin stars, the Guggenheim and a green Atlantic coast, planned by Traviso.",
+  "ld_description": "The Basque Country is a region of northern Spain on the Bay of Biscay, home to San Sebastián, Bilbao and some of Europe's most celebrated restaurants.",
+  "attractions": [
+    "La Concha Beach",
+    "Guggenheim Museum Bilbao",
+    "San Juan de Gaztelugatxe",
+    "Parte Vieja (San Sebastián Old Town)",
+    "Getaria"
+  ],
+  "hero": "photo-1647526232039-6099babcca81",
+  "lede": "Pintxos bars, Michelin-starred tables, a perfect crescent of beach and a green, cliff-lined coast, in the corner of Spain that takes food more seriously than anywhere in Europe.",
+  "about": [
+    "The Spanish Basque Country sits on the Bay of Biscay between the Pyrenees and the Atlantic, with its own language, its own cooking and a fierce sense of identity. San Sebastián (Donostia) is the star: a Belle Époque resort town wrapped around La Concha Bay, with an old quarter packed with pintxos bars and more Michelin stars nearby, per head, than almost anywhere on earth. An hour west, Bilbao reinvented itself around Frank Gehry's Guggenheim Museum, and inland the vineyards of Rioja Alavesa supply the wine.",
+    "It suits food and wine lovers, couples and design-minded travelers who like a walkable city with a beach in it. It pairs easily with Biarritz and the French Basque coast, Bordeaux, Madrid or a Rioja winery stay, and works well before or after a cruise from Bilbao."
+  ],
+  "tips": [
+    "Do the pintxos crawl in the Parte Vieja with a local guide on your first night: one signature bite and a glass of Txakoli per bar, then move on.",
+    "Book the big three-star dinners (Arzak, Akelarre, Martín Berasategui) as soon as your dates are set, and save Elkano's whole grilled turbot in Getaria for a long lunch.",
+    "Reserve the free access slot for San Juan de Gaztelugatxe in busier months and go early, before the day-trip crowds reach its long stone staircase."
+  ],
+  "glance": [
+    [
+      "Country",
+      "Spain (Basque Country)"
+    ],
+    [
+      "Main town",
+      "San Sebastián"
+    ],
+    [
+      "Airports",
+      "Bilbao (BIO), Biarritz (BIQ)"
+    ],
+    [
+      "Bilbao to San Sebastián",
+      "About 1 hour 15 minutes by car"
+    ],
+    [
+      "Best for",
+      "Food & wine, couples, architecture"
+    ],
+    [
+      "Ideal stay",
+      "5–7 nights"
+    ],
+    [
+      "Pair with",
+      "Biarritz, Rioja, Bordeaux, Madrid"
+    ]
+  ],
+  "regions": [
+    {
+      "name": "San Sebastián",
+      "text": "La Concha and Ondarreta beaches, the pintxos bars of the Parte Vieja, the funicular up Monte Igueldo and Chillida's Peine del Viento sculptures at the end of the bay. This is the base for most trips.",
+      "photo": "photo-1553455010-bdb488ac12e5"
+    },
+    {
+      "name": "Bilbao & the Guggenheim",
+      "text": "Gehry's titanium-clad Guggenheim anchors a revived riverfront, with the Fine Arts Museum, the Casco Viejo's seven streets and a serious pintxos scene of its own. An easy day trip or two-night stop.",
+      "photo": "photo-1559211568-8ce901de931b"
+    },
+    {
+      "name": "Getaria & the Txakoli coast",
+      "text": "A fishing village west of San Sebastián famous for whole fish grilled over coals, the Cristóbal Balenciaga Museum and the hillside vineyards that make Txakoli, the region's crisp white wine. Zarautz and the flysch cliffs of Zumaia are next door.",
+      "photo": "photo-1636557693192-07147f3c94e7"
+    },
+    {
+      "name": "Gaztelugatxe & Urdaibai",
+      "text": "The hermitage of San Juan de Gaztelugatxe sits on a rocky islet reached by a stone bridge and staircase. Nearby, the Urdaibai Biosphere Reserve and the surf town of Mundaka round out a day on the coast east of Bilbao.",
+      "photo": "photo-1577988721442-a35d6efad87a"
+    },
+    {
+      "name": "Rioja Alavesa",
+      "text": "South of the mountains, the walled hilltop town of Laguardia looks over vineyards and wineries, including Gehry's ribbon-roofed City of Wine at Marqués de Riscal in Elciego. An overnight here turns a city trip into a wine trip.",
+      "photo": "photo-1724674328921-0af3c8219ea1"
+    },
+    {
+      "name": "Hondarribia & the French Basque coast",
+      "text": "Hondarribia's walled old town and painted fishermen's houses sit on the French border. Cross over for Saint-Jean-de-Luz and the grand surf town of Biarritz, both under an hour from San Sebastián.",
+      "photo": "photo-1636557385173-b605e6689917"
+    }
+  ],
+  "when_intro": "The Basque coast is green for a reason: it rains in every season. Late spring to early autumn brings the warmest, most reliable weather, while winter is quiet, mild and all about the food.",
+  "seasons": [
+    {
+      "months": "Jan – Mar",
+      "title": "Cider season",
+      "text": "Cider houses open for the txotx season and San Sebastián drums through the night at the Tamborrada on January 20. Easy restaurant bookings, cool and often wet."
+    },
+    {
+      "months": "Apr – Jun",
+      "title": "Green & fresh",
+      "text": "Long days, fewer crowds and lush hillsides. Ideal for coastal walks, winery visits and terrace lunches."
+    },
+    {
+      "months": "Jul – Aug",
+      "title": "Beach season",
+      "text": "Warm, lively and busy, with the Jazzaldia jazz festival in July and Semana Grande fireworks in August. Book hotels and top tables well ahead."
+    },
+    {
+      "months": "Sep – Oct",
+      "title": "Harvest & film",
+      "text": "The San Sebastián International Film Festival in late September, grape harvest in Rioja and still-warm seas. A favorite window."
+    },
+    {
+      "months": "Nov – Dec",
+      "title": "Quiet & cozy",
+      "text": "Shorter days and more rain, but locals reclaim the pintxos bars and Christmas lights fill the old towns."
+    }
+  ],
+  "itineraries": [
+    {
+      "nights": "5 nights",
+      "title": "San Sebastián essentials",
+      "photo": "photo-1594305548608-df04461f1b28",
+      "days": [
+        [
+          "Day 1",
+          "Arrive via Bilbao or Biarritz, evening pintxos crawl in the Parte Vieja"
+        ],
+        [
+          "Day 2",
+          "La Concha promenade, Monte Igueldo, a cooking class or market tour"
+        ],
+        [
+          "Day 3",
+          "Getaria for grilled fish and Txakoli, Zumaia's flysch cliffs"
+        ],
+        [
+          "Day 4",
+          "Day trip to Bilbao and the Guggenheim"
+        ],
+        [
+          "Day 5",
+          "Hondarribia and Biarritz, then a farewell tasting menu"
+        ]
+      ],
+      "points": [
+        [
+          43.3183,
+          -1.9812,
+          "San Sebastián"
+        ],
+        [
+          43.3036,
+          -2.2045,
+          "Getaria"
+        ],
+        [
+          43.2687,
+          -2.934,
+          "Bilbao"
+        ],
+        [
+          43.3623,
+          -1.7914,
+          "Hondarribia"
+        ]
+      ]
+    },
+    {
+      "nights": "8 nights",
+      "title": "Basque coast & Rioja wine",
+      "photo": "photo-1654541281565-ae19fa61780b",
+      "days": [
+        [
+          "Nights 1–2",
+          "Bilbao: Guggenheim, Casco Viejo, a lunch at Asador Etxebarri in the hills"
+        ],
+        [
+          "Night 3",
+          "Coast drive via Gaztelugatxe and Mundaka"
+        ],
+        [
+          "Nights 4–6",
+          "San Sebastián: pintxos, beaches and a three-star dinner"
+        ],
+        [
+          "Nights 7–8",
+          "Rioja Alavesa: Laguardia, winery visits, a night at Marqués de Riscal"
+        ]
+      ],
+      "points": [
+        [
+          43.2687,
+          -2.934,
+          "Bilbao"
+        ],
+        [
+          43.4473,
+          -2.7849,
+          "Gaztelugatxe"
+        ],
+        [
+          43.3183,
+          -1.9812,
+          "San Sebastián"
+        ],
+        [
+          42.5517,
+          -2.5853,
+          "Laguardia"
+        ]
+      ]
+    },
+    {
+      "nights": "10–12 nights",
+      "title": "Both sides of the border",
+      "photo": "photo-1760032906721-4ee8c4f18657",
+      "days": [
+        [
+          "Nights 1–2",
+          "Bilbao and the Guggenheim"
+        ],
+        [
+          "Nights 3–6",
+          "San Sebastián, with Getaria and Hondarribia"
+        ],
+        [
+          "Nights 7–9",
+          "Biarritz and Saint-Jean-de-Luz on the French Basque coast"
+        ],
+        [
+          "Nights 10–12",
+          "Bordeaux and its vineyards by car or train"
+        ],
+        [
+          "",
+          "Option: swap Bordeaux for two nights in Rioja and fly home from Madrid"
+        ]
+      ],
+      "points": [
+        [
+          43.2687,
+          -2.934,
+          "Bilbao"
+        ],
+        [
+          43.3183,
+          -1.9812,
+          "San Sebastián"
+        ],
+        [
+          43.4832,
+          -1.5586,
+          "Biarritz"
+        ],
+        [
+          44.8378,
+          -0.5792,
+          "Bordeaux"
+        ]
+      ]
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Hotel Maria Cristina, a Luxury Collection Hotel, San Sebastian",
+      "text": "San Sebastián's Belle Époque grande dame on the Urumea River, a short walk from the old town and La Concha, and the place to be during the film festival each September."
+    },
+    {
+      "name": "Akelarre",
+      "text": "A Relais & Châteaux hotel on the cliffs of Monte Igueldo, with sea-view rooms and Pedro Subijana's three-Michelin-star restaurant downstairs."
+    },
+    {
+      "name": "Hotel Marqués de Riscal, a Luxury Collection Hotel, Elciego",
+      "text": "Frank Gehry's titanium-ribboned hotel among the vines of Rioja Alavesa, with a Caudalie vinothérapie spa and winery tours on site."
+    }
+  ],
+  "ports": [
+    "Bilbao",
+    "Getxo",
+    "San Sebastian (3 days)",
+    "San Sebastian (Pasajes)",
+    "Pasaia"
+  ],
+  "cruise_name": "Bilbao & San Sebastián",
+  "cruise_intro": "Bay of Biscay and Atlantic coast sailings call at Bilbao (Getxo), and Bordeaux river cruise packages often add San Sebastián, so the Basque Country makes an easy pre- or post-cruise stay.",
+  "faq": [
+    [
+      "When is the best time to visit San Sebastián?",
+      "May through October brings the warmest weather, with September a sweet spot for the film festival, the harvest and thinner crowds. July and August are lively but busy, and winter is quiet, mild and wet, a good time for food-focused trips."
+    ],
+    [
+      "How do I get to San Sebastián from the US?",
+      "Most travelers connect through Madrid, Barcelona or another European hub to Bilbao, about 1 hour 15 minutes from San Sebastián by car, or to Biarritz across the French border, about 45 minutes away. San Sebastián's small airport has limited domestic flights."
+    ],
+    [
+      "Can I combine the Basque Country with Bordeaux or Rioja?",
+      "Yes. Rioja Alavesa is under two hours south by car, Biarritz is under an hour away, and Bordeaux is roughly two and a half hours by road, so a Basque, Rioja and Bordeaux wine route works well over 10 to 12 nights."
+    ]
+  ],
+  "photo_credits": [
+    "quickps",
+    "raulcachophoto",
+    "avusnex",
+    "davidvives",
+    "jmg_foto",
+    "pixtresa",
+    "ultrashricco",
+    "mirencelayeta",
+    "danieljschwarz"
+  ]
+}

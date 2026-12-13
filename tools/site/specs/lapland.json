@@ -1,0 +1,307 @@
+{
+  "slug": "lapland",
+  "name": "Finnish Lapland",
+  "short": "Lapland",
+  "eyebrow": "Finland",
+  "country": "Finland",
+  "region": "Europe",
+  "map": {
+    "countries": [
+      "Finland"
+    ],
+    "lat": 66.5039,
+    "lng": 25.7294
+  },
+  "title": "Finnish Lapland Guide: Northern Lights, When to Go & Hotels | Traviso",
+  "meta_description": "Plan Finnish Lapland: northern lights, glass igloos, husky and reindeer safaris, Rovaniemi and Saariselkä, plus Swedish and Norwegian Lapland and top lodges.",
+  "og_description": "Northern lights, husky safaris and glass-roofed cabins above the Arctic Circle, planned by Traviso.",
+  "ld_description": "Finnish Lapland is Finland's northernmost region, above and around the Arctic Circle, known for the northern lights, snowy forests, reindeer and Sámi culture.",
+  "attractions": [
+    "Northern lights",
+    "Santa Claus Village, Rovaniemi",
+    "Urho Kekkonen National Park",
+    "Siida Sámi Museum, Inari",
+    "Icehotel, Jukkasjärvi"
+  ],
+  "hero": "photo-1735646915790-6071fecfb369",
+  "lede": "Northern lights over snowy forests, husky and reindeer safaris, saunas and glass-roofed cabins, in the quiet Arctic wilderness at the top of Europe.",
+  "about": [
+    "Finnish Lapland covers Finland's far north, a land of pine and birch forest, frozen lakes and rounded fells that sits largely above the Arctic Circle. Rovaniemi, the regional capital, sits right on the Circle; farther north, Saariselkä, Levi and Inari offer darker skies, wilderness lodges and the heart of Sámi culture. From late August to early April, clear nights bring some of the most reliable northern lights viewing anywhere.",
+    "It suits couples, families at Christmas, photographers and anyone with the aurora on their list. Swedish Lapland, with the Icehotel and Abisko, and Norway's Arctic city of Tromsø are close neighbors, and Lapland pairs easily with Helsinki, Stockholm or Copenhagen."
+  ],
+  "tips": [
+    "Plan at least four nights away from city lights and build in a guided aurora hunt by snowmobile or minibus, since clear skies are never guaranteed on a single night.",
+    "Book a glass-roofed cabin or igloo for part of the stay, but pair it with a full lodge for comfort, saunas and dining.",
+    "Leave the heavy cold-weather gear at home: good lodges and safari companies provide thermal overalls, boots and mittens."
+  ],
+  "glance": [
+    [
+      "Country",
+      "Finland"
+    ],
+    [
+      "Main town",
+      "Rovaniemi"
+    ],
+    [
+      "Airports",
+      "Rovaniemi (RVN), Ivalo (IVL), Kittilä (KTT)"
+    ],
+    [
+      "From Helsinki",
+      "About 1 hour 20 minutes by air"
+    ],
+    [
+      "Best for",
+      "Northern lights, families, couples"
+    ],
+    [
+      "Ideal stay",
+      "4–7 nights"
+    ],
+    [
+      "Pair with",
+      "Helsinki, Stockholm, Tromsø"
+    ]
+  ],
+  "regions": [
+    {
+      "name": "Rovaniemi & the Arctic Circle",
+      "text": "Lapland's capital, with the Arktikum museum, Santa Claus Village on the Arctic Circle line, reindeer farms and husky kennels. The easiest base, with the most flights and private wilderness lodges nearby.",
+      "photo": "photo-1586125916870-958d645d407e"
+    },
+    {
+      "name": "Saariselkä & Urho Kekkonen National Park",
+      "text": "Far north, near Ivalo, with dark skies, glass igloos and log cabins at Kakslauttanen and Saariselkä, and one of Finland's largest wilderness parks on the doorstep.",
+      "photo": "photo-1792442454648-37ea7b077aef"
+    },
+    {
+      "name": "Levi & the western fells",
+      "text": "Finland's biggest ski resort, near Kittilä, with downhill and cross-country skiing, snowmobile trails and Pallas-Yllästunturi National Park's rounded fells nearby.",
+      "photo": "photo-1711645372528-cddb2c6eb565"
+    },
+    {
+      "name": "Inari & Sámi culture",
+      "text": "The cultural center of Finland's Sámi people, with the Siida museum, reindeer herding traditions and vast, island-dotted Lake Inari. Quiet, remote and authentic.",
+      "photo": "photo-1524131743472-e04996681ba0"
+    },
+    {
+      "name": "Swedish Lapland",
+      "text": "Across the border: the Icehotel at Jukkasjärvi, rebuilt from river ice each winter, the Aurora Sky Station at Abisko, and the Treehotel and floating Arctic Bath near Harads.",
+      "photo": "photo-1526644253653-a411eaafdfe6"
+    },
+    {
+      "name": "Tromsø & Norwegian Lapland",
+      "text": "Norway's Arctic city of fjords and mountains, with the Arctic Cathedral, northern lights chases to the coast and winter whale-watching when the whales follow the herring.",
+      "photo": "photo-1761662826442-e2c92b2bd51d"
+    }
+  ],
+  "when_intro": "Winter is the main event, from snowy December to bright, crisp March. Late summer and autumn are a quieter alternative, with the first aurora over lakes rather than snow.",
+  "seasons": [
+    {
+      "months": "Dec",
+      "title": "Christmas & polar night",
+      "text": "Deep snow, short blue days, Christmas in Santa's hometown and very dark skies for the aurora. Book the best lodges a year ahead."
+    },
+    {
+      "months": "Jan – Feb",
+      "title": "Deep winter",
+      "text": "The coldest months, with reliable snow, dramatic frosted forests and long nights for the northern lights. Fewer families than at Christmas."
+    },
+    {
+      "months": "Mar – Apr",
+      "title": "Bright snow",
+      "text": "Longer, sunny days and milder cold, ideal for skiing, snowmobiling and husky safaris, with the aurora still visible into early April."
+    },
+    {
+      "months": "Jun – Jul",
+      "title": "Midnight sun",
+      "text": "Around-the-clock daylight, hiking, fishing and canoeing. No northern lights, but no crowds either."
+    },
+    {
+      "months": "Aug – Oct",
+      "title": "Ruska & first auroras",
+      "text": "Autumn color (ruska) on the fells, berry picking and the season's first northern lights reflected in unfrozen lakes."
+    }
+  ],
+  "itineraries": [
+    {
+      "nights": "4 nights",
+      "title": "Rovaniemi & the aurora",
+      "photo": "photo-1774288744570-551f0c8fc00b",
+      "days": [
+        [
+          "Day 1",
+          "Fly in from Helsinki, check in to a wilderness lodge, first aurora watch"
+        ],
+        [
+          "Day 2",
+          "Husky safari and a visit to a reindeer farm"
+        ],
+        [
+          "Day 3",
+          "Arktikum, Santa Claus Village and a snowmobile aurora hunt"
+        ],
+        [
+          "Day 4",
+          "Sauna, ice fishing or snowshoeing, a farewell Lappish dinner"
+        ]
+      ],
+      "points": [
+        [
+          60.1699,
+          24.9384,
+          "Helsinki"
+        ],
+        [
+          66.5039,
+          25.7294,
+          "Rovaniemi"
+        ]
+      ]
+    },
+    {
+      "nights": "7 nights",
+      "title": "Lapland from south to north",
+      "photo": "photo-1737995719923-4977a3574749",
+      "days": [
+        [
+          "Nights 1–3",
+          "Rovaniemi: huskies, reindeer and a private lodge"
+        ],
+        [
+          "Nights 4–5",
+          "Saariselkä: glass-roofed cabin and a snowshoe walk in Urho Kekkonen National Park"
+        ],
+        [
+          "Nights 6–7",
+          "Inari: Siida museum and a day with a Sámi reindeer herder"
+        ],
+        [
+          "",
+          "Fly home via Helsinki from Ivalo"
+        ]
+      ],
+      "points": [
+        [
+          66.5039,
+          25.7294,
+          "Rovaniemi"
+        ],
+        [
+          68.3353,
+          27.336,
+          "Kakslauttanen"
+        ],
+        [
+          68.4168,
+          27.4148,
+          "Saariselkä"
+        ],
+        [
+          68.9056,
+          27.0289,
+          "Inari"
+        ]
+      ]
+    },
+    {
+      "nights": "10–12 nights",
+      "title": "Arctic Scandinavia",
+      "photo": "photo-1641299868381-42c07960306c",
+      "days": [
+        [
+          "Nights 1–2",
+          "Helsinki or Stockholm"
+        ],
+        [
+          "Nights 3–6",
+          "Finnish Lapland, based in Rovaniemi or Saariselkä"
+        ],
+        [
+          "Nights 7–9",
+          "Swedish Lapland: the Icehotel and Abisko"
+        ],
+        [
+          "Nights 10–12",
+          "Tromsø for fjords, northern lights and whale-watching"
+        ]
+      ],
+      "points": [
+        [
+          60.1699,
+          24.9384,
+          "Helsinki"
+        ],
+        [
+          66.5039,
+          25.7294,
+          "Rovaniemi"
+        ],
+        [
+          67.8513,
+          20.5975,
+          "Jukkasjärvi"
+        ],
+        [
+          68.3495,
+          18.8312,
+          "Abisko"
+        ],
+        [
+          69.6492,
+          18.9553,
+          "Tromsø"
+        ]
+      ]
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Octola Private Wilderness",
+      "text": "An exclusive-use wilderness reserve near Rovaniemi, with a private lodge, sauna, chef and guides for aurora nights, huskies and reindeer."
+    },
+    {
+      "name": "Arctic TreeHouse Hotel",
+      "text": "Design-led cabins on stilts in the forest above Rovaniemi, with floor-to-ceiling windows for watching the northern lights from bed."
+    },
+    {
+      "name": "Arctic Bath",
+      "text": "A circular hotel and spa floating on the Lule River in Swedish Lapland, with cabins on the water and the shore, saunas and an open-air cold bath."
+    }
+  ],
+  "ports": [
+    "Tromso",
+    "Honningsvag",
+    "Narvik",
+    "Hammerfest"
+  ],
+  "cruise_name": "Arctic Norway",
+  "cruise_intro": "Finnish Lapland is landlocked, but Northern Lights and North Cape cruises call at Tromsø, Honningsvåg and Narvik in Norwegian Lapland, a short flight or drive from the Finnish border.",
+  "faq": [
+    [
+      "When is the best time to see the northern lights in Lapland?",
+      "The aurora season runs from late August to early April, whenever skies are dark and clear. February and March combine long nights with more settled weather and more daylight for activities; December is the most festive but also the busiest."
+    ],
+    [
+      "How do I get to Finnish Lapland from the US?",
+      "Connect through Helsinki to Rovaniemi, Ivalo or Kittilä; the flight from Helsinki takes about 1 hour 20 minutes. In winter there are also seasonal flights from other European hubs, and an overnight Santa Claus Express train runs from Helsinki to Rovaniemi."
+    ],
+    [
+      "How cold does Lapland get, and what should I pack?",
+      "Winter days often sit well below freezing and can drop to -30°C (-22°F). Pack thermal base layers, wool socks and a warm hat; good lodges and safari operators provide insulated overalls, boots and mittens for excursions."
+    ]
+  ],
+  "photo_credits": [
+    "dylanshaw",
+    "mblackwe",
+    "regardvrai",
+    "pic_nolte",
+    "stenuitj",
+    "beckerworks",
+    "pkmfaris",
+    "varneri",
+    "janoschphotos",
+    "felixrottmann"
+  ]
+}

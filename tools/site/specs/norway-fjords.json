@@ -1,0 +1,327 @@
+{
+  "slug": "norway-fjords",
+  "name": "Norway's Fjords",
+  "short": "Norway's fjords",
+  "eyebrow": "Norway",
+  "country": "Norway",
+  "region": "Europe",
+  "map": {
+    "countries": [
+      "Norway"
+    ],
+    "lat": 62.1015,
+    "lng": 7.2059
+  },
+  "title": "Norway Fjords Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan Norway's fjords: Bergen, Geiranger, the Sognefjord and Flåm Railway, Ålesund and Lofoten, with the best time to go, sample itineraries and top hotels.",
+  "og_description": "Waterfalls, mountain railways and fjord-side hotels from Bergen to Lofoten, planned by Traviso.",
+  "ld_description": "Western Norway's fjords, including the UNESCO-listed Geirangerfjord and Nærøyfjord, are deep sea inlets framed by mountains, waterfalls and historic villages.",
+  "attractions": [
+    "Geirangerfjord",
+    "Bryggen, Bergen",
+    "Flåm Railway",
+    "Nærøyfjord",
+    "Lofoten Islands"
+  ],
+  "hero": "photo-1513519107127-1bed33748e4c",
+  "lede": "Sheer-sided fjords, waterfalls that fall straight into the sea, mountain railways and painted harbor towns, in one of the most dramatic landscapes in Europe.",
+  "about": [
+    "Norway's fjord country runs up the west coast from Stavanger to Ålesund, with Bergen, the old Hanseatic port, as its natural gateway. The Geirangerfjord and the narrow Nærøyfjord are both UNESCO-listed, the Sognefjord is the longest and deepest in Norway, and the Flåm Railway climbs from sea level to the mountains in about an hour. Far to the north, above the Arctic Circle, the Lofoten Islands rise straight out of the sea in a jagged wall of peaks and fishing villages.",
+    "It suits active couples, families, photographers and anyone who loves a scenic train or boat ride. Fjord country pairs well with Oslo, Copenhagen or Stockholm, and it is one of the classic regions to see by ship, from a Northern Europe cruise to a Hurtigruten voyage along the coast."
+  ],
+  "tips": [
+    "Combine the Flåm Railway with a fjord cruise on the Nærøyfjord in one day, and book the train well ahead for summer.",
+    "Drive Trollstigen and the Eagle Road above Geiranger early or late in the day, when tour buses and cruise excursions thin out.",
+    "In Lofoten, book a rorbu (restored fisherman's cabin) in Reine or Hamnøy for the classic view of red cabins below the peaks."
+  ],
+  "glance": [
+    [
+      "Country",
+      "Norway"
+    ],
+    [
+      "Main town",
+      "Bergen"
+    ],
+    [
+      "Airports",
+      "Bergen (BGO), Ålesund (AES)"
+    ],
+    [
+      "From Oslo",
+      "About 7 hours by train to Bergen, under 1 hour by air"
+    ],
+    [
+      "Best for",
+      "Scenery, rail & boat journeys, hiking"
+    ],
+    [
+      "Ideal stay",
+      "7–10 nights"
+    ],
+    [
+      "Pair with",
+      "Oslo, Copenhagen, Stockholm"
+    ]
+  ],
+  "regions": [
+    {
+      "name": "Bergen",
+      "text": "The colorful wooden wharf of Bryggen, the fish market, the Fløibanen funicular to Mount Fløyen and a lively food scene. The gateway to the fjords and the start or end of most trips.",
+      "photo": "photo-1544085311-11a028465b03"
+    },
+    {
+      "name": "Sognefjord, Flåm & the Nærøyfjord",
+      "text": "Norway's longest fjord and its narrow, UNESCO-listed arm, the Nærøyfjord, with the Flåm Railway, the stave church at Borgund and stays in Balestrand or Flåm.",
+      "photo": "photo-1720055050894-ede7f2e0969c"
+    },
+    {
+      "name": "Geirangerfjord",
+      "text": "The most famous fjord of all, with the Seven Sisters waterfall, abandoned clifftop farms and viewpoints at Flydalsjuvet and Dalsnibba. Pair it with the hairpins of Trollstigen.",
+      "photo": "photo-1559511331-82d3a775848e"
+    },
+    {
+      "name": "Ålesund & the Sunnmøre Alps",
+      "text": "A harbor town rebuilt in Art Nouveau style after a 1904 fire, with views from Mount Aksla, plus the Hjørundfjord and the sharp peaks of the Sunnmøre Alps nearby.",
+      "photo": "photo-1475066392170-59d55d96fe51"
+    },
+    {
+      "name": "Hardangerfjord",
+      "text": "Orchard country, with blossoms in May and cider farms along the shore, the Vøringsfossen waterfall and the Trolltunga hike. About two hours from Bergen.",
+      "photo": "photo-1643720375812-7a09248a4f52"
+    },
+    {
+      "name": "The Lofoten Islands",
+      "text": "Above the Arctic Circle: fishing villages such as Reine, Hamnøy and Henningsvær, white-sand beaches, midnight sun in summer and northern lights in winter. Reached by air via Bodø or by ferry.",
+      "photo": "photo-1527004013197-933c4bb611b3"
+    }
+  ],
+  "when_intro": "The fjords are at their best from May to September, when roads, hiking trails and boat routes are all open. Winter brings northern lights in Lofoten, but many fjord-side hotels close.",
+  "seasons": [
+    {
+      "months": "May – Jun",
+      "title": "Waterfalls & blossom",
+      "text": "Snowmelt makes the waterfalls thunder, Hardanger's orchards bloom and the days stretch toward midnight sun in the north."
+    },
+    {
+      "months": "Jul – Aug",
+      "title": "Peak summer",
+      "text": "The warmest weather and longest days, with every road, ferry and hotel open. Book trains, cruises and rooms early."
+    },
+    {
+      "months": "Sep – Oct",
+      "title": "Autumn color",
+      "text": "Fewer crowds, golden birch forests and the first northern lights in Lofoten. Some mountain roads close from mid-October."
+    },
+    {
+      "months": "Nov – Apr",
+      "title": "Winter & aurora",
+      "text": "Snowy fjords and northern lights, best in Lofoten and the Arctic north. Many fjord-side hotels close, so plan around Bergen and the bigger towns."
+    }
+  ],
+  "itineraries": [
+    {
+      "nights": "5 nights",
+      "title": "Bergen & the Sognefjord",
+      "photo": "photo-1540216028830-70bcb6bd9b58",
+      "days": [
+        [
+          "Day 1",
+          "Arrive in Bergen, Bryggen and dinner by the harbor"
+        ],
+        [
+          "Day 2",
+          "Fløyen funicular, fish market, KODE art museums"
+        ],
+        [
+          "Day 3",
+          "Train to Myrdal, Flåm Railway down to the fjord"
+        ],
+        [
+          "Day 4",
+          "Nærøyfjord cruise, on to Balestrand"
+        ],
+        [
+          "Day 5",
+          "Fjord views by boat back to Bergen"
+        ]
+      ],
+      "points": [
+        [
+          60.3913,
+          5.3221,
+          "Bergen"
+        ],
+        [
+          60.7353,
+          7.1196,
+          "Myrdal"
+        ],
+        [
+          60.8629,
+          7.1137,
+          "Flåm"
+        ],
+        [
+          61.2069,
+          6.5342,
+          "Balestrand"
+        ]
+      ]
+    },
+    {
+      "nights": "9 nights",
+      "title": "The great fjords",
+      "photo": "photo-1662019195281-b3e5aa5c1207",
+      "days": [
+        [
+          "Nights 1–2",
+          "Bergen"
+        ],
+        [
+          "Nights 3–4",
+          "Flåm and the Sognefjord"
+        ],
+        [
+          "Nights 5–6",
+          "Geiranger: Seven Sisters, Dalsnibba, Trollstigen"
+        ],
+        [
+          "Nights 7–9",
+          "Ålesund and the Hjørundfjord"
+        ],
+        [
+          "",
+          "Option: start in Stavanger for Preikestolen and the Lysefjord"
+        ]
+      ],
+      "points": [
+        [
+          60.3913,
+          5.3221,
+          "Bergen"
+        ],
+        [
+          60.8629,
+          7.1137,
+          "Flåm"
+        ],
+        [
+          62.1015,
+          7.2059,
+          "Geiranger"
+        ],
+        [
+          62.4722,
+          6.1495,
+          "Ålesund"
+        ]
+      ]
+    },
+    {
+      "nights": "12–14 nights",
+      "title": "Fjords to the Arctic",
+      "photo": "photo-1542047078441-229be3aa1f12",
+      "days": [
+        [
+          "Nights 1–2",
+          "Oslo, then the Bergen Railway across the mountains"
+        ],
+        [
+          "Nights 3–8",
+          "Bergen, Flåm and Geiranger as above"
+        ],
+        [
+          "Nights 9–13",
+          "Fly to Bodø for the Lofoten Islands: Reine, Henningsvær, Svolvær"
+        ],
+        [
+          "",
+          "Option: sail part of the coast on a Hurtigruten or Havila voyage"
+        ]
+      ],
+      "points": [
+        [
+          59.9139,
+          10.7522,
+          "Oslo"
+        ],
+        [
+          60.3913,
+          5.3221,
+          "Bergen"
+        ],
+        [
+          62.1015,
+          7.2059,
+          "Geiranger"
+        ],
+        [
+          67.2804,
+          14.4049,
+          "Bodø"
+        ],
+        [
+          67.9324,
+          13.0896,
+          "Reine"
+        ]
+      ]
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Hotel Union Øye",
+      "text": "A Relais & Châteaux hotel from 1891 at the head of the Norangsfjord, with antique-filled rooms and a long list of famous guests, close to the Hjørundfjord and Geiranger."
+    },
+    {
+      "name": "Storfjord Hotel",
+      "text": "A Relais & Châteaux lodge of turf-roofed log buildings above the Storfjord near Ålesund, with wide fjord views and a calm, rustic-luxe style."
+    },
+    {
+      "name": "Hotel Bergen Børs",
+      "text": "A stylish hotel in Bergen's former stock exchange in the city center, a short walk from Bryggen and the harbor, and a smart start or end to a fjord trip."
+    }
+  ],
+  "ports": [
+    "Bergen",
+    "Geiranger",
+    "Alesund",
+    "Olden",
+    "Eidfjord",
+    "Hellesylt",
+    "Flam (",
+    "Stavanger",
+    "Lofoten",
+    "Svolv",
+    "Andalsnes"
+  ],
+  "cruise_name": "Norway's fjords",
+  "cruise_intro": "Northern Europe cruises call at Bergen, Geiranger, Ålesund, Olden, Flåm and Stavanger, and longer voyages reach Lofoten, making the fjords one of the best regions in the world to see by ship.",
+  "faq": [
+    [
+      "When is the best time to visit Norway's fjords?",
+      "May through September, when every road, ferry and hiking trail is open and the days are long. June has the most waterfalls and the longest light; September has autumn color and thinner crowds. Winter is for northern lights in Lofoten."
+    ],
+    [
+      "How do I get to the Norwegian fjords from the US?",
+      "Fly to Oslo, then connect to Bergen or Ålesund by air in under an hour, or take the scenic Bergen Railway in about seven hours. Some travelers connect through Copenhagen, Amsterdam or London straight to Bergen."
+    ],
+    [
+      "Should I see the fjords by cruise or by land?",
+      "Both work. A cruise covers several fjords with one unpack, while a land trip adds the Flåm Railway, mountain roads and nights in historic fjord-side hotels. Many travelers do a week of each or add a few days in Bergen to a cruise."
+    ]
+  ],
+  "photo_credits": [
+    "krisijanis",
+    "michaelfousert",
+    "hbsun2013",
+    "mbenna",
+    "lokeland",
+    "ashfzd",
+    "johnonolan",
+    "nicolaiberntsen",
+    "mariovr",
+    "deko_photo4"
+  ]
+}

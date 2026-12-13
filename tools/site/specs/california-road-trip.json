@@ -1,0 +1,66 @@
+{
+  "slug": "california-road-trip",
+  "name": "California Coast Road Trip: San Francisco to San Diego",
+  "short": "California coast",
+  "eyebrow": "California, USA",
+  "country": "United States",
+  "region": "The Americas",
+  "map": {"countries": ["United States of America"], "lat": 35.6852, "lng": -121.1682},
+  "title": "California Coast Road Trip: Route, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan a California coast road trip from San Francisco to San Diego: Carmel, Big Sur, Paso Robles, Santa Barbara and LA, with 7, 10 and 14-night routes and hotels.",
+  "og_description": "San Francisco to San Diego by the coast: Big Sur, wine country and beach towns.",
+  "ld_description": "The California coast road trip follows Highway 1 and US-101 about 500 miles from San Francisco through Big Sur and Santa Barbara to San Diego.",
+  "attractions": ["Golden Gate Bridge", "Bixby Creek Bridge", "Hearst Castle", "Santa Barbara Mission", "La Jolla Cove"],
+  "hero": "photo-1786108503415-a548ff3b76b6",
+  "lede": "Cliff-top Big Sur, Carmel's cottages, Central Coast wineries and the beach towns of Southern California, on one of the world's great drives.",
+  "about": [
+    "The classic California coast road trip runs about 500 miles from San Francisco to San Diego, mostly on Highway 1 and US-101. The headline is Big Sur, roughly 90 miles of mountains dropping into the Pacific between Carmel and San Simeon, but the stops around it are just as strong: Carmel and Monterey, the wineries of Paso Robles and the Santa Ynez Valley, Santa Barbara's Spanish-style downtown, Los Angeles and the beaches of San Diego.",
+    "It suits couples, food and wine lovers and families with older kids, and it is best done slowly, with two nights in most places. Fly into San Francisco and out of San Diego, and add Napa, Palm Springs or a cruise from either end."
+  ],
+  "tips": [
+    "Drive north to south so the ocean is on your side of the road, with easy pull-outs for the views on Highway 1.",
+    "Highway 1 through Big Sur is closed by landslides from time to time; Ryan checks the current Caltrans status and plans an inland route on US-101 when needed.",
+    "Book Hearst Castle's timed tours ahead and stop at the Piedras Blancas elephant seal rookery just north of San Simeon on the way south."
+  ],
+  "glance": [["State", "California"], ["Start & finish", "San Francisco to San Diego"], ["Airports", "SFO in, SAN out"], ["Distance", "About 500 miles"], ["Best for", "Couples, food & wine, scenery"], ["Ideal stay", "7–14 nights"], ["Pair with", "Napa & Sonoma, Palm Springs, a cruise"]],
+  "regions": [
+    {"name": "San Francisco", "text": "The Golden Gate, Ferry Building food hall, Nob Hill and a strong dining scene. Two nights here sets up the trip, with Napa or Sonoma an easy add-on.", "photo": "photo-1501594907352-04cda38ebc29"},
+    {"name": "Carmel & Big Sur", "text": "Storybook cottages, 17-Mile Drive and the Monterey Bay Aquarium, then the Bixby Creek Bridge, redwood canyons and cliff-top hotels of Big Sur.", "photo": "photo-1527488982891-99714e169214"},
+    {"name": "Paso Robles & San Simeon", "text": "Hearst Castle on its hilltop above San Simeon, Cambria's pines, and the relaxed, red-wine country of Paso Robles just inland.", "photo": "photo-1596695346787-be03f89b1cdd"},
+    {"name": "Santa Barbara & Montecito", "text": "Red-tile roofs, the Old Mission and the Funk Zone's tasting rooms, with Montecito's boutiques and the Santa Ynez Valley wineries nearby.", "photo": "photo-1540840430747-71880eb5b5ba"},
+    {"name": "Los Angeles & Malibu", "text": "Drive in along Malibu's coastline for a beach stay in Santa Monica or a couple of nights in Beverly Hills for museums, shopping and dining.", "photo": "photo-1764565689754-e1b90e6ab7a2"},
+    {"name": "San Diego & La Jolla", "text": "The finish line: La Jolla's sea lions and coves, the Hotel del Coronado's beach, Balboa Park and the Gaslamp Quarter.", "photo": "photo-1546200378-434d318e5715"}
+  ],
+  "when_intro": "The coast is mild all year. Late spring and fall are the sweet spots; summer brings fog to the north and crowds everywhere.",
+  "seasons": [
+    {"months": "Mar – May", "title": "Green hills & wildflowers", "text": "Big Sur is at its greenest, and wildflowers line the Central Coast. Occasional rain early in the season."},
+    {"months": "Jun – Aug", "title": "Summer & fog", "text": "Warm and sunny in the south, often foggy in San Francisco and Big Sur. School holidays make this the busiest time."},
+    {"months": "Sep – Oct", "title": "The sweet spot", "text": "Clear skies, warm days and harvest season in Paso Robles and Santa Ynez. The best overall time to drive."},
+    {"months": "Nov – Feb", "title": "Quiet coast", "text": "Fewer cars on Highway 1 and gray whales migrating offshore. Winter storms can close roads, so leave flexibility."}
+  ],
+  "itineraries": [
+    {"nights": "7 nights", "title": "The classic coast", "photo": "photo-1783751807332-bbdb514f4920",
+     "days": [["Nights 1–2", "San Francisco: Golden Gate, Ferry Building, North Beach"], ["Nights 3–4", "Carmel, with a full day driving Big Sur"], ["Night 5", "Santa Barbara, via Hearst Castle"], ["Night 6", "Santa Monica or Beverly Hills"], ["Night 7", "San Diego and La Jolla, then fly home from SAN"]],
+     "points": [[37.7749, -122.4194, "San Francisco"], [36.5552, -121.9233, "Carmel-by-the-Sea"], [36.3715, -121.9017, "Bixby Creek Bridge"], [34.4208, -119.6982, "Santa Barbara"], [34.0195, -118.4912, "Santa Monica"], [32.8328, -117.2713, "La Jolla"]]},
+    {"nights": "10 nights", "title": "Coast & wine country", "photo": "photo-1706287431139-6d3dbee2520e",
+     "days": [["Nights 1–2", "San Francisco"], ["Nights 3–4", "Carmel and Big Sur"], ["Nights 5–6", "Paso Robles: winery visits and Hearst Castle"], ["Nights 7–8", "Santa Barbara, with a day in the Santa Ynez Valley"], ["Nights 9–10", "San Diego, or split between Los Angeles and San Diego"]],
+     "points": [[37.7749, -122.4194, "San Francisco"], [36.5552, -121.9233, "Carmel-by-the-Sea"], [35.6266, -120.6910, "Paso Robles"], [34.4208, -119.6982, "Santa Barbara"], [32.7157, -117.1611, "San Diego"]]},
+    {"nights": "14 nights", "title": "The slow coast", "photo": "photo-1779231926937-24fe677369b9",
+     "days": [["Nights 1–3", "San Francisco, with a day in Napa or Sonoma"], ["Nights 4–6", "Carmel, then a cliff-top stay in Big Sur"], ["Nights 7–8", "Paso Robles and San Simeon"], ["Nights 9–10", "Santa Barbara and Montecito"], ["Nights 11–14", "Los Angeles, then San Diego and Coronado"]],
+     "points": [[37.7749, -122.4194, "San Francisco"], [36.2704, -121.8081, "Big Sur"], [35.6852, -121.1682, "Hearst Castle"], [34.4208, -119.6982, "Santa Barbara"], [34.0736, -118.4004, "Beverly Hills"], [32.6859, -117.1831, "Coronado"]]}
+  ],
+  "hotels": [
+    {"name": "Post Ranch Inn", "text": "Big Sur's cliff-top retreat 1,200 feet above the Pacific, with tree houses, ocean houses and the Sierra Mar restaurant."},
+    {"name": "Rosewood Miramar Beach", "text": "A beachfront Montecito resort with gardens, bungalows and a long stretch of sand just south of Santa Barbara."},
+    {"name": "Hotel del Coronado", "text": "The famous 1888 Victorian resort on Coronado's wide beach, an easy finale across the bay from San Diego."}
+  ],
+  "ports": ["San Francisco", "Monterey", "Santa Barbara", "Los Angeles", "San Diego"],
+  "cruise_name": "the California coast",
+  "cruise_intro": "San Francisco, Los Angeles and San Diego are homeports, and Monterey and Santa Barbara are ports of call on Pacific coastal sailings.",
+  "faq": [
+    ["How many days do you need to drive from San Francisco to San Diego?", "At least seven nights to enjoy it, and ten to fourteen to add wine country and slow down. The driving alone is around 10 to 12 hours along the coast."],
+    ["Which direction should I drive the California coast?", "North to south. The ocean stays on your side of Highway 1, which makes viewpoints easier to reach and the drive more relaxed."],
+    ["Is Highway 1 through Big Sur open?", "Sections close after landslides, sometimes for long periods. Ryan checks the current status and routes around closures inland on US-101, visiting Big Sur from whichever end is open."]
+  ],
+  "photo_credits": ["vegfrt", "mvdheuvel", "the_bracketeer", "ventiviews", "nina33", "abduzeedo", "zjosephson", "sizzle_king", "chicadita", "meanwhileinsandiego"]
+}

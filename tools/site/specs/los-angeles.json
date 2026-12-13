@@ -1,0 +1,66 @@
+{
+  "slug": "los-angeles",
+  "name": "Los Angeles: Beverly Hills, Santa Monica & Malibu",
+  "short": "Los Angeles",
+  "eyebrow": "California, USA",
+  "country": "United States",
+  "region": "The Americas",
+  "map": {"countries": ["United States of America"], "lat": 34.0522, "lng": -118.2437},
+  "title": "Los Angeles Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan Los Angeles: Beverly Hills, West Hollywood, Santa Monica and Malibu, the Getty and Griffith Observatory, when to go, sample itineraries and the best hotels.",
+  "og_description": "Beverly Hills glamour, Malibu beaches and world-class museums in one sunny city.",
+  "ld_description": "Los Angeles is Southern California's largest city, spanning Beverly Hills, Hollywood, Santa Monica and Malibu along the Pacific coast.",
+  "attractions": ["Getty Center", "Griffith Observatory", "Santa Monica Pier", "Rodeo Drive", "The Broad"],
+  "hero": "photo-1771293805815-f01ddac7048a",
+  "lede": "Palm-lined Beverly Hills, the beaches of Santa Monica and Malibu, and some of the country's best museums and restaurants, all under reliable sunshine.",
+  "about": [
+    "Los Angeles is less a single city than a collection of distinct neighborhoods spread between the mountains and the Pacific. The classic luxury base is the Westside: Beverly Hills and Bel Air for grand hotels and Rodeo Drive, West Hollywood for the Sunset Strip and restaurants, and Santa Monica and Malibu for the ocean. Inland, Hollywood, Griffith Park and Downtown add film history, architecture and a serious arts scene.",
+    "It suits couples, families, food lovers and anyone who wants a city break with a beach attached. Choosing the right base matters more here than almost anywhere, and it pairs naturally with Palm Springs, Santa Barbara, San Diego or a Pacific Coast Highway drive."
+  ],
+  "tips": [
+    "Pick one base for its neighborhood, not its address: Beverly Hills for shopping and dining, Santa Monica for the beach, and plan each day in a single part of town to avoid traffic.",
+    "Visit the Getty Center on a clear morning for the gardens and views to the ocean, then drive to the Getty Villa in Pacific Palisades another day with a free timed ticket.",
+    "Drive Pacific Coast Highway to Malibu late in the afternoon for lunch or sunset by the water, and skip the weekday rush back into the city."
+  ],
+  "glance": [["State", "California"], ["Main areas", "Beverly Hills, Santa Monica"], ["Airport", "Los Angeles International (LAX)"], ["From San Francisco", "About 1.5 hours by air"], ["Best for", "Couples, families, food & art"], ["Ideal stay", "4–6 nights"], ["Pair with", "Palm Springs, Santa Barbara, San Diego"]],
+  "regions": [
+    {"name": "Beverly Hills & Bel Air", "text": "Rodeo Drive, landmark hotels and quiet, leafy residential streets. The most polished base in the city, central to both the beach and Hollywood.", "photo": "photo-1600617548211-a4b3d8e79369"},
+    {"name": "West Hollywood & the Sunset Strip", "text": "The city's dining and nightlife heart, with design shops on Melrose Place, rooftop bars and a long-standing LGBTQ+ scene.", "photo": "photo-1768172244716-1f29c7cb47c9"},
+    {"name": "Santa Monica & Venice", "text": "Beachfront hotels, the pier and the bike path along the sand. Venice's canals and Abbot Kinney Boulevard are a short ride south.", "photo": "photo-1505887579242-c7bc04062e98"},
+    {"name": "Malibu", "text": "Twenty-plus miles of coastline along Pacific Coast Highway, with surf beaches, oceanfront restaurants and the Getty Villa at its southern end.", "photo": "photo-1635120347022-3f37c74a36b2"},
+    {"name": "Hollywood & Griffith Park", "text": "The Walk of Fame and studio tours, plus Griffith Observatory for the best view of the city and the Hollywood Sign.", "photo": "photo-1572975165711-e9636eba67fc"},
+    {"name": "Downtown & the Arts District", "text": "Walt Disney Concert Hall, The Broad and MOCA, Grand Central Market and a restaurant scene that keeps growing.", "photo": "photo-1765790028429-3ca2d8c6123a"}
+  ],
+  "when_intro": "Los Angeles is a year-round destination. Fall is often the warmest and clearest time; early summer can bring coastal clouds.",
+  "seasons": [
+    {"months": "Jan – Mar", "title": "Mild & green", "text": "Sunny days in the 60s and 70s, occasional rain and awards season buzz. A good escape from winter in the East."},
+    {"months": "Apr – Jun", "title": "Spring & June Gloom", "text": "Pleasant temperatures, with morning marine layer along the coast in May and June. Inland neighborhoods stay sunnier."},
+    {"months": "Jul – Sep", "title": "Beach season", "text": "Warm, dry and busy at the beaches. Book oceanfront hotels early for summer weekends."},
+    {"months": "Oct – Dec", "title": "Golden fall", "text": "Often the warmest ocean and clearest skies of the year, then festive lights and holiday shopping in Beverly Hills."}
+  ],
+  "itineraries": [
+    {"nights": "4 nights", "title": "Los Angeles essentials", "photo": "photo-1668294938223-79c5418707b4",
+     "days": [["Day 1", "Arrive at LAX, settle into Beverly Hills, dinner in West Hollywood"], ["Day 2", "Getty Center, Rodeo Drive, Griffith Observatory at sunset"], ["Day 3", "Santa Monica, Venice canals and Abbot Kinney"], ["Day 4", "Pacific Coast Highway to Malibu, lunch by the ocean"]],
+     "points": [[34.0736, -118.4004, "Beverly Hills"], [34.0780, -118.4741, "Getty Center"], [34.0195, -118.4912, "Santa Monica"], [34.0259, -118.7798, "Malibu"]]},
+    {"nights": "7 nights", "title": "City & coast", "photo": "photo-1499898595565-f424ed1d075c",
+     "days": [["Nights 1–4", "Beverly Hills: museums, Hollywood, Downtown's arts and dining"], ["Nights 5–7", "Move to the beach in Santa Monica or Malibu for slow days by the water"], ["", "Option: a studio tour or a day at the Getty Villa"]],
+     "points": [[34.0736, -118.4004, "Beverly Hills"], [34.0522, -118.2437, "Downtown LA"], [34.0259, -118.7798, "Malibu"]]},
+    {"nights": "9–10 nights", "title": "Los Angeles, Santa Barbara & Palm Springs", "photo": "photo-1661037177531-646f11829db6",
+     "days": [["Nights 1–4", "Los Angeles essentials, based in Beverly Hills"], ["Nights 5–6", "Drive up the coast to Santa Barbara and Montecito"], ["Nights 7–10", "Palm Springs for desert resorts, design and Joshua Tree"]],
+     "points": [[34.0736, -118.4004, "Beverly Hills"], [34.4208, -119.6982, "Santa Barbara"], [33.8303, -116.5453, "Palm Springs"]]}
+  ],
+  "hotels": [
+    {"name": "The Peninsula Beverly Hills", "text": "A garden-set favorite near Rodeo Drive, known for polished service and a rooftop pool."},
+    {"name": "Hotel Bel-Air", "text": "Secluded bungalows and gardens in a canyon above the city, with the famous Swan Lake at its center."},
+    {"name": "Shutters on the Beach", "text": "A Cape Cod-style hotel right on the sand in Santa Monica, steps from the beach path."}
+  ],
+  "ports": ["Los Angeles"],
+  "cruise_name": "Los Angeles",
+  "cruise_intro": "Los Angeles is a major homeport for Mexican Riviera, Hawaii and California coast cruises, sailing from San Pedro.",
+  "faq": [
+    ["When is the best time to visit Los Angeles?", "Any time of year works. September to November often has the warmest, clearest weather, while May and June can be cloudy along the coast in the mornings."],
+    ["Where should I stay in Los Angeles?", "Beverly Hills is the most central luxury base. Choose Santa Monica or Malibu if the beach is the priority, and West Hollywood for restaurants and nightlife."],
+    ["Can I combine Los Angeles with Palm Springs or San Diego?", "Yes. Palm Springs is about two hours east by car and San Diego about two to three hours south, so either adds easily to a week in the city."]
+  ],
+  "photo_credits": ["dariendesigns", "davidvives", "andrej_82", "matthewlejune", "andrefrueh", "ventiviews", "arsenm", "maru90404", "jennaday", "demiantejeda"]
+}

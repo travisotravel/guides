@@ -1,0 +1,66 @@
+{
+  "slug": "buenos-aires-mendoza",
+  "name": "Buenos Aires & Mendoza",
+  "short": "Buenos Aires",
+  "eyebrow": "Argentina",
+  "country": "Argentina",
+  "region": "The Americas",
+  "map": {"countries": ["Argentina"], "lat": -34.6037, "lng": -58.3816},
+  "title": "Buenos Aires & Mendoza Travel Guide: When to Go & Hotels | Traviso",
+  "meta_description": "Plan a Buenos Aires and Mendoza trip: Recoleta, San Telmo and tango, Malbec wineries in Luján de Cuyo and the Uco Valley, the best seasons, itineraries and hotels.",
+  "og_description": "Tango, steak and grand avenues in Buenos Aires, then Malbec at the foot of the Andes.",
+  "ld_description": "Buenos Aires is Argentina's capital on the Río de la Plata, and Mendoza is the country's leading wine region, at the foot of the Andes in the west.",
+  "attractions": ["Recoleta Cemetery", "Teatro Colón", "San Telmo", "Caminito, La Boca", "Uco Valley wineries"],
+  "hero": "photo-1589909202802-8f4aadce1849",
+  "lede": "Belle Époque avenues, late dinners and tango in one of the great cities of the Americas, followed by Malbec and long lunches among vineyards facing the Andes.",
+  "about": [
+    "Buenos Aires is Argentina's capital, a city of wide boulevards, leafy neighborhoods and grand early-20th-century architecture on the Río de la Plata. Its rhythm is late and social: café mornings, long lunches, dinners that start after 9 pm and tango into the night. Mendoza, under two hours away by air at the foot of the Andes, produces most of Argentina's wine, especially Malbec, with wineries spread from Luján de Cuyo near the city to the high-altitude Uco Valley. Together they make an easy, varied trip of city culture followed by wine country and mountain scenery.",
+    "It suits food and wine lovers, couples and culture-minded travelers, and it works for multigenerational groups. It pairs naturally with Iguazú Falls, Patagonia, Uruguay's Colonia and José Ignacio, or Chile's Atacama and Santiago across the Andes."
+  ],
+  "tips": [
+    "In Buenos Aires, stay in Recoleta or Palermo, book a private guide for the first day, and keep dinners late, as locals do.",
+    "Skip the tourist dinner shows and see tango at a traditional milonga with a guide who can explain what's happening on the floor.",
+    "In Mendoza, plan two or three winery visits a day at most, with one long lunch, and use a driver; the Uco Valley deserves a night or two of its own."
+  ],
+  "glance": [["Country", "Argentina"], ["Main city", "Buenos Aires"], ["Airports", "Buenos Aires (EZE), Mendoza (MDZ)"], ["From Miami", "About 9 hours overnight"], ["Best for", "Food & wine, couples, culture"], ["Ideal stay", "7–10 nights"], ["Pair with", "Iguazú Falls, Patagonia, Uruguay"]],
+  "regions": [
+    {"name": "Recoleta & Palermo", "text": "Elegant Recoleta, with its famous cemetery, mansions and museums, and leafy Palermo, the city's best neighborhood for restaurants, boutiques, parks and cocktail bars.", "photo": "photo-1709426197175-ea5577067e5d"},
+    {"name": "San Telmo & La Boca", "text": "The old city: cobbled San Telmo with antiques, a Sunday street fair and tango halls, and La Boca's painted houses on the Caminito, beside the Boca Juniors stadium.", "photo": "photo-1612294037637-ec328d0e075e"},
+    {"name": "Downtown & Puerto Madero", "text": "The Plaza de Mayo and the Casa Rosada, the Teatro Colón opera house, the Obelisco on Avenida 9 de Julio, and the converted docklands of Puerto Madero.", "photo": "photo-1586354822120-bf910e563cdf"},
+    {"name": "Mendoza & Luján de Cuyo", "text": "The leafy city of Mendoza and the historic wine districts just south of it, Luján de Cuyo and Maipú, home to many of Argentina's best-known Malbec producers.", "photo": "photo-1764259422969-ad76e018170b"},
+    {"name": "The Uco Valley", "text": "High-altitude vineyards about 90 minutes south of Mendoza, with striking modern wineries, top restaurants and lodges set right below the snowcapped Andes.", "photo": "photo-1764259422737-d5043bca0d98"},
+    {"name": "The high Andes", "text": "A scenic drive west into the mountains to Puente del Inca and the viewpoint for Aconcagua, at nearly 23,000 feet the highest peak outside Asia.", "photo": "photo-1765574781860-9828db1d53c0"}
+  ],
+  "when_intro": "Argentina's seasons are the reverse of North America's. Spring and fall are the best times for both the city and wine country.",
+  "seasons": [
+    {"months": "Sep – Nov", "title": "Spring", "text": "Mild and pleasant, with purple jacaranda blossoms across Buenos Aires in late spring and fresh green vines in Mendoza."},
+    {"months": "Dec – Feb", "title": "Summer", "text": "Hot and humid in Buenos Aires, and many locals head to the beach in January. Long, sunny days in the vineyards."},
+    {"months": "Mar – May", "title": "Harvest", "text": "Mendoza's harvest and its Vendimia festival in early March, golden vines into April and comfortable city weather. A favorite time to go."},
+    {"months": "Jun – Aug", "title": "Winter", "text": "Cool and crisp, with the cultural season in full swing in Buenos Aires and snow on the Andes above Mendoza."}
+  ],
+  "itineraries": [
+    {"nights": "6 nights", "title": "Buenos Aires & Mendoza essentials", "photo": "photo-1728954228908-8077d354d808",
+     "days": [["Nights 1–3", "Buenos Aires: Recoleta, San Telmo, a tango evening and a parrilla dinner"], ["Day 4", "Fly to Mendoza (under 2 hours)"], ["Nights 4–6", "Luján de Cuyo and the Uco Valley: winery lunches and a cooking class"]],
+     "points": [[-34.5875, -58.3930, "Recoleta"], [-34.6211, -58.3731, "San Telmo"], [-33.1150, -68.8850, "Luján de Cuyo"], [-33.5500, -69.1500, "Uco Valley"]]},
+    {"nights": "9 nights", "title": "City, wine & the Andes", "photo": "photo-1763110803881-583dc935ca6d",
+     "days": [["Nights 1–3", "Buenos Aires"], ["Nights 4–5", "Luján de Cuyo wine lodge"], ["Day 6", "Mountain drive to Puente del Inca and the Aconcagua viewpoint"], ["Nights 6–9", "The Uco Valley: horseback rides, asado and tastings"]],
+     "points": [[-34.6037, -58.3816, "Buenos Aires"], [-32.8895, -68.8458, "Mendoza"], [-32.8250, -69.9100, "Puente del Inca"], [-33.5500, -69.1500, "Uco Valley"]]},
+    {"nights": "11–12 nights", "title": "Argentina & Uruguay", "photo": "photo-1774186184438-b022bf266766",
+     "days": [["Nights 1–3", "Buenos Aires"], ["Nights 4–5", "Ferry across the Río de la Plata to colonial Colonia del Sacramento"], ["Nights 6–8", "Iguazú Falls from both the Argentine and Brazilian sides"], ["Nights 9–12", "Mendoza wine country"]],
+     "points": [[-34.6037, -58.3816, "Buenos Aires"], [-34.4710, -57.8440, "Colonia"], [-25.6953, -54.4367, "Iguazú Falls"], [-32.8895, -68.8458, "Mendoza"]]}
+  ],
+  "hotels": [
+    {"name": "Alvear Palace Hotel", "text": "Buenos Aires' grand dame since 1932, in the heart of Recoleta, with butler service and a famous afternoon tea."},
+    {"name": "Four Seasons Hotel Buenos Aires", "text": "A modern tower in Recoleta paired with a Belle Époque mansion of suites, plus a garden pool that's rare in the city."},
+    {"name": "Cavas Wine Lodge", "text": "A Relais & Châteaux lodge among vineyards in Luján de Cuyo, where each adobe-style room has a rooftop terrace and plunge pool facing the Andes."}
+  ],
+  "ports": ["Buenos Aires"],
+  "cruise_name": "Buenos Aires",
+  "cruise_intro": "Buenos Aires is a major home port for South America and Antarctica voyages, so a few nights in the city fit naturally before or after a cruise.",
+  "faq": [
+    ["When is the best time to visit Buenos Aires and Mendoza?", "Spring (September to November) and fall (March to May) are best, with mild weather in the city and beautiful vineyards. March is harvest time in Mendoza. Summer is hot in Buenos Aires, and winter is cool but good for culture."],
+    ["How do I get from Buenos Aires to Mendoza?", "Fly from Buenos Aires' Aeroparque (AEP) to Mendoza (MDZ), less than 2 hours. International flights from the US land at Ezeiza (EZE), about 9 hours overnight from Miami, so many travelers start with a few nights in the city."],
+    ["Can I combine Mendoza with Chile?", "Yes. Santiago is a short flight over the Andes, so Mendoza pairs easily with Santiago, Chile's wine valleys and the Atacama Desert. In good weather there is also a spectacular road crossing through the mountains."]
+  ],
+  "photo_credits": ["nestorbarbitta", "sergiordgz", "barbarazandoval", "tank_ghisletti", "mauraw", "jvmarcilio", "renatochugo", "shaipal", "mawiswiss"]
+}

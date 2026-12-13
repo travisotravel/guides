@@ -1,0 +1,73 @@
+{
+  "slug": "mauritius",
+  "name": "Mauritius",
+  "short": "Mauritius",
+  "eyebrow": "Indian Ocean",
+  "country": "Mauritius",
+  "region": "Africa & Middle East",
+  "map": {"countries": [], "lat": -20.2484, "lng": 57.5522},
+  "title": "Mauritius Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan a Mauritius trip: Le Morne, Chamarel, the east coast lagoons and Port Louis, the best months to go, sample itineraries and the top luxury beach resorts.",
+  "og_description": "Reef-sheltered lagoons, mountain peaks and some of the Indian Ocean's finest resorts.",
+  "ld_description": "Mauritius is a volcanic island nation in the Indian Ocean east of Madagascar, ringed by coral reef and known for its lagoons, Le Morne Brabant and Black River Gorges National Park.",
+  "attractions": ["Le Morne Brabant", "Black River Gorges National Park", "Chamarel Seven Coloured Earth", "Île aux Cerfs", "Pamplemousses Botanical Garden"],
+  "hero": "photo-1513415563383-4e580ed27a46",
+  "lede": "Calm turquoise lagoons inside a coral reef, green volcanic peaks and a mix of Indian, African, French and Chinese influences you can taste at every meal.",
+  "about": [
+    "Mauritius is a volcanic island in the Indian Ocean, about 1,200 miles off the African coast, almost entirely ringed by coral reef. The lagoons inside the reef make for calm, swimmable water, while the interior rises to forested gorges, waterfalls and sharp peaks such as Le Morne Brabant. Its resorts are among the best run in the Indian Ocean, and the island's mix of cultures shows up in its temples, markets and food. It's larger and more varied than many beach islands, so it rewards a few days of exploring.",
+    "It suits honeymooners, families with children of any age, golfers and spa lovers. It pairs well with a safari in South Africa, a few days in Cape Town, or a second Indian Ocean island such as the Seychelles."
+  ],
+  "tips": [
+    "In the June–August winter, the west coast is the more sheltered and sunnier side, while the east coast is breezier and cooler.",
+    "Take an early private boat to Île aux Cerfs before the day-trip crowds, or to Île aux Aigrettes to see the nature reserve's rare pink pigeons.",
+    "Spend a day driving the southwest: Le Morne, the Chamarel Seven Coloured Earth and waterfall, lunch and a rum tasting, then back via Black River Gorges."
+  ],
+  "glance": [
+    ["Country", "Mauritius"],
+    ["Capital", "Port Louis"],
+    ["Airport", "Sir Seewoosagur Ramgoolam (MRU)"],
+    ["From the US", "One connection via Dubai, Paris or Johannesburg"],
+    ["Best for", "Honeymoons, families, golf & spa"],
+    ["Ideal stay", "7–10 nights"],
+    ["Pair with", "South Africa, the Seychelles, Dubai"]
+  ],
+  "regions": [
+    {"name": "Le Morne & the west coast", "text": "The basalt mountain of Le Morne Brabant, a UNESCO site, rises above a wide lagoon known for kitesurfing. Further north, Tamarin and Flic en Flac have the island's best sunsets.", "photo": "photo-1513415277900-a62401e19be4"},
+    {"name": "Black River Gorges", "text": "The national park covers the forested southwest highlands, with viewpoints, waterfalls and hiking trails. The sacred crater lake of Grand Bassin is close by.", "photo": "photo-1768735693726-4aead6ae541d"},
+    {"name": "Chamarel", "text": "A village in the hills known for the Seven Coloured Earth, a patch of striped volcanic dunes, the tall Chamarel waterfall and a rum distillery with a restaurant.", "photo": "photo-1768736042581-484e9cae4b19"},
+    {"name": "The east coast & Île aux Cerfs", "text": "Long white beaches at Belle Mare and Trou d'Eau Douce, many of the island's top resorts, and boat trips to Île aux Cerfs, an island with a golf course and sandbanks.", "photo": "photo-1768737677059-842c098dd87d"},
+    {"name": "Grand Baie & the north", "text": "The liveliest stretch for restaurants and shopping, with the red-roofed church at Cap Malheureux and catamaran trips to the northern islets. The historic Pamplemousses Botanical Garden is inland.", "photo": "photo-1686740297492-7ab8937a2548"},
+    {"name": "Port Louis & the south", "text": "The capital has a busy central market, the Caudan Waterfront and Aapravasi Ghat, a UNESCO site. The wild south coast, from Gris Gris to Bel Ombre, has cliffs, sugar estates and few crowds.", "photo": "photo-1786569699780-630fec55f86e"}
+  ],
+  "when_intro": "Mauritius is warm all year. The driest, most comfortable months run from about May to December, while January to March is hot, humid and cyclone season.",
+  "seasons": [
+    {"months": "Jan – Mar", "title": "Hot & humid", "text": "The wettest months, with heavy showers and a chance of cyclones. Lush and quiet outside school holidays."},
+    {"months": "Apr – Jun", "title": "Sweet spot", "text": "Drier weather, warm sea and fewer visitors. A good time for honeymoons and touring the interior."},
+    {"months": "Jul – Aug", "title": "Mild winter", "text": "Cooler and breezy, ideal for hiking and kitesurfing at Le Morne. Humpback whales pass the west coast from about July to October."},
+    {"months": "Sep – Dec", "title": "Spring into summer", "text": "Dry, sunny and warming up, with excellent beach weather. Christmas and New Year are the busiest weeks."}
+  ],
+  "itineraries": [
+    {"nights": "7 nights", "title": "Mauritius essentials", "photo": "photo-1513415431848-a433b3de449f",
+     "days": [["Day 1", "Arrive and transfer to the east coast at Belle Mare"], ["Day 2", "Private boat to Île aux Cerfs and the lagoon"], ["Day 3", "Grand Bassin, Black River Gorges and Chamarel"], ["Day 4", "Pamplemousses garden and the Port Louis market"], ["Days 5–7", "Beach, spa and a sunset catamaran"]],
+     "points": [[-20.1910, 57.7700, "Belle Mare"], [-20.2722, 57.8050, "Île aux Cerfs"], [-20.4176, 57.4920, "Grand Bassin"], [-20.4400, 57.3730, "Chamarel"], [-20.1609, 57.5012, "Port Louis"], [-20.1047, 57.5800, "Pamplemousses"]]},
+    {"nights": "10 nights", "title": "East and west coasts", "photo": "photo-1605985687800-b280f966c1c1",
+     "days": [["Nights 1–5", "East coast: calm lagoon, Île aux Cerfs and the north"], ["Nights 6–10", "West coast at Le Morne: sunsets, a guided hike and Chamarel"], ["", "Option: a winter whale-watching trip from the west coast"]],
+     "points": [[-20.1910, 57.7700, "Belle Mare"], [-20.1609, 57.5012, "Port Louis"], [-20.4400, 57.3730, "Chamarel"], [-20.4560, 57.3110, "Le Morne"]]},
+    {"nights": "12–14 nights", "title": "Cape Town, safari & Mauritius", "photo": "photo-1537640685236-a9df2496e232",
+     "days": [["Nights 1–3", "Cape Town and the Winelands"], ["Nights 4–6", "Safari in the Sabi Sand, next to Kruger"], ["Nights 7–13", "Fly from Johannesburg to Mauritius for a week on the beach"], ["", "Option: add the Seychelles instead of Cape Town"]],
+     "points": [[-33.9249, 18.4241, "Cape Town"], [-24.8500, 31.4500, "Sabi Sand"], [-26.1367, 28.2411, "Johannesburg"], [-20.1910, 57.7700, "Mauritius"]]}
+  ],
+  "hotels": [
+    {"name": "One&Only Le Saint Géran", "text": "A classic resort on its own peninsula at Belle Mare, with the lagoon on one side and the ocean on the other."},
+    {"name": "Four Seasons Resort Mauritius at Anahita", "text": "Private-pool villas on a calm east coast lagoon, with easy boat access to Île aux Cerfs and championship golf."},
+    {"name": "The Oberoi Beach Resort, Mauritius", "text": "Garden pavilions and pool villas on Turtle Bay in the northwest, known for its service and sunsets."}
+  ],
+  "ports": ["Port Louis"],
+  "cruise_intro": "Indian Ocean and southern Africa voyages call at Port Louis, often alongside Réunion, Madagascar and the Seychelles.",
+  "faq": [
+    ["When is the best time to visit Mauritius?", "April to June and September to December offer dry, warm weather and comfortable seas. July and August are cooler and breezier, and January to March is hot, humid and cyclone season."],
+    ["How do I get to Mauritius from the US?", "There are no nonstop flights; most travelers connect once through Dubai, Paris or Johannesburg. Resorts are 45 minutes to about an hour and a quarter from the airport in the southeast."],
+    ["Can I combine Mauritius with a safari?", "Yes. Johannesburg has direct flights to Mauritius, so a South African safari and Cape Town pair easily with a week on the beach. The Seychelles and Réunion are also short flights away."]
+  ],
+  "photo_credits": ["xaviercoiffic", "tofanteo", "stephanvds", "gabrielxu", "johnrich26"]
+}

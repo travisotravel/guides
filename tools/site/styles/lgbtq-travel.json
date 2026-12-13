@@ -1,0 +1,226 @@
+{
+ "slug": "lgbtq-travel",
+ "name": "LGBTQ+-friendly travel",
+ "short": "LGBTQ+ trips",
+ "h1": "LGBTQ+-friendly travel",
+ "title": "LGBTQ+-Friendly Luxury Travel & Honeymoons | Traviso Travel",
+ "meta_description": "How Traviso Travel plans LGBTQ+-friendly trips: welcoming destinations and hotels, honeymoons and group trips, and practical guidance on local laws and safety.",
+ "card": "Welcoming destinations and hotels, honeymoons and Pride trips, with honest advice on local laws.",
+ "hero": "photo-1766339949418-cbbea84538c2",
+ "lede": "Every traveler deserves to feel welcome. Traviso plans LGBTQ+ trips around places and hotels known for it, with practical advice on where to take extra care.",
+ "intro_heading": "Travel where you're welcome",
+ "intro": [
+  "Traviso plans trips for LGBTQ+ couples, families, friends and solo travelers: honeymoons, anniversaries, Pride weekends, group celebrations and everyday vacations. The planning works like any Traviso trip, built around your interests and pace, with one extra layer of care: choosing places and hotels where you can relax and be yourselves.",
+  "Many of the world's great destinations are also among the most welcoming. Spain, Portugal, Iceland, South Africa, Australia, New Zealand and, since 2024, Greece all recognize same-sex marriage, and cities like Lisbon, Sydney, Cape Town and Palm Springs have long-established LGBTQ+ neighborhoods, events and nightlife. Luxury hotels in these places are used to welcoming same-sex couples, and booking through an advisor means the occasion and any preferences are noted in advance.",
+  "Laws and attitudes still vary widely around the world, and in some countries same-sex relationships remain criminalized. Ryan's role is to give honest, practical guidance: checking the U.S. State Department's country information for LGBTQI+ travelers before you book, flagging destinations where discretion is advised, and steering you toward hotels and guides with a track record of welcoming LGBTQ+ guests."
+ ],
+ "tips": [
+  "Before booking any international trip, read the LGBTQI+ section of the U.S. State Department's country information page for your destination; laws change, and the page is updated.",
+  "On cruises, the ship itself is generally welcoming, but local laws apply ashore; check each port of call, not just the embarkation city.",
+  "Transgender and nonbinary travelers should make sure the name and gender on airline tickets exactly match their passport, and check current entry requirements for every country on the route."
+ ],
+ "perks": [
+  "Fora Reserve hotel perks where available: upgrades when available, daily breakfast and a hotel credit (perks vary by property)",
+  "Destinations and hotels chosen for a welcoming track record, with honest advice on local laws",
+  "Occasions such as honeymoons and anniversaries noted with each hotel in advance",
+  "Private guides and drivers arranged through trusted local partners",
+  "Help timing trips around Pride events and festivals, or avoiding them",
+  "One point of contact before and during the trip if anything needs to change"
+ ],
+ "how_intro": "The same Traviso process, with the details that matter for LGBTQ+ travelers.",
+ "how": [
+  {
+   "title": "What you want",
+   "text": "We talk about the trip you have in mind: a beach honeymoon, a city break, Pride, a family trip, or something quieter, plus any concerns you have."
+  },
+  {
+   "title": "Where you'll feel welcome",
+   "text": "Ryan suggests destinations and hotels that suit you, and checks current laws and travel advisories for every stop."
+  },
+  {
+   "title": "The details",
+   "text": "Flights, rooms, private transfers, guides and dinners are booked, with occasions and preferences shared with hotels in advance."
+  },
+  {
+   "title": "Support while away",
+   "text": "You travel with a full itinerary and local contacts, and Ryan is reachable throughout if plans change."
+  }
+ ],
+ "where_heading": "Welcoming places to go",
+ "where_intro": "Destinations with marriage equality, LGBTQ+ neighborhoods and a long track record of welcoming travelers.",
+ "destinations": [
+  "greek-islands",
+  "portugal",
+  "australia",
+  "cape-town-winelands",
+  "mallorca-andalusia",
+  "iceland",
+  "new-zealand",
+  "palm-springs"
+ ],
+ "itin_heading": "Sample LGBTQ+-friendly itineraries",
+ "itineraries": [
+  {
+   "nights": "8 nights",
+   "title": "Athens & Mykonos",
+   "photo": "photo-1523568129082-a8d6c095638e",
+   "days": [
+    [
+     "Nights 1–3",
+     "Athens: a private Acropolis visit at opening time and rooftop dinners facing the Parthenon"
+    ],
+    [
+     "Nights 4–8",
+     "Mykonos: beach clubs, Little Venice at sunset and a private boat to Delos"
+    ],
+    [
+     "",
+     "Option: add Santorini or Paros for a slower finish"
+    ]
+   ],
+   "points": [
+    [
+     37.9838,
+     23.7275,
+     "Athens"
+    ],
+    [
+     37.4467,
+     25.3289,
+     "Mykonos"
+    ],
+    [
+     37.3964,
+     25.2683,
+     "Delos"
+    ]
+   ]
+  },
+  {
+   "nights": "10 nights",
+   "title": "Sydney, the Blue Mountains & Melbourne",
+   "photo": "photo-1546268060-2592ff93ee24",
+   "days": [
+    [
+     "Nights 1–4",
+     "Sydney: the harbor by private boat, Bondi to Coogee coastal walk and Darlinghurst's bars"
+    ],
+    [
+     "Night 5",
+     "Blue Mountains: lookouts, bushwalks and a quiet lodge night"
+    ],
+    [
+     "Nights 6–10",
+     "Melbourne: laneway dining, galleries and a day in the Yarra Valley wineries"
+    ],
+    [
+     "",
+     "Timing: Sydney Gay and Lesbian Mardi Gras runs in February and early March"
+    ]
+   ],
+   "points": [
+    [
+     -33.8688,
+     151.2093,
+     "Sydney"
+    ],
+    [
+     -33.712,
+     150.3119,
+     "Blue Mountains"
+    ],
+    [
+     -37.8136,
+     144.9631,
+     "Melbourne"
+    ],
+    [
+     -37.656,
+     145.447,
+     "Yarra Valley"
+    ]
+   ]
+  },
+  {
+   "nights": "8 nights",
+   "title": "Cape Town & the Winelands",
+   "photo": "photo-1626894169601-482d26b23f35",
+   "days": [
+    [
+     "Nights 1–4",
+     "Cape Town: Table Mountain, De Waterkant's cafés, Cape Point and the penguins at Boulders Beach"
+    ],
+    [
+     "Nights 5–8",
+     "Franschhoek: wine tram, long lunches and estate tastings"
+    ],
+    [
+     "",
+     "Option: add a malaria-free safari in the Eastern Cape"
+    ]
+   ],
+   "points": [
+    [
+     -33.9249,
+     18.4241,
+     "Cape Town"
+    ],
+    [
+     -34.1975,
+     18.451,
+     "Boulders Beach"
+    ],
+    [
+     -34.3568,
+     18.497,
+     "Cape Point"
+    ],
+    [
+     -33.9133,
+     19.1169,
+     "Franschhoek"
+    ]
+   ]
+  }
+ ],
+ "hotels_heading": "Welcoming hotels to know",
+ "hotels": [
+  {
+   "name": "Cavo Tagoo Mykonos",
+   "text": "A cliffside hotel a short walk from Mykonos town, known for its sea-view suites with private pools and its minimalist Cycladic design."
+  },
+  {
+   "name": "Park Hyatt Sydney",
+   "text": "On the water at The Rocks, with rooms looking straight across the harbor to the Opera House."
+  },
+  {
+   "name": "Ellerman House",
+   "text": "A small, art-filled hotel above Bantry Bay with ocean views, a celebrated wine gallery and a quiet, residential feel."
+  }
+ ],
+ "faq": [
+  [
+   "How do you decide which destinations are LGBTQ+-friendly?",
+   "Ryan looks at local laws and current U.S. State Department guidance, the destination's track record with LGBTQ+ travelers, and the hotels' and guides' approach, then gives you an honest view of each option."
+  ],
+  [
+   "Can you plan a same-sex honeymoon or wedding abroad?",
+   "Yes. Honeymoons can go almost anywhere you feel comfortable. For a legal wedding abroad, requirements vary by country, so many couples marry at home and hold the celebration abroad."
+  ],
+  [
+   "Are cruises a good choice for LGBTQ+ travelers?",
+   "Many lines are very welcoming on board, and some sailings are chartered specifically for LGBTQ+ guests. Laws ashore still apply, so it is worth checking each port of call."
+  ],
+  [
+   "Will hotels know we're a same-sex couple?",
+   "Only if you want them to. Ryan can note a shared bed preference, an anniversary or a honeymoon on the reservation, so there are no awkward moments at check-in."
+  ]
+ ],
+ "cta": "Ready to plan your trip?",
+ "photo_credits": [
+  "Rodrigo Vitorino",
+  "Massimiliano Donghi",
+  "Jamie Davies",
+  "Peter Burdon"
+ ]
+}

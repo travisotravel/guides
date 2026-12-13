@@ -1,0 +1,66 @@
+{
+  "slug": "turks-caicos",
+  "name": "Turks & Caicos",
+  "short": "Turks & Caicos",
+  "eyebrow": "Caribbean",
+  "country": "Turks and Caicos Islands",
+  "region": "The Americas",
+  "map": {"countries": [], "lat": 21.7960, "lng": -72.1717},
+  "title": "Turks & Caicos Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan a Turks & Caicos trip: Grace Bay, Parrot Cay, Grand Turk and the reefs, the best months to go, sample itineraries and the top luxury resorts on Provo.",
+  "og_description": "Grace Bay, private cays and some of the clearest water in the Caribbean, a short flight from the US.",
+  "ld_description": "Turks and Caicos is a British Overseas Territory of about 40 low-lying islands and cays southeast of the Bahamas, known for Grace Bay Beach and its barrier reef.",
+  "attractions": ["Grace Bay Beach", "Chalk Sound National Park", "Parrot Cay", "Mudjin Harbor", "Grand Turk Lighthouse"],
+  "hero": "photo-1514130667032-770bbfe7b7b2",
+  "lede": "Powder-white beaches, water in every shade of turquoise and a barrier reef just offshore, about 90 minutes by air from Miami.",
+  "about": [
+    "Turks and Caicos is a British Overseas Territory of about 40 islands and cays at the southern end of the Bahamas chain. Most visitors stay on Providenciales, known as Provo, where Grace Bay Beach runs for miles along a reef-protected lagoon. Beyond Provo are quiet private islands, the caves and cliffs of Middle Caicos, and Grand Turk, the historic capital with some of the best wall diving in the region. The islands are flat and dry, so the draw is the sea: calm, clear and easy to enjoy straight from the beach.",
+    "It suits couples, families who want an easy beach trip with no long transfers, and divers and snorkelers. With nonstop flights from many US cities it works as a long weekend, and it pairs well with a few days in the Bahamas or a Caribbean cruise."
+  ],
+  "tips": [
+    "On Grace Bay, choose an oceanfront room on the quieter eastern stretch toward Leeward, where the beach is wider and less busy.",
+    "Book a private boat day to Iguana Island, a sandbar and a snorkel stop at the reef; morning departures get the calmest water.",
+    "Drive out to Chalk Sound at sunset, then cross by ferry another day to North and Middle Caicos for Mudjin Harbor and the flamingo pond."
+  ],
+  "glance": [["Country", "Turks and Caicos (UK territory)"], ["Main island", "Providenciales (Provo)"], ["Airport", "Providenciales (PLS)"], ["From Miami", "About 1.5 hours by air"], ["Best for", "Couples, families, snorkeling"], ["Ideal stay", "4–7 nights"], ["Pair with", "The Bahamas, a Caribbean cruise"]],
+  "regions": [
+    {"name": "Grace Bay & Providenciales", "text": "The main resort strip: miles of soft white sand, calm water inside the reef and most of the island's best hotels and restaurants. Coral Gardens and Bight Reef offer easy snorkeling straight from the beach.", "photo": "photo-1536276214783-1ae17228588a"},
+    {"name": "Chalk Sound & west Provo", "text": "A shallow national-park lagoon of milky turquoise water dotted with rocky islets, best seen by kayak or paddleboard. The northwest tip is quieter, with Amanyara and a protected marine park.", "photo": "photo-1514130546524-5da6eaa36b72"},
+    {"name": "The private cays", "text": "Parrot Cay, Pine Cay and the small cays between Provo and North Caicos are reached only by boat. Iguana Island (Little Water Cay) is home to protected rock iguanas.", "photo": "photo-1709843036519-015b6b827478"},
+    {"name": "North & Middle Caicos", "text": "The greenest islands, a short ferry from Provo: flamingos at Flamingo Pond, the Conch Bar Caves and the cliffs and lagoon of Mudjin Harbor. Few visitors and no resorts to speak of, which is the appeal.", "photo": "photo-1482955903579-70929ba3a509"},
+    {"name": "Grand Turk", "text": "The capital island, with colonial Cockburn Town, a 19th-century lighthouse and a dramatic reef wall that drops off close to shore. It is also the territory's cruise port.", "photo": "photo-1597676476109-b666a588ec97"},
+    {"name": "The reefs & Salt Cay", "text": "The barrier reef offers excellent diving and snorkeling year-round. From roughly January to April, humpback whales pass by Grand Turk and tiny Salt Cay on their migration.", "photo": "photo-1556918936-b06ce04e7c63"}
+  ],
+  "when_intro": "Turks and Caicos is warm and dry by Caribbean standards all year. Winter is high season; late spring is the sweet spot for value and calm seas.",
+  "seasons": [
+    {"months": "Dec – Mar", "title": "Peak season", "text": "Dry, sunny and in the low 80s, with whales passing Grand Turk and Salt Cay. Holiday weeks and spring break book up early."},
+    {"months": "Apr – Jun", "title": "Sweet spot", "text": "Calm, warm water and fewer crowds after Easter. Ideal for families and snorkeling."},
+    {"months": "Jul – Aug", "title": "Summer", "text": "Hot and still, with summer family travel. The hurricane season has begun, so travel insurance is wise."},
+    {"months": "Sep – Nov", "title": "Quiet season", "text": "Peak hurricane months; some resorts and restaurants close for a few weeks in September and October. November brings the season back to life."}
+  ],
+  "itineraries": [
+    {"nights": "4 nights", "title": "Grace Bay long weekend", "photo": "photo-1618426018046-77564bc4b0eb",
+     "days": [["Day 1", "Arrive on Provo, beach afternoon on Grace Bay"], ["Day 2", "Snorkel Coral Gardens, Thursday Fish Fry at the Bight"], ["Day 3", "Private boat day: Iguana Island, sandbar, reef"], ["Day 4", "Spa morning, sunset at Chalk Sound"]],
+     "points": [[21.7960, -72.1717, "Grace Bay"], [21.8300, -72.1000, "Iguana Island"], [21.7570, -72.2780, "Chalk Sound"]]},
+    {"nights": "7 nights", "title": "Provo & the out islands", "photo": "photo-1564763623496-579a9824ca25",
+     "days": [["Nights 1–4", "Grace Bay: beach, snorkeling and a boat day"], ["Day 5", "Ferry to North Caicos, drive to Mudjin Harbor"], ["Nights 5–7", "Parrot Cay for a slower, private-island finish"], ["", "Option: swap Parrot Cay for Amanyara on Provo's quiet northwest"]],
+     "points": [[21.7960, -72.1717, "Grace Bay"], [21.8650, -71.9530, "North Caicos"], [21.8780, -71.8000, "Mudjin Harbor"], [21.9300, -72.0560, "Parrot Cay"]]},
+    {"nights": "9–10 nights", "title": "Turks & Caicos and the Bahamas", "photo": "photo-1560718239-9fc177461a4b",
+     "days": [["Nights 1–5", "Turks & Caicos, based on Grace Bay"], ["Day 6", "Fly to Nassau and on to the Exumas"], ["Nights 6–10", "The Exumas: swimming pigs, sandbars and the land-and-sea park"], ["", "Option: a day trip by air to Grand Turk for diving and the lighthouse"]],
+     "points": [[21.7960, -72.1717, "Grace Bay"], [25.0600, -77.3450, "Nassau"], [23.5100, -75.7800, "Great Exuma"], [24.1720, -76.4440, "Staniel Cay"]]}
+  ],
+  "hotels": [
+    {"name": "Amanyara", "text": "Aman's secluded retreat on Provo's northwest point, with pavilions set around ponds beside a protected marine park."},
+    {"name": "COMO Parrot Cay", "text": "A private island a short boat ride from Provo, with a long empty beach and the COMO Shambhala spa."},
+    {"name": "Grace Bay Club", "text": "The original luxury hotel on Grace Bay, with oceanfront suites, an adults-only wing and one of the best stretches of the beach."}
+  ],
+  "ports": ["Grand Turk", "Providenciales"],
+  "cruise_name": "Turks & Caicos",
+  "cruise_intro": "Big ships call at Grand Turk's cruise center, a short walk from the beach and a short ride from Cockburn Town, while a few smaller luxury ships anchor off Provo.",
+  "faq": [
+    ["When is the best time to visit Turks and Caicos?", "December to April is the driest and most popular time, and January to April adds humpback whales off Grand Turk. April to June offers similar weather with fewer people and better availability. September and October are the quietest months, at the height of hurricane season."],
+    ["How do I get to Turks and Caicos?", "Fly to Providenciales (PLS), with nonstop flights from Miami, New York, Charlotte, Atlanta and other US cities. Miami is about 90 minutes away. Most Grace Bay hotels are 15 to 20 minutes from the airport, and Parrot Cay is a short drive and boat transfer."],
+    ["Can I combine Turks and Caicos with the Bahamas?", "Yes. There are flights between Providenciales and Nassau, so it's easy to pair Grace Bay with the Exumas or Harbour Island. Allow a full travel day for the connection, and consider a private charter for out-island hops."]
+  ],
+  "photo_credits": ["romello", "keatonnye", "cybercap", "shotzjc", "gray_matter", "goosegrease", "nkellerphoto", "jprefer", "jackcohen"]
+}

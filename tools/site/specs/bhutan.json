@@ -1,0 +1,64 @@
+{
+  "slug": "bhutan",
+  "name": "Bhutan",
+  "short": "Bhutan",
+  "eyebrow": "Himalayas",
+  "country": "Bhutan",
+  "region": "Asia & Pacific",
+  "map": {"countries": ["Bhutan"], "lat": 27.4305, "lng": 89.4133},
+  "title": "Bhutan Travel Guide: When to Go, Itineraries & Lodges | Traviso",
+  "meta_description": "Plan Bhutan: Tiger's Nest, Punakha Dzong, the Phobjikha crane valley and festival dates, with sample itineraries and the best Aman, Six Senses and COMO lodges.",
+  "og_description": "Cliffside monasteries, river fortresses and quiet Himalayan valleys, with lodge-to-lodge itineraries.",
+  "ld_description": "Bhutan is a Himalayan Buddhist kingdom between India and China, known for its fortress-monasteries, mountain valleys and policy of high-value, low-volume tourism.",
+  "attractions": ["Paro Taktsang (Tiger's Nest)", "Punakha Dzong", "Phobjikha Valley", "Dochula Pass", "Tashichho Dzong"],
+  "hero": "photo-1578556881786-851d4b79cb73",
+  "lede": "A Himalayan kingdom of cliffside monasteries, river fortresses and pine-scented valleys, where visitor numbers are kept low by design and the best lodges sit in every valley.",
+  "about": [
+    "Bhutan is a small Buddhist kingdom in the eastern Himalayas, wedged between India and Tibet, that opened to outside visitors only in 1974. It limits tourism through a daily Sustainable Development Fee and a requirement to travel with a licensed guide and driver, which keeps roads, temples and trails remarkably quiet. Most trips move west to east through Paro, Thimphu, Punakha and the Phobjikha Valley, with Bumthang for those who want to go deeper.",
+    "It suits couples, culture-minded travelers and active families who like a day hike before a hot-stone bath. Bhutan is unusually well served by luxury lodge circuits, so a classic trip moves between sister lodges of one brand. It pairs naturally with Nepal, northern India or a beach finish in Thailand."
+  ],
+  "tips": [
+    "Save the Tiger's Nest hike for the last full day in Paro, once you've acclimatized, and start early to reach the monastery before midday crowds and heat.",
+    "Time a trip to a tsechu festival, such as Paro in spring or Thimphu in autumn, for masked dances in the dzong courtyards, and book lodges well ahead for those dates.",
+    "Book a traditional hot-stone bath at least once; most luxury lodges offer one, and it's the best way to recover after a long hike."
+  ],
+  "glance": [["Country", "Kingdom of Bhutan"], ["Main town", "Thimphu (capital), Paro"], ["Airport", "Paro (PBH)"], ["Getting there", "Flights from Bangkok, Delhi, Kathmandu or Singapore"], ["Best for", "Culture, hiking, couples"], ["Ideal stay", "7–10 nights"], ["Pair with", "Nepal, India, Thailand"]],
+  "regions": [
+    {"name": "Paro Valley", "text": "Home to Bhutan's only international airport, the National Museum, Rinpung Dzong and the cliff-hung Paro Taktsang, or Tiger's Nest. Most trips begin and end here.", "photo": "photo-1779250577632-3bc61cb91824"},
+    {"name": "Thimphu", "text": "The capital, about an hour from Paro: Tashichho Dzong, the giant Buddha Dordenma statue, the weekend market and the folk heritage museum. Small enough to see in a day or two.", "photo": "photo-1743402063893-14a89612b4ac"},
+    {"name": "Punakha", "text": "A lower, warmer valley over the Dochula Pass, with Punakha Dzong at the meeting of two rivers, long suspension bridges and terraced rice fields. Many call the dzong the most beautiful in the country.", "photo": "photo-1580649851649-992b28f56e98"},
+    {"name": "Phobjikha & Gangtey", "text": "A wide glacial valley where endangered black-necked cranes winter from late October to February. Gangtey Monastery overlooks gentle nature trails and farmhouses.", "photo": "photo-1662547150045-7a8d3a9ad0b2"},
+    {"name": "Bumthang", "text": "Central Bhutan's spiritual heartland, a cluster of valleys filled with some of the kingdom's oldest temples, plus local cheese, honey and buckwheat. Reached by a long scenic drive or a short domestic flight.", "photo": "photo-1760286045085-8bbfd0d077bf"},
+    {"name": "Dochula & the high passes", "text": "Mountain passes strung with prayer flags, including Dochula's 108 memorial chortens between Thimphu and Punakha. On clear winter days they look out across the high Himalaya.", "photo": "photo-1638246438556-5d5042582f05"}
+  ],
+  "when_intro": "Spring and autumn bring the clearest skies and the big festivals. Winter is crisp and quiet, and summer is green but wet with monsoon rain.",
+  "seasons": [
+    {"months": "Mar – May", "title": "Spring blooms", "text": "Rhododendrons in flower, mild days and the Paro Tsechu festival. A favorite window for hiking."},
+    {"months": "Jun – Aug", "title": "Monsoon green", "text": "Lush valleys and very few visitors, but frequent rain, cloud over the peaks and occasional road delays."},
+    {"months": "Sep – Nov", "title": "Clear & festive", "text": "The most popular season: crisp mountain views, harvest colors and the Thimphu Tsechu. Book early."},
+    {"months": "Dec – Feb", "title": "Winter calm", "text": "Cold nights but sunny days, clear Himalayan views and black-necked cranes in Phobjikha. Punakha stays mild."}
+  ],
+  "itineraries": [
+    {"nights": "6 nights", "title": "Bhutan essentials", "photo": "photo-1637825987997-6e6d117b81b1",
+     "days": [["Days 1–2", "Arrive in Paro, then on to Thimphu: Tashichho Dzong, Buddha Dordenma, the weekend market"], ["Days 3–4", "Over the Dochula Pass to Punakha: the dzong, a suspension bridge and a farmhouse lunch"], ["Days 5–6", "Back to Paro: the National Museum, a hot-stone bath and the Tiger's Nest hike"], ["", "Option: add a night in Phobjikha between Punakha and Paro"]],
+     "points": [[27.4305, 89.4133, "Paro"], [27.4728, 89.6390, "Thimphu"], [27.4893, 89.7499, "Dochula Pass"], [27.5815, 89.8631, "Punakha"], [27.4920, 89.3632, "Tiger's Nest"]]},
+    {"nights": "9 nights", "title": "The lodge circuit", "photo": "photo-1584003734930-b12779f66351",
+     "days": [["Nights 1–2", "Thimphu: dzongs, crafts and the capital's markets"], ["Nights 3–4", "Punakha: river valley walks and temple visits"], ["Nights 5–6", "Phobjikha: crane-season nature trails and Gangtey Monastery"], ["Nights 7–9", "Paro: Tiger's Nest, Rinpung Dzong and a farewell dinner"]],
+     "points": [[27.4728, 89.6390, "Thimphu"], [27.5815, 89.8631, "Punakha"], [27.4617, 90.1817, "Phobjikha"], [27.4305, 89.4133, "Paro"]]},
+    {"nights": "12–14 nights", "title": "Nepal & Bhutan", "photo": "photo-1729174518995-8c4546b3dd53",
+     "days": [["Nights 1–4", "Kathmandu: Boudhanath, Patan and an Everest flightseeing morning"], ["Nights 5–13", "Fly to Paro for Thimphu, Punakha, Phobjikha and Paro, lodge to lodge"], ["", "Option: add Bumthang by domestic flight for a deeper look at central Bhutan"]],
+     "points": [[27.7172, 85.3240, "Kathmandu"], [27.4305, 89.4133, "Paro"], [27.5815, 89.8631, "Punakha"], [27.4617, 90.1817, "Phobjikha"], [27.5493, 90.7525, "Bumthang"]]}
+  ],
+  "hotels": [
+    {"name": "Amankora", "text": "Five intimate Aman lodges in Paro, Thimphu, Punakha, Gangtey and Bumthang, designed to be booked as one seamless journey."},
+    {"name": "Six Senses Bhutan", "text": "Five lodges across the same valleys, from a stone-walled retreat above Paro to a farmhouse-style lodge among Punakha's rice terraces, with strong wellness programs."},
+    {"name": "COMO Uma Paro", "text": "A warm, pine-forested retreat above the Paro Valley, known for its COMO Shambhala spa and as a base for Tiger's Nest; pairs with COMO Uma Punakha."}
+  ],
+  "ports": [],
+  "faq": [
+    ["When is the best time to visit Bhutan?", "March to May and September to November bring the clearest weather and the major tsechu festivals. December to February is cold but sunny and quiet, and it's crane season in Phobjikha; June to August is the rainy monsoon."],
+    ["How do I get to Bhutan from the US?", "Fly to a regional hub such as Bangkok, Delhi, Kathmandu or Singapore, then take Drukair or Bhutan Airlines into Paro. Every visitor needs a visa, a licensed guide and the daily Sustainable Development Fee, which Ryan arranges as part of the trip."],
+    ["Can I combine Bhutan with Nepal?", "Yes. Kathmandu has direct flights to Paro, and on a clear day the route passes the high Himalaya, including Everest. A few nights in Kathmandu before or after Bhutan is a classic pairing."]
+  ],
+  "photo_credits": ["aaron_santelices", "drag88", "sujanmongar", "nihar21", "pgyamtsho", "bumthap88", "utenzy", "raultaciu"]
+}

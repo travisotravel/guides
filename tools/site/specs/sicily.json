@@ -1,0 +1,324 @@
+{
+ "slug": "sicily",
+ "name": "Sicily",
+ "short": "Sicily",
+ "eyebrow": "Italy",
+ "country": "Italy",
+ "region": "Europe",
+ "map": {
+  "countries": [
+   "Italy"
+  ],
+  "lat": 37.6,
+  "lng": 14.0
+ },
+ "title": "Sicily Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+ "meta_description": "Plan a Sicily trip: Taormina, Mount Etna, Ortigia, the baroque towns of Noto, Palermo, Cefalù and Agrigento's temples, with the best months, itineraries and hotels.",
+ "og_description": "Greek temples, baroque towns, Etna wines and the Mediterranean on every side.",
+ "ld_description": "Sicily is the largest island in the Mediterranean, part of Italy, known for Mount Etna, Greek temples at Agrigento, the hill town of Taormina, baroque towns of the Val di Noto and the city of Palermo.",
+ "attractions": [
+  "Mount Etna",
+  "Teatro Antico di Taormina",
+  "Valley of the Temples",
+  "Ortigia",
+  "Noto"
+ ],
+ "hero": "photo-1762457556450-365eb6ee21d8",
+ "lede": "Greek temples, golden baroque towns and Europe's most active volcano, on an island where every meal and every glass of Etna wine tells you where you are.",
+ "about": [
+  "Sicily is the Mediterranean's largest island, just off the toe of Italy, with 3,000 years of history layered across it: Greek temples and theaters, Arab-Norman churches, and the golden baroque towns rebuilt after the 1693 earthquake. The east has Taormina, Mount Etna, Syracuse's island of Ortigia and Noto; the west has Palermo, Cefalù, Agrigento's Valley of the Temples and the salt pans and wineries around Trapani and Marsala.",
+  "It suits couples, food and wine lovers, history buffs and families who want beaches as well as culture. Most first trips focus on the east, with two bases; a longer loop takes in the whole island. Sicily pairs well with the Aeolian Islands, Malta or the Amalfi Coast."
+ ],
+ "tips": [
+  "Visit Taormina's Greek theater at opening time; the view of Etna and the coast is best before the day-trippers arrive.",
+  "Spend a day on Etna's north slope with a guide and a winery lunch; the volcanic soil makes some of Italy's most interesting wines.",
+  "Stay on Ortigia rather than in mainland Syracuse, and walk its market in the morning before lunch by the water."
+ ],
+ "glance": [
+  [
+   "Country",
+   "Italy"
+  ],
+  [
+   "Main towns",
+   "Taormina, Palermo, Syracuse"
+  ],
+  [
+   "Airports",
+   "Catania (CTA) and Palermo (PMO)"
+  ],
+  [
+   "From Rome",
+   "About 1 hour 15 minutes by air"
+  ],
+  [
+   "Best for",
+   "Food & wine, history, couples"
+  ],
+  [
+   "Ideal stay",
+   "6–10 nights"
+  ],
+  [
+   "Pair with",
+   "Aeolian Islands, Amalfi Coast, Malta"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Taormina & the Ionian coast",
+   "text": "Taormina sits on a terrace high above the sea, with an ancient Greek theater framing Etna and the coast. Below, Isola Bella and Mazzarò's coves are good for swimming.",
+   "photo": "photo-1612834857321-08085283147b"
+  },
+  {
+   "name": "Mount Etna",
+   "text": "Europe's highest active volcano dominates the east. Jeep and hiking tours reach the upper craters, and the north slope is dotted with wineries producing Etna Rosso and Bianco.",
+   "photo": "photo-1764377845793-77e68f882f3f"
+  },
+  {
+   "name": "Syracuse & Ortigia",
+   "text": "Ortigia, the old island core of Syracuse, has the Duomo built into a Greek temple, a lively market and seafront restaurants. The Neapolis archaeological park holds a Greek theater and the Ear of Dionysius.",
+   "photo": "photo-1744978049934-885897ef2c34"
+  },
+  {
+   "name": "Noto & the baroque southeast",
+   "text": "Noto, Ragusa Ibla and Modica are UNESCO-listed baroque towns of honey-colored stone, each worth a slow afternoon. Modica is known for its grainy, cold-worked chocolate.",
+   "photo": "photo-1512119384946-808e3d503064"
+  },
+  {
+   "name": "Palermo & Cefalù",
+   "text": "Palermo is a vivid capital of street markets, Arab-Norman churches and the golden mosaics of nearby Monreale. An hour east, Cefalù is a beach town beneath a great rock and a Norman cathedral.",
+   "photo": "photo-1763595607069-d0be6bbec65c"
+  },
+  {
+   "name": "Agrigento & the west",
+   "text": "Agrigento's Valley of the Temples holds some of the best-preserved Greek temples anywhere. Farther west are hilltop Erice, the salt pans near Trapani and the wineries of Marsala.",
+   "photo": "photo-1668212146875-80f8bdaa091c"
+  }
+ ],
+ "when_intro": "Spring and autumn are the best times for Sicily: warm, green or golden, and good for both touring and the beach. July and August are hot and busy.",
+ "seasons": [
+  {
+   "months": "Mar – May",
+   "title": "Spring",
+   "text": "Wildflowers, almond blossom and comfortable days for temples and towns. Easter brings processions across the island."
+  },
+  {
+   "months": "Jun",
+   "title": "Early summer",
+   "text": "Warm seas and long evenings before the peak crowds. A great month for a mix of beach and culture."
+  },
+  {
+   "months": "Jul – Aug",
+   "title": "High summer",
+   "text": "Hot inland and busy on the coast. Focus on the sea, boat days and early-morning sightseeing."
+  },
+  {
+   "months": "Sep – Oct",
+   "title": "Harvest",
+   "text": "The grape harvest on Etna, warm water and fewer visitors; arguably the best time to go."
+  },
+  {
+   "months": "Nov – Feb",
+   "title": "Winter",
+   "text": "Mild by US standards, with snow on Etna and quiet cities. Some resort hotels close."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "6 nights",
+   "title": "Eastern Sicily essentials",
+   "photo": "photo-1523365154888-8a758819b722",
+   "days": [
+    [
+     "Nights 1–3",
+     "Taormina: the Greek theater, Isola Bella and an Etna winery day"
+    ],
+    [
+     "Nights 4–6",
+     "Ortigia: the market, Neapolis park and a day in Noto and Modica"
+    ],
+    [
+     "",
+     "Fly in and out of Catania"
+    ]
+   ],
+   "points": [
+    [
+     37.5079,
+     15.083,
+     "Catania"
+    ],
+    [
+     37.8516,
+     15.2853,
+     "Taormina"
+    ],
+    [
+     37.751,
+     14.9934,
+     "Mount Etna"
+    ],
+    [
+     37.0597,
+     15.2933,
+     "Ortigia"
+    ],
+    [
+     36.8915,
+     15.0697,
+     "Noto"
+    ]
+   ]
+  },
+  {
+   "nights": "10 nights",
+   "title": "Sicily grand tour",
+   "photo": "photo-1751379228774-a59a8ffad550",
+   "days": [
+    [
+     "Nights 1–3",
+     "Palermo, with Monreale and a day in Cefalù"
+    ],
+    [
+     "Night 4",
+     "Agrigento and the Valley of the Temples"
+    ],
+    [
+     "Nights 5–7",
+     "Ortigia, Noto and Ragusa Ibla"
+    ],
+    [
+     "Nights 8–10",
+     "Taormina and Mount Etna"
+    ]
+   ],
+   "points": [
+    [
+     38.1157,
+     13.3615,
+     "Palermo"
+    ],
+    [
+     38.0386,
+     14.0228,
+     "Cefalù"
+    ],
+    [
+     37.29,
+     13.585,
+     "Agrigento"
+    ],
+    [
+     37.0597,
+     15.2933,
+     "Ortigia"
+    ],
+    [
+     37.8516,
+     15.2853,
+     "Taormina"
+    ]
+   ]
+  },
+  {
+   "nights": "10 nights",
+   "title": "Sicily & the Aeolian Islands",
+   "photo": "photo-1767777995688-a72b6d316260",
+   "days": [
+    [
+     "Nights 1–4",
+     "Taormina, with Etna and the Alcantara gorge"
+    ],
+    [
+     "Nights 5–8",
+     "Salina in the Aeolian Islands by hydrofoil from Milazzo"
+    ],
+    [
+     "Nights 9–10",
+     "Cefalù to finish, then fly home from Palermo"
+    ]
+   ],
+   "points": [
+    [
+     37.8516,
+     15.2853,
+     "Taormina"
+    ],
+    [
+     38.217,
+     15.242,
+     "Milazzo"
+    ],
+    [
+     38.56,
+     14.87,
+     "Salina"
+    ],
+    [
+     38.0386,
+     14.0228,
+     "Cefalù"
+    ],
+    [
+     38.1157,
+     13.3615,
+     "Palermo"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "San Domenico Palace, Taormina, A Four Seasons Hotel",
+   "text": "A former Dominican convent on Taormina's cliffs, with cloisters, terraced gardens and views over the sea to Etna."
+  },
+  {
+   "name": "Grand Hotel Timeo, A Belmond Hotel, Taormina",
+   "text": "A 19th-century hotel set right beside the Greek theater, with terraced gardens looking straight down the coast."
+  },
+  {
+   "name": "Villa Igiea, a Rocco Forte hotel",
+   "text": "An Art Nouveau villa on the water in Palermo, with a pool and gardens above the bay."
+  }
+ ],
+ "ports": [
+  "Palermo",
+  "Messina",
+  "Taormina",
+  "Giardini Naxos",
+  "Catania",
+  "Syracuse",
+  "Siracusa",
+  "Trapani",
+  "Porto Empedocle"
+ ],
+ "cruise_name": "Sicily",
+ "cruise_intro": "Mediterranean voyages call at Palermo, Messina for Taormina, and Catania, with smaller ships at Syracuse, Trapani and Porto Empedocle for Agrigento.",
+ "faq": [
+  [
+   "When is the best time to visit Sicily?",
+   "April to June and September to October bring warm weather without the peak-summer heat and crowds. Swimming season runs from about June into October."
+  ],
+  [
+   "How do I get to Sicily from the US?",
+   "Connect through Rome, Milan or another European hub to Catania for the east or Palermo for the west; flights from Rome take a little over an hour. Some seasonal nonstops from New York also serve the island."
+  ],
+  [
+   "Can I combine Sicily with other places?",
+   "Yes. The Aeolian Islands are a hydrofoil ride from Milazzo, Malta is a short flight or ferry away, and the Amalfi Coast is a short flight to Naples."
+  ]
+ ],
+ "photo_credits": [
+  "jde_images",
+  "lwilky",
+  "marcozzolo90",
+  "dany90",
+  "sabrinamazzeo",
+  "dariendesigns",
+  "clovegrove7",
+  "samferrara",
+  "meizhilang",
+  "martinkatler"
+ ]
+}

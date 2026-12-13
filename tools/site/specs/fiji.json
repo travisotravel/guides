@@ -1,0 +1,66 @@
+{
+  "slug": "fiji",
+  "name": "Fiji",
+  "short": "Fiji",
+  "eyebrow": "South Pacific",
+  "country": "Fiji",
+  "region": "Asia & Pacific",
+  "map": {"countries": ["Fiji"], "lat": -17.7765, "lng": 177.4356},
+  "title": "Fiji Travel Guide: When to Go, Islands, Itineraries & Resorts | Traviso",
+  "meta_description": "Plan Fiji: the Mamanuca and Yasawa islands, Taveuni and the Rainbow Reef, Kadavu and private-island resorts like COMO Laucala, with seasons and sample itineraries.",
+  "og_description": "Warm villages, soft-coral reefs and private-island resorts, a nonstop flight from the West Coast.",
+  "ld_description": "Fiji is a South Pacific nation of more than 300 islands, known for its coral reefs, island resorts and the warmth of Fijian village culture.",
+  "attractions": ["Mamanuca Islands", "Yasawa Islands", "Rainbow Reef", "Great Astrolabe Reef", "Bouma National Heritage Park"],
+  "hero": "photo-1530736822234-c8562cb0a710",
+  "lede": "More than 300 islands of white-sand coves and soft-coral reefs, private-island resorts and a famously warm welcome, with nonstop flights from the West Coast.",
+  "about": [
+    "Fiji is an archipelago of more than 300 islands in the South Pacific, with most visitors landing at Nadi on Viti Levu, the largest island. From there, boats, seaplanes and helicopters fan out to the Mamanuca and Yasawa islands to the west, and short flights reach Taveuni, Vanua Levu and Kadavu, home to some of the world's best soft-coral diving. Fijian village culture, from the kava ceremony to the lovo feast, is part of every stay.",
+    "It suits honeymooners, families with children of any age, and divers. Many resorts have excellent kids' clubs with dedicated nannies, and the private-island resorts are among the most secluded in the Pacific. Fiji pairs well with New Zealand, Australia or a stopover in the Cook Islands or Tahiti."
+  ],
+  "tips": [
+    "Book a seaplane or helicopter transfer from Nadi to the outer islands; it saves hours on the water and the view over the reefs is the start of the holiday.",
+    "Divers should plan Taveuni's Rainbow Reef or Kadavu's Great Astrolabe Reef around tides and currents, which a good resort dive team times for you.",
+    "When visiting a village, bring a bundle of kava root (yaqona) as a sevusevu gift for the chief, and cover shoulders and knees."
+  ],
+  "glance": [["Country", "Republic of Fiji"], ["Main town", "Suva (capital), Nadi"], ["Airport", "Nadi (NAN)"], ["From Los Angeles", "About 11 hours nonstop"], ["Best for", "Honeymoons, families, diving"], ["Ideal stay", "7–10 nights"], ["Pair with", "New Zealand, Australia, the Cook Islands"]],
+  "regions": [
+    {"name": "Mamanuca Islands", "text": "A chain of small islands just off Nadi, close enough for a short boat or seaplane hop, with clear lagoons, surf breaks and resorts for every style, including Six Senses Fiji on Malolo.", "photo": "photo-1655719647300-5142977bfa79"},
+    {"name": "Yasawa Islands", "text": "A longer, wilder chain to the north, with steep green hills, empty beaches, the Sawa-i-Lau caves and seasonal manta ray swims.", "photo": "photo-1656051033226-e8c2c8a4178c"},
+    {"name": "Viti Levu & the Coral Coast", "text": "Fiji's main island: Nadi's Sri Siva Subramaniya Temple, the Garden of the Sleeping Giant, the Sigatoka Sand Dunes, Coral Coast beaches and the capital, Suva.", "photo": "photo-1781431338924-83aa5fede621"},
+    {"name": "Taveuni", "text": "The Garden Island, with rainforest, the Tavoro waterfalls in Bouma National Heritage Park and the Rainbow Reef's soft corals in the Somosomo Strait. COMO Laucala sits just offshore.", "photo": "photo-1654180674774-45dbe0b3bdca"},
+    {"name": "Vanua Levu & Savusavu", "text": "Fiji's second-largest island, a quieter world of pearl farms, hot springs and a sheltered yacht harbor at Savusavu.", "photo": "photo-1656483366133-588162e101ef"},
+    {"name": "Kadavu", "text": "A rugged southern island ringed by the Great Astrolabe Reef, with manta rays, few roads and Kokomo Private Island on its northern reef.", "photo": "photo-1788052191673-0717c1115f38"}
+  ],
+  "when_intro": "Fiji is warm all year. The cooler, drier months from May to October are the most popular, while November to April is hotter and wetter, with cyclone risk.",
+  "seasons": [
+    {"months": "May – Jun", "title": "Dry & green", "text": "The dry season begins, with lower humidity, lush landscapes and calm diving conditions."},
+    {"months": "Jul – Sep", "title": "Peak season", "text": "The coolest, driest months, which coincide with Australian and New Zealand school holidays. Book family resorts early."},
+    {"months": "Oct – Nov", "title": "Warm shoulder", "text": "Rising temperatures, warm water and excellent visibility for diving before the wet season."},
+    {"months": "Dec – Apr", "title": "Wet season", "text": "Hot, humid and rainy, with cyclone risk peaking from January to March. Fewer visitors and lush scenery."}
+  ],
+  "itineraries": [
+    {"nights": "6 nights", "title": "Mamanuca escape", "photo": "photo-1780734790397-6dfa3329704c",
+     "days": [["Day 1", "Land in Nadi, seaplane to your island resort"], ["Day 2", "Snorkel the house reef and paddleboard the lagoon"], ["Day 3", "Sail to a sandbar and Cloud 9's floating platform"], ["Day 4", "Village visit and kava ceremony"], ["Days 5–6", "Spa, diving or simply the beach"]],
+     "points": [[-17.7765, 177.4356, "Nadi"], [-17.7600, 177.1700, "Malolo Island"]]},
+    {"nights": "9 nights", "title": "Islands & reefs", "photo": "photo-1516091877740-fde016699f2c",
+     "days": [["Nights 1–4", "Mamanuca or Yasawa islands for beaches and lagoons"], ["Nights 5–9", "Fly to Taveuni for COMO Laucala or a dive resort on the Rainbow Reef"], ["", "Option: swap Taveuni for Kokomo on Kadavu"]],
+     "points": [[-17.7765, 177.4356, "Nadi"], [-17.7600, 177.1700, "Mamanuca Islands"], [-16.8500, -179.9700, "Taveuni"], [-16.7500, -179.6700, "Laucala"]]},
+    {"nights": "12–14 nights", "title": "Fiji & New Zealand", "photo": "photo-1541292426587-b6ca8230532b",
+     "days": [["Nights 1–5", "New Zealand: Auckland and Queenstown or the Bay of Islands"], ["Nights 6–12", "Fly to Nadi for a week on the islands, ending with a final night near the airport before the nonstop home"]],
+     "points": [[-36.8485, 174.7633, "Auckland"], [-45.0312, 168.6626, "Queenstown"], [-17.7765, 177.4356, "Nadi"], [-17.7600, 177.1700, "Mamanuca Islands"]]}
+  ],
+  "hotels": [
+    {"name": "COMO Laucala Island", "text": "A private island off Taveuni with just a few dozen villas, its own golf course, farm, dive center and airstrip."},
+    {"name": "Six Senses Fiji", "text": "Beachfront villas with private pools on Malolo Island in the Mamanucas, a short hop from Nadi, with a strong spa and kids' club."},
+    {"name": "Kokomo Private Island Fiji", "text": "A private island off Kadavu on the Great Astrolabe Reef, with beachfront villas and residences, seaplane transfers and outstanding diving."}
+  ],
+  "ports": ["Lautoka", "Suva", "Savusavu", "Dravuni"],
+  "cruise_name": "Fiji",
+  "cruise_intro": "South Pacific cruises from Australia and New Zealand regularly call at Lautoka, Suva, Savusavu and tiny Dravuni Island.",
+  "faq": [
+    ["When is the best time to visit Fiji?", "May to October is cooler and drier, with July to September the busiest. November to April is hot and rainy, with the highest cyclone risk from January to March, though many travelers still find good weather and quieter resorts."],
+    ["How do I get to Fiji from the US?", "Fiji Airways flies nonstop to Nadi from Los Angeles and San Francisco, about 11 hours. From Nadi, resorts are reached by boat, seaplane, helicopter or short domestic flights."],
+    ["Is Fiji good for families?", "Yes. Many resorts have kids' clubs and nannies, and Fijian culture is very welcoming to children. For honeymoons, choose an adults-focused island or a private-island resort."]
+  ],
+  "photo_credits": ["premk", "imcolourblind", "hossua34", "colinandmeg", "il07", "zunnu", "janisrozenfelds"]
+}

@@ -1,0 +1,253 @@
+{
+ "slug": "ocean-cruises",
+ "name": "Ocean & luxury cruises",
+ "short": "ocean cruises",
+ "h1": "Ocean & luxury cruises",
+ "title": "Luxury Ocean Cruises: Med, Alaska & Caribbean | Traviso Travel",
+ "meta_description": "How Traviso Travel books luxury ocean cruises: the right line, ship and suite, onboard credit offers, hotels before and after, flights and excursions.",
+ "card": "The right line, ship and suite, plus onboard credit offers, hotels before and after, and flights that fit.",
+ "hero": "photo-1599640842225-85d111c60e6b",
+ "lede": "From small luxury ships to all-inclusive suites at sea, Traviso matches you to the right cruise and handles everything around it.",
+ "intro_heading": "Cruises, matched to how you travel",
+ "intro": [
+  "Cruising covers a huge range, from large resort ships to intimate luxury lines where drinks, gratuities and many excursions are included. Traviso helps you choose the right one: the line, the ship, the itinerary, the sailing date and the suite or stateroom location, based on how you like to travel and who is coming.",
+  "Cruise planning goes beyond the booking. Ryan arranges flights that arrive a day early, a pre- or post-cruise hotel in the embarkation city, private transfers and shore experiences that suit you. For first-time cruisers, he explains what is included on each line so the comparison is clear.",
+  "An advisor is especially useful for cruises because fares, promotions and inclusions change often. Booking through Traviso gives you access to advisor offers such as onboard credit when available, help applying new promotions, and someone to call if the itinerary changes or a flight is delayed on embarkation day."
+ ],
+ "tips": [
+  "Fly in at least one day before embarkation, especially for European sailings, and book a hotel near the port.",
+  "On smaller ships, choose a stateroom midship and on a lower deck if you are concerned about motion.",
+  "Compare total value, not just the fare: luxury lines often include drinks, gratuities, Wi-Fi and some excursions that cost extra elsewhere."
+ ],
+ "perks": [
+  "Traviso New Client Booking Offer: $250 onboard credit on your first sailing, plus free excursion and flight coordination",
+  "Advisor onboard credit and amenity offers on many sailings, when available",
+  "Free repricing: if a lower fare becomes available before final payment, Ryan will request it",
+  "Pre- and post-cruise hotels with Fora Reserve perks where available (perks vary by property)",
+  "Flights, private transfers and shore experiences arranged around the ship",
+  "One point of contact before and during the sailing if plans change"
+ ],
+ "how_intro": "From picking the ship to the hotel after you disembark.",
+ "how": [
+  {
+   "title": "Match the line",
+   "text": "We talk about your style, budget range, travel dates and who is coming, then compare lines and ships that suit you, including what each one includes."
+  },
+  {
+   "title": "Pick the sailing and suite",
+   "text": "Ryan finds the sailing, cabin category and location that work best, and applies current promotions and advisor offers."
+  },
+  {
+   "title": "Build around it",
+   "text": "Flights, a hotel before or after, private transfers and shore experiences are booked to fit the ship's schedule."
+  },
+  {
+   "title": "Watch the details",
+   "text": "Ryan tracks payments and price drops, sends final documents and is on hand during the sailing if anything changes."
+  }
+ ],
+ "where_heading": "Where to cruise",
+ "where_intro": "Regions where a ship is the easiest way to see several places in one trip.",
+ "destinations": [
+  "greek-islands",
+  "alaska",
+  "caribbean",
+  "croatia",
+  "french-riviera",
+  "istanbul-turkiye",
+  "norway-fjords"
+ ],
+ "itin_heading": "Sample cruise itineraries",
+ "itineraries": [
+  {
+   "nights": "7 nights + hotel",
+   "title": "Greek Isles & Ephesus",
+   "photo": "photo-1570077188670-e3a8d69ac5ff",
+   "days": [
+    [
+     "Pre-cruise",
+     "Two nights in Athens with a private Acropolis visit"
+    ],
+    [
+     "Days 1–3",
+     "Embark at Piraeus; Mykonos, then sunset in Santorini"
+    ],
+    [
+     "Days 4–5",
+     "Rhodes old town and Kuşadası for ancient Ephesus"
+    ],
+    [
+     "Days 6–7",
+     "A sea day, then a final island stop before returning to Piraeus"
+    ]
+   ],
+   "points": [
+    [
+     37.942,
+     23.6465,
+     "Piraeus (Athens)"
+    ],
+    [
+     37.4467,
+     25.3289,
+     "Mykonos"
+    ],
+    [
+     36.3932,
+     25.4615,
+     "Santorini"
+    ],
+    [
+     36.4341,
+     28.2176,
+     "Rhodes"
+    ],
+    [
+     37.8579,
+     27.261,
+     "Kuşadası (Ephesus)"
+    ]
+   ]
+  },
+  {
+   "nights": "7 nights",
+   "title": "Alaska's Inside Passage",
+   "photo": "photo-1692646587794-01f72a76ac03",
+   "days": [
+    [
+     "Pre-cruise",
+     "A night in Vancouver near the cruise terminal"
+    ],
+    [
+     "Days 1–3",
+     "Sail the Inside Passage to Ketchikan for totem poles and floatplanes"
+    ],
+    [
+     "Days 4–5",
+     "Juneau whale watching and the White Pass railway from Skagway"
+    ],
+    [
+     "Days 6–7",
+     "Scenic cruising in Glacier Bay, then disembark or continue by land to Denali"
+    ]
+   ],
+   "points": [
+    [
+     49.2827,
+     -123.1207,
+     "Vancouver"
+    ],
+    [
+     55.3422,
+     -131.6461,
+     "Ketchikan"
+    ],
+    [
+     58.3019,
+     -134.4197,
+     "Juneau"
+    ],
+    [
+     59.4583,
+     -135.3139,
+     "Skagway"
+    ],
+    [
+     58.6658,
+     -136.9002,
+     "Glacier Bay"
+    ]
+   ]
+  },
+  {
+   "nights": "7 nights",
+   "title": "Caribbean on a small luxury ship",
+   "photo": "photo-1547066884-3bd00fcf62f5",
+   "days": [
+    [
+     "Pre-cruise",
+     "A night in San Juan's old town"
+    ],
+    [
+     "Days 1–3",
+     "Virgin Gorda for The Baths and Jost Van Dyke for beach bars"
+    ],
+    [
+     "Days 4–5",
+     "Gustavia, St. Barts, for shopping and Shell Beach"
+    ],
+    [
+     "Days 6–7",
+     "English Harbour, Antigua, and a marina sail-away"
+    ]
+   ],
+   "points": [
+    [
+     18.4655,
+     -66.1057,
+     "San Juan"
+    ],
+    [
+     18.4464,
+     -64.7517,
+     "Jost Van Dyke"
+    ],
+    [
+     18.45,
+     -64.4333,
+     "Virgin Gorda"
+    ],
+    [
+     17.8962,
+     -62.8498,
+     "St. Barts"
+    ],
+    [
+     17.005,
+     -61.764,
+     "Antigua"
+    ]
+   ]
+  }
+ ],
+ "hotels_heading": "Luxury ships to know",
+ "hotels": [
+  {
+   "name": "Seven Seas Grandeur (Regent Seven Seas Cruises)",
+   "text": "An all-suite ship where shore excursions, drinks, specialty dining and gratuities are included in the fare."
+  },
+  {
+   "name": "Silver Nova (Silversea)",
+   "text": "One of Silversea's newest ships, with an asymmetrical design that opens up sea views and an all-suite, butler-served layout."
+  },
+  {
+   "name": "Explora II (Explora Journeys)",
+   "text": "A yacht-style ship from the MSC Group's luxury brand, with ocean-front suites and an easygoing, longer-stay pace in port."
+  }
+ ],
+ "faq": [
+  [
+   "Is it cheaper to book a cruise directly with the line?",
+   "Fares are generally the same, and booking with Traviso adds advisor offers such as onboard credit when available, plus help with flights, hotels and price changes."
+  ],
+  [
+   "What does the $250 onboard credit offer include?",
+   "New Traviso clients receive a $250 onboard credit on their first cruise booking, plus free excursion and flight coordination, a free itinerary review and free repricing."
+  ],
+  [
+   "Which cruise line is right for us?",
+   "It depends on the size of ship you like, what you want included and the pace you prefer. Ryan compares the options side by side so the differences are clear."
+  ],
+  [
+   "Should we book the cruise line's flights or our own?",
+   "It depends on the sailing. Ryan compares both and often books flights separately to get better timing, with arrival a day early."
+  ]
+ ],
+ "cta": "Ready to plan your cruise?",
+ "photo_credits": [
+  "Georgy Trofimov",
+  "Pretty Pink",
+  "Carlos Wolters",
+  "Kevin Wolf"
+ ]
+}

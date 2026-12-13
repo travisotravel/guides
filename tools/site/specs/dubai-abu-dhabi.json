@@ -1,0 +1,300 @@
+{
+  "slug": "dubai-abu-dhabi",
+  "name": "Dubai & Abu Dhabi",
+  "short": "Dubai",
+  "eyebrow": "United Arab Emirates",
+  "country": "United Arab Emirates",
+  "region": "Africa & Middle East",
+  "map": {
+    "countries": [
+      "United Arab Emirates"
+    ],
+    "lat": 25.1972,
+    "lng": 55.2744
+  },
+  "title": "Dubai & Abu Dhabi Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan a Dubai and Abu Dhabi trip: Downtown and the Creek, desert stays, the Sheikh Zayed Grand Mosque and Louvre Abu Dhabi, when to go, itineraries and hotels.",
+  "og_description": "Skyline, souks, desert dunes and grand mosques, with some of the world's most lavish hotels.",
+  "ld_description": "Dubai and Abu Dhabi are the two largest emirates of the United Arab Emirates, on the Persian Gulf, known for modern architecture, desert landscapes and cultural landmarks.",
+  "attractions": [
+    "Burj Khalifa",
+    "Al Fahidi Historical Neighbourhood",
+    "Sheikh Zayed Grand Mosque",
+    "Louvre Abu Dhabi",
+    "Dubai Desert Conservation Reserve"
+  ],
+  "hero": "photo-1512453979798-5ea266f8880c",
+  "lede": "The world's tallest tower, old souks along the Creek, nights in the desert and Abu Dhabi's grand mosque and museums, with some of the most lavish hotels anywhere.",
+  "about": [
+    "Dubai and Abu Dhabi sit about 90 minutes apart on the Persian Gulf coast of the United Arab Emirates. Dubai is the showpiece: the Burj Khalifa, beach resorts on Jumeirah and the Palm, and the older trading quarters along Dubai Creek. Abu Dhabi, the capital, is calmer and more cultural, home to the Sheikh Zayed Grand Mosque, the Louvre Abu Dhabi and the presidential palace of Qasr Al Watan.",
+    "It suits families, couples and anyone who wants winter sun, top-tier hotels and easy logistics, and it works well as a stopover on the way to Asia, Africa or the Indian Ocean. It pairs naturally with Oman, the Maldives, the Seychelles or a safari."
+  ],
+  "tips": [
+    "Book At the Top of the Burj Khalifa for the late-afternoon slot so you see the city in daylight, at sunset and lit up at night.",
+    "Spend at least one night in the desert rather than a short dune-bashing trip; the silence and the stars are the point.",
+    "Visit the Sheikh Zayed Grand Mosque in the late afternoon and stay as the lights come on; modest dress covering arms and legs is required."
+  ],
+  "glance": [
+    [
+      "Country",
+      "United Arab Emirates"
+    ],
+    [
+      "Main cities",
+      "Dubai, Abu Dhabi"
+    ],
+    [
+      "Airports",
+      "Dubai (DXB), Abu Dhabi (AUH)"
+    ],
+    [
+      "From New York",
+      "About 12–13 hours nonstop"
+    ],
+    [
+      "Best for",
+      "Families, couples, winter sun"
+    ],
+    [
+      "Ideal stay",
+      "4–7 nights"
+    ],
+    [
+      "Pair with",
+      "Oman, the Maldives, the Seychelles"
+    ]
+  ],
+  "regions": [
+    {
+      "name": "Downtown Dubai",
+      "text": "The Burj Khalifa, the Dubai Fountain and the Dubai Mall, with the Museum of the Future a short drive away. The place for skyline views and big-night dining.",
+      "photo": "photo-1634007626524-f47fa37810a7"
+    },
+    {
+      "name": "Old Dubai & the Creek",
+      "text": "Wind-tower houses in the Al Fahidi neighborhood, abra boat crossings over the Creek and the gold and spice souks of Deira. The best way to see how Dubai began.",
+      "photo": "photo-1565677916056-dfb75e7aa408"
+    },
+    {
+      "name": "Jumeirah & the Palm",
+      "text": "Dubai's beach strip, with the sail-shaped Burj Al Arab, Madinat Jumeirah's canals and the resorts of Palm Jumeirah. Where most families base themselves.",
+      "photo": "photo-1546412414-e1885259563a"
+    },
+    {
+      "name": "The desert",
+      "text": "The Dubai Desert Conservation Reserve, under an hour from the city, protects dunes, Arabian oryx and gazelles. Further afield, the Liwa Oasis in Abu Dhabi borders the Empty Quarter's towering dunes.",
+      "photo": "photo-1489493585363-d69421e0edd3"
+    },
+    {
+      "name": "Abu Dhabi city",
+      "text": "The Sheikh Zayed Grand Mosque, one of the largest in the world, plus the Qasr Al Watan palace and the Corniche waterfront. Yas Island adds theme parks and the Formula 1 circuit.",
+      "photo": "photo-1512632578888-169bbbc64f33"
+    },
+    {
+      "name": "Saadiyat Island",
+      "text": "Abu Dhabi's cultural district and beach island, with Jean Nouvel's Louvre Abu Dhabi, quiet white-sand beaches and some of the capital's best resorts.",
+      "photo": "photo-1761368083154-31f33db5ad78"
+    }
+  ],
+  "when_intro": "November to March is the time to go, with warm, sunny days and pleasant evenings. Summer is extremely hot, though hotel deals and indoor attractions make it workable for short stays.",
+  "seasons": [
+    {
+      "months": "Nov – Feb",
+      "title": "Peak season",
+      "text": "Warm days, cool evenings and outdoor dining. The Abu Dhabi Grand Prix, holidays and New Year's Eve fill hotels, so book early."
+    },
+    {
+      "months": "Mar – Apr",
+      "title": "Spring warmth",
+      "text": "Hot beach days and still-pleasant evenings, ideal for the desert before the summer heat."
+    },
+    {
+      "months": "May – Sep",
+      "title": "Summer heat",
+      "text": "Very hot and humid. Life moves indoors, and hotel rates are at their lowest."
+    },
+    {
+      "months": "Oct",
+      "title": "Cooling down",
+      "text": "Temperatures start to ease and the outdoor season begins again."
+    }
+  ],
+  "itineraries": [
+    {
+      "nights": "4 nights",
+      "title": "Dubai essentials",
+      "photo": "photo-1518684079-3c830dcef090",
+      "days": [
+        [
+          "Day 1",
+          "Arrive, sunset at the Burj Khalifa"
+        ],
+        [
+          "Day 2",
+          "Old Dubai: Al Fahidi, an abra across the Creek, the souks"
+        ],
+        [
+          "Day 3",
+          "Beach and pool day on Jumeirah"
+        ],
+        [
+          "Day 4",
+          "Afternoon and evening in the desert"
+        ]
+      ],
+      "points": [
+        [
+          25.1972,
+          55.2744,
+          "Burj Khalifa"
+        ],
+        [
+          25.2637,
+          55.2972,
+          "Al Fahidi"
+        ],
+        [
+          25.1412,
+          55.1853,
+          "Burj Al Arab"
+        ],
+        [
+          24.85,
+          55.65,
+          "Dubai Desert Conservation Reserve"
+        ]
+      ]
+    },
+    {
+      "nights": "7 nights",
+      "title": "Dubai, the desert & Abu Dhabi",
+      "photo": "photo-1786991810391-e28ee367c3aa",
+      "days": [
+        [
+          "Nights 1–3",
+          "Dubai: Downtown, Old Dubai and the beach"
+        ],
+        [
+          "Night 4",
+          "A desert resort in the Conservation Reserve"
+        ],
+        [
+          "Nights 5–7",
+          "Abu Dhabi: the Grand Mosque, the Louvre and Saadiyat Island"
+        ]
+      ],
+      "points": [
+        [
+          25.1972,
+          55.2744,
+          "Dubai"
+        ],
+        [
+          24.85,
+          55.65,
+          "Dubai Desert Conservation Reserve"
+        ],
+        [
+          24.4128,
+          54.475,
+          "Sheikh Zayed Grand Mosque"
+        ],
+        [
+          24.5337,
+          54.3982,
+          "Louvre Abu Dhabi"
+        ]
+      ]
+    },
+    {
+      "nights": "10 nights",
+      "title": "Emirates & the Empty Quarter",
+      "photo": "photo-1603565095944-2a6f33bb517c",
+      "days": [
+        [
+          "Nights 1–4",
+          "Dubai and a night in the desert"
+        ],
+        [
+          "Nights 5–7",
+          "Abu Dhabi and Saadiyat Island"
+        ],
+        [
+          "Nights 8–10",
+          "Liwa Oasis on the edge of the Empty Quarter"
+        ],
+        [
+          "",
+          "Option: add the Maldives or Oman for a beach finale"
+        ]
+      ],
+      "points": [
+        [
+          25.1972,
+          55.2744,
+          "Dubai"
+        ],
+        [
+          24.85,
+          55.65,
+          "Dubai desert"
+        ],
+        [
+          24.545,
+          54.435,
+          "Saadiyat Island"
+        ],
+        [
+          23.1167,
+          53.7667,
+          "Liwa Oasis"
+        ]
+      ]
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Burj Al Arab Jumeirah",
+      "text": "The sail-shaped icon on its own island off Jumeirah Beach, with duplex suites, butler service and a private beach."
+    },
+    {
+      "name": "One&Only One Za'abeel",
+      "text": "A sleek urban resort in Za'abeel, with The Link, a cantilevered sky bridge between its two towers, and skyline views from the infinity pool."
+    },
+    {
+      "name": "Emirates Palace Mandarin Oriental, Abu Dhabi",
+      "text": "Abu Dhabi's palatial landmark on a long private beach, with gilded domes, grand gardens and celebrated dining."
+    }
+  ],
+  "ports": [
+    "Dubai",
+    "Abu Dhabi"
+  ],
+  "cruise_name": "Dubai & Abu Dhabi",
+  "cruise_intro": "A small number of Asia and Arabian Gulf voyages call at Dubai and Abu Dhabi, and both cities make an easy pre- or post-cruise stay.",
+  "faq": [
+    [
+      "When is the best time to visit Dubai and Abu Dhabi?",
+      "November to March, when days are warm and sunny and evenings are comfortable outdoors. Summer is extremely hot and best for short, indoor-focused stays."
+    ],
+    [
+      "How do I get to Dubai from the US?",
+      "Emirates and Etihad fly nonstop from several US cities to Dubai and Abu Dhabi, in roughly 12 to 16 hours depending on the city. Abu Dhabi is about 90 minutes by car from Dubai."
+    ],
+    [
+      "Can I combine Dubai with Oman or the Maldives?",
+      "Yes. Muscat is a short flight away for mountains, forts and wadis, and the Maldives and Seychelles are about four hours by air, making Dubai a natural first stop."
+    ]
+  ],
+  "photo_credits": [
+    "david__r",
+    "ahmedaldaie",
+    "uncertainthink",
+    "darceybeau",
+    "sickle",
+    "adish24",
+    "christoph",
+    "anubhavsonker",
+    "jannerboy62"
+  ]
+}

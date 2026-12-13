@@ -1,0 +1,325 @@
+{
+  "slug": "oman",
+  "name": "Oman",
+  "short": "Oman",
+  "eyebrow": "Arabian Peninsula",
+  "country": "Oman",
+  "region": "Africa & Middle East",
+  "map": {
+    "countries": [
+      "Oman"
+    ],
+    "lat": 23.588,
+    "lng": 58.3829
+  },
+  "title": "Oman Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan an Oman trip: Muscat, Nizwa's fort and souk, Jebel Akhdar, a night in the Wahiba Sands, Wadi Shab and the Musandam fjords, when to go and sample itineraries.",
+  "og_description": "Mountains, forts, desert dunes and turquoise wadis in Arabia's most traditional sultanate.",
+  "ld_description": "Oman is a sultanate on the southeastern Arabian Peninsula, known for its capital Muscat, mountain forts, the Wahiba Sands desert, wadis and the Musandam fjords.",
+  "attractions": [
+    "Sultan Qaboos Grand Mosque",
+    "Nizwa Fort",
+    "Jebel Akhdar",
+    "Wahiba Sands",
+    "Wadi Shab"
+  ],
+  "hero": "photo-1784400340193-2841dfbd9284",
+  "lede": "Whitewashed Muscat between mountains and sea, hilltop forts, red dunes and turquoise wadi pools, in Arabia's most traditional country.",
+  "about": [
+    "Oman fills the southeastern corner of the Arabian Peninsula, with the Hajar Mountains running behind a long coast on the Gulf of Oman and the Arabian Sea. Muscat, the low-rise capital, sits between rocky headlands and the water, and within a few hours' drive are mud-brick forts, terraced mountain villages, the dunes of the Wahiba Sands and freshwater wadis for swimming. In the far north, the Musandam Peninsula has fjord-like inlets, and in the south, Salalah turns green in the summer monsoon.",
+    "It suits couples, families and travelers who want Arabian culture and landscapes with fewer crowds and a slower pace than the Emirates. It pairs naturally with Dubai, Abu Dhabi or Jordan, or a Gulf cruise that calls at Muscat."
+  ],
+  "tips": [
+    "Be at Nizwa's Friday morning livestock market early, then climb the fort's round tower for views over the palm groves.",
+    "Swim at Wadi Shab early in the morning; the walk in takes about 45 minutes, and the pools are calmest before midday.",
+    "Book a dhow cruise from Khasab in Musandam to see the fjords, with stops for snorkeling and a good chance of dolphins."
+  ],
+  "glance": [
+    [
+      "Country",
+      "Oman"
+    ],
+    [
+      "Capital",
+      "Muscat"
+    ],
+    [
+      "Airport",
+      "Muscat (MCT)"
+    ],
+    [
+      "From Dubai",
+      "About 1 hour by air"
+    ],
+    [
+      "Best for",
+      "Couples, culture, landscapes"
+    ],
+    [
+      "Ideal stay",
+      "6–10 nights"
+    ],
+    [
+      "Pair with",
+      "Dubai, Abu Dhabi, Jordan"
+    ]
+  ],
+  "regions": [
+    {
+      "name": "Muscat",
+      "text": "The capital, with the Sultan Qaboos Grand Mosque, the Royal Opera House, the Mutrah Corniche and souk, and quiet beaches and coves just outside the city.",
+      "photo": "photo-1778011835318-15dbbf20b76e"
+    },
+    {
+      "name": "Nizwa & the interior",
+      "text": "Nizwa, the old capital of the interior, has a 17th-century fort, a busy souk and a Friday market. Nearby are the UNESCO-listed Bahla Fort, Jabrin Castle and the old village of Al Hamra.",
+      "photo": "photo-1708417589176-cfc0bb426f75"
+    },
+    {
+      "name": "Jebel Akhdar",
+      "text": "The Green Mountain, about 6,500 feet up in the Hajar range, with terraced villages, pomegranate orchards and rose gardens. Noticeably cooler than the coast, and reached by four-wheel drive only.",
+      "photo": "photo-1600514907101-11a119522145"
+    },
+    {
+      "name": "Wahiba Sands",
+      "text": "A sea of red and gold dunes about three hours from Muscat. Spend a night at a desert camp, with dune drives at sunset and time with local Bedouin families.",
+      "photo": "photo-1579193219623-8ef5f1baa518"
+    },
+    {
+      "name": "Wadi Shab & the coast to Sur",
+      "text": "Freshwater pools between canyon walls at Wadi Shab and Wadi Bani Khalid, the fishing town of Sur with its dhow yards, and nesting green turtles at Ras al Jinz.",
+      "photo": "photo-1763377357842-039959a0012a"
+    },
+    {
+      "name": "Musandam",
+      "text": "Oman's northern exclave on the Strait of Hormuz, with steep mountains plunging into fjord-like khors. Explore by traditional dhow from Khasab, or stay at Zighy Bay.",
+      "photo": "photo-1615399144021-822ba908c6f3"
+    }
+  ],
+  "when_intro": "October to April is the best time to visit, with warm, sunny days across the north. Summer is very hot, except in the mountains and in Salalah, which turns green with the monsoon.",
+  "seasons": [
+    {
+      "months": "Oct – Nov",
+      "title": "Warming up",
+      "text": "Heat eases, the sea is warm and the desert camps reopen. A good time before the winter peak."
+    },
+    {
+      "months": "Dec – Feb",
+      "title": "Peak season",
+      "text": "Warm days and cool nights, perfect for touring, hiking and the desert. Book holidays well ahead."
+    },
+    {
+      "months": "Mar – Apr",
+      "title": "Spring",
+      "text": "Hot on the coast but lovely in the mountains, where Jebel Akhdar's roses bloom in April."
+    },
+    {
+      "months": "May – Sep",
+      "title": "Summer",
+      "text": "Very hot in Muscat and the desert. Jebel Akhdar stays cooler, and Salalah's green khareef season runs from about late June to early September."
+    }
+  ],
+  "itineraries": [
+    {
+      "nights": "6 nights",
+      "title": "Oman essentials",
+      "photo": "photo-1599743777555-e362a2feab39",
+      "days": [
+        [
+          "Nights 1–2",
+          "Muscat: the Grand Mosque, Mutrah souk and a coastal boat trip"
+        ],
+        [
+          "Nights 3–4",
+          "Jebel Akhdar, with a day in Nizwa and Bahla"
+        ],
+        [
+          "Night 5",
+          "A desert camp in the Wahiba Sands"
+        ],
+        [
+          "Night 6",
+          "Wadi Shab on the way back to Muscat"
+        ]
+      ],
+      "points": [
+        [
+          23.5838,
+          58.3889,
+          "Muscat"
+        ],
+        [
+          23.07,
+          57.66,
+          "Jebel Akhdar"
+        ],
+        [
+          22.9333,
+          57.5306,
+          "Nizwa"
+        ],
+        [
+          22.45,
+          58.8,
+          "Wahiba Sands"
+        ],
+        [
+          22.837,
+          59.242,
+          "Wadi Shab"
+        ]
+      ]
+    },
+    {
+      "nights": "9 nights",
+      "title": "Oman grand loop",
+      "photo": "photo-1680180486530-ef36f1bfc606",
+      "days": [
+        [
+          "Nights 1–3",
+          "Muscat and its beaches"
+        ],
+        [
+          "Nights 4–5",
+          "Jebel Akhdar, Nizwa and Al Hamra"
+        ],
+        [
+          "Night 6",
+          "Wahiba Sands"
+        ],
+        [
+          "Night 7",
+          "Ras al Jinz turtle reserve, via Wadi Bani Khalid"
+        ],
+        [
+          "Nights 8–9",
+          "Sur, Wadi Shab and the coast road back to Muscat"
+        ]
+      ],
+      "points": [
+        [
+          23.5838,
+          58.3889,
+          "Muscat"
+        ],
+        [
+          23.07,
+          57.66,
+          "Jebel Akhdar"
+        ],
+        [
+          22.45,
+          58.8,
+          "Wahiba Sands"
+        ],
+        [
+          22.4247,
+          59.8314,
+          "Ras al Jinz"
+        ],
+        [
+          22.5667,
+          59.5289,
+          "Sur"
+        ],
+        [
+          22.837,
+          59.242,
+          "Wadi Shab"
+        ]
+      ]
+    },
+    {
+      "nights": "10 nights",
+      "title": "Dubai, Musandam & Oman",
+      "photo": "photo-1632725125505-fc9f4418c36c",
+      "days": [
+        [
+          "Nights 1–3",
+          "Dubai"
+        ],
+        [
+          "Nights 4–5",
+          "Musandam: dhow cruise through the fjords"
+        ],
+        [
+          "Nights 6–10",
+          "Fly to Muscat for Oman essentials"
+        ]
+      ],
+      "points": [
+        [
+          25.1972,
+          55.2744,
+          "Dubai"
+        ],
+        [
+          26.1797,
+          56.2478,
+          "Khasab"
+        ],
+        [
+          23.5838,
+          58.3889,
+          "Muscat"
+        ],
+        [
+          23.07,
+          57.66,
+          "Jebel Akhdar"
+        ],
+        [
+          22.45,
+          58.8,
+          "Wahiba Sands"
+        ]
+      ]
+    }
+  ],
+  "hotels": [
+    {
+      "name": "The Chedi Muscat",
+      "text": "A serene beachfront retreat in Muscat with reflecting pools, gardens and one of the longest pools in the region."
+    },
+    {
+      "name": "Six Senses Zighy Bay",
+      "text": "A village-style resort of pool villas on a secluded beach in Musandam, famous for arriving guests by paraglider."
+    },
+    {
+      "name": "Alila Jabal Akhdar",
+      "text": "A stone-built mountain resort on the edge of a gorge, about 6,500 feet up, with an infinity pool facing the canyon."
+    }
+  ],
+  "ports": [
+    "Muscat",
+    "Khasab",
+    "Salalah"
+  ],
+  "cruise_name": "Oman",
+  "cruise_intro": "Some Arabian Sea and Indian Ocean voyages call at Muscat, Khasab and Salalah, and Muscat makes an easy pre- or post-cruise stay.",
+  "faq": [
+    [
+      "When is the best time to visit Oman?",
+      "October to April, when days are warm and nights comfortable. December to February is peak season. Summer is very hot except in the mountains and in Salalah, which is green during the khareef monsoon."
+    ],
+    [
+      "How do I get to Oman from the US?",
+      "Most travelers connect through Dubai, Abu Dhabi, Doha or Europe to Muscat International Airport. Dubai to Muscat is about an hour by air."
+    ],
+    [
+      "Can I combine Oman with Dubai?",
+      "Yes, it is one of the best pairings in the region: a few nights of city glamour in Dubai, then the mountains, desert and coast of Oman. Musandam's fjords sit between the two."
+    ]
+  ],
+  "photo_credits": [
+    "rafaelpeier",
+    "daanoosters",
+    "2hmd3",
+    "chrislinnett",
+    "hoiarisa",
+    "izeberg",
+    "juliusyls",
+    "anfalshams",
+    "yogidan2012"
+  ]
+}

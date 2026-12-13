@@ -1,0 +1,302 @@
+{
+ "slug": "cinque-terre",
+ "name": "Cinque Terre & Portofino",
+ "short": "Cinque Terre",
+ "eyebrow": "Italy · Italian Riviera",
+ "country": "Italy",
+ "region": "Europe",
+ "map": {
+  "countries": [
+   "Italy"
+  ],
+  "lat": 44.13,
+  "lng": 9.68
+ },
+ "title": "Cinque Terre & Portofino Travel Guide: Itineraries & Hotels | Traviso",
+ "meta_description": "Plan the Cinque Terre and Portofino: the five villages, coastal trails, Portovenere, Santa Margherita and San Fruttuoso, with the best months, itineraries and hotels.",
+ "og_description": "Five cliffside villages and the yachts of Portofino on the Italian Riviera.",
+ "ld_description": "The Cinque Terre are five villages on the Ligurian coast of Italy, linked by trails, trains and ferries and listed by UNESCO, a short distance from Portofino on the Italian Riviera.",
+ "attractions": [
+  "Vernazza",
+  "Manarola",
+  "Sentiero Azzurro",
+  "Portofino",
+  "Abbey of San Fruttuoso"
+ ],
+ "hero": "photo-1516483638261-f4dbaf036963",
+ "lede": "Five pastel villages clinging to the cliffs above the Ligurian Sea, coastal trails through terraced vineyards, and the yachts and piazzetta of Portofino up the coast.",
+ "about": [
+  "The Cinque Terre are five fishing villages, Monterosso, Vernazza, Corniglia, Manarola and Riomaggiore, strung along a steep stretch of the Italian Riviera between Genoa and La Spezia. Cars are kept out of the centers, so the villages are linked by a local train, seasonal ferries and cliffside trails through terraced vineyards. About an hour up the coast, Portofino, Santa Margherita Ligure and Camogli bring grand hotels, harbors full of yachts and the Portofino Natural Park.",
+  "It suits couples, active travelers who like to walk, and families with older children. Because the villages are small and busy at midday, most travelers base themselves in Portofino or Santa Margherita, or in a village hotel, and plan visits for mornings and evenings. It pairs naturally with Florence, Tuscany, Lake Como or a Mediterranean cruise from Genoa or La Spezia."
+ ],
+ "tips": [
+  "See the villages early and late: arrive by the first trains or a private boat, and stay for sunset when the day-trippers leave.",
+  "Walk one or two sections of the coastal trail rather than all of it; Vernazza to Monterosso is a classic, and a Cinque Terre Card covers trails and trains.",
+  "From Portofino, take a boat to the Abbey of San Fruttuoso, reachable only by sea or on foot, and have lunch on its tiny beach."
+ ],
+ "glance": [
+  [
+   "Country",
+   "Italy"
+  ],
+  [
+   "Main towns",
+   "Vernazza, Monterosso, Portofino"
+  ],
+  [
+   "Airports",
+   "Genoa (GOA), Pisa (PSA), Florence (FLR)"
+  ],
+  [
+   "From Florence",
+   "About 2 hours by car or train"
+  ],
+  [
+   "Best for",
+   "Couples, walking, coastal scenery"
+  ],
+  [
+   "Ideal stay",
+   "3–5 nights"
+  ],
+  [
+   "Pair with",
+   "Florence, Tuscany, Lake Como"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Monterosso",
+   "text": "The largest of the five, with the only long sandy beach, a medieval old town and an easy flat stroll between its two halves. The most practical village to stay in.",
+   "photo": "photo-1631803887118-e626f7a7c78d"
+  },
+  {
+   "name": "Vernazza & Corniglia",
+   "text": "Vernazza's tiny harbor, castle tower and piazza make it the classic Cinque Terre picture. Corniglia, the only village not on the water, sits high on a headland among vineyards.",
+   "photo": "photo-1783440802297-c3364337d4b9"
+  },
+  {
+   "name": "Manarola & Riomaggiore",
+   "text": "Manarola's pastel houses stacked above a rocky cove are the area's most photographed view, especially at dusk. Riomaggiore, the southernmost village, is linked to Manarola by the cliffside Via dell'Amore.",
+   "photo": "photo-1592396355679-1e2a094e8bf1"
+  },
+  {
+   "name": "Portovenere & the Gulf of Poets",
+   "text": "South of the Cinque Terre, Portovenere's colorful waterfront and the Church of San Pietro on its rocky point are part of the same UNESCO listing. Lerici and the Gulf of Poets are quieter beyond.",
+   "photo": "photo-1606421145637-b4ac36ea8f80"
+  },
+  {
+   "name": "Portofino",
+   "text": "A tiny harbor of painted houses and yachts below green hills, with designer boutiques around the piazzetta, Castello Brown above and walking trails through the Portofino Natural Park.",
+   "photo": "photo-1549893072-4bc678117f45"
+  },
+  {
+   "name": "Santa Margherita & Camogli",
+   "text": "Santa Margherita Ligure is a relaxed Riviera resort town with a long seafront and an easy boat or road link to Portofino. Camogli is a fishing town of tall painted houses, and the starting point for boats to San Fruttuoso.",
+   "photo": "photo-1766268910732-6636fb8c82dd"
+  }
+ ],
+ "when_intro": "The best months are May, June, September and early October: warm, open and less crowded. Midsummer is hot and very busy, and winter is quiet with fewer ferries.",
+ "seasons": [
+  {
+   "months": "Apr – May",
+   "title": "Spring",
+   "text": "Wildflowers on the trails, mild temperatures and ferries starting up. A great time for walking."
+  },
+  {
+   "months": "Jun",
+   "title": "Early summer",
+   "text": "Warm sea, long evenings and everything open. Busy, but less so than July and August."
+  },
+  {
+   "months": "Jul – Aug",
+   "title": "Peak summer",
+   "text": "Hot and crowded at midday; plan for early starts, boat days and evenings in the villages."
+  },
+  {
+   "months": "Sep – Oct",
+   "title": "Harvest",
+   "text": "Grape harvest on the terraces, warm water and calmer trails. Some of the best weeks of the year."
+  },
+  {
+   "months": "Nov – Mar",
+   "title": "Quiet season",
+   "text": "Few visitors and some closures; trails can close after heavy rain. Portofino and Santa Margherita stay atmospheric."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "3 nights",
+   "title": "Cinque Terre essentials",
+   "photo": "photo-1764177235576-da62f07e2cf4",
+   "days": [
+    [
+     "Day 1",
+     "Arrive in Monterosso or Vernazza, sunset aperitivo by the harbor"
+    ],
+    [
+     "Day 2",
+     "Early hike from Vernazza to Monterosso, afternoon swim"
+    ],
+    [
+     "Day 3",
+     "Train to Manarola and Riomaggiore, private boat back along the coast"
+    ]
+   ],
+   "points": [
+    [
+     44.146,
+     9.6547,
+     "Monterosso"
+    ],
+    [
+     44.135,
+     9.6847,
+     "Vernazza"
+    ],
+    [
+     44.1067,
+     9.7286,
+     "Manarola"
+    ],
+    [
+     44.0996,
+     9.738,
+     "Riomaggiore"
+    ]
+   ]
+  },
+  {
+   "nights": "6 nights",
+   "title": "Portofino & the Cinque Terre",
+   "photo": "photo-1517988368819-88f4eacfef44",
+   "days": [
+    [
+     "Nights 1–3",
+     "Portofino or Santa Margherita: Portofino's piazzetta, Castello Brown, San Fruttuoso by boat"
+    ],
+    [
+     "Nights 4–6",
+     "Cinque Terre village stay, with a day trip by boat to Portovenere"
+    ]
+   ],
+   "points": [
+    [
+     44.3036,
+     9.2097,
+     "Portofino"
+    ],
+    [
+     44.317,
+     9.1757,
+     "San Fruttuoso"
+    ],
+    [
+     44.3347,
+     9.2116,
+     "Santa Margherita"
+    ],
+    [
+     44.135,
+     9.6847,
+     "Vernazza"
+    ],
+    [
+     44.0505,
+     9.8346,
+     "Portovenere"
+    ]
+   ]
+  },
+  {
+   "nights": "10 nights",
+   "title": "Florence, Tuscany & the Riviera",
+   "photo": "photo-1696877702740-20574c8c17c3",
+   "days": [
+    [
+     "Nights 1–3",
+     "Florence"
+    ],
+    [
+     "Nights 4–6",
+     "A Tuscan villa in Chianti or Val d'Orcia"
+    ],
+    [
+     "Nights 7–10",
+     "The Cinque Terre and Portofino, then fly home from Genoa or Milan"
+    ]
+   ],
+   "points": [
+    [
+     43.7696,
+     11.2558,
+     "Florence"
+    ],
+    [
+     43.4706,
+     11.2537,
+     "Chianti"
+    ],
+    [
+     44.135,
+     9.6847,
+     "Vernazza"
+    ],
+    [
+     44.3036,
+     9.2097,
+     "Portofino"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Splendido, A Belmond Hotel, Portofino",
+   "text": "A former monastery on the hillside above Portofino's harbor, with terraced gardens, a pool and sweeping bay views."
+  },
+  {
+   "name": "Grand Hotel Miramare",
+   "text": "A Belle Époque grand hotel on the Santa Margherita seafront with a private beach, a short drive or boat ride from Portofino."
+  },
+  {
+   "name": "Grand Hotel Portovenere",
+   "text": "A converted convent on the Portovenere waterfront, the most comfortable base close to the Cinque Terre by boat."
+  }
+ ],
+ "ports": [
+  "La Spezia",
+  "Portofino",
+  "Santa Margherita",
+  "Portovenere",
+  "Porto Venere"
+ ],
+ "cruise_name": "the Italian Riviera",
+ "cruise_intro": "Mediterranean cruises call at La Spezia for the Cinque Terre and at Genoa for Portofino, and smaller ships anchor off Portofino, Santa Margherita and Portovenere.",
+ "faq": [
+  [
+   "When is the best time to visit the Cinque Terre?",
+   "May, June, September and early October are ideal for walking and swimming without the peak crowds. July and August are very busy at midday."
+  ],
+  [
+   "How do I get to the Cinque Terre and Portofino from the US?",
+   "Fly to Milan, Pisa or Florence, or connect to Genoa. From Pisa it is about 1 hour 15 minutes by car to La Spezia; from Milan, about 2.5 to 3 hours. Trains connect the villages, Santa Margherita and Genoa."
+  ],
+  [
+   "Can I combine the Cinque Terre with Tuscany or Lake Como?",
+   "Yes. Florence and Tuscany are about two hours away, and Lake Como is around three hours via Milan, making the Riviera an easy part of a northern Italy trip."
+  ]
+ ],
+ "photo_credits": [
+  "jackward",
+  "michelemarchesi",
+  "fotodruk",
+  "hckmstrrahul",
+  "mocce",
+  "macro_viewpoint",
+  "byannel",
+  "marcozzolo90",
+  "rgaleriacom",
+  "andikausg"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "amsterdam",
+  "name": "Amsterdam & the Netherlands",
+  "short": "Amsterdam",
+  "eyebrow": "Netherlands",
+  "country": "Netherlands",
+  "region": "Europe",
+  "map": {"countries": ["Netherlands"], "lat": 52.3676, "lng": 4.9041},
+  "title": "Amsterdam & Netherlands Travel Guide: When to Go & Hotels | Traviso",
+  "meta_description": "Plan Amsterdam and the Netherlands: canals, the Rijksmuseum and Van Gogh, Keukenhof tulips, windmills, Delft and The Hague, plus when to go and top hotels.",
+  "og_description": "Canals, Old Masters, tulip fields and windmills, planned by Traviso.",
+  "ld_description": "Amsterdam is the capital of the Netherlands, known for its UNESCO-listed 17th-century canal ring, world-class museums and easy access to tulip fields, windmills and historic Dutch towns.",
+  "attractions": ["Rijksmuseum", "Van Gogh Museum", "Anne Frank House", "Keukenhof", "Kinderdijk windmills"],
+  "hero": "photo-1534351590666-13e3e96b5017",
+  "lede": "Golden Age canals, Rembrandt and Van Gogh, tulip fields in spring and windmills on the horizon, all within an hour of one of Europe's easiest cities.",
+  "about": [
+    "Amsterdam's 17th-century canal ring, listed by UNESCO, is lined with gabled merchants' houses, houseboats and bridges, and the city packs in some of Europe's great museums: the Rijksmuseum, the Van Gogh Museum and the Anne Frank House. The Netherlands is small and the trains are excellent, so tulip fields, windmills, Delft's blue-and-white pottery, The Hague's Mauritshuis and Rotterdam's modern architecture are all easy day trips.",
+    "It suits couples, families, art lovers and first-time Europe travelers, and spring is especially popular for the tulips. Amsterdam is a major start and end point for Rhine and Dutch-Belgian river cruises, and pairs well with Bruges, Paris by high-speed train, London or Copenhagen."
+  ],
+  "tips": [
+    "Book timed tickets for the Anne Frank House, Rijksmuseum and Van Gogh Museum as soon as dates are set; the Anne Frank House sells out weeks ahead.",
+    "Take a private canal cruise on a classic saloon boat in the early evening, when the light is soft and the tour boats thin out.",
+    "Visit Keukenhof right at opening on a weekday in mid-April, then drive or cycle the surrounding bulb fields at their peak."
+  ],
+  "glance": [["Country", "Netherlands"], ["Main town", "Amsterdam"], ["Airport", "Amsterdam Schiphol (AMS)"], ["From Schiphol", "About 15–20 minutes by train"], ["Best for", "Art, couples, families, spring tulips"], ["Ideal stay", "4–6 nights"], ["Pair with", "Bruges, Paris, a Rhine river cruise"]],
+  "regions": [
+    {"name": "The Canal Ring", "text": "The Herengracht, Keizersgracht and Prinsengracht, lined with gabled 17th-century mansions, museum houses and hidden courtyards. The best area to stay, and lovely by boat.", "photo": "photo-1583295125721-766a0088cd3f"},
+    {"name": "Museumplein", "text": "The Rijksmuseum, with Rembrandt's Night Watch and Vermeer's Milkmaid, the Van Gogh Museum and the Stedelijk modern art museum around one lawn, beside the Vondelpark.", "photo": "photo-1589825743636-cd96373c3319"},
+    {"name": "The Jordaan & the Nine Streets", "text": "A village-like neighborhood of narrow canals, brown cafés, galleries and the Anne Frank House, next to the boutiques of De Negen Straatjes.", "photo": "photo-1565871274150-e05bf46465d8"},
+    {"name": "Keukenhof & the bulb fields", "text": "From mid-March to mid-May, about seven million bulbs bloom in Keukenhof's gardens near Lisse, with striped tulip fields all around. About 40 minutes from the city.", "photo": "photo-1599725396833-6b96520b550e"},
+    {"name": "Zaanse Schans & Waterland", "text": "Working windmills and green wooden houses on the Zaan River, plus the old harbor towns of Volendam, Marken and Edam, all within half an hour or so of Amsterdam.", "photo": "photo-1677490857262-2976a8d26b2b"},
+    {"name": "Delft, The Hague & Kinderdijk", "text": "Vermeer's hometown of Delft, the Mauritshuis in The Hague with Girl with a Pearl Earring, Rotterdam's modern skyline and the UNESCO-listed windmills of Kinderdijk.", "photo": "photo-1595698251407-8e7e3030a715"}
+  ],
+  "when_intro": "April and May are the most popular months, for tulips and King's Day. Summer is lively, autumn is mild and cultural, and December brings lights on the canals.",
+  "seasons": [
+    {"months": "Mar – May", "title": "Tulip season", "text": "Keukenhof and the bulb fields peak in mid to late April, and King's Day on April 27 turns the city orange. The busiest season, so book early."},
+    {"months": "Jun – Aug", "title": "Summer", "text": "Long days, canal-side terraces, cycling and beach trips to the North Sea coast. Warm but rarely hot."},
+    {"months": "Sep – Nov", "title": "Autumn", "text": "Mild weather, fewer visitors and a full cultural calendar. A good time for museums and day trips."},
+    {"months": "Dec – Feb", "title": "Winter lights", "text": "The Amsterdam Light Festival illuminates the canals, with cozy brown cafés and easier museum tickets. Cold, damp and short days."}
+  ],
+  "itineraries": [
+    {"nights": "4 nights", "title": "Amsterdam essentials", "photo": "photo-1512470876302-972faa2aa9a4",
+     "days": [["Day 1", "Arrive, canal walk and an evening boat cruise"], ["Day 2", "Rijksmuseum and the Van Gogh Museum, the Vondelpark"], ["Day 3", "Anne Frank House, the Jordaan and the Nine Streets"], ["Day 4", "Zaanse Schans windmills and Edam or Volendam"]],
+     "points": [[52.3676, 4.9041, "Amsterdam"], [52.4741, 4.8167, "Zaanse Schans"], [52.5136, 5.0484, "Edam"]]},
+    {"nights": "7 nights", "title": "Amsterdam & Dutch day trips", "photo": "photo-1558782469-23624b9e2c0f",
+     "days": [["Nights 1–4", "Amsterdam, as above"], ["Day trip", "Keukenhof and the bulb fields in spring"], ["Nights 5–7", "The Hague or Delft base: Mauritshuis, Delft pottery, Kinderdijk and Rotterdam"]],
+     "points": [[52.3676, 4.9041, "Amsterdam"], [52.2697, 4.5464, "Keukenhof"], [52.0705, 4.3007, "The Hague"], [52.0116, 4.3571, "Delft"], [51.8838, 4.6393, "Kinderdijk"]]},
+    {"nights": "10–12 nights", "title": "Amsterdam, Bruges & a river cruise", "photo": "photo-1628432923257-cdf42e3dbb64",
+     "days": [["Nights 1–3", "Amsterdam"], ["Nights 4–10", "Dutch and Belgian waterways river cruise, or a Rhine cruise toward Basel"], ["Nights 11–12", "Bruges or Paris by high-speed train"], ["", "Option: replace the cruise with Delft, Bruges and Ghent by car"]],
+     "points": [[52.3676, 4.9041, "Amsterdam"], [51.8838, 4.6393, "Kinderdijk"], [51.2093, 3.2247, "Bruges"], [48.8566, 2.3522, "Paris"]]}
+  ],
+  "hotels": [
+    {"name": "Waldorf Astoria Amsterdam", "text": "Six 17th-century canal palaces on the Herengracht joined into one hotel, with a courtyard garden, a Guerlain spa and refined dining."},
+    {"name": "De L'Europe Amsterdam", "text": "A classic grand hotel on the Amstel by the Munt tower, with river-view suites and a terrace on the water."},
+    {"name": "Conservatorium Hotel", "text": "A former music conservatory on Museumplein, with a soaring glass atrium, a spa and the Rijksmuseum and Van Gogh Museum on the doorstep."}
+  ],
+  "ports": ["Amsterdam", "Kinderdijk", "Rotterdam", "Hoorn", "Veere", "Arnhem", "Nijmegen"],
+  "cruise_name": "Amsterdam & the Netherlands",
+  "cruise_intro": "Amsterdam is one of Europe's busiest river cruise hubs, for Rhine, tulip-season and Dutch-Belgian waterway sailings, and ocean cruises to Northern Europe call here too.",
+  "faq": [
+    ["When is the best time to visit Amsterdam?", "Mid-April to mid-May is the favorite, for Keukenhof and the tulip fields, followed by June and September for mild weather and long days. December is atmospheric with the canal light festival, but cold and damp."],
+    ["How do I get to Amsterdam from the US?", "Many US cities have nonstop flights to Amsterdam Schiphol, and the train to Amsterdam Central takes about 15 to 20 minutes. Fast trains continue to Rotterdam, Brussels and Paris."],
+    ["Can I combine Amsterdam with a river cruise or Belgium?", "Yes. Amsterdam is a major start and end point for Rhine and tulip-season river cruises, and Bruges, Ghent and Brussels are easy by train, while Paris is about 3.5 hours away by high-speed train."]
+  ],
+  "photo_credits": ["adrienolichon", "matheo_jbt", "frns", "michaelfousert", "boudewijn_huysmans", "enesdincer", "thomasbormans", "azhrjl", "whoisdenilo", "stefankst"]
+}

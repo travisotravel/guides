@@ -1,0 +1,66 @@
+{
+  "slug": "vancouver",
+  "name": "Vancouver & Vancouver Island",
+  "short": "Vancouver",
+  "eyebrow": "British Columbia, Canada",
+  "country": "Canada",
+  "region": "The Americas",
+  "map": {"countries": ["Canada"], "lat": 49.2827, "lng": -123.1207},
+  "title": "Vancouver Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan Vancouver and Vancouver Island: Stanley Park, Granville Island, the North Shore, Victoria and Tofino, with seasons, sample itineraries and the best hotels.",
+  "og_description": "Mountains, seawall and seafood in Vancouver, plus Victoria and wild Tofino.",
+  "ld_description": "Vancouver is a coastal city in British Columbia, Canada, set between the Coast Mountains and the Pacific, and the gateway to Vancouver Island.",
+  "attractions": ["Stanley Park", "Granville Island", "Capilano Suspension Bridge Park", "Butchart Gardens", "Pacific Rim National Park Reserve"],
+  "hero": "photo-1782709442356-09bcc3d4a8f5",
+  "lede": "A city where mountains rise behind the skyline and a seawall circles the harbor, with Victoria's gardens and Tofino's surf beaches a short hop across the water.",
+  "about": [
+    "Vancouver sits on Canada's Pacific coast, framed by the North Shore mountains and the waters of Burrard Inlet and English Bay. It is a walkable city of beaches, parks and some of the best Asian food in North America, with ski hills and rainforest trails within half an hour of downtown. Vancouver Island lies across the Strait of Georgia, with the British-flavored capital of Victoria in the south and the wild beaches of Tofino on the west coast.",
+    "It suits couples, food lovers, families and nature lovers, and it is the main departure port for Alaska cruises. Vancouver pairs naturally with Whistler, the Canadian Rockies by train, or a cruise north to Alaska."
+  ],
+  "tips": [
+    "Rent bikes and ride the Stanley Park seawall in the morning, before the paths get busy.",
+    "Take the seaplane from Coal Harbour to Victoria's Inner Harbour: the flight is about 35 minutes and lands steps from the Fairmont Empress.",
+    "Visit Tofino between November and February for storm watching from a fireside room at the Wickaninnish Inn."
+  ],
+  "glance": [["Country", "Canada"], ["Main city", "Vancouver"], ["Airport", "Vancouver (YVR)"], ["To Victoria", "About 35 minutes by seaplane"], ["Best for", "Couples, food, nature, cruises"], ["Ideal stay", "3–8 nights"], ["Pair with", "Whistler, the Rockies, Alaska"]],
+  "regions": [
+    {"name": "Downtown, Coal Harbour & Gastown", "text": "Glass towers, the cruise terminal at Canada Place and the seaplane docks on the harbor. Cobbled Gastown, next door, is the old town, now full of restaurants and cocktail bars.", "photo": "photo-1783321708638-479053dc1186"},
+    {"name": "Stanley Park & the West End", "text": "A 1,000-acre forest park circled by the seawall, with totem poles at Brockton Point and views of the Lions Gate Bridge. The leafy West End leads down to English Bay's beaches.", "photo": "photo-1765581307132-6b56d18bea40"},
+    {"name": "Granville Island & False Creek", "text": "The Public Market, artisan studios and a short Aquabus ride across False Creek. Kitsilano's beach and cafés are a little farther west.", "photo": "photo-1647655806923-e8202f4f2b8c"},
+    {"name": "The North Shore", "text": "Capilano Suspension Bridge Park, the Grouse Mountain gondola and rainforest trails in Lynn Canyon, all within about 30 minutes of downtown.", "photo": "photo-1658714772930-1af6d2012114"},
+    {"name": "Victoria", "text": "British Columbia's capital on Vancouver Island: the Inner Harbour, the Parliament Buildings, afternoon tea at the Fairmont Empress and Butchart Gardens. Whale-watching trips leave from the harbor.", "photo": "photo-1779772045164-f72b28e28833"},
+    {"name": "Tofino & the west coast", "text": "Long sandy beaches, old-growth rainforest and the Pacific Rim National Park Reserve. Known for surfing in summer and storm watching in winter.", "photo": "photo-1781261088179-1fda2480fb0e"}
+  ],
+  "when_intro": "Vancouver has the mildest climate in Canada. Summer is dry and sunny; the rest of the year is greener, cooler and quieter, with skiing close by.",
+  "seasons": [
+    {"months": "Dec – Feb", "title": "Mild & green", "text": "Rainy days in the city, skiing on the North Shore and storm-watching season in Tofino."},
+    {"months": "Mar – May", "title": "Cherry blossoms", "text": "Tens of thousands of cherry trees bloom across the city. Alaska cruise season begins in May."},
+    {"months": "Jun – Aug", "title": "Peak summer", "text": "Dry, sunny and warm, with long evenings on the patios and beaches. Busiest time for hotels and cruises; book early."},
+    {"months": "Sep – Nov", "title": "Harvest & fall", "text": "Warm early-fall days, fewer crowds and the Okanagan wine harvest a short flight inland. Orca-watching season in Victoria runs into October."}
+  ],
+  "itineraries": [
+    {"nights": "4 nights", "title": "Vancouver essentials", "photo": "photo-1764703101062-f976ff3fbc91",
+     "days": [["Day 1", "Arrive, sunset walk along the Coal Harbour seawall"], ["Day 2", "Bike Stanley Park, afternoon on Granville Island"], ["Day 3", "North Shore: Capilano Suspension Bridge and Grouse Mountain"], ["Day 4", "Gastown, Chinatown's classical garden and the Museum of Anthropology"]],
+     "points": [[49.2888, -123.1111, "Coal Harbour"], [49.3043, -123.1443, "Stanley Park"], [49.2712, -123.1340, "Granville Island"], [49.3429, -123.1149, "Capilano"]]},
+    {"nights": "7 nights", "title": "Vancouver & Victoria", "photo": "photo-1768333221778-7cec58592566",
+     "days": [["Nights 1–4", "Vancouver: the essentials above"], ["Nights 5–7", "Seaplane or ferry to Victoria: Inner Harbour, afternoon tea, Butchart Gardens, whale watching"], ["", "Option: start or end with an Alaska cruise from Canada Place"]],
+     "points": [[49.2827, -123.1207, "Vancouver"], [48.4222, -123.3693, "Victoria"], [48.5636, -123.4701, "Butchart Gardens"]]},
+    {"nights": "10–12 nights", "title": "Vancouver, Victoria & Tofino", "photo": "photo-1509564093713-95d7472d3243",
+     "days": [["Nights 1–3", "Vancouver, based downtown or in Coal Harbour"], ["Nights 4–6", "Victoria and the Saanich Peninsula"], ["Nights 7–10", "Drive or fly to Tofino: beaches, rainforest trails and a bear-watching boat trip"], ["", "Optional: add 3 nights in Whistler"]],
+     "points": [[49.2827, -123.1207, "Vancouver"], [48.4222, -123.3693, "Victoria"], [49.1530, -125.9066, "Tofino"]]}
+  ],
+  "hotels": [
+    {"name": "Rosewood Hotel Georgia", "text": "A restored 1927 landmark downtown with a celebrated cocktail bar, a rooftop terrace and a calm, residential feel."},
+    {"name": "Fairmont Pacific Rim", "text": "A sleek Coal Harbour hotel with mountain and harbor views, a rooftop pool and one of the city's liveliest lobby lounges."},
+    {"name": "Wickaninnish Inn", "text": "The Relais & Châteaux inn on Tofino's Chesterman Beach, where every room faces the open Pacific."}
+  ],
+  "ports": ["Vancouver", "Victoria  Bc", "Victoria Canada", "Victoria (Canada)", "Nanaimo"],
+  "cruise_name": "Vancouver & Vancouver Island",
+  "cruise_intro": "Vancouver is the main home port for Alaska's Inside Passage cruises from May to September, and many Pacific Northwest sailings call at Victoria.",
+  "faq": [
+    ["When is the best time to visit Vancouver?", "June to September is driest and sunniest, and the best time for Victoria, Tofino and Alaska cruises. Spring brings cherry blossoms and fewer crowds, and winter is mild, with skiing on the North Shore and storm watching in Tofino."],
+    ["How do I get from Vancouver to Victoria?", "The quickest way is a seaplane from Vancouver's harbor to Victoria's Inner Harbour, about 35 minutes. BC Ferries sail from Tsawwassen to Swartz Bay in about an hour and a half, with a short drive at each end."],
+    ["Can I combine Vancouver with an Alaska cruise?", "Yes. Most Alaska cruises from Vancouver leave from Canada Place, downtown. Spend two or three nights in Vancouver before or after the cruise, or add Whistler or the Rocky Mountaineer train to Banff."]
+  ],
+  "photo_credits": ["anthonymaw", "elijahjcobb", "visualstrance", "filipephotographs", "axelgarcia", "rafaelpeier", "jwilander", "lureofadventure", "ohlennart"]
+}

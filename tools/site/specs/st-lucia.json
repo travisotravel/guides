@@ -1,0 +1,66 @@
+{
+  "slug": "st-lucia",
+  "name": "St. Lucia",
+  "short": "St. Lucia",
+  "eyebrow": "Caribbean",
+  "country": "Saint Lucia",
+  "region": "The Americas",
+  "map": {"countries": [], "lat": 13.8566, "lng": -61.0564},
+  "title": "St. Lucia Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan a St. Lucia trip: the Pitons and Soufrière, Marigot Bay, Rodney Bay and the rainforest, the best months to go, sample itineraries and top luxury resorts.",
+  "og_description": "Twin volcanic peaks, rainforest and some of the most romantic hotels in the Caribbean.",
+  "ld_description": "Saint Lucia is a volcanic island nation in the Eastern Caribbean, known for the Pitons, twin peaks listed by UNESCO, and its rainforest, bays and resorts.",
+  "attractions": ["The Pitons", "Sulphur Springs", "Marigot Bay", "Pigeon Island National Landmark", "Diamond Falls Botanical Gardens"],
+  "hero": "photo-1706645616928-1902d9a6b929",
+  "lede": "Two volcanic peaks rising straight from the sea, rainforest, hot springs and hillside hotels built for the view, which is why it's one of the Caribbean's great honeymoon islands.",
+  "about": [
+    "St. Lucia is a mountainous, volcanic island in the Eastern Caribbean, between Martinique and St. Vincent. Its signature is the Pitons, two steep forested peaks on the southwest coast near Soufrière that are protected as a UNESCO World Heritage Site. Around them are the bubbling Sulphur Springs, waterfalls, cocoa estates and reefs, while the north has the capital Castries, yacht-filled Marigot Bay and the beaches and restaurants of Rodney Bay. The island is green and dramatic rather than flat and sandy, and the best hotels make the most of it.",
+    "It suits honeymooners and couples above all, plus active travelers who want hiking, diving and ziplining between spa days. It pairs well with a sailing trip through the Grenadines, Barbados or a southern Caribbean cruise."
+  ],
+  "tips": [
+    "Split the stay: three or four nights facing the Pitons near Soufrière, then a few nights in the north for Marigot Bay and Rodney Bay.",
+    "Hike Gros Piton early in the morning with a local guide, then cool off with a snorkel at the reef off Anse Chastanet.",
+    "Book a helicopter transfer from Hewanorra airport if you're staying in the north; it saves a long, winding drive."
+  ],
+  "glance": [["Country", "Saint Lucia"], ["Capital", "Castries"], ["Airport", "Hewanorra (UVF)"], ["From Miami", "About 3.5 hours by air"], ["Best for", "Honeymoons, couples, hiking"], ["Ideal stay", "5–8 nights"], ["Pair with", "Barbados, the Grenadines, a cruise"]],
+  "regions": [
+    {"name": "Soufrière & the Pitons", "text": "The island's showpiece: the twin Pitons above the old French town of Soufrière, with the best resorts set on the hillsides and beaches between them.", "photo": "photo-1769517250355-ae4193b005bd"},
+    {"name": "Sulphur Springs & the interior", "text": "The 'drive-in volcano,' with mud baths and hot springs, the Diamond Falls gardens and mineral baths, and rainforest trails and ziplines in the mountains.", "photo": "photo-1710633556997-f58d22ed91d1"},
+    {"name": "Anse Chastanet & the west coast", "text": "Reefs, small bays and fishing villages along the coast north of Soufrière: Anse Chastanet for snorkeling and diving, and Anse Cochon for boat stops.", "photo": "photo-1676725011766-f66e62d9cd0f"},
+    {"name": "Marigot Bay", "text": "A deep, palm-fringed inlet sheltered from the sea, filled with yachts, with waterside restaurants and a short water-taxi ride to a small beach.", "photo": "photo-1676725011839-90795b42ffac"},
+    {"name": "Castries", "text": "The capital and cruise port, with a lively Saturday market, Derek Walcott Square and views from Morne Fortune above the harbor.", "photo": "photo-1622896900858-99ad8da7b8d9"},
+    {"name": "Rodney Bay & the north", "text": "The island's resort and dining hub, with Reduit Beach, a large marina and Pigeon Island, a national park with fort ruins and walking trails.", "photo": "photo-1617280325974-f9c5721a4862"}
+  ],
+  "when_intro": "St. Lucia is warm all year, in the 80s. The dry season from December to April is the classic time to go; May and June are a good-value shoulder.",
+  "seasons": [
+    {"months": "Dec – Apr", "title": "Dry season", "text": "Sunny, breezy and the most popular time, especially at Christmas and Easter. Book Pitons-view rooms early."},
+    {"months": "May – Jun", "title": "Shoulder season", "text": "Still mostly dry and warm, with fewer visitors and better availability. A smart time for honeymoons."},
+    {"months": "Jul – Aug", "title": "Carnival & summer", "text": "St. Lucia Carnival fills July, with more frequent showers as the rainy season starts."},
+    {"months": "Sep – Nov", "title": "Rainy season", "text": "The wettest months and the peak of hurricane season. Late October brings the Creole heritage celebrations of Jounen Kwéyòl."}
+  ],
+  "itineraries": [
+    {"nights": "5 nights", "title": "Pitons escape", "photo": "photo-1605288132419-1aa5e25475b2",
+     "days": [["Day 1", "Arrive at Hewanorra, transfer to Soufrière"], ["Day 2", "Sulphur Springs, mud baths and Diamond Falls"], ["Day 3", "Snorkel Anse Chastanet, spa afternoon"], ["Day 4", "Sunrise hike up Gros Piton"], ["Day 5", "Boat trip along the coast to Marigot Bay"]],
+     "points": [[13.7332, -60.9526, "Hewanorra"], [13.8566, -61.0564, "Soufrière"], [13.8360, -61.0480, "Sulphur Springs"], [13.8640, -61.0780, "Anse Chastanet"]]},
+    {"nights": "7 nights", "title": "South to north", "photo": "photo-1683775469571-1416270293ad",
+     "days": [["Nights 1–4", "Soufrière and the Pitons"], ["Day 5", "Drive north along the west coast, lunch in Marigot Bay"], ["Nights 5–7", "The north: Rodney Bay, Pigeon Island, a sunset sail"]],
+     "points": [[13.8290, -61.0680, "The Pitons"], [13.9660, -61.0250, "Marigot Bay"], [14.0101, -60.9875, "Castries"], [14.0900, -60.9600, "Pigeon Island"]]},
+    {"nights": "10 nights", "title": "St. Lucia & the Grenadines", "photo": "photo-1676725011705-03a4799c2c44",
+     "days": [["Nights 1–5", "St. Lucia, based near the Pitons"], ["Nights 6–10", "Fly to the Grenadines for Bequia and Mustique"], ["", "Option: a few nights in Barbados instead of the Grenadines"]],
+     "points": [[13.8566, -61.0564, "Soufrière"], [13.0100, -61.2400, "Bequia"], [12.8780, -61.1870, "Mustique"]]}
+  ],
+  "hotels": [
+    {"name": "Jade Mountain", "text": "Open-walled 'sanctuaries' with private infinity pools facing the Pitons, on the hillside above Anse Chastanet."},
+    {"name": "Sugar Beach, A Viceroy Resort", "text": "The only resort set right between the two Pitons, with white villas in the rainforest and a sweeping beach."},
+    {"name": "Cap Maison", "text": "An intimate Spanish-Moorish-style hotel on the island's northern tip, with a cliffside dining deck over Smugglers Cove."}
+  ],
+  "ports": ["Castries", "St Lucia", "Saint Lucia"],
+  "cruise_name": "St. Lucia",
+  "cruise_intro": "Ships dock in Castries, and smaller yachts sometimes anchor off Soufrière, an easy way to see the Pitons from the water.",
+  "faq": [
+    ["When is the best time to visit St. Lucia?", "December to April is the dry season and the most popular time. May and June are often still dry with fewer visitors. August to November is the wettest stretch and the peak of hurricane season."],
+    ["How do I get to St. Lucia?", "Fly to Hewanorra International (UVF) in the south, with nonstop flights from Miami, New York, Atlanta, Charlotte and other US cities. Soufrière and the Pitons are about an hour's drive; the north is about 90 minutes, or a short helicopter hop."],
+    ["Is St. Lucia good for a honeymoon?", "It's one of the best in the Caribbean. The Pitons views, open-air suites with private pools, couples' spa treatments and easy adventures such as the Gros Piton hike and sunset sails make it a natural fit."]
+  ],
+  "photo_credits": ["faithpanciello", "henriqueperetti", "karl333", "germinesealy758", "creedkoolmarz", "orrell_mount", "dbaik"]
+}

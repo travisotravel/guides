@@ -1,0 +1,360 @@
+{
+ "slug": "rhine-danube",
+ "name": "Rhine & Danube River Cruises",
+ "short": "Rhine & Danube",
+ "eyebrow": "Europe's rivers",
+ "country": "",
+ "region": "Europe",
+ "map": {
+  "countries": [
+   "Netherlands",
+   "Germany",
+   "France",
+   "Switzerland",
+   "Austria",
+   "Slovakia",
+   "Hungary"
+  ],
+  "lat": 48.9,
+  "lng": 11.0
+ },
+ "title": "Rhine & Danube River Cruise Guide: Routes, Seasons & Hotels | Traviso",
+ "meta_description": "Plan a Rhine or Danube river cruise: Amsterdam to Basel, Passau to Budapest, the Rhine Gorge and Wachau Valley, Christmas markets, best months and hotels.",
+ "og_description": "Castles, vineyards and capital cities, one riverside town a day.",
+ "ld_description": "The Rhine and Danube are Europe's most popular river cruise routes, linking Amsterdam, Cologne, Strasbourg and Basel on the Rhine, and Passau, Vienna, Bratislava and Budapest on the Danube.",
+ "attractions": [
+  "Rhine Gorge",
+  "Wachau Valley",
+  "Melk Abbey",
+  "Vienna",
+  "Budapest Parliament"
+ ],
+ "hero": "photo-1763494630085-73e7dd92c35c",
+ "lede": "Castles on the Rhine, vineyards in the Wachau and grand capitals on the Danube, with a new town outside your window every morning and only one unpacking.",
+ "about": [
+  "Rhine and Danube river cruises are the classic way to see the heart of Europe. The Rhine runs from Basel past Strasbourg, the castles of the Rhine Gorge and Cologne to Amsterdam, while the Danube links Bavaria's Passau with Austria's Wachau Valley, Vienna, Bratislava and Budapest. Ships are small, with excursions included in most towns and docks often within walking distance of the old centers.",
+  "They suit first-time Europe travelers, couples, friends traveling together and multigenerational families who want culture without hotel changes. A week on one river is the usual length; the two connect via the Main and the Main–Danube Canal for two-week Amsterdam to Budapest voyages, and pre- or post-stays in Amsterdam, Basel, Prague, Vienna or Budapest round out the trip."
+ ],
+ "tips": [
+  "Book a stateroom with a full or French balcony on the higher deck; the scenery is the show, especially through the Rhine Gorge and the Wachau.",
+  "Add two or three hotel nights before or after the cruise in Amsterdam, Vienna or Budapest; you arrive rested and the city deserves more than a port day.",
+  "For late-summer sailings, ask about the line's low-water plan; dry spells can affect river levels, and lines differ in how they handle it."
+ ],
+ "glance": [
+  [
+   "Countries",
+   "Netherlands to Hungary"
+  ],
+  [
+   "Main ports",
+   "Amsterdam, Basel, Passau, Budapest"
+  ],
+  [
+   "Airports",
+   "Amsterdam (AMS), Zurich (ZRH), Budapest (BUD), Vienna (VIE)"
+  ],
+  [
+   "Cruise length",
+   "7 nights per river; about 14 for both"
+  ],
+  [
+   "Best for",
+   "First-time Europe, culture, Christmas markets"
+  ],
+  [
+   "Ideal stay",
+   "7-night cruise plus 2–3 hotel nights"
+  ],
+  [
+   "Pair with",
+   "Prague, Paris, Switzerland"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Amsterdam & the Lower Rhine",
+   "text": "Most Rhine cruises begin or end in Amsterdam, with its canals and museums, then sail into Germany for Cologne's twin-spired cathedral. Some itineraries add Kinderdijk's windmills.",
+   "photo": "photo-1534351590666-13e3e96b5017"
+  },
+  {
+   "name": "The Rhine Gorge",
+   "text": "Between Koblenz and Rüdesheim, the river winds past hilltop castles, steep vineyards and the Lorelei rock. This UNESCO-listed stretch is usually sailed in daylight, best watched from the sun deck.",
+   "photo": "photo-1759770024287-0e511375e125"
+  },
+  {
+   "name": "Strasbourg, Alsace & Basel",
+   "text": "The Upper Rhine brings half-timbered Strasbourg, Alsatian wine villages and the Black Forest on excursion days. Basel, on the Swiss border, is the usual start or finish and an easy gateway to Lucerne or Zurich.",
+   "photo": "photo-1763494629782-decd80db3604"
+  },
+  {
+   "name": "Passau & the Wachau Valley",
+   "text": "Passau, where three rivers meet, starts many Danube cruises. Downstream in Austria, the Wachau Valley's vineyards, apricot orchards, Melk Abbey and the village of Dürnstein make for one of the most scenic days on any river.",
+   "photo": "photo-1794262692583-bb2b4b8e710e"
+  },
+  {
+   "name": "Vienna & Bratislava",
+   "text": "Ships usually spend a full day or overnight in Vienna for palaces, coffeehouses and an evening concert. Bratislava, Slovakia's compact capital, is a short sail downstream.",
+   "photo": "photo-1516550893923-42d28e5677af"
+  },
+  {
+   "name": "Budapest",
+   "text": "Sailing into Budapest past the illuminated Parliament is one of river cruising's great moments. Stay on for thermal baths, Castle Hill and the city's food and wine.",
+   "photo": "photo-1616432902940-b7a1acbc60b3"
+  }
+ ],
+ "when_intro": "River cruise season runs from about March to December. Spring and autumn are the sweet spots; the Christmas market sailings of late November and December are among the most popular of the year.",
+ "seasons": [
+  {
+   "months": "Mar – Apr",
+   "title": "Tulip time",
+   "text": "The season opens with tulip cruises through Holland and Belgium and quiet, cool days on the Rhine and Danube."
+  },
+  {
+   "months": "May – Jun",
+   "title": "Spring green",
+   "text": "Mild weather, long days and vineyards in leaf. Some of the most popular weeks of the year."
+  },
+  {
+   "months": "Jul – Aug",
+   "title": "Summer",
+   "text": "Warm and busy, with outdoor dining on deck. Late summer can bring low water on some stretches."
+  },
+  {
+   "months": "Sep – Oct",
+   "title": "Wine harvest",
+   "text": "Harvest season in the Wachau, Rhine and Alsace, comfortable temperatures and autumn color."
+  },
+  {
+   "months": "Nov – Dec",
+   "title": "Christmas markets",
+   "text": "Festive markets in Cologne, Strasbourg, Nuremberg, Vienna and Budapest, with mulled wine and lights. Book early."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "7 nights",
+   "title": "The Rhine: Amsterdam to Basel",
+   "photo": "photo-1783428262249-5e03cace329b",
+   "days": [
+    [
+     "Day 1",
+     "Board in Amsterdam"
+    ],
+    [
+     "Day 2",
+     "Cologne: the cathedral and old town"
+    ],
+    [
+     "Day 3",
+     "Koblenz, the Rhine Gorge and Rüdesheim"
+    ],
+    [
+     "Day 4–5",
+     "Heidelberg or Speyer, then Strasbourg"
+    ],
+    [
+     "Day 6–7",
+     "Breisach for the Black Forest, then Basel"
+    ]
+   ],
+   "points": [
+    [
+     52.3676,
+     4.9041,
+     "Amsterdam"
+    ],
+    [
+     50.9375,
+     6.9603,
+     "Cologne"
+    ],
+    [
+     50.3569,
+     7.589,
+     "Koblenz"
+    ],
+    [
+     49.9787,
+     7.9234,
+     "Rüdesheim"
+    ],
+    [
+     48.5734,
+     7.7521,
+     "Strasbourg"
+    ],
+    [
+     47.5596,
+     7.5886,
+     "Basel"
+    ]
+   ]
+  },
+  {
+   "nights": "7 nights",
+   "title": "The Danube: Passau to Budapest",
+   "photo": "photo-1555958493-1380d49ac1ef",
+   "days": [
+    [
+     "Day 1",
+     "Board in Passau"
+    ],
+    [
+     "Day 2",
+     "Linz or Salzburg excursion"
+    ],
+    [
+     "Day 3",
+     "The Wachau: Melk Abbey and Dürnstein"
+    ],
+    [
+     "Day 4–5",
+     "Vienna, then Bratislava"
+    ],
+    [
+     "Day 6–7",
+     "Budapest: evening arrival past Parliament"
+    ]
+   ],
+   "points": [
+    [
+     48.5665,
+     13.4312,
+     "Passau"
+    ],
+    [
+     48.227,
+     15.3317,
+     "Melk"
+    ],
+    [
+     48.3953,
+     15.5197,
+     "Dürnstein"
+    ],
+    [
+     48.2082,
+     16.3738,
+     "Vienna"
+    ],
+    [
+     48.1486,
+     17.1077,
+     "Bratislava"
+    ],
+    [
+     47.4979,
+     19.0402,
+     "Budapest"
+    ]
+   ]
+  },
+  {
+   "nights": "14–15 nights",
+   "title": "Amsterdam to Budapest",
+   "photo": "photo-1692110899720-eb959f1e58bc",
+   "days": [
+    [
+     "Week 1",
+     "Amsterdam, Cologne and the Rhine Gorge, then onto the Main for Würzburg and Bamberg"
+    ],
+    [
+     "Week 2",
+     "Nuremberg, the Main–Danube Canal, Regensburg, the Wachau, Vienna and Budapest"
+    ],
+    [
+     "",
+     "Option: add 2 nights in Amsterdam before and 2 in Budapest after"
+    ]
+   ],
+   "points": [
+    [
+     52.3676,
+     4.9041,
+     "Amsterdam"
+    ],
+    [
+     50.9375,
+     6.9603,
+     "Cologne"
+    ],
+    [
+     49.4521,
+     11.0767,
+     "Nuremberg"
+    ],
+    [
+     49.0134,
+     12.1016,
+     "Regensburg"
+    ],
+    [
+     48.2082,
+     16.3738,
+     "Vienna"
+    ],
+    [
+     47.4979,
+     19.0402,
+     "Budapest"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Four Seasons Hotel Gresham Palace Budapest",
+   "text": "An Art Nouveau palace facing the Chain Bridge and the Danube, the natural pre- or post-cruise stay in Budapest."
+  },
+  {
+   "name": "Hotel Sacher Wien",
+   "text": "Vienna's classic grand hotel beside the State Opera, home of the original Sachertorte."
+  },
+  {
+   "name": "Grand Hotel Les Trois Rois",
+   "text": "A historic riverside hotel in Basel with terraces over the Rhine, steps from where many Rhine cruises begin and end."
+  }
+ ],
+ "ports": [
+  "Cologne",
+  "Koblenz",
+  "Rudesheim",
+  "Rüdesheim",
+  "Strasbourg",
+  "Basel",
+  "Passau",
+  "Melk",
+  "Durnstein",
+  "Dürnstein",
+  "Vienna",
+  "Bratislava",
+  "Budapest"
+ ],
+ "cruise_name": "the Rhine & Danube",
+ "cruise_intro": "Every major river line sails here, from Viking and AmaWaterways to Avalon, Uniworld, Tauck, Scenic and Riverside.",
+ "faq": [
+  [
+   "When is the best time for a Rhine or Danube river cruise?",
+   "May, June, September and October offer the best mix of weather and scenery. Late November and December bring the Christmas markets, and spring tulip cruises run in Holland in April."
+  ],
+  [
+   "Which is better, the Rhine or the Danube?",
+   "The Rhine is about castles, vineyards and medieval towns between Amsterdam and Basel. The Danube is about grand capitals, with Vienna and Budapest. Many travelers do one, then come back for the other, or combine both in about two weeks."
+  ],
+  [
+   "How do I get to a river cruise from the US?",
+   "Fly into Amsterdam, Zurich or Basel for the Rhine, and Munich, Vienna or Budapest for the Danube; many US cities have nonstops to Amsterdam, Zurich or Munich. Arriving a day or two early protects against flight delays."
+  ]
+ ],
+ "photo_credits": [
+  "passimage",
+  "adrienolichon",
+  "jakubzerdzicki",
+  "kojak78",
+  "dylu",
+  "lukerv4",
+  "jlnstrk",
+  "jasonblackeye",
+  "jfoto54"
+ ]
+}

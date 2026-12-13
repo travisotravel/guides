@@ -1,0 +1,66 @@
+{
+  "slug": "niseko",
+  "name": "Niseko & Hokkaido",
+  "short": "Niseko",
+  "eyebrow": "Japan",
+  "country": "Japan",
+  "region": "Asia & Pacific",
+  "map": {"countries": ["Japan"], "lat": 42.8606, "lng": 140.7036},
+  "title": "Niseko & Hokkaido Ski Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan a Niseko ski trip: the four Niseko United resorts, powder season, onsen, Sapporo and Otaru add-ons, summer in Hokkaido and the best luxury hotels and ryokan.",
+  "og_description": "Deep powder, onsen soaks and Mount Yotei views, with Sapporo, Otaru and summer Hokkaido add-ons.",
+  "ld_description": "Niseko is a ski area in southwestern Hokkaido, Japan's northern island, famous for consistent deep powder snow on Mount Niseko Annupuri facing the volcanic cone of Mount Yotei.",
+  "attractions": ["Niseko United", "Mount Yotei", "Otaru Canal", "Sapporo Snow Festival", "Lake Toya"],
+  "hero": "photo-1686672712107-d2d4b269b124",
+  "lede": "Some of the lightest, most reliable powder on earth, tree runs under Mount Yotei, steaming onsen after the lifts close and Japanese food at every turn.",
+  "about": [
+    "Niseko sits in southwestern Hokkaido, about two and a half hours by road from Sapporo's New Chitose Airport. Cold Siberian air picks up moisture over the Sea of Japan and drops it as dry, deep snow on Mount Niseko Annupuri, where four linked resorts, Grand Hirafu, Hanazono, Niseko Village and Annupuri, share one lift pass. Across the valley rises Mount Yotei, a near-perfect volcanic cone.",
+    "It suits families, powder skiers and snowboarders, and couples who care as much about onsen and dining as about vertical. Non-skiers stay busy with snowshoeing, spa time and day trips. Niseko pairs well with Sapporo, Otaru and Tokyo or Kyoto, and in summer Hokkaido becomes a region of lakes, flower fields and hiking."
+  ],
+  "tips": [
+    "Go in January or the first half of February for the deepest, most consistent powder, and book the best hotels and private ski guides many months ahead.",
+    "Hire a certified backcountry guide to ski the resort gates safely; Niseko's gate system opens the sidecountry only when avalanche conditions allow.",
+    "Leave a day for Otaru's canal and seafood on the way to or from the airport, or time the trip for the Sapporo Snow Festival in early February."
+  ],
+  "glance": [["Country", "Japan"], ["Main town", "Kutchan (Grand Hirafu)"], ["Airport", "Sapporo New Chitose (CTS)"], ["From the airport", "About 2.5 hours by car"], ["Best for", "Powder skiing, families, onsen"], ["Ideal stay", "7–10 nights"], ["Pair with", "Sapporo, Otaru, Tokyo, Kyoto"]],
+  "regions": [
+    {"name": "Grand Hirafu", "text": "The largest of the four resorts and the liveliest village, with most of Niseko's restaurants, bars and shops within walking distance of the lifts.", "photo": "photo-1577652633620-ba8380325fd1"},
+    {"name": "Hanazono", "text": "The quieter north side of the mountain, known for tree skiing, a strong ski school and the Park Hyatt at the base of the lifts.", "photo": "photo-1708115106914-65655e8414da"},
+    {"name": "Niseko Village & Annupuri", "text": "Two resorts on the western flanks with gentler cruising runs, forest trails and the Ritz-Carlton Reserve, plus natural hot springs nearby.", "photo": "photo-1576829021152-3121bfb1efcb"},
+    {"name": "Mount Yotei & the valley", "text": "The volcano known as the Mount Fuji of Hokkaido, ringed by farmland, onsen towns and snowshoe trails, and a guided climb in summer.", "photo": "photo-1780267540063-2e020caf2cc1"},
+    {"name": "Otaru & Sapporo", "text": "Otaru's canal-side warehouses, glass workshops and sushi counters, and Sapporo's ramen, whisky bars and February snow festival.", "photo": "photo-1737862124325-ae4b63d692a8"},
+    {"name": "Lake Toya & summer Hokkaido", "text": "Caldera lakes, the Noboribetsu hot springs and, in July, the lavender and flower fields of Furano and Biei.", "photo": "photo-1764251105208-f9fb03510527"}
+  ],
+  "when_intro": "Ski season runs from about early December into April, with peak powder in January and February. Summer is a quiet, green second season.",
+  "seasons": [
+    {"months": "Dec", "title": "Early season", "text": "Lifts open as the snow builds, with a festive feel in the villages. The Christmas and New Year weeks are the busiest of the year."},
+    {"months": "Jan – Feb", "title": "Peak powder", "text": "Near-daily snowfall, cold temperatures and the deepest conditions. Pair with the Sapporo Snow Festival in early February."},
+    {"months": "Mar – Apr", "title": "Spring skiing", "text": "Longer, sunnier days, softer snow and fewer crowds. A good value-for-time window for families on spring break."},
+    {"months": "May – Oct", "title": "Green season", "text": "Hiking, rafting, golf, cycling and farm-to-table dining, with Furano's lavender in July and fall color in October."}
+  ],
+  "itineraries": [
+    {"nights": "7 nights", "title": "Niseko ski week", "photo": "photo-1695059564034-a6f547b330cd",
+     "days": [["Day 1", "Fly into New Chitose, private transfer to Niseko"], ["Days 2–3", "Guided powder days across the four resorts"], ["Day 4", "Rest day: snowshoe, onsen and a kaiseki dinner"], ["Days 5–6", "Backcountry gates with a certified guide, or ski school for the kids"], ["Day 7", "Last runs, then Otaru on the way to the airport"]],
+     "points": [[42.7752, 141.6923, "New Chitose Airport"], [42.8606, 140.7036, "Grand Hirafu"], [43.1907, 140.9947, "Otaru"]]},
+    {"nights": "10 nights", "title": "Tokyo & Niseko", "photo": "photo-1576829021150-ebc8b46b9fb9",
+     "days": [["Nights 1–3", "Tokyo: food, neighborhoods and a day in the city before heading north"], ["Nights 4–9", "Fly to Sapporo, then six nights skiing in Niseko"], ["Night 10", "Sapporo for ramen, whisky and the snow festival when it's on"]],
+     "points": [[35.6762, 139.6503, "Tokyo"], [42.8606, 140.7036, "Niseko"], [43.0618, 141.3545, "Sapporo"]]},
+    {"nights": "8 nights", "title": "Summer Hokkaido", "photo": "photo-1629725593792-727bbe2255b2",
+     "days": [["Nights 1–2", "Sapporo and Otaru"], ["Nights 3–5", "Niseko: rafting, Yotei hikes, cycling and onsen"], ["Night 6", "Lake Toya and the Noboribetsu hot springs"], ["Nights 7–8", "Furano and Biei for flower fields and farm dining"]],
+     "points": [[43.0618, 141.3545, "Sapporo"], [43.1907, 140.9947, "Otaru"], [42.8606, 140.7036, "Niseko"], [42.6047, 140.8550, "Lake Toya"], [43.3420, 142.3832, "Furano"]]}
+  ],
+  "hotels": [
+    {"name": "Park Hyatt Niseko Hanazono", "text": "Ski-in, ski-out at the base of Hanazono, with Mount Yotei views, an onsen and spa, and strong family facilities."},
+    {"name": "Higashiyama Niseko Village, a Ritz-Carlton Reserve", "text": "An intimate Ritz-Carlton Reserve in Niseko Village with direct gondola access, Yotei views and natural onsen baths."},
+    {"name": "Zaborin", "text": "A contemporary ryokan in the forest near Hanazono, where every villa has its own indoor and outdoor hot-spring bath, and dinner is a Hokkaido kaiseki."}
+  ],
+  "ports": ["Otaru", "Hakodate"],
+  "cruise_name": "Hokkaido",
+  "cruise_intro": "Summer Japan cruises often call at Otaru, the closest port to Niseko and Sapporo, and at Hakodate on Hokkaido's southern tip.",
+  "faq": [
+    ["When is the best time to ski Niseko?", "January and early February bring the deepest, most reliable powder. December is good once the base builds, and March offers sunnier spring skiing with fewer crowds."],
+    ["How do I get to Niseko from the US?", "Fly to Tokyo, then take a domestic flight of about an hour and a half to Sapporo's New Chitose Airport. From there it's about two and a half hours to Niseko by private transfer."],
+    ["Is Niseko good for non-skiers and families?", "Yes. There are excellent ski schools and kids' clubs, and non-skiers can snowshoe, ride snowmobiles, soak in onsen and take day trips to Otaru and Sapporo."]
+  ],
+  "photo_credits": ["eldritchatriona", "skirebel", "jeremybishop", "marekokon", "_bant", "hiewyick", "cuvii", "ljreid", "kenshono"]
+}

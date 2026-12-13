@@ -1,0 +1,316 @@
+{
+  "slug": "namibia",
+  "name": "Namibia",
+  "short": "Namibia",
+  "eyebrow": "Southern Africa",
+  "country": "Namibia",
+  "region": "Africa & Middle East",
+  "map": {
+    "countries": [
+      "Namibia"
+    ],
+    "lat": -24.7333,
+    "lng": 15.2833
+  },
+  "title": "Namibia Travel Guide: Sossusvlei, Etosha, Itineraries & Lodges | Traviso",
+  "meta_description": "Plan a Namibia trip: Sossusvlei's red dunes and Deadvlei, the Skeleton Coast, Damaraland's desert elephants and Etosha, the best months to go and top lodges.",
+  "og_description": "Towering red dunes, a wild Atlantic coast and desert-adapted wildlife under huge, empty skies.",
+  "ld_description": "Namibia is a vast, sparsely populated country in southwestern Africa, known for the Namib Desert dunes at Sossusvlei, the Skeleton Coast and Etosha National Park.",
+  "attractions": [
+    "Sossusvlei and Deadvlei",
+    "Etosha National Park",
+    "Skeleton Coast",
+    "Twyfelfontein",
+    "Swakopmund"
+  ],
+  "hero": "photo-1559160581-44bd4222d397",
+  "lede": "Towering red dunes, a fog-wrapped Atlantic coast, desert elephants and some of the darkest night skies on earth, in one of Africa's emptiest countries.",
+  "about": [
+    "Namibia is a huge, thinly populated country on Africa's Atlantic coast, where the Namib, often called the world's oldest desert, runs straight into the ocean. Its highlights are spread out: the red dunes and white clay pans of Sossusvlei, the shipwreck-strewn Skeleton Coast, the rugged mountains of Damaraland with desert-adapted elephants and rhinos, and the vast salt pan and waterholes of Etosha National Park. Light-aircraft flights between remote lodges make the distances easy and the scenery spectacular.",
+    "It suits photographers, adventurous couples and families, and travelers on a second or third African safari who want landscape as much as wildlife. It pairs naturally with Botswana's Okavango Delta, Victoria Falls or Cape Town."
+  ],
+  "tips": [
+    "Stay inside or on the edge of the Namib-Naukluft park so you can be among the dunes at sunrise, when the light and temperatures are best.",
+    "Combine driving with a fly-in safari: a scenic flight along the dunes and the Skeleton Coast shows the scale of the country like nothing else.",
+    "In Damaraland, go tracking for desert-adapted black rhino on foot with expert guides, one of the rarest wildlife experiences in Africa."
+  ],
+  "glance": [
+    [
+      "Country",
+      "Namibia"
+    ],
+    [
+      "Capital",
+      "Windhoek"
+    ],
+    [
+      "Airport",
+      "Windhoek (WDH)"
+    ],
+    [
+      "Windhoek to Sossusvlei",
+      "About 5 hours by road, or a short flight"
+    ],
+    [
+      "Best for",
+      "Landscapes, photography, adventure"
+    ],
+    [
+      "Ideal stay",
+      "8–12 nights"
+    ],
+    [
+      "Pair with",
+      "Botswana, Victoria Falls, Cape Town"
+    ]
+  ],
+  "regions": [
+    {
+      "name": "Sossusvlei & Deadvlei",
+      "text": "Some of the world's tallest dunes, rising red above white clay pans. Deadvlei's centuries-old dead camel thorn trees against the orange sand are the classic Namibia photograph.",
+      "photo": "photo-1588788839689-132558996bea"
+    },
+    {
+      "name": "NamibRand & the southern Namib",
+      "text": "Private reserves south of Sossusvlei with dunes, grassy plains and mountains. NamibRand is an International Dark Sky Reserve, ideal for stargazing and hot-air ballooning.",
+      "photo": "photo-1772289093121-453fc4f01128"
+    },
+    {
+      "name": "Swakopmund & Walvis Bay",
+      "text": "A German colonial seaside town and its port neighbor on the Atlantic. Kayak with seals, see flamingos on the Walvis Bay lagoon or take a 4x4 trip to where the dunes meet the sea at Sandwich Harbour.",
+      "photo": "photo-1591375458223-ee2c0a4919e8"
+    },
+    {
+      "name": "The Skeleton Coast",
+      "text": "A remote, fog-bound coastline of shipwrecks, seal colonies and dry riverbeds. Desert-adapted lions and elephants roam the Hoanib River valley inland.",
+      "photo": "photo-1545925677-8473d1249eaf"
+    },
+    {
+      "name": "Damaraland",
+      "text": "Red rock mountains and open plains, with the UNESCO-listed rock engravings of Twyfelfontein and Namibia's best chances of seeing desert-adapted elephants and black rhino.",
+      "photo": "photo-1595584744977-aba4b847b8cf"
+    },
+    {
+      "name": "Etosha National Park",
+      "text": "A vast salt pan ringed by waterholes, where elephants, lions, rhinos, giraffes and huge herds gather in the dry season. Private reserves on its borders add exclusivity.",
+      "photo": "photo-1646345098774-acb16125b6f3"
+    }
+  ],
+  "when_intro": "Namibia can be visited year-round. The dry winter months are best for wildlife at Etosha and comfortable desert touring; summer is hotter, greener and quieter.",
+  "seasons": [
+    {
+      "months": "May – Jul",
+      "title": "Cool & dry",
+      "text": "Clear skies, warm days and cold desert nights. Wildlife begins to gather at Etosha's waterholes."
+    },
+    {
+      "months": "Aug – Oct",
+      "title": "Peak wildlife",
+      "text": "The best game viewing at Etosha as the land dries out, and great light at Sossusvlei. Getting hot by October."
+    },
+    {
+      "months": "Nov – Jan",
+      "title": "Hot & first rains",
+      "text": "Hot days, the first storms in the north and newborn animals at Etosha. Good availability outside the holidays."
+    },
+    {
+      "months": "Feb – Apr",
+      "title": "Green season",
+      "text": "Green plains, dramatic skies and excellent birding, with the desert at its quietest and wildlife more dispersed."
+    }
+  ],
+  "itineraries": [
+    {
+      "nights": "8 nights",
+      "title": "Namibia highlights",
+      "photo": "photo-1580421954911-ab882d5913ce",
+      "days": [
+        [
+          "Night 1",
+          "Windhoek"
+        ],
+        [
+          "Nights 2–4",
+          "Sossusvlei: Deadvlei at sunrise and a scenic flight"
+        ],
+        [
+          "Nights 5–6",
+          "Swakopmund: seals, dunes and the Atlantic"
+        ],
+        [
+          "Nights 7–8",
+          "Etosha National Park"
+        ]
+      ],
+      "points": [
+        [
+          -22.5609,
+          17.0658,
+          "Windhoek"
+        ],
+        [
+          -24.7593,
+          15.2944,
+          "Deadvlei"
+        ],
+        [
+          -22.6784,
+          14.5266,
+          "Swakopmund"
+        ],
+        [
+          -19.18,
+          15.92,
+          "Etosha"
+        ]
+      ]
+    },
+    {
+      "nights": "11 nights",
+      "title": "Namibia fly-in safari",
+      "photo": "photo-1667389865279-6156b7aee0bb",
+      "days": [
+        [
+          "Nights 1–3",
+          "Sossusvlei"
+        ],
+        [
+          "Nights 4–5",
+          "Swakopmund and Walvis Bay"
+        ],
+        [
+          "Nights 6–7",
+          "Damaraland: desert elephants and Twyfelfontein"
+        ],
+        [
+          "Nights 8–9",
+          "The Skeleton Coast and the Hoanib valley"
+        ],
+        [
+          "Nights 10–11",
+          "A private reserve on the edge of Etosha"
+        ]
+      ],
+      "points": [
+        [
+          -24.7333,
+          15.2833,
+          "Sossusvlei"
+        ],
+        [
+          -22.9576,
+          14.5053,
+          "Walvis Bay"
+        ],
+        [
+          -20.5895,
+          14.3731,
+          "Twyfelfontein"
+        ],
+        [
+          -19.4,
+          13.1,
+          "Hoanib, Skeleton Coast"
+        ],
+        [
+          -19.18,
+          15.92,
+          "Etosha"
+        ]
+      ]
+    },
+    {
+      "nights": "13 nights",
+      "title": "Namibia, Botswana & Victoria Falls",
+      "photo": "photo-1698675984913-e3883a7a8173",
+      "days": [
+        [
+          "Nights 1–6",
+          "Sossusvlei, Damaraland and Etosha"
+        ],
+        [
+          "Nights 7–10",
+          "Fly to Botswana for the Okavango Delta"
+        ],
+        [
+          "Nights 11–13",
+          "Chobe and Victoria Falls"
+        ]
+      ],
+      "points": [
+        [
+          -24.7333,
+          15.2833,
+          "Sossusvlei"
+        ],
+        [
+          -20.5895,
+          14.3731,
+          "Damaraland"
+        ],
+        [
+          -19.18,
+          15.92,
+          "Etosha"
+        ],
+        [
+          -19.3,
+          22.9,
+          "Okavango Delta"
+        ],
+        [
+          -17.9243,
+          25.8572,
+          "Victoria Falls"
+        ]
+      ]
+    }
+  ],
+  "hotels": [
+    {
+      "name": "andBeyond Sossusvlei Desert Lodge",
+      "text": "Glass-fronted stone suites with skylights for stargazing, in a private reserve close to the Sossusvlei dunes."
+    },
+    {
+      "name": "Wilderness Little Kulala",
+      "text": "Thatched villas with plunge pools and rooftop sleep-out beds in the Kulala Wilderness Reserve, with its own private gate into Sossusvlei."
+    },
+    {
+      "name": "Wilderness Hoanib Skeleton Coast Camp",
+      "text": "A remote tented camp in the Hoanib valley, combining desert-adapted wildlife with trips out to the wild Skeleton Coast."
+    }
+  ],
+  "ports": [
+    "Walvis Bay",
+    "Lüderitz",
+    "Luderitz"
+  ],
+  "cruise_name": "Namibia",
+  "cruise_intro": "West Africa and southern Africa voyages call at Walvis Bay, the gateway to Swakopmund and the Namib dunes.",
+  "faq": [
+    [
+      "When is the best time to visit Namibia?",
+      "May to October is the dry season, with clear skies, comfortable desert touring and the best wildlife viewing at Etosha from August. November to April is hotter and greener, with fewer visitors."
+    ],
+    [
+      "How do I get to Namibia from the US?",
+      "Most travelers connect through Johannesburg or Cape Town, or through Frankfurt, to Windhoek's Hosea Kutako International Airport. From there, lodges are reached by road or by light aircraft."
+    ],
+    [
+      "Can I combine Namibia with Botswana and Victoria Falls?",
+      "Yes. Scheduled and charter flights link Namibia with Victoria Falls and Maun, so Namibia's deserts pair naturally with an Okavango Delta safari and the falls on one trip."
+    ]
+  ],
+  "photo_credits": [
+    "randomlies",
+    "dudi_dudewitz",
+    "nirhimi",
+    "grant_durr",
+    "jpdvg",
+    "eelco_bohtlingk",
+    "hdbernd",
+    "martingasiorek",
+    "drawmeasun",
+    "brightbluedot"
+  ]
+}

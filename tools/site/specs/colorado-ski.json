@@ -1,0 +1,65 @@
+{
+  "slug": "colorado-ski",
+  "name": "Aspen, Vail & Colorado Ski",
+  "short": "Colorado ski",
+  "eyebrow": "Colorado, USA",
+  "country": "United States",
+  "region": "The Americas",
+  "map": {"countries": ["United States of America"], "lat": 39.4, "lng": -106.6},
+  "title": "Aspen & Vail Ski Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan a Colorado ski trip: Aspen Snowmass, Vail, Beaver Creek, Telluride and Steamboat, the best weeks to go, sample itineraries and ski-in luxury hotels.",
+  "og_description": "Aspen, Vail, Beaver Creek and Telluride: Colorado's best ski towns and hotels.",
+  "ld_description": "Colorado's Rocky Mountain ski resorts, including Aspen Snowmass, Vail, Beaver Creek, Telluride and Steamboat, are among the largest and best known in North America.",
+  "attractions": ["Aspen Mountain", "Vail's Back Bowls", "Beaver Creek", "Telluride gondola", "Maroon Bells"],
+  "hero": "photo-1614444894791-c0c4d4286c35",
+  "lede": "Big-mountain skiing, dry Rocky Mountain powder and the country's most polished ski towns, from Aspen's après scene to Vail's Back Bowls.",
+  "about": [
+    "Colorado has the deepest bench of luxury ski resorts in the US. Aspen is a real town with four mountains, Aspen Mountain, Aspen Highlands, Buttermilk and Snowmass, plus galleries, boutiques and a famous après scene. Two hours from Denver, Vail is one of the largest ski areas in North America, and neighboring Beaver Creek is its quieter, ski-in, ski-out counterpart. Farther afield, Telluride sits in a dramatic box canyon in the San Juan Mountains, and Steamboat is known for light powder and Western character.",
+    "It suits families, mixed-ability groups and couples who care as much about the hotel and restaurants as the skiing. In summer, the same towns become a base for hiking, music festivals and golden fall foliage."
+  ],
+  "tips": [
+    "Fly into Aspen (ASE), Eagle County (EGE) or Montrose (MTJ) to sit minutes from the slopes rather than hours from Denver, and leave a buffer day for winter weather.",
+    "Book private ski instructors and the holiday weeks around Christmas, New Year's and Presidents' Day as early as the hotel, often a year ahead.",
+    "Choose a slope-side hotel in Beaver Creek or Snowmass for young children, and a town-center hotel in Aspen or Vail Village for restaurants and nightlife."
+  ],
+  "glance": [["State", "Colorado"], ["Main towns", "Aspen, Vail, Telluride"], ["Airports", "ASE, EGE, MTJ or Denver (DEN)"], ["Vail from Denver", "About 2 hours by car"], ["Best for", "Families, skiers, après-ski"], ["Ideal stay", "5–7 nights"], ["Pair with", "Denver, a second ski town, summer festivals"]],
+  "regions": [
+    {"name": "Aspen", "text": "A historic mining town turned ski capital, with Aspen Mountain rising straight from downtown, fine dining, galleries and a lively après scene.", "photo": "photo-1643089757971-2ed227b68211"},
+    {"name": "Snowmass, Highlands & Buttermilk", "text": "Aspen's other three mountains: Snowmass for size and ski-in, ski-out family stays, Highlands for the Highland Bowl, and Buttermilk for beginners and the X Games.", "photo": "photo-1641811145041-da63e6775b2c"},
+    {"name": "Vail", "text": "Huge terrain, from groomed front-side runs to the Back Bowls and Blue Sky Basin, with an Alpine-style pedestrian village at its base.", "photo": "photo-1610865383566-6469eedeb76f"},
+    {"name": "Beaver Creek", "text": "Ten miles west of Vail, quieter and more refined, with heated walkways, outdoor escalators and the resort's famous afternoon cookies. Bachelor Gulch and Arrowhead add slope-side hideaways.", "photo": "photo-1705104709818-b604df632379"},
+    {"name": "Telluride", "text": "A Victorian mining town in a box canyon, linked by a free gondola to Mountain Village. Steep terrain, short lift lines and some of the best views in the Rockies.", "photo": "photo-1636488321018-44aff0d83929"},
+    {"name": "Steamboat", "text": "Known for its light Champagne Powder, tree skiing and a ranching town with hot springs nearby. A relaxed choice for families.", "photo": "photo-1749151141157-46ff72f13c78"}
+  ],
+  "when_intro": "The ski season runs from late November to early April. Late January to mid-March usually brings the best mix of snow and sunshine.",
+  "seasons": [
+    {"months": "Nov – Dec", "title": "Opening & holidays", "text": "Early-season skiing on limited terrain, then the festive, fully booked holiday weeks. Reserve these far in advance."},
+    {"months": "Jan – Mar", "title": "Peak ski season", "text": "The deepest snow and fullest terrain. Presidents' Day and spring break weeks are busy; mid-January and early March are sweet spots."},
+    {"months": "Apr – May", "title": "Spring & mud season", "text": "Sunny spring skiing into early April, then most resorts close and many hotels and restaurants take a break."},
+    {"months": "Jun – Aug", "title": "Mountain summer", "text": "Hiking, the Aspen Music Festival, the Food & Wine Classic in Aspen and Telluride's festivals, with cool evenings."},
+    {"months": "Sep – Oct", "title": "Golden aspens", "text": "The aspen groves turn gold, usually in the second half of September. Quiet, beautiful and ideal for the Maroon Bells."}
+  ],
+  "itineraries": [
+    {"nights": "5 nights", "title": "Aspen ski week", "photo": "photo-1677219810381-b6b63ecb0354",
+     "days": [["Day 1", "Fly into Aspen, fit skis at the hotel, dinner in town"], ["Days 2–3", "Aspen Mountain and Highland Bowl with a private instructor"], ["Day 4", "Snowmass for long cruising runs"], ["Day 5", "Spa morning, last laps and après in town"]],
+     "points": [[39.1911, -106.8175, "Aspen"], [39.2130, -106.9378, "Snowmass Village"]]},
+    {"nights": "7 nights", "title": "Vail & Beaver Creek", "photo": "photo-1729865953714-6c5e79e117e6",
+     "days": [["Day 1", "Fly into Eagle County (EGE) or drive about 2 hours from Denver"], ["Nights 1–4", "Vail Village: Back Bowls, Blue Sky Basin and village dining"], ["Nights 5–7", "Beaver Creek: slope-side ease, Bachelor Gulch and a sleigh-ride dinner"]],
+     "points": [[39.7392, -104.9903, "Denver"], [39.6403, -106.3742, "Vail"], [39.6042, -106.5165, "Beaver Creek"]]},
+    {"nights": "10 nights", "title": "Aspen & Telluride", "photo": "photo-1600477114512-77ddbbe49e9e",
+     "days": [["Nights 1–5", "Aspen Snowmass: four mountains and the town"], ["Day 6", "Private transfer of about five hours, or a short charter flight"], ["Nights 6–10", "Telluride: steep skiing, the gondola and a quieter town"]],
+     "points": [[39.1911, -106.8175, "Aspen"], [37.9375, -107.8123, "Telluride"]]}
+  ],
+  "hotels": [
+    {"name": "The Little Nell", "text": "Aspen's only ski-in, ski-out hotel, at the base of the Silver Queen Gondola, with ski concierge service and Element 47 restaurant."},
+    {"name": "Hotel Jerome, Auberge Resorts Collection", "text": "Aspen's landmark 1889 hotel in the center of town, with a classic bar and Western character."},
+    {"name": "Four Seasons Resort and Residences Vail", "text": "Spacious rooms with fireplaces, a heated outdoor pool and a ski concierge steps from the Vail Village lifts."}
+  ],
+  "ports": [],
+  "faq": [
+    ["When is the best time to ski in Colorado?", "Late January through mid-March usually has the best snow. Holiday weeks are the busiest, while early December and late March can offer good value and fewer people."],
+    ["Should I choose Aspen or Vail?", "Aspen is a true town with four mountains, a strong dining and arts scene and a social après culture. Vail has more terrain on a single mountain and easier access from Denver. Beaver Creek suits families who want calm, slope-side stays."],
+    ["How do I get to Aspen and Vail?", "Aspen has its own airport (ASE) with nonstop flights from several US cities in winter. For Vail and Beaver Creek, fly into Eagle County (EGE) or Denver, about two hours by car."]
+  ],
+  "photo_credits": ["sandbarproductions", "ducky2505", "dc91", "katie_musial", "nick_rickert", "colemarshall", "alexningphotography", "duong_vu", "nacio1966", "dmaunsell"]
+}

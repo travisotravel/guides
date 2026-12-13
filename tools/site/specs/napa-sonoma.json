@@ -1,0 +1,65 @@
+{
+  "slug": "napa-sonoma",
+  "name": "Napa & Sonoma",
+  "short": "Napa & Sonoma",
+  "eyebrow": "California, USA",
+  "country": "United States",
+  "region": "The Americas",
+  "map": {"countries": ["United States of America"], "lat": 38.4016, "lng": -122.3608},
+  "title": "Napa & Sonoma Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan Napa Valley and Sonoma wine country: Yountville, St. Helena, Calistoga and Healdsburg, when to visit, sample itineraries and the best luxury resorts.",
+  "og_description": "California's great wine valleys, an hour north of San Francisco.",
+  "ld_description": "Napa Valley and Sonoma County are neighboring wine regions north of San Francisco, known for Cabernet Sauvignon, Pinot Noir, wineries and fine dining.",
+  "attractions": ["Napa Valley wineries", "Yountville", "Castello di Amorosa", "Sonoma Plaza", "Healdsburg"],
+  "hero": "photo-1571113606406-f3ca1c36e7e7",
+  "lede": "Cabernet estates, Michelin-starred dining and vine-covered hills in Napa, with Sonoma's relaxed towns and Pinot Noir country next door.",
+  "about": [
+    "Napa Valley is a narrow, 30-mile valley about an hour north of San Francisco, lined with hundreds of wineries along Highway 29 and the quieter Silverado Trail. It is the country's most famous wine region, especially for Cabernet Sauvignon, and its small towns, from Yountville to Calistoga, are packed with excellent restaurants. Over the Mayacamas Mountains to the west, Sonoma County is larger and more rural, with Sonoma's historic plaza, Healdsburg's lively square and cool-climate Pinot Noir and Chardonnay in the Russian River Valley.",
+    "It suits couples, food and wine lovers and groups of friends celebrating something. A few days here pairs naturally with San Francisco, the Sonoma Coast or a longer California coast road trip."
+  ],
+  "tips": [
+    "Book winery tastings by appointment well ahead, and plan no more than two or three a day with a private driver so lunch can be long.",
+    "Use the Silverado Trail instead of Highway 29 between Napa and Calistoga to skip the valley's traffic and reach some of its best smaller estates.",
+    "Go up in a sunrise hot-air balloon over the vineyards, then have a slow breakfast in Yountville."
+  ],
+  "glance": [["State", "California"], ["Main towns", "Yountville, St. Helena, Healdsburg"], ["Airports", "SFO, OAK or Sonoma County (STS)"], ["From San Francisco", "About 1–1.5 hours by car"], ["Best for", "Couples, food & wine, celebrations"], ["Ideal stay", "3–5 nights"], ["Pair with", "San Francisco, Carmel, the coast"]],
+  "regions": [
+    {"name": "Napa & Carneros", "text": "The town of Napa has a lively riverfront, Oxbow Public Market and tasting rooms. To the south, Carneros straddles Napa and Sonoma with sparkling wine houses and cool-climate Pinot Noir.", "photo": "photo-1785430914071-f7e1845af66e"},
+    {"name": "Yountville & Oakville", "text": "The valley's dining capital, home to The French Laundry and a walkable main street. Oakville's famous Cabernet estates are minutes north.", "photo": "photo-1662516607914-03177b7c92ca"},
+    {"name": "St. Helena & Rutherford", "text": "The heart of the valley: historic stone wineries, a charming Main Street and some of the most prestigious Cabernet vineyards in California.", "photo": "photo-1572913017567-02f0649bc4fd"},
+    {"name": "Calistoga", "text": "The relaxed northern end of the valley, known for hot springs and mud baths, plus Castello di Amorosa, a Tuscan-style castle winery.", "photo": "photo-1743323860085-fb4a90842aa4"},
+    {"name": "Sonoma & Glen Ellen", "text": "Sonoma's leafy plaza, mission and tasting rooms, and the quiet Valley of the Moon around Glen Ellen, with Jack London State Historic Park.", "photo": "photo-1761067899698-791fbfafff99"},
+    {"name": "Healdsburg & Dry Creek", "text": "Sonoma County's most stylish town, with a plaza full of restaurants and shops, and Zinfandel, Sauvignon Blanc and Pinot Noir in the surrounding valleys.", "photo": "photo-1722352453146-2526151c8a2c"}
+  ],
+  "when_intro": "Wine country is good year-round. Harvest is the most exciting time; late winter and spring are the quietest and easiest to book.",
+  "seasons": [
+    {"months": "Jan – Mar", "title": "Mustard season", "text": "Yellow wild mustard blooms between the dormant vines. Quiet wineries, cozy fireside dinners and the easiest reservations."},
+    {"months": "Apr – May", "title": "Spring in the vines", "text": "Budbreak, green hills and mild days. A lovely time for patio lunches and cycling."},
+    {"months": "Jun – Jul", "title": "Early summer", "text": "Warm, long days and outdoor dining. Popular for weddings, so book hotels early for weekends."},
+    {"months": "Aug – Oct", "title": "Harvest", "text": "The crush brings energy, festivals and peak demand. The most popular time to visit, so plan months ahead."},
+    {"months": "Nov – Dec", "title": "Golden vines", "text": "Vineyards turn gold and red after harvest, followed by holiday lights in the towns."}
+  ],
+  "itineraries": [
+    {"nights": "3 nights", "title": "Napa Valley essentials", "photo": "photo-1545158067-9d60031ab7f0",
+     "days": [["Day 1", "Drive up from San Francisco, lunch in Yountville, one tasting"], ["Day 2", "Sunrise balloon ride, Rutherford and St. Helena estates"], ["Day 3", "Calistoga spa morning and a Silverado Trail winery"]],
+     "points": [[37.7749, -122.4194, "San Francisco"], [38.4016, -122.3608, "Yountville"], [38.5052, -122.4703, "St. Helena"], [38.5788, -122.5797, "Calistoga"]]},
+    {"nights": "5 nights", "title": "Napa & Sonoma", "photo": "photo-1656873592841-8ae63d15be24",
+     "days": [["Nights 1–3", "Napa Valley: Yountville, Oakville, St. Helena and Calistoga"], ["Nights 4–5", "Cross the Mayacamas to Healdsburg for Dry Creek and Russian River wineries"], ["", "Option: lunch on Sonoma Plaza on the way"]],
+     "points": [[38.4016, -122.3608, "Yountville"], [38.2919, -122.4580, "Sonoma"], [38.6105, -122.8692, "Healdsburg"]]},
+    {"nights": "8 nights", "title": "San Francisco, wine country & Carmel", "photo": "photo-1743323923653-5537ebaaef1c",
+     "days": [["Nights 1–2", "San Francisco"], ["Nights 3–6", "Napa and Healdsburg, two nights each"], ["Nights 7–8", "Drive south to Carmel-by-the-Sea for the coast and Big Sur"]],
+     "points": [[37.7749, -122.4194, "San Francisco"], [38.4016, -122.3608, "Yountville"], [38.6105, -122.8692, "Healdsburg"], [36.5552, -121.9233, "Carmel-by-the-Sea"]]}
+  ],
+  "hotels": [
+    {"name": "Auberge du Soleil", "text": "A Napa classic on a Rutherford hillside, with olive groves and terrace dining over the whole valley."},
+    {"name": "Four Seasons Resort and Residences Napa Valley", "text": "A Calistoga resort set among the vines, with its own on-site winery, Elusa, and a large pool deck."},
+    {"name": "Montage Healdsburg", "text": "Modern bungalows on an oak-studded hillside estate above Healdsburg, with a large spa and vineyard views."}
+  ],
+  "ports": [],
+  "faq": [
+    ["When is the best time to visit Napa and Sonoma?", "September and October for harvest, though it is the busiest time. Spring and late winter are quieter, greener and easier to book, with mustard flowers in the vineyards from January to March."],
+    ["Should I stay in Napa or Sonoma?", "Napa is more polished and concentrated, with famous Cabernet estates and fine dining close together. Sonoma, especially Healdsburg, is more relaxed and spread out. Many trips split their nights between the two."],
+    ["How do I get to Napa Valley?", "Fly into San Francisco (SFO) or Oakland (OAK), about one to one and a half hours away by car, or Sonoma County Airport (STS) for Healdsburg. A private driver is the best way to tour wineries."]
+  ],
+  "photo_credits": ["danielsalgado", "asreynolds", "rachel22406", "jamesharris_photography", "hollywoodpunk", "spencer_demera", "robertbye", "bebebel", "weekendtripcreator"]
+}

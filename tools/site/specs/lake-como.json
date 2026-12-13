@@ -1,0 +1,309 @@
+{
+ "slug": "lake-como",
+ "name": "Lake Como & Milan",
+ "short": "Lake Como",
+ "eyebrow": "Italy",
+ "country": "Italy",
+ "region": "Europe",
+ "map": {
+  "countries": [
+   "Italy"
+  ],
+  "lat": 45.98,
+  "lng": 9.26
+ },
+ "title": "Lake Como & Milan Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+ "meta_description": "Plan Lake Como and Milan: Bellagio, Varenna and Tremezzina, lakeside villas and gardens, the best months to go, sample itineraries and top luxury hotels.",
+ "og_description": "Villas, gardens and boat days on Lake Como, with Milan an hour away.",
+ "ld_description": "Lake Como is a glacial lake in Lombardy, northern Italy, known for its lakeside villas, gardens and villages such as Bellagio and Varenna, about an hour north of Milan.",
+ "attractions": [
+  "Villa del Balbianello",
+  "Villa Carlotta",
+  "Bellagio",
+  "Varenna",
+  "Duomo di Milano"
+ ],
+ "hero": "photo-1589340819076-7d3490f70ca1",
+ "lede": "Grand villas, terraced gardens and village-hopping by boat on a lake framed by the Alps, with Milan's style, art and dining an hour away.",
+ "about": [
+  "Lake Como is a long, Y-shaped lake in Lombardy, about an hour north of Milan, ringed by steep green mountains and villages that drop straight to the water. Its shores are lined with historic villas and gardens, many open to visitors, and the best way to see it is from the water: by public ferry, private boat or a classic wooden Riva. The season runs roughly from spring to autumn, when the grand hotels open and the gardens are at their peak.",
+  "It suits couples, honeymooners, multigenerational families and anyone who wants a slow, beautiful Italian stay. Milan makes an easy first or last stop for The Last Supper, the Duomo and shopping, and the lake pairs naturally with Switzerland, Venice or the Dolomites."
+ ],
+ "tips": [
+  "Book a lake-view room with a balcony or terrace; on Como the view is the point, and garden or village-view rooms feel very different.",
+  "Reserve a half-day private boat with a captain to see Villa del Balbianello, Bellagio and Varenna from the water, then stop for lunch at a waterside restaurant.",
+  "Book The Last Supper in Milan well ahead; timed tickets are limited and often sell out weeks in advance."
+ ],
+ "glance": [
+  [
+   "Country",
+   "Italy"
+  ],
+  [
+   "Main towns",
+   "Bellagio, Varenna, Tremezzo"
+  ],
+  [
+   "Airport",
+   "Milan Malpensa (MXP) or Linate (LIN)"
+  ],
+  [
+   "From Milan",
+   "About 1 hour to Como by car or train"
+  ],
+  [
+   "Best for",
+   "Couples, honeymoons, villas & gardens"
+  ],
+  [
+   "Ideal stay",
+   "4–6 nights"
+  ],
+  [
+   "Pair with",
+   "Milan, Switzerland, Venice"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Bellagio & the central lake",
+   "text": "Bellagio sits on the point where the lake's three arms meet, with stepped lanes, silk shops and the gardens of Villa Melzi. It is the most connected spot for ferries, so day-tripping around the lake is easy from here.",
+   "photo": "photo-1583855282680-6dbdc69b0932"
+  },
+  {
+   "name": "Varenna & the eastern shore",
+   "text": "Varenna is a small, colorful village with a lakeside walkway, the gardens of Villa Monastero and the ruins of Castello di Vezio above town. It has a train station on the Milan line, which makes it handy for car-free trips.",
+   "photo": "photo-1709484451438-6570b2eac0d2"
+  },
+  {
+   "name": "Tremezzina & the western shore",
+   "text": "Tremezzo, Lenno and Mezzegra face Bellagio across the water. This stretch holds Villa Carlotta, known for its spring azaleas and rhododendrons, and Villa del Balbianello on its wooded headland, best reached by boat.",
+   "photo": "photo-1664433451451-11337deef597"
+  },
+  {
+   "name": "Como town, Cernobbio & Moltrasio",
+   "text": "The southwestern arm is the closest to Milan, with the walled town of Como, its cathedral and the funicular up to Brunate. Cernobbio and Moltrasio hold some of the lake's grandest villa hotels.",
+   "photo": "photo-1582150050076-52baeeba4a74"
+  },
+  {
+   "name": "Menaggio & the upper lake",
+   "text": "North of the center, Menaggio is a lively base with a long promenade and walking trails into the hills. Farther north the lake widens and quiets, with the Abbey of Piona and lakeside towns that see fewer visitors.",
+   "photo": "photo-1682964024268-8e73d2d133f1"
+  },
+  {
+   "name": "Milan",
+   "text": "Italy's capital of fashion and design: the Duomo and its rooftop terraces, Leonardo's Last Supper, La Scala and the Brera district's galleries and restaurants. Two nights here make a strong start or finish to a lake stay.",
+   "photo": "photo-1610016302534-6f67f1c968d8"
+  }
+ ],
+ "when_intro": "Lake Como is a spring-to-autumn destination: most of the grand hotels open from about late March or April through October or early November. Milan works all year.",
+ "seasons": [
+  {
+   "months": "Mar – Apr",
+   "title": "Gardens open",
+   "text": "Hotels and villas reopen, camellias and azaleas bloom, and the lake is quiet. Evenings can still be cool."
+  },
+  {
+   "months": "May – Jun",
+   "title": "Prime time",
+   "text": "Warm days, long evenings and gardens at their best. The most popular months, so book hotels early."
+  },
+  {
+   "months": "Jul – Aug",
+   "title": "Summer on the water",
+   "text": "Hot, busy and lively, with swimming platforms, boat days and late dinners by the lake."
+  },
+  {
+   "months": "Sep – Oct",
+   "title": "Golden light",
+   "text": "Warm water, softer light and fewer crowds; many travelers think early autumn is the best time of all."
+  },
+  {
+   "months": "Nov – Feb",
+   "title": "Milan season",
+   "text": "Most lake hotels close for winter. Focus on Milan: La Scala's opera season opens in December, plus museums and Christmas shopping."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "5 nights",
+   "title": "Lake Como essentials",
+   "photo": "photo-1654011905292-c342dd9fc433",
+   "days": [
+    [
+     "Day 1",
+     "Arrive from Milan, aperitivo on the terrace"
+    ],
+    [
+     "Day 2",
+     "Private boat: Villa del Balbianello, Bellagio, lunch on the water"
+    ],
+    [
+     "Day 3",
+     "Villa Carlotta gardens and Tremezzina"
+    ],
+    [
+     "Day 4",
+     "Ferry to Varenna, Villa Monastero and Castello di Vezio"
+    ],
+    [
+     "Day 5",
+     "Como town, Brunate funicular, or a cooking class"
+    ]
+   ],
+   "points": [
+    [
+     45.9867,
+     9.2236,
+     "Tremezzo"
+    ],
+    [
+     45.9649,
+     9.2027,
+     "Villa del Balbianello"
+    ],
+    [
+     45.9853,
+     9.2611,
+     "Bellagio"
+    ],
+    [
+     46.0106,
+     9.2836,
+     "Varenna"
+    ],
+    [
+     45.8081,
+     9.0852,
+     "Como"
+    ]
+   ]
+  },
+  {
+   "nights": "7 nights",
+   "title": "Milan & Lake Como",
+   "photo": "photo-1567760855784-589f09ed5dc6",
+   "days": [
+    [
+     "Nights 1–2",
+     "Milan: the Duomo rooftop, The Last Supper, Brera"
+    ],
+    [
+     "Nights 3–7",
+     "Lake Como, based in Bellagio or the Tremezzina, for the essentials above at a slower pace"
+    ],
+    [
+     "",
+     "Option: a night at Villa d'Este or Passalacqua near Como to finish"
+    ]
+   ],
+   "points": [
+    [
+     45.4642,
+     9.19,
+     "Milan"
+    ],
+    [
+     45.8081,
+     9.0852,
+     "Como"
+    ],
+    [
+     45.9853,
+     9.2611,
+     "Bellagio"
+    ],
+    [
+     46.0106,
+     9.2836,
+     "Varenna"
+    ]
+   ]
+  },
+  {
+   "nights": "10 nights",
+   "title": "Lake Como & the Swiss Alps",
+   "photo": "photo-1587046377996-01aa69d0e290",
+   "days": [
+    [
+     "Nights 1–2",
+     "Milan"
+    ],
+    [
+     "Nights 3–7",
+     "Lake Como"
+    ],
+    [
+     "Day 8",
+     "Drive to Tirano and ride the Bernina Express over the Alps"
+    ],
+    [
+     "Nights 8–10",
+     "St. Moritz: lakes, hiking or skiing, and Engadine villages"
+    ]
+   ],
+   "points": [
+    [
+     45.4642,
+     9.19,
+     "Milan"
+    ],
+    [
+     45.9853,
+     9.2611,
+     "Bellagio"
+    ],
+    [
+     46.2167,
+     10.1667,
+     "Tirano"
+    ],
+    [
+     46.4908,
+     9.8355,
+     "St. Moritz"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Passalacqua",
+   "text": "An 18th-century villa in Moltrasio with terraced gardens down to the lake and only a couple of dozen rooms, run with the intimacy of a private home."
+  },
+  {
+   "name": "Grand Hotel Tremezzo",
+   "text": "A 1910 Art Nouveau landmark facing Bellagio, with a pool floating on the lake, a spa and classic lake-view rooms."
+  },
+  {
+   "name": "Mandarin Oriental, Lago di Como",
+   "text": "A villa estate in Blevio with gardens, a lakeside pool and spa, close to Como town but away from the busier central lake."
+  }
+ ],
+ "ports": [],
+ "faq": [
+  [
+   "When is the best time to visit Lake Como?",
+   "May, June and September are ideal: warm, green and fully open. Most grand hotels close from about November to March, so plan winter trips around Milan instead."
+  ],
+  [
+   "How do I get to Lake Como from the US?",
+   "Fly to Milan Malpensa, often nonstop from New York and other US hubs, then transfer by private car: about an hour to Como and around 90 minutes to Bellagio or Tremezzo. Trains also run from Milan to Como and Varenna."
+  ],
+  [
+   "Can I combine Lake Como with other places?",
+   "Yes. Milan is an hour away, the Bernina Express links the lake area with St. Moritz, and Venice or the Dolomites are a few hours by train or car."
+  ]
+ ],
+ "photo_credits": [
+  "evanv",
+  "julie_soul",
+  "bianca_fazacas",
+  "gstal95",
+  "madara_ll",
+  "benwksi",
+  "yiannifive",
+  "f_meloni",
+  "morank"
+ ]
+}

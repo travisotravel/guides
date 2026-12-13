@@ -1,0 +1,239 @@
+{
+ "slug": "river-expedition",
+ "name": "River & expedition cruises",
+ "short": "river and expedition cruises",
+ "h1": "River & expedition cruises",
+ "title": "River & Expedition Cruises: Danube to Antarctica | Traviso Travel",
+ "meta_description": "How Traviso Travel books river and expedition cruises: Danube and Douro river ships, Antarctica and Galápagos expedition ships, plus flights and hotels.",
+ "card": "Europe's rivers by small ship, plus Antarctica, the Galápagos and the Arctic with expert expedition teams.",
+ "hero": "photo-1703178650419-7dac0606db6f",
+ "lede": "River ships dock in the heart of town; expedition ships go where big ships can't. Traviso picks the right one and plans everything around it.",
+ "intro_heading": "Small ships, big places",
+ "intro": [
+  "River cruises carry a small number of guests along Europe's great rivers, such as the Danube, Rhine and Douro, as well as the Nile and the Mekong, docking within walking distance of old towns and including guided tours in most ports. Expedition cruises go to wilder places, such as Antarctica, the Galápagos, the Arctic and Alaska's quieter inlets, with naturalist guides, Zodiac landings and kayaking.",
+  "Both suit travelers who want to unpack once and see a lot without driving or changing hotels. Traviso helps you compare lines that feel very different on board: ship size, cabin types, what is included, how active the days are and who the line tends to attract. For expedition trips, the season matters as much as the ship, so the timing is part of the advice.",
+  "These cruises usually start and end far from home, so the planning around them is half the trip. Ryan arranges flights, the hotel nights before and after, transfers to the pier and, for Antarctica, the connection through South America, and keeps an eye on new promotions and advisor offers."
+ ],
+ "tips": [
+  "On European rivers, choose spring or early fall for comfortable touring; high summer can bring low water and heat, and December brings the Christmas markets.",
+  "For Antarctica, November brings pristine snow, December and January bring penguin chicks and the longest days, and February and March bring the best whale sightings.",
+  "If you are worried about the Drake Passage, ask about fly-cruise departures that fly from Chile to the South Shetland Islands instead of sailing across."
+ ],
+ "perks": [
+  "Traviso New Client Booking Offer: $250 onboard credit on your first sailing, plus free excursion and flight coordination",
+  "Advisor onboard credit and amenity offers on many sailings, when available",
+  "Free repricing: if a lower fare becomes available before final payment, Ryan will request it",
+  "Pre- and post-cruise hotels with Fora Reserve perks where available (perks vary by property)",
+  "Flights, transfers and long-haul connections planned around embarkation",
+  "Help choosing the right gear, season and cabin, and one point of contact throughout"
+ ],
+ "how_intro": "River and expedition trips have more moving parts than they appear. Here's the process.",
+ "how": [
+  {
+   "title": "River or expedition?",
+   "text": "We talk about the places you want to see, how active you want to be, the season and the type of ship that suits you."
+  },
+  {
+   "title": "Compare the ships",
+   "text": "Ryan compares lines and ships on size, cabins, inclusions and itinerary, then holds the best cabin for your dates."
+  },
+  {
+   "title": "Plan the connections",
+   "text": "Flights, hotel nights before and after, and transfers are built around embarkation, with buffer time for long-haul routes."
+  },
+  {
+   "title": "Prepare and travel",
+   "text": "You get packing and gear guidance, final documents, and a point of contact before and during the voyage."
+  }
+ ],
+ "where_heading": "Where to sail",
+ "where_intro": "From Europe's riverside towns to the polar regions and remote islands.",
+ "destinations": [
+  "antarctica",
+  "egypt-nile",
+  "portugal",
+  "alaska",
+  "patagonia-peru",
+  "iceland",
+  "rhine-danube",
+  "galapagos"
+ ],
+ "itin_heading": "Sample river and expedition itineraries",
+ "itineraries": [
+  {
+   "nights": "7 nights + hotels",
+   "title": "The Danube: Budapest to Passau",
+   "photo": "photo-1764488862107-697c35a2f758",
+   "days": [
+    [
+     "Pre-cruise",
+     "Two nights in Budapest, with an evening sail past the Parliament"
+    ],
+    [
+     "Days 1–3",
+     "Bratislava's old town, then Vienna for palaces and a concert"
+    ],
+    [
+     "Days 4–5",
+     "The Wachau Valley: Dürnstein, Melk Abbey and Grüner Veltliner tastings"
+    ],
+    [
+     "Days 6–7",
+     "Linz and Salzburg excursions, then disembark in Passau"
+    ]
+   ],
+   "points": [
+    [
+     47.4979,
+     19.0402,
+     "Budapest"
+    ],
+    [
+     48.1486,
+     17.1077,
+     "Bratislava"
+    ],
+    [
+     48.2082,
+     16.3738,
+     "Vienna"
+    ],
+    [
+     48.3953,
+     15.52,
+     "Dürnstein"
+    ],
+    [
+     48.5667,
+     13.4319,
+     "Passau"
+    ]
+   ]
+  },
+  {
+   "nights": "10–12 nights",
+   "title": "Antarctic Peninsula",
+   "photo": "photo-1662142442563-c0f5045e862e",
+   "days": [
+    [
+     "Pre-cruise",
+     "A night in Buenos Aires, then a charter flight to Ushuaia"
+    ],
+    [
+     "Days 1–2",
+     "Cross the Drake Passage with lectures from the expedition team"
+    ],
+    [
+     "Days 3–8",
+     "Zodiac landings, penguin colonies, kayaking and glacier-lined channels"
+    ],
+    [
+     "Days 9–10",
+     "Cross the Drake back to Ushuaia and fly home via Buenos Aires"
+    ]
+   ],
+   "points": [
+    [
+     -34.6037,
+     -58.3816,
+     "Buenos Aires"
+    ],
+    [
+     -54.8019,
+     -68.303,
+     "Ushuaia"
+    ],
+    [
+     -64.8833,
+     -62.8667,
+     "Antarctic Peninsula"
+    ]
+   ]
+  },
+  {
+   "nights": "7 nights + Quito",
+   "title": "Galápagos by expedition ship",
+   "photo": "photo-1706957614198-8d2e5f0ed6ea",
+   "days": [
+    [
+     "Pre-cruise",
+     "Two nights in Quito's historic center, at high altitude"
+    ],
+    [
+     "Days 1–3",
+     "Fly to Baltra; giant tortoises in the Santa Cruz highlands"
+    ],
+    [
+     "Days 4–6",
+     "Snorkeling with sea lions and visits to marine iguana and blue-footed booby colonies"
+    ],
+    [
+     "Day 7",
+     "Disembark and fly back to the mainland"
+    ]
+   ],
+   "points": [
+    [
+     -0.1807,
+     -78.4678,
+     "Quito"
+    ],
+    [
+     -0.4426,
+     -90.2659,
+     "Baltra"
+    ],
+    [
+     -0.7426,
+     -90.3138,
+     "Santa Cruz"
+    ],
+    [
+     -0.3667,
+     -91.55,
+     "Fernandina"
+    ]
+   ]
+  }
+ ],
+ "hotels_heading": "Ships to know",
+ "hotels": [
+  {
+   "name": "AmaMagna (AmaWaterways)",
+   "text": "A Danube river ship about twice the width of a standard river vessel, with larger suites and several dining venues."
+  },
+  {
+   "name": "National Geographic Endurance (Lindblad Expeditions)",
+   "text": "A polar-class expedition ship with an X-bow hull built for smoother crossings, sailing with naturalists and photographers."
+  },
+  {
+   "name": "Silver Origin (Silversea)",
+   "text": "An all-suite ship built for the Galápagos, with butler service and naturalist guides."
+  }
+ ],
+ "faq": [
+  [
+   "What's the difference between a river cruise and an expedition cruise?",
+   "River cruises sail calm inland waterways and dock in town centers, with guided walking tours. Expedition cruises reach remote places by small ship and Zodiac, with naturalist guides and more active days."
+  ],
+  [
+   "Is the Drake Passage really that rough?",
+   "It can be, though conditions vary by crossing. Modern ships are stabilized, and fly-cruise options skip the crossing altogether by flying from Chile."
+  ],
+  [
+   "Are river cruises good for first-time cruisers?",
+   "Yes. Ships are small, days are structured, most tours are included and you are rarely more than a short walk from town."
+  ],
+  [
+   "Does the $250 onboard credit apply to river cruises too?",
+   "Yes. The Traviso New Client Booking Offer adds $250 onboard credit to a new client's first cruise booking, river or ocean, along with free coordination, itinerary review and repricing."
+  ]
+ ],
+ "cta": "Ready to plan your river or expedition cruise?",
+ "photo_credits": [
+  "Lloyd Kimball",
+  "kai muro",
+  "Tetiana GRY",
+  "Heidi Bruce"
+ ]
+}

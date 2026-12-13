@@ -1,0 +1,65 @@
+{
+  "slug": "jackson-hole-yellowstone",
+  "name": "Jackson Hole, Grand Teton & Yellowstone",
+  "short": "Jackson Hole",
+  "eyebrow": "Wyoming, USA",
+  "country": "United States",
+  "region": "The Americas",
+  "map": {"countries": ["United States of America"], "lat": 44.1, "lng": -110.6},
+  "title": "Jackson Hole & Yellowstone Guide: When to Go & Hotels | Traviso",
+  "meta_description": "Plan Jackson Hole, Grand Teton and Yellowstone: wildlife, geysers, skiing and ranch-style luxury, the best seasons, sample itineraries and top hotels.",
+  "og_description": "The Tetons, Yellowstone's geysers and wildlife, and a stylish Western town.",
+  "ld_description": "Jackson Hole is a mountain valley in northwest Wyoming bordering Grand Teton National Park, about an hour south of Yellowstone National Park.",
+  "attractions": ["Grand Teton National Park", "Old Faithful", "Grand Prismatic Spring", "Grand Canyon of the Yellowstone", "Jackson Hole Mountain Resort"],
+  "hero": "photo-1595131264251-63b7cf3b8564",
+  "lede": "The jagged Teton Range, Yellowstone's geysers and bison herds, and a Western town with serious skiing and serious restaurants.",
+  "about": [
+    "Jackson Hole is the valley at the foot of the Teton Range in northwest Wyoming, with the town of Jackson at its southern end and Teton Village and its ski resort to the west. Grand Teton National Park fills most of the valley, and Yellowstone, the world's first national park, begins just to the north, with Old Faithful about two and a half hours' drive from town. Together they offer some of the best wildlife viewing in the lower 48: bison, elk, moose, bears and wolves.",
+    "It suits families, couples and active travelers in summer and fall, and skiers in winter. It pairs naturally with a Montana guest ranch, Big Sky or a stay in Yellowstone's Old Faithful area."
+  ],
+  "tips": [
+    "Go out with a private wildlife guide at dawn or dusk; they know where moose, bears and wolves have been seen and carry spotting scopes.",
+    "Spend at least one night inside or near Yellowstone rather than doing it as a day trip from Jackson, which means many hours in the car.",
+    "Take an early-morning scenic float on the Snake River below the Tetons for calm water, soft light and good wildlife sightings."
+  ],
+  "glance": [["State", "Wyoming"], ["Main town", "Jackson"], ["Airport", "Jackson Hole (JAC)"], ["To Old Faithful", "About 2.5 hours by car"], ["Best for", "Wildlife, families, skiing"], ["Ideal stay", "5–8 nights"], ["Pair with", "Montana ranches, Big Sky, Salt Lake City"]],
+  "regions": [
+    {"name": "Town of Jackson", "text": "Elk antler arches on Town Square, boardwalks, galleries and Western-chic restaurants. In winter, sleigh rides go out among thousands of elk on the National Elk Refuge.", "photo": "photo-1784871258463-b3f1c8cb6309"},
+    {"name": "Teton Village", "text": "The base of Jackson Hole Mountain Resort, with steep, famous skiing, the aerial tram up Rendezvous Mountain and ski-in, ski-out hotels. In summer the tram goes up for hiking.", "photo": "photo-1585106040282-57f414cdf82b"},
+    {"name": "Grand Teton National Park", "text": "Jenny Lake's boat shuttle and trails, the barns of Mormon Row, Oxbow Bend at sunrise and Jackson Lake under the peaks.", "photo": "photo-1778704910875-a43ebe329081"},
+    {"name": "Yellowstone's geyser basins", "text": "Old Faithful, Grand Prismatic Spring and the boardwalks of the Upper, Midway and Lower geyser basins, the densest collection of geysers on Earth.", "photo": "photo-1778704822016-24f082b69eb2"},
+    {"name": "Grand Canyon of the Yellowstone", "text": "A canyon of yellow and pink rock with the Lower Falls dropping more than 300 feet. Artist Point and the North Rim trail have the best views.", "photo": "photo-1598370061129-1283ef3435b8"},
+    {"name": "Hayden & Lamar valleys", "text": "Wide valleys where bison herds roam, with elk, bears and, in the Lamar Valley, the best chance in the park to see wolves.", "photo": "photo-1784127616636-c8f88d87ca3d"}
+  ],
+  "when_intro": "Summer and early fall are best for the national parks. Winter is ski season, when most Yellowstone roads close to cars.",
+  "seasons": [
+    {"months": "Dec – Mar", "title": "Ski season", "text": "Deep snow at Jackson Hole Mountain Resort, elk refuge sleigh rides and Yellowstone by snowcoach. Most park roads are closed to cars."},
+    {"months": "Apr – May", "title": "Spring thaw", "text": "Bears emerge and baby bison appear. Yellowstone roads open in stages and some services are still closed."},
+    {"months": "Jun – Aug", "title": "Peak summer", "text": "All park roads open, wildflowers, rafting and hiking. The busiest season, so book hotels and guides early."},
+    {"months": "Sep – Oct", "title": "Fall & the elk rut", "text": "Golden aspens, bugling elk and fewer crowds. Many consider it the best time of year; snow can arrive by late October."},
+    {"months": "Nov", "title": "Quiet season", "text": "Yellowstone closes to cars in early November and the ski resort has not yet opened. The calmest month in Jackson."}
+  ],
+  "itineraries": [
+    {"nights": "4 nights", "title": "Jackson & the Tetons", "photo": "photo-1612981453053-184fd648b66b",
+     "days": [["Day 1", "Fly into Jackson Hole, dinner in town"], ["Day 2", "Grand Teton: Jenny Lake, Mormon Row and Oxbow Bend"], ["Day 3", "Snake River float and a dawn or dusk wildlife safari"], ["Day 4", "Aerial tram to Rendezvous Mountain, horseback riding"]],
+     "points": [[43.4799, -110.7624, "Jackson"], [43.7509, -110.7225, "Jenny Lake"], [43.5875, -110.8279, "Teton Village"]]},
+    {"nights": "7 nights", "title": "Tetons & Yellowstone", "photo": "photo-1529439322271-42931c09bce1",
+     "days": [["Nights 1–3", "Jackson: Grand Teton National Park and wildlife"], ["Nights 4–5", "Old Faithful area: geyser basins and Grand Prismatic Spring"], ["Nights 6–7", "Canyon area: Grand Canyon of the Yellowstone and Hayden Valley"], ["", "Fly home from Jackson or Bozeman"]],
+     "points": [[43.4799, -110.7624, "Jackson"], [43.7509, -110.7225, "Jenny Lake"], [44.4605, -110.8281, "Old Faithful"], [44.7202, -110.4797, "Grand Canyon of the Yellowstone"]]},
+    {"nights": "10 nights", "title": "Tetons, Yellowstone & Montana", "photo": "photo-1624375147958-678d727cc0c4",
+     "days": [["Nights 1–4", "Jackson and Grand Teton"], ["Nights 5–6", "Yellowstone's geyser basins and canyon"], ["Nights 7–10", "Through the Lamar Valley to Montana for a guest ranch stay"], ["", "Fly home from Bozeman"]],
+     "points": [[43.4799, -110.7624, "Jackson"], [44.4605, -110.8281, "Old Faithful"], [44.8970, -110.2240, "Lamar Valley"], [45.6770, -111.0429, "Bozeman"]]}
+  ],
+  "hotels": [
+    {"name": "Amangani", "text": "A sandstone and redwood retreat on East Gros Ventre Butte, with floor-to-ceiling windows facing the Tetons and a cliff-edge pool."},
+    {"name": "Four Seasons Resort and Residences Jackson Hole", "text": "Ski-in, ski-out in Teton Village, with a heated pool, family programs and summer access to the national park."},
+    {"name": "Caldera House", "text": "A small, design-led ski-in, ski-out hotel of suites at the foot of the tram in Teton Village."}
+  ],
+  "ports": [],
+  "faq": [
+    ["When is the best time to visit Jackson Hole and Yellowstone?", "June to early October, when all park roads are open. September is a favorite for fall color, the elk rut and thinner crowds. Come December to March for skiing."],
+    ["How far is Yellowstone from Jackson Hole?", "Yellowstone's South Entrance is about an hour north of Jackson, and Old Faithful about two and a half hours. Plan at least two nights in or near the park."],
+    ["How do I get to Jackson Hole?", "Jackson Hole Airport (JAC), inside Grand Teton National Park, has nonstop flights from many US hubs. Bozeman (BZN) in Montana is the gateway to northern Yellowstone."]
+  ],
+  "photo_credits": ["toanchu", "abduzeedo", "octoberroses", "samuelqyx", "lauraseaman", "ejmmoynihan", "coramaureen", "nicolasintravel38", "bstoeltz"]
+}

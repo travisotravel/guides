@@ -1,0 +1,67 @@
+{
+  "slug": "rio-de-janeiro",
+  "name": "Rio de Janeiro & Brazil's Coast",
+  "short": "Rio de Janeiro",
+  "eyebrow": "Brazil",
+  "country": "Brazil",
+  "region": "The Americas",
+  "map": {"countries": ["Brazil"], "lat": -22.9068, "lng": -43.1729},
+  "title": "Rio de Janeiro Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan Rio de Janeiro and Brazil's coast: Copacabana, Ipanema, Sugarloaf, Christ the Redeemer, Búzios, Paraty and Iguaçu Falls, with seasons, itineraries and hotels.",
+  "og_description": "Beaches, mountains and samba in Rio, plus Búzios, Paraty and Iguaçu Falls.",
+  "ld_description": "Rio de Janeiro is Brazil's second-largest city, set between granite peaks, rainforest and Atlantic beaches on Guanabara Bay.",
+  "attractions": ["Christ the Redeemer", "Sugarloaf Mountain", "Copacabana Beach", "Ipanema Beach", "Tijuca National Park"],
+  "hero": "photo-1483729558449-99ef09a8c325",
+  "lede": "Granite peaks, rainforest and some of the world's most famous beaches, all inside one city, with Búzios, Paraty and Iguaçu Falls an easy add-on.",
+  "about": [
+    "Rio de Janeiro sits on Brazil's southeast coast, where forested mountains drop straight into Guanabara Bay and the Atlantic. Few cities pack this much into a day: sunrise at Christ the Redeemer, lunch in Ipanema, sunset from Sugarloaf and dinner in Leblon. Beach culture sets the rhythm, and Tijuca National Park, one of the largest urban forests in the world, starts minutes from the sand.",
+    "It suits couples, food lovers and travelers who want a big city with a beach-resort pace. Rio pairs naturally with the yacht-and-boutique town of Búzios, colonial Paraty and Ilha Grande on the Costa Verde, or a short flight to Iguaçu Falls on the Argentine border."
+  ],
+  "tips": [
+    "Book a sea-view room at the Copacabana Palace and keep one afternoon for its pool, the social heart of the hotel since 1923.",
+    "Take the first train up Corcovado to Christ the Redeemer, before the tour groups and before clouds settle on the summit.",
+    "Time the Sugarloaf cable car for late afternoon so you see the bay in daylight and stay for sunset over the city."
+  ],
+  "glance": [["Country", "Brazil"], ["Main city", "Rio de Janeiro"], ["Airport", "Rio de Janeiro Galeão (GIG)"], ["From Miami", "About 8.5 hours nonstop"], ["Best for", "Couples, beaches, food & nightlife"], ["Ideal stay", "4–10 nights"], ["Pair with", "Búzios, Paraty, Iguaçu Falls"]],
+  "regions": [
+    {"name": "Copacabana & Leme", "text": "The 4-kilometer crescent of sand with Roberto Burle Marx's wave-pattern promenade. Home to the Copacabana Palace, beach kiosks and Rio's famous New Year's Eve party.", "photo": "photo-1643400813604-b3877e0c4db9"},
+    {"name": "Ipanema & Leblon", "text": "Rio's most polished neighborhoods, with the Dois Irmãos peaks at the end of the beach. The best restaurants, boutiques and people-watching are here, and Arpoador rock is the classic sunset spot.", "photo": "photo-1786996327474-83a025da73d7"},
+    {"name": "Christ the Redeemer & Tijuca", "text": "The Art Deco statue on Corcovado, reached by cog train through the forest. Tijuca National Park around it has waterfalls, viewpoints and guided hikes.", "photo": "photo-1518639192441-8fce0a366e2e"},
+    {"name": "Sugarloaf, Urca & Botafogo", "text": "Two cable cars climb Sugarloaf Mountain for the defining view of the bay. Quiet Urca below has waterfront bars, and Botafogo has some of the city's most exciting dining.", "photo": "photo-1544989164-31dc3c645987"},
+    {"name": "Santa Teresa & Lapa", "text": "Hilltop Santa Teresa has old mansions, artists' studios and the Selarón Steps nearby. Lapa below, under its white aqueduct arches, is where Rio goes for samba at night.", "photo": "photo-1626568941852-70bc179e493e"},
+    {"name": "Paraty & the Costa Verde", "text": "About four hours south, colonial Paraty has cobbled streets and schooner trips to quiet islands, and car-free Ilha Grande has rainforest trails and beaches. Búzios, about three hours east, is the chic weekend choice.", "photo": "photo-1660076327655-a43e7cadf86d"}
+  ],
+  "when_intro": "Rio is warm year-round. Summer brings heat, rain showers and the big festivals; the drier months from May to October are the most comfortable for sightseeing.",
+  "seasons": [
+    {"months": "Dec – Jan", "title": "Summer & New Year's", "text": "Hot beach days and Réveillon, the New Year's Eve fireworks over Copacabana. Hotels book up a year ahead."},
+    {"months": "Feb – Mar", "title": "Carnival", "text": "Carnival falls in February or early March, with the Sambadrome parades and street parties citywide. Minimum stays and premium rates apply."},
+    {"months": "Apr – Jun", "title": "Easy autumn", "text": "Less humidity, warm seas and thinner crowds. A strong time for hiking and for Paraty and Ilha Grande."},
+    {"months": "Jul – Sep", "title": "Mild winter", "text": "Dry, sunny days in the 70s°F and the clearest views from Corcovado and Sugarloaf. Pairs well with Iguaçu Falls."},
+    {"months": "Oct – Nov", "title": "Spring", "text": "Warming weather before the summer rush, with good value at the top hotels."}
+  ],
+  "itineraries": [
+    {"nights": "5 nights", "title": "Rio essentials", "photo": "photo-1781041004352-1b7ef6c627fe",
+     "days": [["Day 1", "Arrive, settle in at Copacabana or Ipanema, sunset at Arpoador"], ["Day 2", "Early train to Christ the Redeemer, Tijuca forest walk, dinner in Leblon"], ["Day 3", "Santa Teresa, the Selarón Steps and an evening of samba in Lapa"], ["Day 4", "Beach morning, Sugarloaf cable car at sunset, dinner in Botafogo"], ["Day 5", "Botanical Garden, then a boat day on Guanabara Bay"]],
+     "points": [[-22.9711, -43.1822, "Copacabana"], [-22.9519, -43.2105, "Christ the Redeemer"], [-22.9213, -43.1874, "Santa Teresa"], [-22.9486, -43.1566, "Sugarloaf"], [-22.9838, -43.2096, "Ipanema"]]},
+    {"nights": "8 nights", "title": "Rio & Búzios", "photo": "photo-1515898698999-18f625d67499",
+     "days": [["Nights 1–4", "Rio de Janeiro: the essentials above"], ["Nights 5–8", "Transfer to Búzios (about 3 hours): beach-hopping by boat, Rua das Pedras in the evening"], ["", "Option: swap Búzios for Paraty and a schooner day in its bay"]],
+     "points": [[-22.9838, -43.2096, "Rio de Janeiro"], [-22.7469, -41.8817, "Búzios"]]},
+    {"nights": "10–12 nights", "title": "Rio, Paraty & Iguaçu Falls", "photo": "photo-1781041004648-70c05949c841",
+     "days": [["Nights 1–4", "Rio de Janeiro, based in Ipanema or Copacabana"], ["Nights 5–7", "Drive the Costa Verde to Paraty; a day on Ilha Grande"], ["Nights 8–10", "Fly to Foz do Iguaçu: the Brazilian and Argentine sides of the falls"], ["", "Optional: end with 2 nights in São Paulo for food and art"]],
+     "points": [[-22.9838, -43.2096, "Rio de Janeiro"], [-23.1436, -44.1683, "Ilha Grande"], [-23.2178, -44.7131, "Paraty"], [-25.6953, -54.4367, "Iguaçu Falls"]]}
+  ],
+  "hotels": [
+    {"name": "Copacabana Palace, A Belmond Hotel", "text": "Rio's legendary 1923 beachfront grande dame, with the city's most famous pool and some of its best restaurants."},
+    {"name": "Fasano Rio de Janeiro", "text": "A sleek Ipanema hotel by Philippe Starck with a rooftop pool overlooking the beach and the Dois Irmãos peaks."},
+    {"name": "Fairmont Rio de Janeiro Copacabana", "text": "A modern beachfront hotel at the Ipanema end of Copacabana, with Sugarloaf views from the rooftop pool."}
+  ],
+  "ports": ["Rio de Janeiro", "Buzios", "Ilha Grande", "Paraty"],
+  "cruise_name": "Rio de Janeiro & Brazil's coast",
+  "cruise_intro": "Rio is a major turnaround port for South America cruises, and many Brazil sailings also call at Búzios and Ilha Grande.",
+  "faq": [
+    ["When is the best time to visit Rio de Janeiro?", "May to October is the most comfortable: drier, sunny and warm rather than hot, with clear views from the mountains. Come in December to March for summer beach life, New Year's Eve and Carnival, and book well ahead."],
+    ["How do I get to Rio de Janeiro from the US?", "There are nonstop flights to Rio's Galeão airport (GIG) from Miami, New York and other US hubs, and many more connections through São Paulo. US citizens need an e-visa for Brazil, so apply well before travel."],
+    ["Can I combine Rio with Iguaçu Falls?", "Yes. Foz do Iguaçu is about a two-hour flight from Rio, and two or three nights there covers both the Brazilian and Argentine sides of the falls. Belmond Hotel das Cataratas sits inside the national park on the Brazilian side."]
+  ],
+  "photo_credits": ["agustindiazg", "luisdy18", "juanmartinlodola", "phaelnogueira", "davicostalf", "thalesbs", "filipephotographs", "rafaelpeier", "pedromenezes"]
+}

@@ -1,0 +1,293 @@
+{
+  "slug": "singapore",
+  "name": "Singapore",
+  "short": "Singapore",
+  "eyebrow": "Southeast Asia",
+  "country": "Singapore",
+  "region": "Asia & Pacific",
+  "map": {
+    "countries": [],
+    "lat": 1.2903,
+    "lng": 103.852
+  },
+  "title": "Singapore Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan a Singapore trip: Marina Bay, Gardens by the Bay, Chinatown, Little India and the hawker centers, when to go, stopover and cruise itineraries, top hotels.",
+  "og_description": "Garden city, food capital and the easiest stopover in Asia.",
+  "ld_description": "Singapore is an island city-state at the southern tip of the Malay Peninsula, known for Marina Bay, Gardens by the Bay, its hawker food culture and the UNESCO-listed Singapore Botanic Gardens.",
+  "attractions": [
+    "Gardens by the Bay",
+    "Marina Bay",
+    "Singapore Botanic Gardens",
+    "Chinatown",
+    "Jewel Changi Airport"
+  ],
+  "hero": "photo-1525625293386-3f8f99389edd",
+  "lede": "A spotless, green city where Chinese, Malay, Indian and colonial heritage meet, with world-class hotels and some of the best eating on the planet, from hawker stalls to tasting menus.",
+  "about": [
+    "Singapore is a city-state on an island at the tip of the Malay Peninsula, one degree north of the equator. In a few days you can walk from colonial landmarks along the Singapore River to the futuristic Supertrees of Gardens by the Bay, eat your way through Chinatown, Little India and Kampong Glam, and spend a morning in the UNESCO-listed Botanic Gardens. It's safe, efficient and English-speaking, which makes it the easiest introduction to Asia.",
+    "It suits families, food lovers and anyone on a stopover between the US and Southeast Asia or Australia. It's also one of the region's main cruise ports, and it pairs well with Bali, Thailand, Vietnam and the Maldives."
+  ],
+  "tips": [
+    "Eat at the hawker centers with a local food guide; Maxwell, Lau Pa Sat and Tiong Bahru Market are good places to start.",
+    "Visit Gardens by the Bay's Cloud Forest and Flower Dome in the late afternoon, then stay for the evening light show at the Supertree Grove.",
+    "Arrive or leave with time to spare at Changi for Jewel and its indoor waterfall, the Rain Vortex, which is open to the public before security."
+  ],
+  "glance": [
+    [
+      "Country",
+      "Singapore"
+    ],
+    [
+      "Main areas",
+      "Marina Bay, the Civic District, Orchard"
+    ],
+    [
+      "Airport",
+      "Singapore Changi (SIN)"
+    ],
+    [
+      "From the US",
+      "Nonstop from New York, Newark, Los Angeles, San Francisco and Seattle"
+    ],
+    [
+      "Best for",
+      "Food, stopovers, families"
+    ],
+    [
+      "Ideal stay",
+      "3–4 nights"
+    ],
+    [
+      "Pair with",
+      "Bali, Thailand, Vietnam, the Maldives"
+    ]
+  ],
+  "regions": [
+    {
+      "name": "Marina Bay",
+      "text": "The modern waterfront, with the Marina Bay Sands towers and their rooftop SkyPark, the lotus-shaped ArtScience Museum and the Merlion. The evening walk around the bay is the best skyline view in the city.",
+      "photo": "photo-1496939376851-89342e90adcd"
+    },
+    {
+      "name": "Gardens by the Bay",
+      "text": "Giant Supertrees, an elevated walkway and two cooled conservatories: the Flower Dome and the Cloud Forest, with its indoor mountain and waterfall. Free outdoor gardens surround them.",
+      "photo": "photo-1605425183435-25b7e99104a4"
+    },
+    {
+      "name": "The Civic District",
+      "text": "The colonial core around the Padang, with Raffles Hotel, the National Gallery in the former City Hall and Supreme Court, Fort Canning Park and the restaurants of the Singapore River quays.",
+      "photo": "photo-1514192858121-201a7ab1c06e"
+    },
+    {
+      "name": "Chinatown & Tiong Bahru",
+      "text": "Shophouse streets, temples, the Buddha Tooth Relic Temple and some of the city's best hawker food. Nearby Tiong Bahru is a 1930s neighborhood with cafés and bakeries.",
+      "photo": "photo-1536163713675-42cf53cbd4f5"
+    },
+    {
+      "name": "Little India & Kampong Glam",
+      "text": "Colorful streets of spice shops, flower garland stalls and temples in Little India; the golden-domed Sultan Mosque, Arab Street and Haji Lane's boutiques in Kampong Glam.",
+      "photo": "photo-1508141052667-829251113b81"
+    },
+    {
+      "name": "Botanic Gardens & Dempsey",
+      "text": "The Singapore Botanic Gardens, a UNESCO site, include the National Orchid Garden and a patch of original rainforest. Dempsey Hill nearby is a leafy spot for long lunches.",
+      "photo": "photo-1578208068020-4188dadc767c"
+    }
+  ],
+  "when_intro": "Singapore is hot and humid all year, with short tropical downpours in every season. Timing is more about festivals and cruise schedules than weather.",
+  "seasons": [
+    {
+      "months": "Feb – Apr",
+      "title": "Driest & sunniest",
+      "text": "Usually the sunniest months. Chinese New Year, in late January or February, lights up Chinatown."
+    },
+    {
+      "months": "May – Sep",
+      "title": "Festival season",
+      "text": "Hot, with occasional afternoon storms. National Day on August 9 brings a parade and fireworks over Marina Bay."
+    },
+    {
+      "months": "Oct – Nov",
+      "title": "Lights & racing",
+      "text": "The Formula 1 night race in the fall and Deepavali in Little India. Hotels fill quickly around race weekend."
+    },
+    {
+      "months": "Dec – Jan",
+      "title": "Wettest months",
+      "text": "The northeast monsoon brings the most rain, usually in heavy bursts. Christmas lights on Orchard Road and the cruise season are in full swing."
+    }
+  ],
+  "itineraries": [
+    {
+      "nights": "3 nights",
+      "title": "Singapore stopover",
+      "photo": "photo-1542114740389-9b46fb1e5be7",
+      "days": [
+        [
+          "Day 1",
+          "Arrive, Marina Bay walk and the Supertree light show"
+        ],
+        [
+          "Day 2",
+          "Civic District, Chinatown and a hawker food tour"
+        ],
+        [
+          "Day 3",
+          "Botanic Gardens, then Little India and Kampong Glam"
+        ],
+        [
+          "",
+          "Option: a morning at Jewel before your flight"
+        ]
+      ],
+      "points": [
+        [
+          1.2834,
+          103.8607,
+          "Marina Bay Sands"
+        ],
+        [
+          1.2816,
+          103.8636,
+          "Gardens by the Bay"
+        ],
+        [
+          1.2948,
+          103.8545,
+          "Raffles Hotel"
+        ],
+        [
+          1.283,
+          103.844,
+          "Chinatown"
+        ],
+        [
+          1.3138,
+          103.8159,
+          "Botanic Gardens"
+        ]
+      ]
+    },
+    {
+      "nights": "8 nights",
+      "title": "Singapore & Bali",
+      "photo": "photo-1765886177901-dc0660c078b7",
+      "days": [
+        [
+          "Nights 1–3",
+          "Singapore: gardens, food and the colonial core"
+        ],
+        [
+          "Nights 4–8",
+          "Fly to Bali (under 3 hours): Ubud's rice terraces, then the coast"
+        ],
+        [
+          "",
+          "Option: the Maldives or Phuket instead of Bali"
+        ]
+      ],
+      "points": [
+        [
+          1.2903,
+          103.852,
+          "Singapore"
+        ],
+        [
+          -8.5069,
+          115.2625,
+          "Ubud"
+        ],
+        [
+          -8.8,
+          115.23,
+          "Bali coast"
+        ]
+      ]
+    },
+    {
+      "nights": "10–14 nights",
+      "title": "Singapore & a Southeast Asia cruise",
+      "photo": "photo-1775306963755-8897be3967bb",
+      "days": [
+        [
+          "Nights 1–3",
+          "Singapore before the cruise"
+        ],
+        [
+          "Nights 4–13",
+          "A cruise from Singapore to Thailand, Vietnam or Bali"
+        ],
+        [
+          "",
+          "Option: end in Hong Kong or Bangkok with a final hotel stay"
+        ]
+      ],
+      "points": [
+        [
+          1.2903,
+          103.852,
+          "Singapore"
+        ],
+        [
+          7.8804,
+          98.3923,
+          "Phuket"
+        ],
+        [
+          13.7563,
+          100.5018,
+          "Bangkok"
+        ],
+        [
+          10.7769,
+          106.7009,
+          "Ho Chi Minh City"
+        ]
+      ]
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Raffles Singapore",
+      "text": "The 1887 colonial landmark, with all-suite rooms, the Long Bar and the Tiffin Room in the Civic District."
+    },
+    {
+      "name": "Capella Singapore",
+      "text": "Colonial buildings and contemporary villas in rainforest on Sentosa, a calm resort minutes from downtown."
+    },
+    {
+      "name": "The Ritz-Carlton, Millenia Singapore",
+      "text": "Big rooms with harbor-view bathtubs overlooking Marina Bay, and an important art collection."
+    }
+  ],
+  "ports": [
+    "Singapore"
+  ],
+  "cruise_intro": "Singapore is Southeast Asia's main cruise hub, with sailings to Thailand, Malaysia, Vietnam, Indonesia and beyond, and a great place for a pre- or post-cruise stay.",
+  "faq": [
+    [
+      "When is the best time to visit Singapore?",
+      "Any time: it's hot and humid year-round. February to April tends to be the sunniest, while December and January are the wettest; festivals like Chinese New Year and the Formula 1 race are worth planning around."
+    ],
+    [
+      "How do I get to Singapore from the US?",
+      "Singapore Airlines flies nonstop from New York, Newark, Los Angeles, San Francisco and Seattle, among the longest flights in the world. Changi Airport is about 20 minutes from Marina Bay by car."
+    ],
+    [
+      "Can I combine Singapore with other destinations?",
+      "Yes. It's an ideal stopover on the way to Bali, Thailand, Vietnam, the Maldives or Australia, and it's a major port for Southeast Asia cruises."
+    ]
+  ],
+  "photo_credits": [
+    "huchenme",
+    "mikeenerio",
+    "theisaacmatthew",
+    "bady",
+    "aj_photo",
+    "yukato",
+    "samandtom",
+    "zhuzhutrain",
+    "caipod",
+    "jayjayli"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "rajasthan",
+  "name": "Rajasthan & the Golden Triangle",
+  "short": "Rajasthan",
+  "eyebrow": "India",
+  "country": "India",
+  "region": "Asia & Pacific",
+  "map": {"countries": ["India"], "lat": 26.9124, "lng": 75.7873},
+  "title": "Rajasthan & Golden Triangle Guide: When to Go, Itineraries | Traviso",
+  "meta_description": "Plan a trip to Rajasthan and India's Golden Triangle: Delhi, the Taj Mahal, Jaipur, Udaipur, Jodhpur and tiger safaris, when to go and the best palace hotels.",
+  "og_description": "The Taj Mahal, hilltop forts, lake palaces and tigers in India's most storied region.",
+  "ld_description": "Rajasthan is a state in northwest India known for the palaces and forts of Jaipur, Jodhpur, Udaipur and Jaisalmer, and is often combined with Delhi and Agra on the Golden Triangle route.",
+  "attractions": ["Taj Mahal", "Amber Fort", "City Palace, Udaipur", "Mehrangarh Fort", "Ranthambore National Park"],
+  "hero": "photo-1587135941948-670b381f08ce",
+  "lede": "The Taj Mahal at sunrise, the pink city of Jaipur, the blue city below Mehrangarh Fort and palace hotels on Lake Pichola: the India of the maharajas.",
+  "about": [
+    "The Golden Triangle links Delhi, Agra and Jaipur, India's most visited route, and Rajasthan beyond it is the land of the Rajput kings: hilltop forts, palaces and desert towns, many of them now some of the world's finest hotels. A classic trip adds Udaipur's lakes, Jodhpur's Mehrangarh Fort and the golden sandstone of Jaisalmer, with a tiger safari in Ranthambore. Distances are long but rewarding, with a private car and guide, the Gatimaan Express from Delhi to Agra and short flights doing the work.",
+    "It suits first-time visitors to India, couples, families and multigenerational groups who want culture with comfort. It pairs well with Varanasi, Kerala's backwaters or a beach finale in the Maldives or Sri Lanka."
+  ],
+  "tips": [
+    "See the Taj Mahal at sunrise, and remember it's closed on Fridays.",
+    "Arrive at Amber Fort as it opens to beat the tour groups, and go up by jeep rather than elephant.",
+    "Book Ranthambore safaris well in advance, as permits for the best zones sell out, and note the core zones close for the July–September monsoon."
+  ],
+  "glance": [
+    ["Country", "India"],
+    ["Gateway", "Delhi (DEL)"],
+    ["From the US", "Nonstop to Delhi from several US cities"],
+    ["Delhi to Agra", "About 2 hours by express train"],
+    ["Best for", "Palaces, culture, first trips to India"],
+    ["Ideal stay", "10–14 nights"],
+    ["Pair with", "Varanasi, Kerala, the Maldives"]
+  ],
+  "regions": [
+    {"name": "Delhi", "text": "Old Delhi's Jama Masjid and Chandni Chowk bazaar, the Mughal tomb of Humayun and the wide boulevards of Lutyens' New Delhi. A good place to start with a day or two to adjust.", "photo": "photo-1609670289875-590e8ec05c88"},
+    {"name": "Agra", "text": "Home to the Taj Mahal and the red sandstone Agra Fort. Fatehpur Sikri, the abandoned Mughal capital, is on the road to Jaipur.", "photo": "photo-1564507592333-c60657eea523"},
+    {"name": "Jaipur", "text": "The pink city: the honeycomb facade of the Hawa Mahal, the City Palace, the Jantar Mantar observatory and Amber Fort on the hills outside town. A center for gems, textiles and block printing.", "photo": "photo-1524230507669-5ff97982bb5e"},
+    {"name": "Ranthambore", "text": "One of the best parks in India for wild tigers, set around the ruins of a 10th-century fort. About three hours from Jaipur, it works well as a two-night stop.", "photo": "photo-1597085097507-9549c0b3049b"},
+    {"name": "Jodhpur & Jaisalmer", "text": "Jodhpur's blue old town lies beneath the immense Mehrangarh Fort. Further west, Jaisalmer's golden fort is still lived in, and the Thar Desert begins at its edge.", "photo": "photo-1787073898357-8f01e4264d29"},
+    {"name": "Udaipur", "text": "The city of lakes: the City Palace above Lake Pichola, the white marble Lake Palace on its island and boat rides at sunset. The Jain temples of Ranakpur are on the road from Jodhpur.", "photo": "photo-1589901164570-f9de6556e1c1"}
+  ],
+  "when_intro": "October to March is the season for Rajasthan, with warm, sunny days. From April the heat builds fast, and the summer monsoon follows.",
+  "seasons": [
+    {"months": "Oct – Nov", "title": "Festival season", "text": "Warm days after the monsoon, Diwali's lights and the Pushkar Camel Fair. A favorite time to travel."},
+    {"months": "Dec – Feb", "title": "Peak season", "text": "Sunny, pleasant days and cool nights. Winter fog can delay early flights in Delhi; the Jaipur Literature Festival is in late January."},
+    {"months": "Mar", "title": "Holi & spring", "text": "Holi, the festival of colors, and good wildlife viewing as the parks dry out. Days are getting hot."},
+    {"months": "Apr – Jun", "title": "Hot season", "text": "Very hot, often over 100°F. Tigers gather at waterholes, but this is only for the heat-tolerant."},
+    {"months": "Jul – Sep", "title": "Monsoon", "text": "Green landscapes and full lakes in Udaipur, but humid, with the tiger parks' core zones closed."}
+  ],
+  "itineraries": [
+    {"nights": "7 nights", "title": "The Golden Triangle", "photo": "photo-1599661046289-e31897846e41",
+     "days": [["Nights 1–2", "Delhi: Old Delhi by rickshaw, Humayun's Tomb"], ["Nights 3–4", "Express train to Agra: the Taj Mahal at sunrise, Agra Fort"], ["Day 5", "Drive to Jaipur via Fatehpur Sikri"], ["Nights 5–7", "Jaipur: Amber Fort, the City Palace and the bazaars"]],
+     "points": [[28.6139, 77.2090, "Delhi"], [27.1751, 78.0421, "Agra"], [27.0945, 77.6679, "Fatehpur Sikri"], [26.9124, 75.7873, "Jaipur"]]},
+    {"nights": "12 nights", "title": "Golden Triangle, tigers & Udaipur", "photo": "photo-1633702738734-443da2c18f3c",
+     "days": [["Nights 1–4", "Delhi and Agra"], ["Nights 5–6", "Ranthambore for tiger safaris"], ["Nights 7–9", "Jaipur"], ["Nights 10–12", "Fly to Udaipur: the City Palace and Lake Pichola"]],
+     "points": [[28.6139, 77.2090, "Delhi"], [27.1751, 78.0421, "Agra"], [26.0173, 76.5026, "Ranthambore"], [26.9124, 75.7873, "Jaipur"], [24.5854, 73.7125, "Udaipur"]]},
+    {"nights": "14–16 nights", "title": "Grand Rajasthan", "photo": "photo-1759498059971-2f08746a2197",
+     "days": [["Nights 1–4", "Delhi and Agra"], ["Nights 5–7", "Jaipur"], ["Nights 8–9", "Jodhpur and Mehrangarh Fort"], ["Nights 10–11", "Jaisalmer and a desert camp"], ["Nights 12–14", "Udaipur, via the Ranakpur temples"]],
+     "points": [[28.6139, 77.2090, "Delhi"], [27.1751, 78.0421, "Agra"], [26.9124, 75.7873, "Jaipur"], [26.2389, 73.0243, "Jodhpur"], [26.9157, 70.9083, "Jaisalmer"], [24.5854, 73.7125, "Udaipur"]]}
+  ],
+  "hotels": [
+    {"name": "The Oberoi Amarvilas, Agra", "text": "Every room looks out at the Taj Mahal, just a short walk away, across terraced gardens and pools."},
+    {"name": "Rambagh Palace, Jaipur", "text": "The former residence of the Maharaja of Jaipur, with peacocks on the lawns and a classic palace bar."},
+    {"name": "Taj Lake Palace, Udaipur", "text": "An 18th-century white marble palace that seems to float on Lake Pichola, reached only by boat."}
+  ],
+  "ports": [],
+  "faq": [
+    ["When is the best time to visit Rajasthan?", "October to March, when days are warm and sunny. October and November bring Diwali and the Pushkar Camel Fair, December to February is peak season with cool nights, and March has Holi."],
+    ["How do I get to Rajasthan from the US?", "Fly nonstop to Delhi from several US cities, then travel by private car, the express train to Agra and short flights to Udaipur or Jodhpur."],
+    ["Can I combine the Golden Triangle with other parts of India?", "Yes. Varanasi on the Ganges, the backwaters and beaches of Kerala and a tiger safari in Ranthambore are all popular additions, and the Maldives make an easy beach finish."]
+  ],
+  "photo_credits": ["insolitus", "livein_megapixel", "jovynchamb", "anniespratt", "yashgupta13", "gautam_prajapattt_", "pranavpanchal", "meric", "subhashis", "jacmar"]
+}

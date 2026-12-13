@@ -1,0 +1,64 @@
+{
+  "slug": "western-ranches",
+  "name": "Luxury Ranches of the American West",
+  "short": "Western ranches",
+  "eyebrow": "Montana, Wyoming, Colorado & Texas",
+  "country": "United States",
+  "region": "The Americas",
+  "map": {"countries": ["United States of America"], "lat": 43.5, "lng": -108.5},
+  "title": "Luxury Ranches of the American West: Where to Go & When | Traviso",
+  "meta_description": "Plan a luxury guest ranch stay in Montana, Wyoming, Colorado or Texas: horseback riding, fly fishing and all-inclusive ranches, the best seasons and itineraries.",
+  "og_description": "All-inclusive luxury ranches in Montana, Wyoming, Colorado and Texas.",
+  "ld_description": "Luxury guest ranches across Montana, Wyoming, Colorado and Texas offer all-inclusive stays with horseback riding, fly fishing and outdoor adventures.",
+  "attractions": ["Horseback riding", "Fly fishing", "Yellowstone National Park", "Grand Teton National Park", "Texas Hill Country"],
+  "hero": "photo-1615217561109-89988d9f4cf6",
+  "lede": "Horseback rides across open valleys, fly fishing on blue-ribbon rivers and cabin suites with chef-driven dinners, on the West's finest ranches.",
+  "about": [
+    "The luxury guest ranch is the West's answer to the safari lodge: a large private landscape, a full program of activities and almost everything included. The best are in Montana's river valleys, the high country of Wyoming and Colorado, and the ranchlands of Texas, ranging from tens of thousands of acres with their own spas and wine cellars to intimate lodges for a few dozen guests. Days revolve around riding, fly fishing, shooting sports, hiking and evenings by the fire.",
+    "Ranches suit families above all, with kids' programs and activities for every age, as well as couples, multigenerational groups and full-property buyouts for celebrations. They pair naturally with Yellowstone, Grand Teton or Glacier national parks."
+  ],
+  "tips": [
+    "Match the ranch to the group: a big all-inclusive with kids' programs for families, an intimate Relais & Châteaux ranch for couples, and a buyout for milestone gatherings.",
+    "Book summer stays for school holidays nine to twelve months ahead; the most popular cabins and family suites sell out first.",
+    "Consider the adults-focused weeks many ranches run in September, when the crowds thin, the aspens turn and the elk are bugling."
+  ],
+  "glance": [["Country", "United States"], ["Key states", "Montana, Wyoming, Colorado, Texas"], ["Airports", "Missoula, Jackson, Denver, San Antonio"], ["Typical transfer", "1–3 hours from the airport"], ["Best for", "Families, couples, groups"], ["Ideal stay", "4–7 nights"], ["Pair with", "Yellowstone, Grand Teton, Glacier"]],
+  "regions": [
+    {"name": "Southwest Montana", "text": "Big, open valleys and mountain ranges around Philipsburg, home to The Ranch at Rock Creek, a Relais & Châteaux ranch with a full program of riding, fishing and winter sports.", "photo": "photo-1651515477328-2db00fb3f264"},
+    {"name": "Western Montana's river valleys", "text": "The Blackfoot River country of The Resort at Paws Up and the Bitterroot Valley's Triple Creek Ranch, both within reach of Missoula, for fly fishing, rafting and riding.", "photo": "photo-1672941375895-7d6c67f87091"},
+    {"name": "Wyoming's Snowy Range", "text": "Brush Creek Ranch near Saratoga covers tens of thousands of acres of high-country ranchland, with its own spa, brewery and sporting club.", "photo": "photo-1705869339731-6c4ebb919e4e"},
+    {"name": "Jackson Hole & northwest Wyoming", "text": "Guest ranches under the Tetons and on the road toward Cody, combining classic dude-ranch riding with easy access to Grand Teton and Yellowstone.", "photo": "photo-1583160218608-c1e3f8bdb552"},
+    {"name": "The Colorado Rockies", "text": "C Lazy U and Devil's Thumb Ranch near Granby for families, and Dunton Hot Springs, a restored ghost town in the San Juan Mountains, for couples.", "photo": "photo-1701601766841-89adcbbd0f6b"},
+    {"name": "Texas Hill Country & West Texas", "text": "Rolling ranchland, spring wildflowers and big skies, with ranch resorts such as JL Bar Ranch near Sonora and Cibolo Creek Ranch near Marfa. Best in the cooler months.", "photo": "photo-1682458855022-b71fa850a085"}
+  ],
+  "when_intro": "Summer is the classic ranch season in the mountain states, fall is quieter and especially beautiful, and Texas shines from fall through spring.",
+  "seasons": [
+    {"months": "Jun – Aug", "title": "Peak ranch season", "text": "Long days of riding, fishing and rafting, kids' programs in full swing and national parks fully open. Book well ahead."},
+    {"months": "Sep – Oct", "title": "Fall in the Rockies", "text": "Golden aspens, the elk rut and excellent fly fishing. Many ranches run adults-only or couples-focused weeks."},
+    {"months": "Nov – Mar", "title": "Winter ranch", "text": "Snowshoeing, cross-country skiing and sleigh rides at the ranches that stay open, and mild, sunny days in Texas."},
+    {"months": "Apr – May", "title": "Spring", "text": "Bluebonnets and wildflowers in Texas, while many mountain ranches are closed or just reopening for the season."}
+  ],
+  "itineraries": [
+    {"nights": "4 nights", "title": "A Montana ranch escape", "photo": "photo-1644368889160-5d8eadd0e1ef",
+     "days": [["Day 1", "Fly into Missoula, private transfer to the ranch"], ["Day 2", "Morning trail ride, afternoon fly-fishing lesson"], ["Day 3", "Clay shooting, ATV tour or a guided hike, dinner by the fire"], ["Day 4", "Spa time and a last ride before flying home"]],
+     "points": [[46.8721, -113.9940, "Missoula"], [46.3324, -113.2948, "Philipsburg"]]},
+    {"nights": "7 nights", "title": "Yellowstone & a Montana ranch", "photo": "photo-1624125276915-39e2afd37438",
+     "days": [["Day 1", "Fly into Bozeman"], ["Nights 1–3", "Yellowstone: geysers, canyon and wildlife with a private guide"], ["Nights 4–7", "Drive to southwest Montana for four nights at a luxury ranch"]],
+     "points": [[45.6770, -111.0429, "Bozeman"], [44.4605, -110.8281, "Old Faithful"], [46.3324, -113.2948, "Philipsburg"]]},
+    {"nights": "10 nights", "title": "Tetons & Wyoming high country", "photo": "photo-1705849441027-e366643921b3",
+     "days": [["Nights 1–4", "Jackson Hole: Grand Teton, Yellowstone day trip, Snake River float"], ["Nights 5–10", "Brush Creek Ranch in Saratoga: riding, fishing, spa and sporting clays"], ["", "Fly home from Denver or by private charter"]],
+     "points": [[43.4799, -110.7624, "Jackson"], [43.7509, -110.7225, "Grand Teton"], [41.4547, -106.8064, "Saratoga"], [39.7392, -104.9903, "Denver"]]}
+  ],
+  "hotels": [
+    {"name": "The Ranch at Rock Creek", "text": "A Relais & Châteaux guest ranch in southwest Montana with log homes, canvas cabins and one of the West's most complete activity programs."},
+    {"name": "The Lodge & Spa at Brush Creek Ranch", "text": "An all-inclusive Wyoming ranch on a vast private landscape, with a full spa, sporting club and farm-to-table dining."},
+    {"name": "The Resort at Paws Up", "text": "A huge Montana ranch along the Blackfoot River, known for luxury glamping tents, family programs and river adventures."}
+  ],
+  "ports": [],
+  "faq": [
+    ["When is the best time to visit a luxury ranch?", "June to September in Montana, Wyoming and Colorado, with September especially good for couples. Texas ranches are best from October to May, when the heat eases."],
+    ["Are luxury ranches all-inclusive?", "Most top ranches include lodging, meals and many activities such as riding, fishing and hiking. Spa treatments, premium wines and some guided excursions are often extra, and Ryan confirms what is included for each ranch."],
+    ["Are ranch vacations good for families?", "Yes. Many ranches have children's programs, riding lessons by age and family cabins, while parents enjoy the spa, fishing and dinners. Some also run adults-only weeks in the fall."]
+  ],
+  "photo_credits": ["rogerne78", "barsuklis", "tvannoy", "carolhighsmith", "leslie_outofdoors", "tylerdelgado", "txprphan85", "hannielindahl", "house_42"]
+}

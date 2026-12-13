@@ -1,0 +1,64 @@
+{
+  "slug": "cotswolds",
+  "name": "The Cotswolds & English Countryside",
+  "short": "the Cotswolds",
+  "eyebrow": "England",
+  "country": "United Kingdom",
+  "region": "Europe",
+  "map": {"countries": ["United Kingdom"], "lat": 51.9301, "lng": -1.7230},
+  "title": "Cotswolds Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan a Cotswolds trip: honey-stone villages, country-house hotels, Bath, Oxford and Blenheim Palace, the best months to go and sample itineraries from London.",
+  "og_description": "Honey-stone villages, country-house hotels and English gardens, about two hours from London.",
+  "ld_description": "The Cotswolds is a protected landscape of rolling hills and honey-colored stone villages in south-central England, between Oxford, Bath and Stratford-upon-Avon.",
+  "attractions": ["Bibury and Arlington Row", "Chipping Campden", "Castle Combe", "Blenheim Palace", "Bath"],
+  "hero": "photo-1760299477470-a93208e294f2",
+  "lede": "Honey-stone villages, sheep-dotted hills, village pubs and some of England's finest country-house hotels, about two hours from London.",
+  "about": [
+    "The Cotswolds is a designated National Landscape of rolling limestone hills spread across Gloucestershire, Oxfordshire, Wiltshire and Worcestershire. Its villages were built on the medieval wool trade, which is why tiny places like Chipping Campden and Northleach have such grand churches and market halls. Today it is England's classic countryside escape: long walks between villages, garden visits, antiques, pubs with fires and very good country-house hotels.",
+    "It suits couples, multigenerational families and anyone who has already done London and wants a slower England. It pairs naturally with a few nights in London, the Georgian city of Bath, Oxford and Blenheim Palace, or Stratford-upon-Avon for Shakespeare."
+  ],
+  "tips": [
+    "Visit Bibury, Bourton-on-the-Water and Castle Combe early in the morning or late in the afternoon, when the day-trip coaches have gone.",
+    "Walk the short field path between Lower and Upper Slaughter, then continue to Stow-on-the-Wold for lunch.",
+    "Hire a private driver for touring days: lanes are narrow, parking is tight, and it lets you enjoy a long pub lunch."
+  ],
+  "glance": [["Country", "England, United Kingdom"], ["Main towns", "Stow-on-the-Wold, Burford, Chipping Campden"], ["Airport", "London Heathrow (LHR)"], ["From London", "About 2 hours by car; Kingham station is about 90 minutes by train"], ["Best for", "Couples, families, walkers & garden lovers"], ["Ideal stay", "3–5 nights"], ["Pair with", "London, Bath, Oxford, Scotland"]],
+  "regions": [
+    {"name": "Chipping Campden & Broadway", "text": "The northern Cotswolds, with Chipping Campden's curving high street and 17th-century Market Hall, and Broadway's wide village green below Broadway Tower. The Cotswold Way walking trail starts in Chipping Campden.", "photo": "photo-1601128990772-f9a7534383c8"},
+    {"name": "Stow & the Slaughters", "text": "Stow-on-the-Wold, the highest market town, is full of antiques shops and old coaching inns. Nearby, Lower and Upper Slaughter sit on the little River Eye, linked by an easy field walk.", "photo": "photo-1583070643481-901bcefa966f"},
+    {"name": "Bibury, Burford & the Coln Valley", "text": "Bibury's Arlington Row of weavers' cottages is one of the most photographed streets in England. Burford's steep high street runs down to the River Windrush and makes a good base for the southern villages.", "photo": "photo-1568144510602-c4082cb85d43"},
+    {"name": "Castle Combe & the southern Cotswolds", "text": "Castle Combe is a single, unchanged street of stone cottages around a market cross, often used as a film set. The quieter southern hills also hold Tetbury, Malmesbury and the gardens at Highgrove.", "photo": "photo-1725795019251-5a54bdbb529b"},
+    {"name": "Bath", "text": "A UNESCO-listed Georgian city at the southern edge of the Cotswolds, with the Roman Baths, the Royal Crescent, Bath Abbey and Pulteney Bridge. Thermae Bath Spa has a rooftop pool fed by the natural hot springs.", "photo": "photo-1590739605350-da23691f9634"},
+    {"name": "Oxford & Blenheim Palace", "text": "Oxford's colleges, the Bodleian Library and the Radcliffe Camera sit an hour from London on the eastern edge of the hills. Blenheim Palace in Woodstock, Churchill's birthplace and a UNESCO site, has parkland by Capability Brown.", "photo": "photo-1655467029458-52a6f9f5c1b6"}
+  ],
+  "when_intro": "The Cotswolds is a year-round escape. Late spring through early autumn has the longest days and the gardens at their best; winter is quiet, with roaring fires and Christmas markets.",
+  "seasons": [
+    {"months": "Apr – May", "title": "Spring blossom", "text": "Lambs in the fields, bluebell woods and gardens coming into flower, with fewer visitors than summer."},
+    {"months": "Jun – Aug", "title": "Long summer days", "text": "Light until about 10 pm, garden visits, outdoor theater and village fêtes. The busiest months, so book hotels early."},
+    {"months": "Sep – Oct", "title": "Golden autumn", "text": "Mellow light on the stone, autumn color in the beech woods and good walking weather."},
+    {"months": "Nov – Mar", "title": "Cozy season", "text": "Short days, pub fires and Christmas markets in Bath and the market towns. Some gardens close, but hotels are at their most atmospheric."}
+  ],
+  "itineraries": [
+    {"nights": "4 nights", "title": "Cotswolds essentials", "photo": "photo-1670620800615-4225fe6ecb75",
+     "days": [["Day 1", "Drive from London (about 2 hours), afternoon in Burford"], ["Day 2", "Bibury, the Coln Valley and a long pub lunch"], ["Day 3", "Stow-on-the-Wold, the walk between the Slaughters, Bourton-on-the-Water"], ["Day 4", "Chipping Campden, Broadway and Broadway Tower"], ["", "Option: a morning at Blenheim Palace on the way back to London"]],
+     "points": [[51.8094, -1.6357, "Burford"], [51.7585, -1.8340, "Bibury"], [51.9301, -1.7230, "Stow-on-the-Wold"], [51.9033, -1.7678, "Lower Slaughter"], [52.0507, -1.7802, "Chipping Campden"], [52.0366, -1.8616, "Broadway"]]},
+    {"nights": "7 nights", "title": "London & the Cotswolds", "photo": "photo-1784383949035-843adf0e15f2",
+     "days": [["Nights 1–3", "London: museums, theater and a tailored day of shopping"], ["Nights 4–7", "The Cotswolds, via Oxford and Blenheim Palace on the drive west"], ["", "Option: swap a London night for a night at Le Manoir near Oxford"]],
+     "points": [[51.5074, -0.1278, "London"], [51.7520, -1.2577, "Oxford"], [51.8414, -1.3611, "Blenheim Palace"], [51.9301, -1.7230, "Stow-on-the-Wold"]]},
+    {"nights": "10 nights", "title": "English countryside grand tour", "photo": "photo-1761344136208-d3060e1574f2",
+     "days": [["Nights 1–2", "Oxford and Blenheim Palace"], ["Nights 3–6", "The northern and central Cotswolds"], ["Nights 7–8", "Castle Combe and the southern Cotswolds"], ["Nights 9–10", "Bath, then back to London by train (about 90 minutes)"]],
+     "points": [[51.7520, -1.2577, "Oxford"], [51.8414, -1.3611, "Blenheim Palace"], [52.0507, -1.7802, "Chipping Campden"], [51.4936, -2.2295, "Castle Combe"], [51.3811, -2.3590, "Bath"]]}
+  ],
+  "hotels": [
+    {"name": "Le Manoir aux Quat'Saisons, A Belmond Hotel", "text": "Raymond Blanc's manor house near Oxford, with two-Michelin-star cooking, a cookery school and celebrated kitchen gardens."},
+    {"name": "Lucknam Park Hotel & Spa", "text": "A Palladian mansion reached by a mile-long avenue of trees near Castle Combe and Bath, with an equestrian center and a full spa."},
+    {"name": "The Lygon Arms", "text": "A historic coaching inn on Broadway's high street, with centuries of history, a spa and easy walks into the northern Cotswolds."}
+  ],
+  "ports": [],
+  "faq": [
+    ["When is the best time to visit the Cotswolds?", "May, June and September are ideal: gardens in bloom, long days and good walking weather. July and August are lovely but busiest, while November to March is quiet and cozy, with Christmas markets in December."],
+    ["How do I get to the Cotswolds from the US?", "Fly into London Heathrow, then it is about two hours by car to the heart of the Cotswolds. Trains from London Paddington reach Kingham, Moreton-in-Marsh and Charlbury in about 90 minutes, and a driver can meet you there."],
+    ["Can I combine the Cotswolds with London or Bath?", "Yes. Most clients spend a few nights in London first, then drive west via Oxford and Blenheim Palace. Bath sits at the southern edge of the Cotswolds and makes a natural final stop, with fast trains back to London."]
+  ],
+  "photo_credits": ["mhfphotographygb", "hungrybecky", "sgodfrey", "_twistedplot", "humansmadethis", "volleydesign", "einarr05", "george_ciobra"]
+}

@@ -1,0 +1,301 @@
+{
+ "slug": "rome",
+ "name": "Rome",
+ "short": "Rome",
+ "eyebrow": "Italy",
+ "country": "Italy",
+ "region": "Europe",
+ "map": {
+  "countries": [
+   "Italy"
+  ],
+  "lat": 41.9028,
+  "lng": 12.4964
+ },
+ "title": "Rome Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+ "meta_description": "Plan a Rome trip: the Colosseum and Forum, the Vatican, the Pantheon, Trastevere and Villa Borghese, with the best months, neighborhoods, itineraries and top hotels.",
+ "og_description": "Ancient ruins, Renaissance masterpieces and long Roman dinners.",
+ "ld_description": "Rome is the capital of Italy, known for ancient sites such as the Colosseum, Roman Forum and Pantheon, Vatican City with St. Peter's Basilica and the Sistine Chapel, and its piazzas, fountains and food.",
+ "attractions": [
+  "Colosseum",
+  "Vatican Museums & Sistine Chapel",
+  "Pantheon",
+  "Trevi Fountain",
+  "Galleria Borghese"
+ ],
+ "hero": "photo-1529260830199-42c24126f198",
+ "lede": "Two thousand years of history around every corner, from the Colosseum to the Sistine Chapel, with piazzas, fountains and long dinners in between.",
+ "about": [
+  "Rome is Italy's capital and one of the world's great cities to walk: the Colosseum, the Roman Forum and the Pantheon stand among Renaissance palaces and baroque piazzas, and Vatican City, with St. Peter's Basilica and the Sistine Chapel, sits across the Tiber. The historic center is compact, so the right hotel puts most sights within a walk or a short ride, and neighborhoods like Monti and Trastevere are full of trattorias and wine bars.",
+  "It suits first-time Italy travelers, families, couples and art and history lovers, and it is a natural start or finish for an Italy trip. Rome pairs easily with Florence and Tuscany, the Amalfi Coast and Naples, or a Mediterranean cruise from Civitavecchia."
+ ],
+ "tips": [
+  "Book a private early-entry tour of the Vatican Museums and Sistine Chapel to see them before the main crowds arrive.",
+  "Reserve the Galleria Borghese well ahead; entry is by timed reservation only, and its Bernini sculptures are among the city's highlights.",
+  "Choose a hotel near the Spanish Steps, Piazza Navona or Campo de' Fiori so you can walk to dinner and return at night without a car."
+ ],
+ "glance": [
+  [
+   "Country",
+   "Italy"
+  ],
+  [
+   "Main areas",
+   "Centro Storico, Monti, Trastevere"
+  ],
+  [
+   "Airport",
+   "Rome Fiumicino (FCO)"
+  ],
+  [
+   "From the airport",
+   "About 45 minutes by car"
+  ],
+  [
+   "Best for",
+   "First-time Italy, history, food"
+  ],
+  [
+   "Ideal stay",
+   "3–5 nights"
+  ],
+  [
+   "Pair with",
+   "Florence, Amalfi Coast, Tuscany"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Ancient Rome",
+   "text": "The Colosseum, the Roman Forum and the Palatine Hill form one archaeological area at the city's heart. Go with a guide, ideally with access to the arena floor or the underground levels.",
+   "photo": "photo-1552832230-c0197dd311b5"
+  },
+  {
+   "name": "The Centro Storico",
+   "text": "The historic center around the Pantheon, Piazza Navona and Campo de' Fiori, a maze of lanes, churches and cafes. Many of the best boutique hotels and restaurants are here.",
+   "photo": "photo-1548585742-1df49e753a83"
+  },
+  {
+   "name": "The Spanish Steps & Trevi",
+   "text": "The elegant Tridente district runs from Piazza del Popolo to the Spanish Steps, with Via Condotti's designer shopping. The Trevi Fountain is a short walk away, best seen early in the morning or late at night.",
+   "photo": "photo-1529154036614-a60975f5c760"
+  },
+  {
+   "name": "The Vatican & Prati",
+   "text": "St. Peter's Basilica, the Vatican Museums and the Sistine Chapel, plus Castel Sant'Angelo by the Tiber. Neighboring Prati is a calmer residential district with good food shops.",
+   "photo": "photo-1531572753322-ad063cecc140"
+  },
+  {
+   "name": "Trastevere",
+   "text": "Across the river, Trastevere's ivy-covered lanes and piazzas fill with diners each evening. Santa Maria in Trastevere's mosaics and the view from the Janiculum Hill are nearby.",
+   "photo": "photo-1569230516306-5a8cb5586399"
+  },
+  {
+   "name": "Villa Borghese",
+   "text": "Rome's central park, with gardens, a small lake and the Galleria Borghese's Bernini and Caravaggio collection. The Pincio terrace has one of the best sunset views in the city.",
+   "photo": "photo-1695591627149-666feff28d59"
+  }
+ ],
+ "when_intro": "Rome is a year-round city. Spring and autumn have the best weather; July and August are hot, and winter is mild and quieter outside the holidays.",
+ "seasons": [
+  {
+   "months": "Mar – May",
+   "title": "Spring",
+   "text": "Pleasant temperatures, blooming terraces and Easter at the Vatican. Popular, so book early."
+  },
+  {
+   "months": "Jun",
+   "title": "Early summer",
+   "text": "Warm, long evenings for dining outdoors before the peak heat of midsummer."
+  },
+  {
+   "months": "Jul – Aug",
+   "title": "High summer",
+   "text": "Hot, with many Romans away around the Ferragosto holiday in mid-August. Plan early starts and a hotel pool."
+  },
+  {
+   "months": "Sep – Oct",
+   "title": "Autumn",
+   "text": "Warm days, softer light and the harvest on menus; one of the best times to visit."
+  },
+  {
+   "months": "Nov – Feb",
+   "title": "Winter",
+   "text": "Mild and quieter, with Christmas markets, nativity scenes and festive services. Good value for museums without the crowds."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "4 nights",
+   "title": "Rome essentials",
+   "photo": "photo-1663143050642-69240b347b2b",
+   "days": [
+    [
+     "Day 1",
+     "Arrive, evening walk to the Trevi Fountain and Pantheon"
+    ],
+    [
+     "Day 2",
+     "Colosseum, Forum and Palatine with a guide; dinner in Monti"
+    ],
+    [
+     "Day 3",
+     "Early Vatican Museums, Sistine Chapel and St. Peter's"
+    ],
+    [
+     "Day 4",
+     "Galleria Borghese, the Spanish Steps, dinner in Trastevere"
+    ]
+   ],
+   "points": [
+    [
+     41.9009,
+     12.4833,
+     "Trevi Fountain"
+    ],
+    [
+     41.8902,
+     12.4922,
+     "Colosseum"
+    ],
+    [
+     41.9022,
+     12.4539,
+     "St. Peter's"
+    ],
+    [
+     41.9142,
+     12.4922,
+     "Galleria Borghese"
+    ],
+    [
+     41.8897,
+     12.4697,
+     "Trastevere"
+    ]
+   ]
+  },
+  {
+   "nights": "7 nights",
+   "title": "Rome & Florence",
+   "photo": "photo-1786426118730-48a2adb1fc00",
+   "days": [
+    [
+     "Nights 1–4",
+     "Rome, for the essentials above plus a day trip to Tivoli or Orvieto"
+    ],
+    [
+     "Nights 5–7",
+     "High-speed train to Florence (about 1.5 hours): the Uffizi, the Duomo and Oltrarno"
+    ]
+   ],
+   "points": [
+    [
+     41.9028,
+     12.4964,
+     "Rome"
+    ],
+    [
+     41.9636,
+     12.796,
+     "Tivoli"
+    ],
+    [
+     42.7185,
+     12.1107,
+     "Orvieto"
+    ],
+    [
+     43.7696,
+     11.2558,
+     "Florence"
+    ]
+   ]
+  },
+  {
+   "nights": "10 nights",
+   "title": "Rome & the Amalfi Coast",
+   "photo": "photo-1555992828-ca4dbe41d294",
+   "days": [
+    [
+     "Nights 1–4",
+     "Rome"
+    ],
+    [
+     "Day 5",
+     "Train to Naples, then a private transfer via Pompeii"
+    ],
+    [
+     "Nights 5–10",
+     "The Amalfi Coast, with a boat day to Capri"
+    ]
+   ],
+   "points": [
+    [
+     41.9028,
+     12.4964,
+     "Rome"
+    ],
+    [
+     40.8518,
+     14.2681,
+     "Naples"
+    ],
+    [
+     40.7462,
+     14.4989,
+     "Pompeii"
+    ],
+    [
+     40.6281,
+     14.485,
+     "Positano"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel de Russie, a Rocco Forte Hotel",
+   "text": "Between Piazza del Popolo and the Spanish Steps, with a terraced secret garden that is one of Rome's best spots for a drink."
+  },
+  {
+   "name": "Hotel Eden",
+   "text": "A Dorchester Collection hotel near the Spanish Steps and Villa Borghese, with a rooftop restaurant and bar overlooking the city."
+  },
+  {
+   "name": "Six Senses Rome",
+   "text": "A contemporary hotel in a restored palazzo near the Pantheon and Via del Corso, with a spa inspired by Roman baths."
+  }
+ ],
+ "ports": [
+  "Civitavecchia"
+ ],
+ "cruise_name": "Rome",
+ "cruise_intro": "Civitavecchia, about 90 minutes from the city, is one of the Mediterranean's busiest cruise ports, and a few nights in Rome make an ideal pre- or post-cruise stay.",
+ "faq": [
+  [
+   "When is the best time to visit Rome?",
+   "April to June and September to October offer warm weather and long days. July and August are hot, while November to February is quieter and mild, apart from the holidays."
+  ],
+  [
+   "How do I get to Rome from the US?",
+   "Many US cities have nonstop flights to Rome Fiumicino. From the airport, a private car to the center takes about 45 minutes, depending on traffic."
+  ],
+  [
+   "How many days do I need in Rome?",
+   "Three full days cover the highlights: ancient Rome, the Vatican and the historic center. Four or five allow for the Borghese, day trips and a slower pace."
+  ]
+ ],
+ "photo_credits": [
+  "chris_czermak",
+  "davidkhlr",
+  "hd24",
+  "milljestic",
+  "fineas_anton",
+  "jovanvasiljevic",
+  "matteodelpiano",
+  "venajeborec",
+  "spencerdavis"
+ ]
+}

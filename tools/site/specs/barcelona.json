@@ -1,0 +1,301 @@
+{
+ "slug": "barcelona",
+ "name": "Barcelona",
+ "short": "Barcelona",
+ "eyebrow": "Spain",
+ "country": "Spain",
+ "region": "Europe",
+ "map": {
+  "countries": [
+   "Spain"
+  ],
+  "lat": 41.3874,
+  "lng": 2.1686
+ },
+ "title": "Barcelona Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+ "meta_description": "Plan a Barcelona trip: the Sagrada Família, Gaudí's Eixample, the Gothic Quarter, Park Güell and Montserrat, with the best months, sample itineraries and top hotels.",
+ "og_description": "Gaudí, tapas and the Mediterranean in one walkable city.",
+ "ld_description": "Barcelona is the capital of Catalonia in Spain, known for Antoni Gaudí's architecture including the Sagrada Família and Park Güell, its medieval Gothic Quarter, beaches and food scene.",
+ "attractions": [
+  "Sagrada Família",
+  "Park Güell",
+  "Casa Batlló",
+  "Gothic Quarter",
+  "Montserrat"
+ ],
+ "hero": "photo-1583422409516-2895a77efded",
+ "lede": "Gaudí's extraordinary buildings, medieval lanes and a city beach, with late dinners, tapas bars and Catalan wine at every turn.",
+ "about": [
+  "Barcelona, the capital of Catalonia, sits on the Mediterranean between the sea and the Collserola hills. Its medieval Gothic Quarter and El Born sit beside the grid of the Eixample, where Antoni Gaudí and other Modernista architects built Casa Batlló, Casa Milà and the still-rising Sagrada Família. Add a long city beach at Barceloneta, a serious food and wine scene and easy day trips, and it is one of Europe's most complete city breaks.",
+  "It suits couples, families, foodies and design lovers, and it is the Mediterranean's leading cruise port, so many travelers start or end a cruise here. Barcelona pairs well with Madrid by high-speed train, Mallorca by short flight, the Costa Brava, or the wine country of the Penedès."
+ ],
+ "tips": [
+  "Book Sagrada Família tickets with a guide and tower access in advance; timed entries sell out, and morning light through the stained glass is spectacular.",
+  "Eat on local time: lunch around 2 p.m. and dinner from 9 p.m., with a vermouth or tapas stop in between.",
+  "Take a day trip to Montserrat early in the morning, then continue to a Penedès winery for a cava tasting and lunch."
+ ],
+ "glance": [
+  [
+   "Country",
+   "Spain"
+  ],
+  [
+   "Main areas",
+   "Eixample, Gothic Quarter, El Born"
+  ],
+  [
+   "Airport",
+   "Barcelona–El Prat (BCN)"
+  ],
+  [
+   "From the airport",
+   "About 30 minutes by car"
+  ],
+  [
+   "Best for",
+   "Architecture, food, cruise stays"
+  ],
+  [
+   "Ideal stay",
+   "3–5 nights"
+  ],
+  [
+   "Pair with",
+   "Madrid, Mallorca, Costa Brava"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "The Gothic Quarter & El Born",
+   "text": "The medieval heart of the city: the cathedral, narrow stone lanes and hidden squares. Next door, El Born has the Picasso Museum, Santa Maria del Mar and some of the best tapas bars.",
+   "photo": "photo-1562861844-763c4ae2e696"
+  },
+  {
+   "name": "The Eixample & Passeig de Gràcia",
+   "text": "A 19th-century grid of elegant avenues lined with Modernista buildings, including Gaudí's Casa Batlló and Casa Milà. Passeig de Gràcia is the main shopping street and home to several top hotels.",
+   "photo": "photo-1579282240050-352db0a14c21"
+  },
+  {
+   "name": "The Sagrada Família",
+   "text": "Gaudí's basilica, under construction since 1882, is the city's defining landmark. The interior's forest of columns and colored light is the highlight; tower visits add views over the city.",
+   "photo": "photo-1770323169830-703c8c80a758"
+  },
+  {
+   "name": "Park Güell & Gràcia",
+   "text": "Gaudí's hillside park has mosaic terraces and views to the sea, with timed entry to the monumental zone. Below it, the Gràcia neighborhood has a village feel, with small squares, cafes and boutiques.",
+   "photo": "photo-1758915082909-b5d09f3834c5"
+  },
+  {
+   "name": "Montjuïc & Tibidabo",
+   "text": "Montjuïc, above the port, has the Joan Miró Foundation, the National Art Museum of Catalonia and gardens. Tibidabo, the city's highest hill, is topped by a church and a vintage amusement park with sweeping views.",
+   "photo": "photo-1578912996078-305d92249aa6"
+  },
+  {
+   "name": "Montserrat & the Penedès",
+   "text": "About an hour away, the Montserrat monastery sits among jagged rock peaks and is reached by rack railway or cable car. The nearby Penedès is cava country, with family wineries and long lunches.",
+   "photo": "photo-1767363336131-886f0d727124"
+  }
+ ],
+ "when_intro": "Barcelona is good year-round. Late spring and early autumn are ideal; summer is hot and busy, and winter is mild and quieter.",
+ "seasons": [
+  {
+   "months": "Mar – May",
+   "title": "Spring",
+   "text": "Mild days and outdoor terraces, plus Sant Jordi on April 23, when the city fills with books and roses."
+  },
+  {
+   "months": "Jun",
+   "title": "Early summer",
+   "text": "Warm, sunny and lively, with beach weather and the Sant Joan festival's fireworks on midsummer's eve."
+  },
+  {
+   "months": "Jul – Aug",
+   "title": "Peak summer",
+   "text": "Hot and crowded, with many cruise departures. Plan early starts and a hotel with a pool or rooftop."
+  },
+  {
+   "months": "Sep – Oct",
+   "title": "Autumn",
+   "text": "Warm seas, the harvest in the Penedès and the La Mercè festival in late September; an excellent time to go."
+  },
+  {
+   "months": "Nov – Feb",
+   "title": "Winter",
+   "text": "Mild and quieter, with Christmas markets and shorter lines at the Gaudí sites."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "4 nights",
+   "title": "Barcelona essentials",
+   "photo": "photo-1786780410540-6a2ef442f192",
+   "days": [
+    [
+     "Day 1",
+     "Arrive, evening walk through the Gothic Quarter and El Born"
+    ],
+    [
+     "Day 2",
+     "Sagrada Família with a guide, Casa Batlló and Passeig de Gràcia"
+    ],
+    [
+     "Day 3",
+     "Park Güell in the morning, Gràcia, sunset at Montjuïc"
+    ],
+    [
+     "Day 4",
+     "La Boqueria market, Barceloneta and a seafood lunch by the sea"
+    ]
+   ],
+   "points": [
+    [
+     41.384,
+     2.1762,
+     "Gothic Quarter"
+    ],
+    [
+     41.4036,
+     2.1744,
+     "Sagrada Família"
+    ],
+    [
+     41.4145,
+     2.1527,
+     "Park Güell"
+    ],
+    [
+     41.3637,
+     2.1588,
+     "Montjuïc"
+    ],
+    [
+     41.3807,
+     2.1899,
+     "Barceloneta"
+    ]
+   ]
+  },
+  {
+   "nights": "6 nights",
+   "title": "Barcelona, Montserrat & the Penedès",
+   "photo": "photo-1764610666490-b2e18926ee50",
+   "days": [
+    [
+     "Nights 1–4",
+     "Barcelona, for the essentials above"
+    ],
+    [
+     "Day 5",
+     "Montserrat by rack railway, then a cava tasting in the Penedès"
+    ],
+    [
+     "Day 6",
+     "Day trip to Girona's old town by high-speed train, or Sitges by the sea"
+    ]
+   ],
+   "points": [
+    [
+     41.3874,
+     2.1686,
+     "Barcelona"
+    ],
+    [
+     41.5933,
+     1.8375,
+     "Montserrat"
+    ],
+    [
+     41.4271,
+     1.7853,
+     "Penedès"
+    ],
+    [
+     41.9794,
+     2.8214,
+     "Girona"
+    ]
+   ]
+  },
+  {
+   "nights": "9 nights",
+   "title": "Barcelona & Mallorca",
+   "photo": "photo-1630219694734-fe47ab76b15e",
+   "days": [
+    [
+     "Nights 1–4",
+     "Barcelona"
+    ],
+    [
+     "Nights 5–9",
+     "Fly to Palma (under an hour) for Mallorca's old town, the Serra de Tramuntana and Deià"
+    ],
+    [
+     "",
+     "Option: start or end with a Mediterranean cruise from Barcelona"
+    ]
+   ],
+   "points": [
+    [
+     41.3874,
+     2.1686,
+     "Barcelona"
+    ],
+    [
+     39.5696,
+     2.6502,
+     "Palma"
+    ],
+    [
+     39.748,
+     2.649,
+     "Deià"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Mandarin Oriental, Barcelona",
+   "text": "A sleek hotel on Passeig de Gràcia with a rooftop terrace and pool, steps from Casa Batlló and the best shopping."
+  },
+  {
+   "name": "Hotel Arts Barcelona",
+   "text": "A Ritz-Carlton managed tower on the waterfront by the Olympic Port, with sea and city views and a beachside pool."
+  },
+  {
+   "name": "El Palace Barcelona",
+   "text": "The city's classic grand hotel, opened in 1919 on Gran Via, with a rooftop pool and garden."
+  }
+ ],
+ "ports": [
+  "Barcelona"
+ ],
+ "cruise_name": "Barcelona",
+ "cruise_intro": "Barcelona is the Mediterranean's busiest cruise port and a home port for many lines, so it is ideal for a pre- or post-cruise stay.",
+ "faq": [
+  [
+   "When is the best time to visit Barcelona?",
+   "May, June, September and October bring warm weather, outdoor dining and fewer crowds than midsummer. Winter is mild and quieter."
+  ],
+  [
+   "How do I get to Barcelona from the US?",
+   "Several US cities have nonstop flights to Barcelona–El Prat. The airport is about 30 minutes from the center by car, and the cruise terminals are about 15 to 20 minutes from most hotels."
+  ],
+  [
+   "Can I combine Barcelona with other places in Spain?",
+   "Yes. Madrid is about 2.5 to 3 hours by high-speed train, Mallorca is under an hour by air, and the Costa Brava and Girona are easy day trips or short stays."
+  ]
+ ],
+ "photo_credits": [
+  "loganstrongarms",
+  "brandongurney",
+  "theodorrr",
+  "sofiafwm",
+  "dimachiaveli",
+  "kencheungphoto",
+  "itsaroadmap",
+  "filipenobre",
+  "loganvoss",
+  "doriandussartd"
+ ]
+}

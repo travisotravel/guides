@@ -1,0 +1,307 @@
+{
+ "slug": "chamonix",
+ "name": "Chamonix & the French Alps",
+ "short": "Chamonix",
+ "eyebrow": "France · Italy",
+ "country": "France",
+ "region": "Europe",
+ "map": {
+  "countries": [
+   "France",
+   "Italy"
+  ],
+  "lat": 45.9237,
+  "lng": 6.8694
+ },
+ "title": "Chamonix & Mont Blanc Travel Guide: Seasons, Itineraries & Hotels | Traviso",
+ "meta_description": "Plan Chamonix and Mont Blanc: the Aiguille du Midi, Mer de Glace, Courmayeur and Megève, ski and summer seasons, sample itineraries and top Alpine hotels.",
+ "og_description": "Mont Blanc, glacier views and Alpine villages on both sides of the tunnel.",
+ "ld_description": "Chamonix-Mont-Blanc is a mountain town in the French Alps at the foot of Mont Blanc, Western Europe's highest peak, known for skiing, mountaineering and cable cars to high glaciers.",
+ "attractions": [
+  "Aiguille du Midi",
+  "Mer de Glace",
+  "Skyway Monte Bianco",
+  "Lac Blanc",
+  "Megève"
+ ],
+ "hero": "photo-1558380932-9f0ed72f08b9",
+ "lede": "Cable cars to the high glaciers of Mont Blanc, world-class skiing and summer trails, with Italian Courmayeur and chic Megève close by.",
+ "about": [
+  "Chamonix sits in a deep valley at the foot of Mont Blanc, Western Europe's highest mountain, about an hour by road from Geneva. Lifts rise straight from town to high-altitude viewpoints, including the Aiguille du Midi, and the rack railway climbs to the Mer de Glace glacier. Through the Mont Blanc Tunnel, Courmayeur in Italy's Aosta Valley is around half an hour away.",
+  "It suits skiers and experienced off-piste groups in winter, hikers and families in summer, and anyone who wants big mountain scenery without technical climbing. It pairs well with Megève, Annecy, Geneva, Zermatt or a lakes-and-Alps trip into Italy."
+ ],
+ "tips": [
+  "Ride the Aiguille du Midi cable car on the first cabins of a clear morning; reserve timed tickets in advance and check the summit webcam before you go.",
+  "In summer, cross to Italy on the Panoramic Mont Blanc gondola over the glaciers to Pointe Helbronner, then descend on the Skyway to Courmayeur for lunch.",
+  "Hire a private mountain guide for the Vallée Blanche off-piste descent in winter or a glacier walk in summer; it is not terrain to tackle alone."
+ ],
+ "glance": [
+  [
+   "Country",
+   "France (Courmayeur in Italy)"
+  ],
+  [
+   "Main town",
+   "Chamonix-Mont-Blanc"
+  ],
+  [
+   "Airport",
+   "Geneva (GVA)"
+  ],
+  [
+   "From Geneva",
+   "About 1 hour by car"
+  ],
+  [
+   "Best for",
+   "Skiing, hiking, mountain views"
+  ],
+  [
+   "Ideal stay",
+   "4–7 nights"
+  ],
+  [
+   "Pair with",
+   "Megève, Annecy, Zermatt, Lake Como"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Chamonix town",
+   "text": "A lively mountain town with a pedestrian center, the Arve river running through it and Mont Blanc overhead. Restaurants, shops and lift stations are all within walking distance.",
+   "photo": "photo-1689861086072-9a2c8a0edc8f"
+  },
+  {
+   "name": "Aiguille du Midi & the Vallée Blanche",
+   "text": "The cable car climbs to 3,842 meters (about 12,600 feet) for close views of Mont Blanc and the Alps. In winter it is the start of the Vallée Blanche, a long guided off-piste run across the glaciers.",
+   "photo": "photo-1530738270955-2ed78de5c2a9"
+  },
+  {
+   "name": "Montenvers & the Mer de Glace",
+   "text": "A red rack railway climbs from town to Montenvers, above France's largest glacier. Steps lead down to an ice cave, and the walk shows clearly how much the glacier has retreated.",
+   "photo": "photo-1585821244330-7029d402beb2"
+  },
+  {
+   "name": "Argentière & the Balcony trails",
+   "text": "Up the valley, Argentière gives access to the Grands Montets ski area and quieter lodging. In summer, the high trails to Lac Blanc offer classic reflections of the Mont Blanc massif.",
+   "photo": "photo-1637097142771-09880c976b1f"
+  },
+  {
+   "name": "Courmayeur & the Aosta Valley",
+   "text": "Through the Mont Blanc Tunnel, Courmayeur is a chic Italian ski town with a pedestrian main street and long lunches. The Skyway Monte Bianco cable car rises from here to Pointe Helbronner, and Val Ferret is lovely for summer walks.",
+   "photo": "photo-1695641063850-b22145b14d7c"
+  },
+  {
+   "name": "Megève & Annecy",
+   "text": "Megève is a polished village of chalets, horse-drawn sleighs and gentle skiing about 40 minutes away. Annecy, with its canals and clear lake, makes a strong stop between Geneva and the mountains.",
+   "photo": "photo-1590274853934-90bff4d9ba9e"
+  }
+ ],
+ "when_intro": "Chamonix has two high seasons: winter for skiing and summer for hiking and the high lifts. Late spring and autumn are quieter, with some lifts closed for maintenance.",
+ "seasons": [
+  {
+   "months": "Dec – Jan",
+   "title": "Early winter",
+   "text": "Ski season opens, Christmas lights fill town, and holiday weeks book up fast."
+  },
+  {
+   "months": "Feb – Apr",
+   "title": "Peak ski",
+   "text": "The deepest snow and longer days. The Vallée Blanche is usually at its best from February into spring."
+  },
+  {
+   "months": "May – Jun",
+   "title": "Spring thaw",
+   "text": "Quiet weeks between seasons; lower trails open and wildflowers start by June. Check which lifts are running."
+  },
+  {
+   "months": "Jul – Aug",
+   "title": "High summer",
+   "text": "All lifts open, long hiking days, glacier views and the UTMB trail race at the end of August."
+  },
+  {
+   "months": "Sep – Nov",
+   "title": "Autumn",
+   "text": "Clear, crisp September days for hiking, then a quiet shoulder season before the snow returns."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "5 nights",
+   "title": "Chamonix essentials",
+   "photo": "photo-1520853225856-e87762ef8c55",
+   "days": [
+    [
+     "Day 1",
+     "Arrive from Geneva, dinner in town"
+    ],
+    [
+     "Day 2",
+     "Aiguille du Midi at first light, lunch in town"
+    ],
+    [
+     "Day 3",
+     "Montenvers train and the Mer de Glace"
+    ],
+    [
+     "Day 4",
+     "Ski or hike in Argentière, or the trail to Lac Blanc"
+    ],
+    [
+     "Day 5",
+     "Day in Courmayeur through the tunnel or on the Skyway"
+    ]
+   ],
+   "points": [
+    [
+     46.2044,
+     6.1432,
+     "Geneva"
+    ],
+    [
+     45.9237,
+     6.8694,
+     "Chamonix"
+    ],
+    [
+     45.8786,
+     6.8874,
+     "Aiguille du Midi"
+    ],
+    [
+     45.9833,
+     6.9269,
+     "Argentière"
+    ],
+    [
+     45.7969,
+     6.969,
+     "Courmayeur"
+    ]
+   ]
+  },
+  {
+   "nights": "7 nights",
+   "title": "Chamonix & Courmayeur",
+   "photo": "photo-1600588545434-1bcc100f7d58",
+   "days": [
+    [
+     "Nights 1–4",
+     "Chamonix: high lifts, glaciers and skiing or hiking"
+    ],
+    [
+     "Nights 5–7",
+     "Courmayeur: Skyway Monte Bianco, Val Ferret and Italian food"
+    ],
+    [
+     "",
+     "Option: guided Vallée Blanche descent in winter or the Panoramic Mont Blanc gondola in summer"
+    ]
+   ],
+   "points": [
+    [
+     46.2044,
+     6.1432,
+     "Geneva"
+    ],
+    [
+     45.9237,
+     6.8694,
+     "Chamonix"
+    ],
+    [
+     45.7969,
+     6.969,
+     "Courmayeur"
+    ]
+   ]
+  },
+  {
+   "nights": "9 nights",
+   "title": "Annecy, Megève & Chamonix",
+   "photo": "photo-1511001012907-e2d93b8045d8",
+   "days": [
+    [
+     "Nights 1–2",
+     "Annecy: the old town canals and a boat on the lake"
+    ],
+    [
+     "Nights 3–5",
+     "Megève: village life, gentle skiing or summer walks"
+    ],
+    [
+     "Nights 6–9",
+     "Chamonix and a day in Courmayeur"
+    ]
+   ],
+   "points": [
+    [
+     46.2044,
+     6.1432,
+     "Geneva"
+    ],
+    [
+     45.8992,
+     6.1294,
+     "Annecy"
+    ],
+    [
+     45.8567,
+     6.6175,
+     "Megève"
+    ],
+    [
+     45.9237,
+     6.8694,
+     "Chamonix"
+    ],
+    [
+     45.7969,
+     6.969,
+     "Courmayeur"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Le Hameau Albert 1er",
+   "text": "A Relais & Châteaux hotel in Chamonix run by the same family for generations, with chalet suites, a spa and the Michelin-starred restaurant Albert 1er."
+  },
+  {
+   "name": "Hôtel Mont-Blanc Chamonix",
+   "text": "A restored 1849 grand hotel in the heart of town, with a heated outdoor pool facing Mont Blanc."
+  },
+  {
+   "name": "Four Seasons Hotel Megève",
+   "text": "A ski-in, ski-out chalet hotel on Mont d'Arbois with a large spa and several restaurants, about 40 minutes from Chamonix."
+  }
+ ],
+ "ports": [],
+ "faq": [
+  [
+   "When is the best time to visit Chamonix?",
+   "For skiing, February to April has the best snow and longer days. For hiking and the high lifts, July to mid-September. May and November are quiet, with some lifts closed."
+  ],
+  [
+   "How do I get to Chamonix from the US?",
+   "Fly to Geneva, usually via a European hub or on a nonstop from select US cities, then take a private transfer of about an hour to Chamonix."
+  ],
+  [
+   "Can I combine Chamonix with Italy or Switzerland?",
+   "Yes. Courmayeur is about half an hour through the Mont Blanc Tunnel, Lake Como is a few hours' drive, and Zermatt is reachable by road and rail via Martigny."
+  ]
+ ],
+ "photo_credits": [
+  "roaddream",
+  "meizhilang",
+  "jonathangallegos",
+  "gregda",
+  "rayrutjes",
+  "jddartphotographer",
+  "matreding",
+  "kasya",
+  "andreacaramello",
+  "marcuslofvenberg"
+ ]
+}

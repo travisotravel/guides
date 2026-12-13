@@ -1,0 +1,74 @@
+{
+  "slug": "vietnam-cambodia",
+  "name": "Vietnam & Cambodia",
+  "short": "Vietnam & Cambodia",
+  "eyebrow": "Southeast Asia",
+  "country": "",
+  "region": "Asia & Pacific",
+  "map": {"countries": ["Vietnam", "Cambodia"], "lat": 15.8801, "lng": 108.338},
+  "title": "Vietnam & Cambodia Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan a Vietnam and Cambodia trip: Hanoi, Ha Long Bay, Hoi An, Saigon, the Mekong and Angkor, when to go by region, sample itineraries and the best hotels.",
+  "og_description": "Limestone bays, lantern-lit old towns, the Mekong and the temples of Angkor in one journey.",
+  "ld_description": "Vietnam and Cambodia are neighboring countries in mainland Southeast Asia, linked by the Mekong River and known for Ha Long Bay, Hoi An, Hue and the temples of Angkor.",
+  "attractions": ["Ha Long Bay", "Hoi An Ancient Town", "Hue Imperial City", "Mekong Delta", "Angkor Wat"],
+  "hero": "photo-1643029891412-92f9a81a8c16",
+  "lede": "Limestone karsts rising from Ha Long Bay, lantern-lit Hoi An, the Mekong's floating life and the temples of Angkor at sunrise, with some of the best food in Asia along the way.",
+  "about": [
+    "Vietnam stretches more than 1,000 miles from the mountains of the north to the Mekong Delta in the south, and a classic trip runs its length: French-colonial Hanoi, the karst seascape of Ha Long Bay, the imperial city of Hue, the old trading port of Hoi An and fast-moving Ho Chi Minh City. Next door, Cambodia adds the temples of Angkor, one of the great archaeological sites in the world, and the riverside capital of Phnom Penh. Flights between them are short, and river ships on the Mekong link the two countries.",
+    "It suits curious travelers who enjoy history, food and a full itinerary, from first-timers in Asia to families with older children. It pairs well with Laos, Thailand or a few days in Singapore or Hong Kong on the way in or out."
+  ],
+  "tips": [
+    "Spend a night on Ha Long Bay or neighboring Lan Ha Bay on a small luxury boat rather than doing a long day trip from Hanoi.",
+    "In Hoi An, order any tailored clothing on your first day so there's time for fittings before you leave.",
+    "At Angkor, see Angkor Wat at sunrise, then head straight to the Bayon and Ta Prohm while they're quiet, with a private guide and a multi-day pass."
+  ],
+  "glance": [
+    ["Countries", "Vietnam & Cambodia"],
+    ["Gateways", "Hanoi (HAN), Ho Chi Minh City (SGN)"],
+    ["For Angkor", "Siem Reap Angkor International (SAI)"],
+    ["From the US", "One stop via Tokyo, Seoul, Taipei, Hong Kong or Singapore"],
+    ["Best for", "Culture, food, history"],
+    ["Ideal stay", "12–16 nights"],
+    ["Pair with", "Laos, Thailand, Singapore"]
+  ],
+  "regions": [
+    {"name": "Hanoi", "text": "Vietnam's capital, with the lanes of the Old Quarter, Hoan Kiem Lake, the Temple of Literature and a street-food scene worth a guided evening. The French Quarter holds the grand hotels.", "photo": "photo-1599708153386-62bf3f035c78"},
+    {"name": "Ha Long Bay & Ninh Binh", "text": "Ha Long Bay's thousands of limestone islands are a UNESCO site, best seen on an overnight cruise. Inland, Ninh Binh's Trang An offers similar karst scenery by rowing boat along rivers and caves.", "photo": "photo-1557750255-c76072a7aad1"},
+    {"name": "Hue & Hoi An", "text": "Hue was the seat of the Nguyen emperors, with a walled citadel and royal tombs along the Perfume River. A scenic drive over the Hai Van Pass leads to Hoi An, a lantern-lit merchant town with beaches nearby.", "photo": "photo-1761150285751-c593ab20159c"},
+    {"name": "Ho Chi Minh City", "text": "Still called Saigon by many, it's Vietnam's busiest city: colonial landmarks such as the Central Post Office, the War Remnants Museum, rooftop bars and excellent restaurants. The Cu Chi tunnels are a half-day trip.", "photo": "photo-1583417319070-4a69db38a482"},
+    {"name": "The Mekong & Phnom Penh", "text": "A water world of canals, orchards and markets that river ships sail between southern Vietnam and Cambodia. Upstream, Phnom Penh has the Royal Palace, the Silver Pagoda and moving memorials to the country's recent history.", "photo": "photo-1580630873708-e0475b1856c4"},
+    {"name": "Siem Reap & Angkor", "text": "The gateway to the Angkor temples: Angkor Wat, the faces of the Bayon, tree-wrapped Ta Prohm and the carved pink sandstone of Banteay Srei. Allow at least two full days.", "photo": "photo-1768904532098-7ac5bcee6b65"}
+  ],
+  "when_intro": "Vietnam's long shape means the weather is always good somewhere. For a single north-to-south trip with Angkor, the best overall window is roughly November to April.",
+  "seasons": [
+    {"months": "Nov – Jan", "title": "Cool & dry south", "text": "The south and Cambodia are dry and at their most comfortable, ideal for Angkor. Hanoi is cool, and the central coast can still be wet in November."},
+    {"months": "Feb – Apr", "title": "Best all round", "text": "Good weather across most of both countries. Tet, the Lunar New Year, falls in late January or February and closes some businesses; April is very hot in Cambodia."},
+    {"months": "May – Aug", "title": "Central coast season", "text": "Hoi An and the central beaches are at their best. The north is hot and the south and Cambodia have afternoon storms, with lush, quiet temples."},
+    {"months": "Sep – Oct", "title": "Rains & high water", "text": "The central coast has its heaviest rain and storm risk. The Mekong is at its highest, and Angkor's moats and countryside are full and green."}
+  ],
+  "itineraries": [
+    {"nights": "10 nights", "title": "Vietnam north to south", "photo": "photo-1563354860-799d15199ac3",
+     "days": [["Nights 1–3", "Hanoi, with an overnight cruise on Ha Long Bay"], ["Nights 4–7", "Fly to central Vietnam: Hoi An, with a day in Hue over the Hai Van Pass"], ["Nights 8–10", "Ho Chi Minh City, with a day in the Mekong Delta"]],
+     "points": [[21.0285, 105.8542, "Hanoi"], [20.9101, 107.1839, "Ha Long Bay"], [16.4637, 107.5909, "Hue"], [15.8801, 108.3380, "Hoi An"], [10.7769, 106.7009, "Ho Chi Minh City"]]},
+    {"nights": "14 nights", "title": "Vietnam & Angkor", "photo": "photo-1770848125591-2e97455bf21d",
+     "days": [["Nights 1–4", "Hanoi and Ha Long Bay, with a day in Ninh Binh"], ["Nights 5–8", "Hoi An and Hue"], ["Nights 9–11", "Ho Chi Minh City and the Mekong Delta"], ["Nights 12–14", "Fly to Siem Reap for the temples of Angkor"]],
+     "points": [[21.0285, 105.8542, "Hanoi"], [20.9101, 107.1839, "Ha Long Bay"], [15.8801, 108.3380, "Hoi An"], [10.7769, 106.7009, "Ho Chi Minh City"], [13.3633, 103.8564, "Siem Reap"]]},
+    {"nights": "14–16 nights", "title": "Angkor & a Mekong river cruise", "photo": "photo-1528127269322-539801943592",
+     "days": [["Nights 1–3", "Siem Reap and the temples of Angkor"], ["Nights 4–10", "A luxury river cruise down the Mekong via Phnom Penh to the Vietnam delta"], ["Nights 11–12", "Ho Chi Minh City"], ["", "Option: add Hanoi and Ha Long Bay at the end"]],
+     "points": [[13.3633, 103.8564, "Siem Reap"], [11.9934, 105.4635, "Kampong Cham"], [11.5564, 104.9282, "Phnom Penh"], [10.8000, 105.2333, "Tan Chau"], [10.3600, 106.3600, "My Tho"], [10.7769, 106.7009, "Ho Chi Minh City"]]}
+  ],
+  "hotels": [
+    {"name": "Sofitel Legend Metropole Hanoi", "text": "Hanoi's grande dame since 1901, in the French Quarter a short walk from Hoan Kiem Lake."},
+    {"name": "Four Seasons Resort The Nam Hai, Hoi An", "text": "Beachfront villas with private pools on Ha My Beach, a short drive from Hoi An's old town."},
+    {"name": "Amansara", "text": "A former royal guesthouse in Siem Reap turned intimate retreat, with its own expert-guided Angkor touring."}
+  ],
+  "ports": ["Ho Chi Minh City", "Phu My", "Ha Long", "Halong", "Chan May", "Da Nang", "Phnom Penh", "Siem Reap"],
+  "cruise_name": "Vietnam & Cambodia",
+  "cruise_intro": "Asia voyages call at Ha Long Bay, Chan May for Hue and Phu My for Ho Chi Minh City, and river ships sail the Mekong between Vietnam and Cambodia.",
+  "faq": [
+    ["When is the best time to visit Vietnam and Cambodia?", "For a trip covering both countries, November to April is the best overall window, with dry weather in the south and at Angkor. The central coast around Hoi An is best from about February to August."],
+    ["How do I get to Vietnam from the US?", "Most travelers fly to Hanoi or Ho Chi Minh City with one stop in an Asian hub such as Tokyo, Seoul, Taipei, Hong Kong or Singapore. Siem Reap is a short flight from either city."],
+    ["Can I combine Vietnam and Cambodia with a river cruise?", "Yes. Luxury river ships sail the Mekong between the Vietnam delta and Cambodia, usually with Angkor and Ho Chi Minh City stays before or after, and Hanoi and Ha Long Bay can be added at either end."]
+  ],
+  "photo_credits": ["mlobatopl", "anhlh", "insolitus", "jsrm99", "tronle_sg", "digitalsennin", "armandmckenzie", "thanhsoledas", "nielsbaars", "lukaskonvica"]
+}

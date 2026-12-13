@@ -1,0 +1,317 @@
+{
+ "slug": "sardinia",
+ "name": "Sardinia",
+ "short": "Sardinia",
+ "eyebrow": "Italy",
+ "country": "Italy",
+ "region": "Europe",
+ "map": {
+  "countries": [
+   "Italy"
+  ],
+  "lat": 40.12,
+  "lng": 9.01
+ },
+ "title": "Sardinia Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+ "meta_description": "Plan a Sardinia trip: the Costa Smeralda, La Maddalena by boat, Alghero, the Gulf of Orosei and Cagliari, with the best months, sample itineraries and top beach hotels.",
+ "og_description": "Turquoise coves, boat days and the Costa Smeralda's glamour.",
+ "ld_description": "Sardinia is a large Italian island in the Mediterranean known for its clear water and beaches, the Costa Smeralda resort coast, the La Maddalena archipelago and thousands of prehistoric nuraghe towers.",
+ "attractions": [
+  "Costa Smeralda",
+  "La Maddalena Archipelago",
+  "Gulf of Orosei",
+  "Alghero",
+  "Su Nuraxi di Barumini"
+ ],
+ "hero": "photo-1698247186956-1a06d3c7fb6c",
+ "lede": "Some of the clearest water in the Mediterranean, days spent island-hopping by boat, and the polished glamour of the Costa Smeralda.",
+ "about": [
+  "Sardinia is Italy's second-largest island, a short flight from Rome or Milan, with a long coastline of white-sand beaches and granite coves. The northeast holds the Costa Smeralda, developed in the 1960s around Porto Cervo, and the protected La Maddalena archipelago; the west has Catalan-flavored Alghero; the east coast's Gulf of Orosei has cliffs and coves best reached by boat; and the south has Cagliari and the beaches around Chia. Inland, shepherds' villages, Cannonau vineyards and thousands of Bronze Age nuraghe towers show a different side of the island.",
+  "It suits couples, families and groups who want a summer beach holiday with excellent food and a sense of style. It pairs well with Corsica, a short ferry from the north coast, and with Rome or the Amalfi Coast."
+ ],
+ "tips": [
+  "Charter a private boat with a skipper for a day in the La Maddalena archipelago; the best coves are only reachable from the water.",
+  "Choose your base by coast: the Costa Smeralda for glamour and boat days, the south around Pula and Chia for long sandy beaches and families.",
+  "Book June or September for warm water and quieter beaches; in August the island fills with Italian and European holidaymakers."
+ ],
+ "glance": [
+  [
+   "Country",
+   "Italy"
+  ],
+  [
+   "Main towns",
+   "Porto Cervo, Alghero, Cagliari"
+  ],
+  [
+   "Airports",
+   "Olbia (OLB), Cagliari (CAG), Alghero (AHO)"
+  ],
+  [
+   "From Rome",
+   "About 1 hour by air"
+  ],
+  [
+   "Best for",
+   "Beaches, boat days, families"
+  ],
+  [
+   "Ideal stay",
+   "5–8 nights"
+  ],
+  [
+   "Pair with",
+   "Corsica, Rome, Amalfi Coast"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Costa Smeralda",
+   "text": "The emerald coast between Olbia and Porto Cervo: granite headlands, coves of clear water and the island's most famous resort hotels. Porto Cervo's marina is the summer's social hub.",
+   "photo": "photo-1682457221157-42067a9b23f1"
+  },
+  {
+   "name": "La Maddalena Archipelago",
+   "text": "A national park of granite islands off the northeast coast, with pale beaches and shallow turquoise water. Visit by private boat or a day cruise from Palau or Cannigione.",
+   "photo": "photo-1536598271160-65bd0d8380bd"
+  },
+  {
+   "name": "Alghero & the northwest",
+   "text": "Alghero's walled old town has a Catalan heritage, sea-wall sunsets and lobster restaurants. Nearby are Capo Caccia's sea cliffs, Neptune's Grotto and the beaches of Stintino.",
+   "photo": "photo-1594064732890-78216400461b"
+  },
+  {
+   "name": "The Gulf of Orosei",
+   "text": "On the east coast, limestone cliffs plunge into the sea between Cala Gonone and Santa Maria Navarrese. Boat days stop at coves like Cala Luna and Cala Mariolu; hikers can reach Cala Goloritzé on foot.",
+   "photo": "photo-1787396799117-64128650b9b8"
+  },
+  {
+   "name": "Cagliari & the south",
+   "text": "The capital climbs a hill above the port, with the Castello quarter, museums and lively food markets. Southwest, Pula and Chia have long sandy beaches, dunes and family-friendly resorts.",
+   "photo": "photo-1780388485918-20be81705073"
+  },
+  {
+   "name": "Castelsardo & the north coast",
+   "text": "Castelsardo is a fortified hill town above the sea, known for its basket weavers. The north coast leads east to Santa Teresa Gallura and the ferry to Bonifacio in Corsica.",
+   "photo": "photo-1786282866020-52bf3440dfbd"
+  }
+ ],
+ "when_intro": "Sardinia is a summer island: most beach resorts open from about May to early October. June and September are the sweet spots.",
+ "seasons": [
+  {
+   "months": "Apr – May",
+   "title": "Spring",
+   "text": "Green hills, wildflowers and quiet beaches as hotels reopen. Good for hiking and touring; the sea is still cool."
+  },
+  {
+   "months": "Jun",
+   "title": "Early summer",
+   "text": "Warm water, long days and fewer crowds than later in the summer. An ideal month."
+  },
+  {
+   "months": "Jul – Aug",
+   "title": "Peak season",
+   "text": "Hot, lively and busy, especially in August, when the Costa Smeralda is at its most social. Book boats and hotels early."
+  },
+  {
+   "months": "Sep – Oct",
+   "title": "Late summer",
+   "text": "Warm seas, the grape harvest and calmer beaches. Many resorts close in early to mid-October."
+  },
+  {
+   "months": "Nov – Mar",
+   "title": "Off season",
+   "text": "Most beach hotels are closed. Cagliari and the interior villages are quiet and authentic."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "5 nights",
+   "title": "Costa Smeralda escape",
+   "photo": "photo-1759054710732-e5ec9b33ec02",
+   "days": [
+    [
+     "Day 1",
+     "Arrive in Olbia, transfer to the Costa Smeralda"
+    ],
+    [
+     "Day 2",
+     "Beach day and dinner in Porto Cervo"
+    ],
+    [
+     "Day 3",
+     "Private boat to the La Maddalena archipelago"
+    ],
+    [
+     "Day 4",
+     "San Pantaleo village market and a Vermentino winery"
+    ],
+    [
+     "Day 5",
+     "Spa morning, sunset aperitivo on the water"
+    ]
+   ],
+   "points": [
+    [
+     40.9236,
+     9.4964,
+     "Olbia"
+    ],
+    [
+     41.0897,
+     9.5428,
+     "Cala di Volpe"
+    ],
+    [
+     41.135,
+     9.5337,
+     "Porto Cervo"
+    ],
+    [
+     41.2139,
+     9.4078,
+     "La Maddalena"
+    ]
+   ]
+  },
+  {
+   "nights": "8 nights",
+   "title": "North & east coasts",
+   "photo": "photo-1558508006-b47365cf0e61",
+   "days": [
+    [
+     "Nights 1–4",
+     "Costa Smeralda and La Maddalena by boat"
+    ],
+    [
+     "Nights 5–8",
+     "Down the east coast to the Gulf of Orosei for a boat day to Cala Luna and Cala Mariolu"
+    ],
+    [
+     "",
+     "Option: swap the east for Alghero and Capo Caccia"
+    ]
+   ],
+   "points": [
+    [
+     40.9236,
+     9.4964,
+     "Olbia"
+    ],
+    [
+     41.135,
+     9.5337,
+     "Porto Cervo"
+    ],
+    [
+     41.2139,
+     9.4078,
+     "La Maddalena"
+    ],
+    [
+     40.2816,
+     9.6318,
+     "Cala Gonone"
+    ]
+   ]
+  },
+  {
+   "nights": "10 nights",
+   "title": "Sardinia north to south",
+   "photo": "photo-1772182593351-273d1344764f",
+   "days": [
+    [
+     "Nights 1–4",
+     "Costa Smeralda"
+    ],
+    [
+     "Nights 5–7",
+     "Alghero and the northwest"
+    ],
+    [
+     "Day 8",
+     "Drive south via the Su Nuraxi nuraghe at Barumini"
+    ],
+    [
+     "Nights 8–10",
+     "Cagliari and the beaches of Chia"
+    ]
+   ],
+   "points": [
+    [
+     41.135,
+     9.5337,
+     "Porto Cervo"
+    ],
+    [
+     40.558,
+     8.3193,
+     "Alghero"
+    ],
+    [
+     39.7056,
+     8.9906,
+     "Barumini"
+    ],
+    [
+     39.2238,
+     9.1217,
+     "Cagliari"
+    ],
+    [
+     38.8945,
+     8.882,
+     "Chia"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Cala di Volpe, a Luxury Collection Hotel, Costa Smeralda",
+   "text": "The Costa Smeralda's signature hotel, designed to resemble a fishing village on its own bay, with a long seawater pool."
+  },
+  {
+   "name": "Romazzino, A Belmond Hotel, Costa Smeralda",
+   "text": "The coast's original beach hotel, whitewashed and set right on the sand, reopened under Belmond."
+  },
+  {
+   "name": "Hotel Pitrizza, a Luxury Collection Hotel, Costa Smeralda",
+   "text": "A small, private collection of granite villas above Liscia di Vacca, with a rock-carved seawater pool."
+  }
+ ],
+ "ports": [
+  "Cagliari",
+  "Olbia",
+  "Porto Cervo",
+  "Alghero"
+ ],
+ "cruise_name": "Sardinia",
+ "cruise_intro": "Mediterranean cruises call at Cagliari and Olbia, while yacht-style ships anchor off Porto Cervo and Alghero.",
+ "faq": [
+  [
+   "When is the best time to visit Sardinia?",
+   "June and September are ideal, with warm water and fewer crowds. July and August are peak season, and most beach resorts close from about mid-October to May."
+  ],
+  [
+   "How do I get to Sardinia from the US?",
+   "Connect through Rome, Milan or another European hub to Olbia for the Costa Smeralda, or Cagliari for the south; flights from Rome take about an hour."
+  ],
+  [
+   "Can I combine Sardinia with Corsica or Rome?",
+   "Yes. Ferries link Santa Teresa Gallura with Bonifacio in Corsica in about an hour, and Rome is a short flight away for a city start or finish."
+  ]
+ ],
+ "photo_credits": [
+  "nicontents",
+  "ilkamo",
+  "zenz",
+  "safetravelguide",
+  "johnny_slav",
+  "jacek24",
+  "daanverhoost",
+  "denisaficau",
+  "digital_nomad",
+  "domix_629"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "jamaica",
+  "name": "Jamaica",
+  "short": "Jamaica",
+  "eyebrow": "Caribbean",
+  "country": "Jamaica",
+  "region": "The Americas",
+  "map": {"countries": ["Jamaica"], "lat": 18.4762, "lng": -77.8939},
+  "title": "Jamaica Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan a Jamaica trip: Montego Bay, Negril's cliffs, Ocho Rios, GoldenEye and Port Antonio, the best months to go, sample itineraries and the top luxury hotels.",
+  "og_description": "Mountains, waterfalls, reggae and rum, with some of the Caribbean's most storied hotels.",
+  "ld_description": "Jamaica is an island nation in the Caribbean Sea south of Cuba, known for Negril's Seven Mile Beach, Dunn's River Falls, the Blue Mountains and its music and food.",
+  "attractions": ["Seven Mile Beach, Negril", "Dunn's River Falls", "Blue Lagoon, Port Antonio", "Rose Hall Great House", "Blue Mountains"],
+  "hero": "photo-1612292063926-891ab31ebc85",
+  "lede": "Green mountains, waterfalls and long beaches, with music, jerk and rum woven through it all and a hotel scene that's been drawing the glamorous set since the 1950s.",
+  "about": [
+    "Jamaica is the third-largest island in the Caribbean, about 90 minutes by air from Miami. Most visitors land in Montego Bay on the north coast, within reach of Negril's beaches and cliffs to the west and Ocho Rios' waterfalls and gardens to the east. Further along the coast are Oracabessa, where Ian Fleming wrote the James Bond novels at GoldenEye, and lush Port Antonio, a long-time hideaway for Hollywood stars. Inland, the Blue Mountains rise to more than 7,000 feet and grow some of the world's most prized coffee.",
+    "It suits couples, families and anyone who wants more than a beach: rafting, waterfalls, rum estates and music are all part of a trip. It pairs well with a Caribbean cruise, the Cayman Islands or a long weekend in Miami."
+  ],
+  "tips": [
+    "Split the trip between two coasts, such as Montego Bay and Oracabessa or Negril, rather than staying in one resort the whole time.",
+    "Climb Dunn's River Falls first thing in the morning with a private guide, before the cruise-ship crowds arrive.",
+    "In Negril, book a table for sunset on the West End cliffs, then spend the next day on Seven Mile Beach."
+  ],
+  "glance": [["Country", "Jamaica"], ["Main town", "Montego Bay"], ["Airport", "Montego Bay (MBJ)"], ["From Miami", "About 1.5 hours by air"], ["Best for", "Couples, families, culture & food"], ["Ideal stay", "5–8 nights"], ["Pair with", "The Cayman Islands, a Caribbean cruise"]],
+  "regions": [
+    {"name": "Montego Bay", "text": "The main gateway, with its international airport, the classic resort enclaves of Round Hill and Half Moon, and the 18th-century Rose Hall Great House. Rafting on the Martha Brae is a short drive east.", "photo": "photo-1596377940590-9ac8e3d22b79"},
+    {"name": "Negril", "text": "Jamaica's western tip: Seven Mile Beach on one side and the West End's limestone cliffs, cliff-jumping coves and sunset bars on the other. Relaxed and barefoot.", "photo": "photo-1588592997030-b842946c2023"},
+    {"name": "Ocho Rios & St. Ann", "text": "Waterfalls, rivers and gardens: Dunn's River Falls, the Blue Hole near Ocho Rios and Bob Marley's birthplace at Nine Mile in the hills above.", "photo": "photo-1594242505542-bca88a4076fc"},
+    {"name": "Oracabessa & GoldenEye", "text": "A quiet stretch of coast east of Ocho Rios, home to Ian Fleming's former estate, now the GoldenEye resort, and Firefly, Noël Coward's hilltop house.", "photo": "photo-1437719417032-8595fd9e9dc6"},
+    {"name": "Port Antonio", "text": "The lush, rainy northeast: the Blue Lagoon, Frenchman's Cove, bamboo rafting on the Rio Grande and the original Boston jerk stands.", "photo": "photo-1641789107384-67a204447ecd"},
+    {"name": "Kingston & the Blue Mountains", "text": "The capital, with the Bob Marley Museum and a lively food and music scene, and the cool coffee-growing Blue Mountains just above it.", "photo": "photo-1557129603-ff35a0c70e5e"}
+  ],
+  "when_intro": "Jamaica is warm all year. The dry winter months are high season; spring brings good weather and better availability.",
+  "seasons": [
+    {"months": "Dec – Mar", "title": "High season", "text": "Dry, sunny and in the 80s. The best weather, the busiest resorts and the highest demand over the holidays."},
+    {"months": "Apr – Jun", "title": "Shoulder season", "text": "Still mostly dry after Easter, with fewer visitors. May can bring some rain."},
+    {"months": "Jul – Aug", "title": "Summer", "text": "Hot, with afternoon showers and summer family travel. Hurricane season is underway."},
+    {"months": "Sep – Nov", "title": "Rainy season", "text": "The wettest and quietest months, at the peak of hurricane season. Some hotels close for maintenance in September."}
+  ],
+  "itineraries": [
+    {"nights": "5 nights", "title": "Montego Bay & Negril", "photo": "photo-1621635688910-d76050929f51",
+     "days": [["Nights 1–3", "Montego Bay: beach, Rose Hall, rafting on the Martha Brae"], ["Day 4", "Drive west to Negril (about 1.5 hours)"], ["Nights 4–5", "Seven Mile Beach, sunset on the West End cliffs"]],
+     "points": [[18.4610, -78.0300, "Round Hill"], [18.5100, -77.8120, "Rose Hall"], [18.3200, -78.3420, "Seven Mile Beach"], [18.2650, -78.3720, "West End cliffs"]]},
+    {"nights": "7 nights", "title": "Jamaica's north coast", "photo": "photo-1577409826895-720ccafdab57",
+     "days": [["Nights 1–3", "Montego Bay"], ["Day 4", "Dunn's River Falls on the way east"], ["Nights 4–7", "Oracabessa or Ocho Rios: GoldenEye, Firefly, the Blue Hole"], ["", "Option: a day trip to Port Antonio's Blue Lagoon"]],
+     "points": [[18.4610, -78.0300, "Round Hill"], [18.4157, -77.1365, "Dunn's River Falls"], [18.4075, -77.1031, "Ocho Rios"], [18.4060, -76.9400, "Oracabessa"]]},
+    {"nights": "10 nights", "title": "Coast to mountains", "photo": "photo-1669047706540-e3796293960d",
+     "days": [["Nights 1–3", "Negril or Montego Bay"], ["Nights 4–6", "Oracabessa: GoldenEye and the north coast"], ["Nights 7–8", "Port Antonio: Blue Lagoon, rafting the Rio Grande"], ["Nights 9–10", "Blue Mountains coffee estate, then fly home from Kingston"]],
+     "points": [[18.3200, -78.3420, "Negril"], [18.4060, -76.9400, "Oracabessa"], [18.1800, -76.4500, "Port Antonio"], [18.0460, -76.5790, "Blue Mountains"], [17.9714, -76.7920, "Kingston"]]}
+  ],
+  "hotels": [
+    {"name": "Round Hill Hotel & Villas", "text": "A legendary hillside enclave west of Montego Bay, with Ralph Lauren-designed oceanfront rooms and private villas with their own staff."},
+    {"name": "GoldenEye", "text": "Ian Fleming's former estate in Oracabessa, now a resort of beach huts, cottages and villas around a lagoon."},
+    {"name": "Jamaica Inn", "text": "A classic family-run hotel in Ocho Rios with open-air verandah suites on a private cove."}
+  ],
+  "ports": ["Montego Bay", "Ocho Rios", "Falmouth"],
+  "cruise_name": "Jamaica",
+  "cruise_intro": "Ships call at Falmouth, Ocho Rios and Montego Bay on the north coast, all close to waterfalls, rafting and beaches.",
+  "faq": [
+    ["When is the best time to visit Jamaica?", "December to April is the driest and most popular time, with sunny days in the 80s. Late April to June is a good shoulder season. September and October are the wettest months and the peak of hurricane season."],
+    ["How do I get to Jamaica?", "Fly into Montego Bay (MBJ), about 1.5 hours from Miami, with nonstops from many US cities. Negril is about 1.5 hours away by car and Ocho Rios about 1.5 hours, while Kingston's airport (KIN) is closer for Port Antonio and the Blue Mountains. Private transfers make the drives easy."],
+    ["Which part of Jamaica is best for a luxury trip?", "Montego Bay has the classic resort enclaves and the easiest access, Oracabessa and Ocho Rios offer storied hotels near the waterfalls, and Negril is best for sunsets and a relaxed beach stay. Many travelers combine two of them."]
+  ],
+  "photo_credits": ["h_ozturk", "michaeljamescreates", "a_lo", "rockstaar_", "seb", "paabl_o", "yvesalarie", "hansphoto", "joshsimoneaton", "kruegersn"]
+}

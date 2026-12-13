@@ -1,0 +1,212 @@
+{
+ "slug": "all-inclusive",
+ "name": "All-inclusive resorts",
+ "short": "all-inclusive trips",
+ "h1": "All-inclusive resorts",
+ "title": "Luxury All-Inclusive Resorts & Private Islands | Traviso Travel",
+ "meta_description": "How Traviso Travel books luxury all-inclusive resorts in Mexico, the Caribbean and the Maldives: what is included, the right room, flights and transfers.",
+ "card": "Luxury resorts where meals, drinks and more are included, matched to how you like to vacation.",
+ "hero": "photo-1610641818989-c2051b5e2cfd",
+ "lede": "The best all-inclusive resorts are nothing like the buffet-and-wristband stereotype. Traviso finds the ones that suit you and explains exactly what's included.",
+ "intro_heading": "All-inclusive, done the luxury way",
+ "intro": [
+  "All-inclusive covers a wide range, from huge resorts to private islands with a handful of villas where everything from fine wine to excursions is part of the stay. With Traviso, the goal is to match you to the right one: adults-only or family-friendly, lively or quiet, beach-focused or with plenty to do off the property.",
+  "Inclusions vary a lot from resort to resort. Some include à la carte restaurants, premium spirits, room service, non-motorized water sports and even some spa time; others charge extra for top wines, certain restaurants or excursions. Ryan explains the differences in plain terms so you can compare the true value, not just the nightly rate.",
+  "An advisor also helps with the details that make the stay better: the room category and location (beachfront, pool, swim-up or quiet wing), adults-only sections inside family resorts, private airport transfers, dinner reservations at the in-demand restaurants and adding a few nights somewhere else for variety."
+ ],
+ "tips": [
+  "Check whether the resort's best restaurants need advance reservations; at popular resorts, book the first nights' dinners before you arrive.",
+  "In larger resorts, room location matters more than size; ask for a building close to the beach or the adults-only pool, away from the main stage.",
+  "Hurricane season runs June to November in the Caribbean and Mexico; late fall and spring often offer the best mix of weather and value."
+ ],
+ "perks": [
+  "Fora Reserve hotel perks where available, such as upgrades when available and a resort credit (perks vary by property)",
+  "Clear comparisons of what each resort's plan includes, and what costs extra",
+  "Room categories and locations chosen for your style: beachfront, swim-up or a quiet wing",
+  "Flights and private airport transfers arranged",
+  "A free itinerary review, including add-on nights elsewhere for variety",
+  "One point of contact before and during the trip if anything changes"
+ ],
+ "how_intro": "Choosing an all-inclusive is about the fit. Here's how Ryan narrows it down.",
+ "how": [
+  {
+   "title": "Your style",
+   "text": "We talk about who's traveling, whether you want adults-only or family-friendly, lively or quiet, and how often you want to leave the resort."
+  },
+  {
+   "title": "Compare the inclusions",
+   "text": "Ryan shortlists two or three resorts and explains what each plan includes, from dining and drinks to spa and excursions."
+  },
+  {
+   "title": "Book it right",
+   "text": "The right room category, flights, private transfers and key dinner reservations are booked and confirmed."
+  },
+  {
+   "title": "Enjoy it",
+   "text": "You arrive with everything arranged and one point of contact if anything comes up during your stay."
+  }
+ ],
+ "where_heading": "Where to go all-inclusive",
+ "where_intro": "Easy flights from the US, warm water and resorts where everything is taken care of.",
+ "destinations": [
+  "mexico",
+  "caribbean",
+  "maldives",
+  "french-polynesia",
+  "costa-rica",
+  "bali",
+  "st-lucia",
+  "turks-caicos"
+ ],
+ "itin_heading": "Sample all-inclusive itineraries",
+ "itineraries": [
+  {
+   "nights": "6 nights",
+   "title": "Riviera Maya",
+   "photo": "photo-1643126157241-99a67bc10f9e",
+   "days": [
+    [
+     "Nights 1–6",
+     "An all-inclusive suite near Playa del Carmen, about 30 minutes from Cancún airport"
+    ],
+    [
+     "Day 3",
+     "Optional: a private guide to the ruins of Tulum and a swim in a cenote"
+    ],
+    [
+     "Day 5",
+     "Optional: an early start for Chichén Itzá before the crowds"
+    ]
+   ],
+   "points": [
+    [
+     21.0365,
+     -86.8771,
+     "Cancún airport"
+    ],
+    [
+     20.6296,
+     -87.0739,
+     "Playa del Carmen"
+    ],
+    [
+     20.2114,
+     -87.4654,
+     "Tulum"
+    ],
+    [
+     20.6843,
+     -88.5678,
+     "Chichén Itzá"
+    ]
+   ]
+  },
+  {
+   "nights": "7 nights",
+   "title": "Antigua private island",
+   "photo": "photo-1582300857444-5ddd87c86797",
+   "days": [
+    [
+     "Nights 1–7",
+     "A private-island resort off Antigua's north coast, reached by a short boat ride from the airport"
+    ],
+    [
+     "Day 4",
+     "Optional: a sail to English Harbour and the view from Shirley Heights"
+    ],
+    [
+     "",
+     "Option: add a few nights on a neighboring island such as St. Barts"
+    ]
+   ],
+   "points": [
+    [
+     17.1367,
+     -61.7926,
+     "Antigua airport"
+    ],
+    [
+     17.1667,
+     -61.75,
+     "Jumby Bay"
+    ],
+    [
+     17.005,
+     -61.764,
+     "English Harbour"
+    ]
+   ]
+  },
+  {
+   "nights": "7 nights",
+   "title": "Maldives, all included",
+   "photo": "photo-1758717152007-6a2eb7299409",
+   "days": [
+    [
+     "Night 1",
+     "Arrive in Malé and transfer by seaplane over the atolls"
+    ],
+    [
+     "Nights 1–7",
+     "An overwater residence with meals, drinks, spa time and excursions included"
+    ],
+    [
+     "",
+     "Days: house-reef snorkeling, a sandbank picnic and a sunset dolphin cruise"
+    ]
+   ],
+   "points": [
+    [
+     4.1755,
+     73.5093,
+     "Malé"
+    ],
+    [
+     5.35,
+     73.5,
+     "Lhaviyani Atoll"
+    ]
+   ]
+  }
+ ],
+ "hotels_heading": "All-inclusive resorts to know",
+ "hotels": [
+  {
+   "name": "Grand Velas Riviera Maya",
+   "text": "A large all-suite resort with separate family and adults-only areas, à la carte restaurants and a well-known spa."
+  },
+  {
+   "name": "Jumby Bay Island",
+   "text": "An Oetker Collection resort on a private island off Antigua, where meals, drinks and bikes for exploring the island are included."
+  },
+  {
+   "name": "Kudadoo Maldives Private Island",
+   "text": "Fifteen overwater residences in Lhaviyani Atoll where dining, drinks, spa treatments and activities such as diving are all included."
+  }
+ ],
+ "faq": [
+  [
+   "What's usually included at a luxury all-inclusive?",
+   "Typically all meals and drinks, room service, gratuities at many resorts, and non-motorized water sports. Some also include spa time and excursions, while premium wines or certain restaurants may cost extra."
+  ],
+  [
+   "Are all-inclusive resorts good for families?",
+   "Many are. Some have kids' clubs and family suites; others are adults-only or have adults-only areas, so the right choice depends on who's traveling."
+  ],
+  [
+   "Can we split a trip between two resorts?",
+   "Yes. Many travelers spend part of the trip at an all-inclusive and part at a hotel elsewhere for variety, and Ryan coordinates the transfers in between."
+  ],
+  [
+   "Is all-inclusive good value?",
+   "It can be, especially for travelers who enjoy food and drink. Ryan compares the total cost against booking a room-only hotel and dining out, so you can decide."
+  ]
+ ],
+ "cta": "Ready to plan your all-inclusive escape?",
+ "photo_credits": [
+  "Fabio Fistarol",
+  "Chris Turgeon",
+  "Rick Jamison",
+  "Haris khan"
+ ]
+}

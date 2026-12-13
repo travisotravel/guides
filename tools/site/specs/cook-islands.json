@@ -1,0 +1,66 @@
+{
+  "slug": "cook-islands",
+  "name": "The Cook Islands: Rarotonga & Aitutaki",
+  "short": "the Cook Islands",
+  "eyebrow": "South Pacific",
+  "country": "Cook Islands",
+  "region": "Asia & Pacific",
+  "map": {"countries": [], "lat": -21.2075, "lng": -159.7750},
+  "title": "Cook Islands Travel Guide: Rarotonga, Aitutaki & Resorts | Traviso",
+  "meta_description": "Plan the Cook Islands: Rarotonga's lagoon and mountains, Aitutaki's turquoise lagoon and One Foot Island, whale season and Atiu's caves, with itineraries and resorts.",
+  "og_description": "Polynesian islands with a famous turquoise lagoon, low-rise villages and no crowds.",
+  "ld_description": "The Cook Islands are a self-governing Polynesian nation in free association with New Zealand, best known for the volcanic island of Rarotonga and the lagoon of Aitutaki.",
+  "attractions": ["Aitutaki Lagoon", "One Foot Island (Tapuaetai)", "Muri Lagoon", "Te Rua Manga (The Needle)", "Punanga Nui Market"],
+  "hero": "photo-1650509010045-70888b02ffa8",
+  "lede": "Polynesia on a human scale: a mountainous island ringed by a lagoon, a second island with one of the most beautiful lagoons in the Pacific, and no building taller than a coconut palm.",
+  "about": [
+    "The Cook Islands are 15 islands scattered across the South Pacific between Tahiti and Samoa, self-governing in free association with New Zealand. Most visitors base themselves on Rarotonga, a green volcanic island with a single coastal road you can drive around in under an hour, then fly 50 minutes north to Aitutaki, whose vast turquoise lagoon is dotted with tiny islets. Local tradition holds that no building should rise above the height of a coconut palm, which keeps the islands low-key.",
+    "It suits couples, honeymooners and families who want a relaxed island stay with easy logistics, English spoken everywhere and the New Zealand dollar. It pairs naturally with New Zealand, Tahiti or Fiji, or with a cruise through French Polynesia."
+  ],
+  "tips": [
+    "Book a full-day Aitutaki lagoon cruise that stops at Honeymoon Island and One Foot Island, where you can get a souvenir stamp in your passport.",
+    "On Rarotonga, plan Saturday morning around the Punanga Nui Market in Avarua for local food, crafts and music, and a Sunday morning church service for the hymn singing.",
+    "Hike the Cross-Island Track past Te Rua Manga, the Needle, with a local guide, and finish with a swim at Wigmore's Waterfall."
+  ],
+  "glance": [["Country", "Cook Islands (with New Zealand)"], ["Main town", "Avarua, Rarotonga"], ["Airport", "Rarotonga (RAR)"], ["To Aitutaki", "About 50 minutes by air"], ["Best for", "Couples, honeymoons, lagoons"], ["Ideal stay", "7–10 nights"], ["Pair with", "New Zealand, Tahiti, Fiji"]],
+  "regions": [
+    {"name": "Muri & the Rarotonga lagoon", "text": "The southeast coast's shallow, sheltered lagoon with four small islets, ideal for kayaking, paddleboarding and snorkeling. Many of the island's best villas are here.", "photo": "photo-1672964424320-fccdfd8b9af5"},
+    {"name": "Avarua", "text": "Rarotonga's small capital: the harbor, the Saturday Punanga Nui Market, cafés and the Cook Islands Christian Church with its coral-lime walls.", "photo": "photo-1588782461976-eb6b1c500446"},
+    {"name": "Rarotonga's interior", "text": "Steep, forested peaks reached by the Cross-Island Track, past the Needle and down to Wigmore's Waterfall. Cultural evenings at Te Vara Nui Village add music, dance and an umu feast.", "photo": "photo-1783827553262-0b5680175488"},
+    {"name": "Aitutaki lagoon", "text": "A huge triangular lagoon of every shade of blue, with motu like One Foot Island, Honeymoon Island and Akaiami, where flying boats once landed on the Coral Route.", "photo": "photo-1604988162322-d5d678a1d993"},
+    {"name": "Aitutaki's villages", "text": "Small villages, churches and quiet roads best explored by scooter or e-bike, with Piraki Lookout for the view over the lagoon.", "photo": "photo-1721356103308-bdc568ab98b3"},
+    {"name": "Atiu & the outer islands", "text": "Raised coral islands with limestone caves, native birds and island coffee. Atiu's Anatakitaki cave is home to the rare kopeka swiftlet.", "photo": "photo-1575718020728-62d629133cd4"}
+  ],
+  "when_intro": "The islands are warm all year. The drier, cooler months from May to October are the most popular, with humpback whales offshore from about July to October.",
+  "seasons": [
+    {"months": "May – Jun", "title": "Dry begins", "text": "Lower humidity, sunny days and calm lagoons, before the July peak."},
+    {"months": "Jul – Oct", "title": "Whale season", "text": "Humpback whales calve offshore, often seen from shore on Rarotonga. Te Maeva Nui, the national celebration, fills late July and early August."},
+    {"months": "Nov – Dec", "title": "Warm shoulder", "text": "Hotter days, warm water and quieter resorts before the holidays."},
+    {"months": "Jan – Apr", "title": "Wet season", "text": "Hot and humid with tropical downpours and cyclone risk, peaking from January to March."}
+  ],
+  "itineraries": [
+    {"nights": "7 nights", "title": "Rarotonga & Aitutaki", "photo": "photo-1672964424280-31698eba5eca",
+     "days": [["Nights 1–3", "Rarotonga: Muri Lagoon, the Saturday market and a cultural evening"], ["Nights 4–7", "Fly to Aitutaki for a lagoon cruise, One Foot Island and slow beach days"]],
+     "points": [[-21.2500, -159.7260, "Muri, Rarotonga"], [-21.2075, -159.7750, "Avarua"], [-18.8590, -159.7850, "Aitutaki"]]},
+    {"nights": "10 nights", "title": "Three islands", "photo": "photo-1672964424228-150db961a18e",
+     "days": [["Nights 1–3", "Rarotonga: the Cross-Island Track, snorkeling and Avarua"], ["Nights 4–5", "Atiu: caves, birds and island coffee"], ["Nights 6–10", "Aitutaki for the lagoon"]],
+     "points": [[-21.2075, -159.7750, "Rarotonga"], [-19.9850, -158.1180, "Atiu"], [-18.8590, -159.7850, "Aitutaki"]]},
+    {"nights": "12–14 nights", "title": "New Zealand & the Cook Islands", "photo": "photo-1575717160262-4d71ac45000a",
+     "days": [["Nights 1–5", "New Zealand: Auckland, Waiheke Island and Rotorua"], ["Nights 6–8", "Fly to Rarotonga"], ["Nights 9–13", "Aitutaki lagoon to finish"]],
+     "points": [[-36.8485, 174.7633, "Auckland"], [-38.1368, 176.2497, "Rotorua"], [-21.2075, -159.7750, "Rarotonga"], [-18.8590, -159.7850, "Aitutaki"]]}
+  ],
+  "hotels": [
+    {"name": "Pacific Resort Aitutaki", "text": "Aitutaki's leading boutique resort, with beachfront villas and suites on the lagoon and a well-regarded beachfront restaurant."},
+    {"name": "Aitutaki Lagoon Private Island Resort", "text": "An adults-only resort on its own islet in the lagoon, with the Cook Islands' only overwater bungalows."},
+    {"name": "Te Manava Luxury Villas & Spa", "text": "Private villas with plunge pools near Muri on Rarotonga's south coast, with a spa and the lagoon a short walk away."}
+  ],
+  "ports": ["Rarotonga", "Aitutaki"],
+  "cruise_name": "the Cook Islands",
+  "cruise_intro": "South Pacific and French Polynesia voyages, often on small luxury ships, call at Rarotonga and Aitutaki, tendering in where the reef allows.",
+  "faq": [
+    ["When is the best time to visit the Cook Islands?", "May to October is drier and less humid, with humpback whales offshore from about July to October. November to April is hotter and wetter, with cyclone risk from January to March."],
+    ["How do I get to the Cook Islands from the US?", "Most travelers connect through Auckland on Air New Zealand or through Honolulu on Hawaiian Airlines to Rarotonga. Air Rarotonga flies on to Aitutaki in about 50 minutes."],
+    ["Should I stay on Rarotonga or Aitutaki?", "Both, ideally. Rarotonga has the mountains, culture and dining, and Aitutaki has the famous lagoon and a slower pace. A few nights on Rarotonga followed by four or more on Aitutaki is the classic split."]
+  ],
+  "photo_credits": ["ernests", "brookestaz", "glemafa", "bechinina", "cburgdorfer", "colt10jordan", "moonboyz"]
+}

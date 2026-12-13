@@ -1,0 +1,66 @@
+{
+  "slug": "bahamas",
+  "name": "The Bahamas",
+  "short": "The Bahamas",
+  "eyebrow": "Caribbean",
+  "country": "The Bahamas",
+  "region": "The Americas",
+  "map": {"countries": ["Bahamas"], "lat": 25.0600, "lng": -77.3450},
+  "title": "The Bahamas Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+  "meta_description": "Plan a Bahamas trip: Nassau and Cable Beach, the Exuma Cays, Harbour Island's pink sand and the Abacos, the best months to go, itineraries and top resorts.",
+  "og_description": "Seven hundred islands of clear shallow water, from Nassau's grand resorts to the quiet Exuma Cays.",
+  "ld_description": "The Bahamas is an island nation of about 700 islands and cays in the Atlantic, southeast of Florida, known for its clear shallow waters, the Exuma Cays and Nassau.",
+  "attractions": ["Nassau's Old Town", "Exuma Cays Land and Sea Park", "Pig Beach, Big Major Cay", "Harbour Island's Pink Sands Beach", "Thunderball Grotto"],
+  "hero": "photo-1787259295433-eeae01f7060f",
+  "lede": "Some of the clearest, shallowest water on earth, spread across hundreds of islands that start less than an hour's flight from Florida.",
+  "about": [
+    "The Bahamas is an island nation of around 700 islands and cays stretching southeast from just off Florida. Nassau, the capital, and the resort islands and beaches around it hold the big resorts, casinos and most of the flights. The Out Islands are a different world: the Exumas, a 120-mile chain of cays and sandbars; Harbour Island with its pink-sand beach and pastel clapboard town; and the sailing harbors of the Abacos. Getting between them is part of the fun, by small plane, private charter or boat.",
+    "It suits families, couples and anyone who wants a short, easy flight to the sea, and boaters in particular. It pairs naturally with Turks and Caicos, a cruise, or a few days in Miami or Palm Beach."
+  ],
+  "tips": [
+    "Pair a few nights in Nassau with the Out Islands; the Exumas and Harbour Island are where the Bahamas feels most special.",
+    "Book a private boat from Staniel Cay early in the day to reach Pig Beach, Thunderball Grotto and the sandbars before the day-trip crowds.",
+    "On Harbour Island, rent a golf cart, walk Pink Sands Beach at sunrise and book dinner in Dunmore Town well ahead in high season."
+  ],
+  "glance": [["Country", "The Bahamas"], ["Capital", "Nassau"], ["Airport", "Nassau (NAS)"], ["From Miami", "About 1 hour by air"], ["Best for", "Families, couples, boating"], ["Ideal stay", "5–9 nights"], ["Pair with", "Turks & Caicos, Miami, a cruise"]],
+  "regions": [
+    {"name": "Nassau & Cable Beach", "text": "The capital's colonial streets, forts and straw market, with big beach resorts on the island across the harbor bridge. Cable Beach, west of town, is home to the Baha Mar resort complex.", "photo": "photo-1589786161184-6d43d20526e2"},
+    {"name": "Great Exuma & George Town", "text": "The southern Exumas' main island, with long beaches, a protected harbor and a laid-back town. Stocking Island, a short boat ride away, has some of the best beaches in the chain.", "photo": "photo-1618270707842-748e8faafa3c"},
+    {"name": "The Exuma Cays", "text": "A string of tiny cays and sandbars around Staniel Cay: the swimming pigs of Big Major Cay, the snorkel cave at Thunderball Grotto and the protected Exuma Cays Land and Sea Park.", "photo": "photo-1533586616444-300edc8a6b5e"},
+    {"name": "Harbour Island & Eleuthera", "text": "Harbour Island's three miles of pink sand and its pastel village, a short water taxi from North Eleuthera. Long, narrow Eleuthera itself has quiet beaches and the Glass Window Bridge.", "photo": "photo-1562036861-27ea9e429c43"},
+    {"name": "The Abacos", "text": "The Bahamas' sailing capital: calm water protected by a line of cays, lobster shacks and the candy-striped lighthouse at Hope Town on Elbow Cay. Best explored by boat.", "photo": "photo-1501698335706-90b736210a61"},
+    {"name": "Andros", "text": "The largest island and the least developed, known for bonefishing, blue holes and one of the longest barrier reefs in the world just offshore.", "photo": "photo-1559956144-83a135c9872e"}
+  ],
+  "when_intro": "The Bahamas is warm year-round, but it sits further north than most of the Caribbean, so winter evenings can be cool. Late spring is the sweet spot.",
+  "seasons": [
+    {"months": "Dec – Feb", "title": "Winter escape", "text": "Dry and sunny, mostly in the 70s, with Junkanoo parades in Nassau on Boxing Day and New Year's Day. Water can feel cool for some swimmers."},
+    {"months": "Mar – May", "title": "Best weather", "text": "Warm, dry and calm: ideal for boating in the Exumas. Spring break and Easter weeks book up fast."},
+    {"months": "Jun – Aug", "title": "Summer on the water", "text": "Hot, with the warmest sea and family travel. Hurricane season begins in June."},
+    {"months": "Sep – Nov", "title": "Quiet season", "text": "The peak hurricane months; some Out Island hotels close in September and October. November is a good, quieter month to go."}
+  ],
+  "itineraries": [
+    {"nights": "5 nights", "title": "Nassau & the Exuma Cays", "photo": "photo-1746253304365-4f518fd9af22",
+     "days": [["Nights 1–2", "Nassau: beach, the old town and dinner at The Ocean Club"], ["Day 3", "Fly to Staniel Cay"], ["Nights 3–5", "Boat days: Pig Beach, Thunderball Grotto, sandbars and the land-and-sea park"]],
+     "points": [[25.0850, -77.3150, "Nassau"], [24.1720, -76.4440, "Staniel Cay"], [24.1850, -76.4570, "Big Major Cay"]]},
+    {"nights": "7 nights", "title": "Harbour Island & Eleuthera", "photo": "photo-1764621949297-d165f6a2c182",
+     "days": [["Nights 1–2", "Nassau or Cable Beach"], ["Day 3", "Fly to North Eleuthera, water taxi to Harbour Island"], ["Nights 3–5", "Harbour Island: Pink Sands Beach, golf cart, Dunmore Town"], ["Nights 6–7", "Eleuthera: the Glass Window Bridge and quiet beaches"]],
+     "points": [[25.0600, -77.3450, "Nassau"], [25.5000, -76.6350, "Harbour Island"], [25.4370, -76.5980, "Glass Window Bridge"], [25.1960, -76.2420, "Governor's Harbour"]]},
+    {"nights": "10 nights", "title": "Island-hopping the Bahamas", "photo": "photo-1578280705875-9ed34f079e50",
+     "days": [["Nights 1–3", "Nassau: The Ocean Club or Cable Beach"], ["Nights 4–6", "Harbour Island"], ["Nights 7–10", "The Exumas, by private charter"], ["", "Option: swap Harbour Island for sailing days in the Abacos"]],
+     "points": [[25.0850, -77.3150, "Nassau"], [25.5000, -76.6350, "Harbour Island"], [24.1720, -76.4440, "Staniel Cay"], [23.5100, -75.7800, "George Town"]]}
+  ],
+  "hotels": [
+    {"name": "The Ocean Club, A Four Seasons Resort, Bahamas", "text": "Nassau's grand dame, across the harbor bridge, with terraced Versailles gardens, a 12th-century cloister and a quiet stretch of beach."},
+    {"name": "Rosewood Baha Mar", "text": "The most refined of the Baha Mar hotels on Cable Beach, with residential-style rooms and a private beach area."},
+    {"name": "The Cove Eleuthera", "text": "A secluded Out Island resort on two coves in North Eleuthera, with cottages and villas above the water and easy access to Harbour Island."}
+  ],
+  "ports": ["Nassau", "Bimini", "Cococay", "Ocean Cay", "Great Stirrup Cay", "Castaway Cay", "Lookout Cay", "Half Moon Cay", "Celebration Key", "Grand Bahama", "Exuma"],
+  "cruise_name": "The Bahamas",
+  "cruise_intro": "Nearly every short cruise from Florida calls at Nassau or one of the cruise lines' private islands, and smaller luxury ships anchor in the Exumas.",
+  "faq": [
+    ["When is the best time to visit the Bahamas?", "March to May brings warm, dry weather and calm seas, which is ideal for boating in the Exumas. December to February is also dry but cooler. Hurricane season runs June to November, peaking in September and October, when some Out Island hotels close."],
+    ["How do I get to the Exumas or Harbour Island?", "Fly to Nassau (NAS), about an hour from Miami, then take a short domestic or charter flight to Staniel Cay or George Town in the Exumas, or North Eleuthera for Harbour Island. There are also nonstop flights from some US cities to George Town and North Eleuthera."],
+    ["Can I combine the Bahamas with Turks and Caicos?", "Yes. Flights link Nassau and Providenciales, so a week split between Grace Bay and the Exumas or Harbour Island works well. Ryan plans the connections and any private charters so the hops are smooth."]
+  ],
+  "photo_credits": ["ste7end", "igoshka1989", "ryangeller", "forest_ms", "cristofer", "aeonzerox", "fx24", "casunshine0508", "makaylayancey03", "ptamzz"]
+}
