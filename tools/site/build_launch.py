@@ -11,15 +11,18 @@ so nothing is duplicated. Run from the repo root after editing any preview page:
     python3 tools/site/build_launch.py
 Never hand-edit the published copies; edit preview-site/ and run this again.
 """
-import os, re, glob, datetime
+import os, re, glob, datetime, json
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 P = os.path.join(ROOT, 'preview-site')
 SITE = 'https://travisotravel.com'
 SPECIAL = {'home': '/', 'destinations': '/destinations/', 'insider-offers': '/insider-offers/',
            'privacy': '/privacy/', 'terms': '/terms/', 'cruises': '/cruises/'}
-SKIP = {'assets', 'home-b', 'cruises'}
-GUIDES = sorted(d for d in os.listdir(P) if os.path.isfile(os.path.join(P, d, 'index.html')) and d not in SKIP and d not in SPECIAL)
+SKIP = {'assets', 'home-b', 'cruises', 'map'}
+_PUB = os.path.join(ROOT, 'tools', 'site', 'published.json')
+_ORIG = os.path.join(ROOT, 'tools', 'site', 'guides_original.json')
+# Only the original guides plus new guides approved in published.json go live; other preview guides stay noindex drafts.
+GUIDES = sorted({g['s'] for g in json.load(open(_ORIG))} | set(json.load(open(_PUB)) if os.path.exists(_PUB) else {}))
 
 
 def target(name):
@@ -41,7 +44,7 @@ def rewrite(html, page):
         html = re.sub(r'''(["'(`])img/''', r'\1/preview-site/home/img/', html)
     # JS-built guide links on the home page
     html = html.replace("../${k}/", "/destinations/${k}/").replace("`../${k}/`", '`/destinations/${k}/`').replace("'../'+k+'/'", "'/destinations/'+k+'/'")
-    html = html.replace("'../'+", "'/destinations/'+")
+    html = html.replace("'../'+", "'/destinations/'+").replace('return "../"+s+"/"', 'return "/destinations/"+s+"/"')
 
     def sub(m):
         t = target(m.group(2))

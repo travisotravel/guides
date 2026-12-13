@@ -1,0 +1,46 @@
+.mhero{background:#161616;color:#fff;padding:150px 22px 34px;text-align:center}
+.mhero .k{font:400 13px 'Fjalla One',Arial,sans-serif;letter-spacing:.22em;color:#E9CF94;text-transform:uppercase}
+.mhero h1{font:400 clamp(38px,6vw,64px) 'Fjalla One',Arial,sans-serif;text-transform:uppercase;letter-spacing:.03em;margin:8px 0 10px}
+.mhero p{max-width:620px;margin:0 auto;color:#D9D1BF;font-size:17px}
+.mapsec{background:#161616;padding:0 0 46px}
+.mchips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:18px 16px 10px}
+.mchip{font:400 13px 'Fjalla One',Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:9px 16px;border-radius:999px;border:1px solid #5a5448;background:transparent;color:#E8D5A8;cursor:pointer}
+.mchip.on,.mchip:hover{background:#E8D5A8;color:#161616;border-color:#E8D5A8}
+.mwrap{position:relative;max-width:1320px;margin:0 auto}
+#world{display:block;width:100%;height:auto;touch-action:manipulation}
+#world .land{fill:#2B2A27;stroke:#161616;stroke-width:.6}
+#world .has{fill:#8A6D2C;cursor:pointer;transition:fill .15s}
+#world .has.hot{fill:#E8D5A8}
+#world .grat{fill:none;stroke:#24231f;stroke-width:.5}
+.pin{cursor:pointer}@media(max-width:700px){.pin circle.c{r:9}}.pin circle.c{fill:#E8D5A8;stroke:#161616;stroke-width:1.5}
+.pin.pick circle.c{fill:#C9A24D}
+.pin circle.r{fill:none;stroke:#C9A24D;stroke-width:1.5;opacity:.8;transform-box:fill-box;transform-origin:center;animation:pulse 2.2s ease-out infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.9}100%{transform:scale(2.8);opacity:0}}
+.pin.hot circle.c{fill:#fff}
+.legend{display:flex;gap:18px;justify-content:center;color:#B9B09D;font-size:13px;padding:8px 16px 0;flex-wrap:wrap}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.gcard{position:absolute;z-index:5;width:300px;background:#FDFBF6;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.45);pointer-events:none;opacity:0;transform:translateY(6px);transition:opacity .15s,transform .15s}
+.gcard.show{opacity:1;transform:none}.gcard.stuck{pointer-events:auto}
+.gcard .ph{height:150px;background:#2B2A27 center/cover}
+.gcard .bd{padding:14px 16px 16px}
+.gcard .eb{font:400 11px 'Fjalla One',Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#8A6D2C}
+.gcard h3{font:400 22px 'Fjalla One',Arial,sans-serif;text-transform:uppercase;letter-spacing:.03em;margin:4px 0 6px;color:#161616}
+.gcard p{font-size:14px;line-height:1.5;color:#3F3A33;margin:0 0 10px}
+.gcard a.go{display:inline-block;font:400 13px 'Fjalla One',Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:#161616;padding:9px 14px;border-radius:999px;text-decoration:none}
+.gcard .many a{display:flex;gap:10px;align-items:center;padding:8px 0;border-top:1px solid #EADFC6;text-decoration:none;color:#161616}
+.gcard .many a:first-child{border-top:0}
+.gcard .many span{width:46px;height:46px;border-radius:8px;background:#2B2A27 center/cover;flex:none}
+.gcard .many b{font:400 16px 'Fjalla One',Arial,sans-serif;text-transform:uppercase;letter-spacing:.03em;display:block}
+.gcard .many small{color:#8C8578;font-size:12px}
+.gcard .x{position:absolute;top:8px;right:8px;width:30px;height:30px;border-radius:15px;border:0;background:rgba(22,22,22,.7);color:#fff;font-size:16px;cursor:pointer;display:none}
+.gcard.stuck .x{display:block}
+.hint{color:#8C8578;text-align:center;font-size:13px;margin:10px 0 0}
+.mlist{max-width:1240px;margin:0 auto;padding:50px 22px 70px}
+.mlist h2{font:400 30px 'Fjalla One',Arial,sans-serif;text-transform:uppercase;margin:0 0 4px}
+.mlist .cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:26px;margin-top:22px}
+.mlist h4{font:400 14px 'Fjalla One',Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#8A6D2C;margin:0 0 8px}
+.mlist a{display:block;padding:4px 0;color:#161616;text-decoration:none}.mlist a:hover{color:#8A6D2C}
+@media(max-width:700px){.gcard{z-index:120;position:fixed;left:12px!important;right:12px;bottom:12px;top:auto!important;width:auto}.gcard .ph{height:120px}}
+
+.nw{display:inline-block;font:400 10px 'Fjalla One',Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;background:#C9A24D;color:#161616;padding:2px 7px;border-radius:999px;vertical-align:2px}
+.pin.new circle.c{fill:#fff}.pin.new circle.r{stroke:#fff}
