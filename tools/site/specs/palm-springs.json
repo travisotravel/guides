@@ -1,64 +1,278 @@
 {
-  "slug": "palm-springs",
-  "name": "Palm Springs & the Coachella Valley",
-  "short": "Palm Springs",
-  "eyebrow": "California, USA",
-  "country": "United States",
-  "region": "The Americas",
-  "map": {"countries": ["United States of America"], "lat": 33.8303, "lng": -116.5453},
-  "title": "Palm Springs Travel Guide: When to Go, Itineraries & Hotels | Traviso",
-  "meta_description": "Plan Palm Springs and the Coachella Valley: mid-century neighborhoods, the Aerial Tramway, Joshua Tree, the best season to go, sample itineraries and top resorts.",
-  "og_description": "Mid-century style, desert spas and mountain views, two hours from Los Angeles.",
-  "ld_description": "Palm Springs is a desert resort city in Southern California's Coachella Valley, known for mid-century modern architecture, golf, spas and the San Jacinto Mountains.",
-  "attractions": ["Palm Springs Aerial Tramway", "Joshua Tree National Park", "Indian Canyons", "Sunnylands", "El Paseo"],
-  "hero": "photo-1651527523857-8b84d4f1ef4b",
-  "lede": "Mid-century houses, palm-lined streets and pool days under the San Jacinto Mountains, with Joshua Tree an hour away.",
-  "about": [
-    "Palm Springs is the best-known town in the Coachella Valley, a string of desert resort cities about two hours east of Los Angeles. It has been a Hollywood escape since the 1930s, and that history shows in its mid-century modern homes, low-slung hotels and walkable downtown. Down the valley, Rancho Mirage, Palm Desert, Indian Wells and La Quinta add the big golf and spa resorts, and the granite wall of Mount San Jacinto rises straight up behind it all.",
-    "It suits couples, friends' getaways, golfers and design lovers, and it works well for multigenerational trips at the larger resorts. It pairs naturally with Los Angeles, Joshua Tree National Park and the California coast."
+ "slug": "palm-springs",
+ "name": "Palm Springs & the Coachella Valley",
+ "short": "Palm Springs",
+ "eyebrow": "California, USA",
+ "country": "United States",
+ "region": "The Americas",
+ "map": {
+  "countries": [
+   "United States of America"
   ],
-  "tips": [
-    "Ride the Palm Springs Aerial Tramway in the late afternoon: the rotating car climbs to around 8,500 feet, where it is often 30 degrees cooler than the valley floor.",
-    "Plan around February's Modernism Week for home tours, or avoid it and Coachella weekends in April if you want easy hotel availability.",
-    "Do Joshua Tree as a guided day trip from Palm Springs, starting early to walk Hidden Valley and Cholla Cactus Garden before the midday heat."
+  "lat": 33.8303,
+  "lng": -116.5453
+ },
+ "title": "Palm Springs Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+ "meta_description": "Plan Palm Springs and the Coachella Valley: mid-century neighborhoods, the Aerial Tramway, Joshua Tree, the best season to go, sample itineraries and top resorts.",
+ "og_description": "Mid-century style, desert spas and mountain views, two hours from Los Angeles.",
+ "ld_description": "Palm Springs is a desert resort city in Southern California's Coachella Valley, known for mid-century modern architecture, golf, spas and the San Jacinto Mountains.",
+ "attractions": [
+  "Palm Springs Aerial Tramway",
+  "Joshua Tree National Park",
+  "Indian Canyons",
+  "Sunnylands",
+  "El Paseo"
+ ],
+ "hero": "photo-1651527523857-8b84d4f1ef4b",
+ "lede": "Mid-century houses, palm-lined streets and pool days under the San Jacinto Mountains, with Joshua Tree an hour away.",
+ "about": [
+  "Palm Springs is the best-known town in the Coachella Valley, a string of desert resort cities about two hours east of Los Angeles. It has been a Hollywood escape since the 1930s, and that history shows in its mid-century modern homes, low-slung hotels and walkable downtown. Down the valley, Rancho Mirage, Palm Desert, Indian Wells and La Quinta add the big golf and spa resorts, and the granite wall of Mount San Jacinto rises straight up behind it all.",
+  "It suits couples, friends' getaways, golfers and design lovers, and it works well for multigenerational trips at the larger resorts. It pairs naturally with Los Angeles, Joshua Tree National Park and the California coast."
+ ],
+ "tips": [
+  "Ride the Palm Springs Aerial Tramway in the late afternoon: the rotating car climbs to around 8,500 feet, where it is often 30 degrees cooler than the valley floor.",
+  "Plan around February's Modernism Week for home tours, or avoid it and Coachella weekends in April if you want easy hotel availability.",
+  "Do Joshua Tree as a guided day trip from Palm Springs, starting early to walk Hidden Valley and Cholla Cactus Garden before the midday heat."
+ ],
+ "glance": [
+  [
+   "State",
+   "California"
   ],
-  "glance": [["State", "California"], ["Main town", "Palm Springs"], ["Airport", "Palm Springs International (PSP)"], ["From Los Angeles", "About 2 hours by car"], ["Best for", "Couples, design, golf & spas"], ["Ideal stay", "3–5 nights"], ["Pair with", "Los Angeles, Joshua Tree, San Diego"]],
-  "regions": [
-    {"name": "Downtown & Uptown Palm Springs", "text": "Palm Canyon Drive is the spine of town: restaurants, galleries and the Uptown Design District's vintage and furniture shops. Thursday night's VillageFest street fair runs through the heart of it.", "photo": "photo-1705646925978-07cad0775b81"},
-    {"name": "Old Las Palmas & the Movie Colony", "text": "The classic neighborhoods for mid-century and Spanish Revival homes once owned by Hollywood stars. Best seen on a guided architecture tour or by bike in the early morning.", "photo": "photo-1618360945198-3460f54d2ee5"},
-    {"name": "Mount San Jacinto & Indian Canyons", "text": "The Aerial Tramway lifts you from desert to pine forest in about ten minutes. South of town, the Indian Canyons of the Agua Caliente Band of Cahuilla Indians hold palm oases and easy canyon trails.", "photo": "photo-1713724692127-71e9fdc0c12a"},
-    {"name": "Rancho Mirage & Palm Desert", "text": "Resort country: hillside spas, championship golf, Sunnylands' gardens and estate tours, and the boutiques of El Paseo. The Living Desert zoo is a family favorite.", "photo": "photo-1724280984306-e94ad29d092a"},
-    {"name": "Indian Wells & La Quinta", "text": "Quieter, greener and more golf-focused, with mountain-backed fairways and the tennis tournament that fills Indian Wells each March. La Quinta's Old Town has a relaxed village feel.", "photo": "photo-1671904942522-8e2a0dbb709f"},
-    {"name": "Joshua Tree", "text": "About an hour north, the national park's boulder piles and namesake trees are best at sunrise, sunset and after dark, when the stargazing is excellent. A guide adds context and handles the driving.", "photo": "photo-1575555201868-9352c4fa4692"}
+  [
+   "Main town",
+   "Palm Springs"
   ],
-  "when_intro": "Palm Springs is a winter and spring destination. From October to May the days are warm and dry; summer is very hot and much quieter.",
-  "seasons": [
-    {"months": "Jan – Mar", "title": "Peak season", "text": "Sunny 70s by day, cool nights and Modernism Week in February. The busiest and best time to visit, so book early."},
-    {"months": "Apr – May", "title": "Warm & lively", "text": "Pool weather and desert wildflowers early on; Coachella and Stagecoach festivals fill the valley in April."},
-    {"months": "Jun – Sep", "title": "Desert summer", "text": "Daytime highs often top 105°F. Quiet streets and resort pool days, with the tramway as a cool escape."},
-    {"months": "Oct – Dec", "title": "Return of the season", "text": "Temperatures ease, hotels and restaurants come back to life, and the holidays bring a festive crowd."}
+  [
+   "Airport",
+   "Palm Springs International (PSP)"
   ],
-  "itineraries": [
-    {"nights": "4 nights", "title": "Palm Springs essentials", "photo": "photo-1785024773247-1e3d7fc81ee9",
-     "days": [["Day 1", "Arrive at PSP, poolside afternoon, dinner downtown"], ["Day 2", "Mid-century architecture tour and Uptown Design District"], ["Day 3", "Indian Canyons hike, Aerial Tramway at sunset"], ["Day 4", "Spa morning, Sunnylands gardens, El Paseo"]],
-     "points": [[33.8303, -116.5453, "Palm Springs"], [33.8372, -116.6140, "Aerial Tramway"], [33.7397, -116.4128, "Rancho Mirage"]]},
-    {"nights": "6 nights", "title": "Desert resorts & Joshua Tree", "photo": "photo-1669694575282-03ed7faf6360",
-     "days": [["Nights 1–3", "Palm Springs: architecture, tramway, Indian Canyons"], ["Day 4", "Guided day in Joshua Tree National Park, stargazing on the way back"], ["Nights 4–6", "Move down valley to a La Quinta or Rancho Mirage resort for golf, tennis and spa"]],
-     "points": [[33.8303, -116.5453, "Palm Springs"], [34.0119, -116.1675, "Joshua Tree National Park"], [33.6634, -116.3100, "La Quinta"]]},
-    {"nights": "8–9 nights", "title": "Los Angeles & the desert", "photo": "photo-1530479920821-9199623d027f",
-     "days": [["Nights 1–4", "Los Angeles: Beverly Hills, the Getty, Santa Monica and Malibu"], ["Nights 5–9", "Drive about 2 hours to Palm Springs for the essentials above at a slower pace"], ["", "Option: add a night in Joshua Tree or finish in San Diego"]],
-     "points": [[34.0736, -118.4004, "Beverly Hills"], [34.0259, -118.7798, "Malibu"], [33.8303, -116.5453, "Palm Springs"]]}
+  [
+   "From Los Angeles",
+   "About 2 hours by car"
   ],
-  "hotels": [
-    {"name": "The Ritz-Carlton, Rancho Mirage", "text": "Set on a bluff above the valley with wide desert views, a large spa and bighorn sheep often seen on the hillside."},
-    {"name": "Parker Palm Springs", "text": "A playful, design-led retreat by Jonathan Adler with lawn games, gardens and a lively bar scene."},
-    {"name": "La Quinta Resort & Club", "text": "A 1926 Spanish Colonial landmark with casitas, dozens of pools and mountain golf courses."}
+  [
+   "Best for",
+   "Couples, design, golf & spas"
   ],
-  "ports": [],
-  "faq": [
-    ["When is the best time to visit Palm Springs?", "October through May. January to April is peak season, with warm days and cool nights; summer is very hot, though resort pools and lower demand appeal to some travelers."],
-    ["How do I get to Palm Springs?", "Palm Springs International Airport (PSP) has nonstop flights from many US cities, mainly in season. Los Angeles is about two hours by car, depending on traffic."],
-    ["Can I combine Palm Springs with Joshua Tree and Los Angeles?", "Yes. Joshua Tree National Park is about an hour from Palm Springs, and Los Angeles is about two hours, so a week easily covers the city, the desert resorts and a day in the park."]
+  [
+   "Ideal stay",
+   "3–5 nights"
   ],
-  "photo_credits": ["caroline_ross", "desertlivin", "jhiroshige", "yoavaziz", "loganvoss", "robert2301", "cedricletsch", "owens", "nocturnecapture", "aranmtnez"]
+  [
+   "Pair with",
+   "Los Angeles, Joshua Tree, San Diego"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Downtown & Uptown Palm Springs",
+   "text": "Palm Canyon Drive is the spine of town: restaurants, galleries and the Uptown Design District's vintage and furniture shops. Thursday night's VillageFest street fair runs through the heart of it.",
+   "photo": "photo-1705646925978-07cad0775b81"
+  },
+  {
+   "name": "Old Las Palmas & the Movie Colony",
+   "text": "The classic neighborhoods for mid-century and Spanish Revival homes once owned by Hollywood stars. Best seen on a guided architecture tour or by bike in the early morning.",
+   "photo": "photo-1618360945198-3460f54d2ee5"
+  },
+  {
+   "name": "Mount San Jacinto & Indian Canyons",
+   "text": "The Aerial Tramway lifts you from desert to pine forest in about ten minutes. South of town, the Indian Canyons of the Agua Caliente Band of Cahuilla Indians hold palm oases and easy canyon trails.",
+   "photo": "photo-1713724692127-71e9fdc0c12a"
+  },
+  {
+   "name": "Rancho Mirage & Palm Desert",
+   "text": "Resort country: hillside spas, championship golf, Sunnylands' gardens and estate tours, and the boutiques of El Paseo. The Living Desert zoo is a family favorite.",
+   "photo": "photo-1724280984306-e94ad29d092a"
+  },
+  {
+   "name": "Indian Wells & La Quinta",
+   "text": "Quieter, greener and more golf-focused, with mountain-backed fairways and the tennis tournament that fills Indian Wells each March. La Quinta's Old Town has a relaxed village feel.",
+   "photo": "photo-1671904942522-8e2a0dbb709f"
+  },
+  {
+   "name": "Joshua Tree",
+   "text": "About an hour north, the national park's boulder piles and namesake trees are best at sunrise, sunset and after dark, when the stargazing is excellent. A guide adds context and handles the driving.",
+   "photo": "photo-1663134204119-56c9046ab28e"
+  }
+ ],
+ "when_intro": "Palm Springs is a winter and spring destination. From October to May the days are warm and dry; summer is very hot and much quieter.",
+ "seasons": [
+  {
+   "months": "Jan – Mar",
+   "title": "Peak season",
+   "text": "Sunny 70s by day, cool nights and Modernism Week in February. The busiest and best time to visit, so book early."
+  },
+  {
+   "months": "Apr – May",
+   "title": "Warm & lively",
+   "text": "Pool weather and desert wildflowers early on; Coachella and Stagecoach festivals fill the valley in April."
+  },
+  {
+   "months": "Jun – Sep",
+   "title": "Desert summer",
+   "text": "Daytime highs often top 105°F. Quiet streets and resort pool days, with the tramway as a cool escape."
+  },
+  {
+   "months": "Oct – Dec",
+   "title": "Return of the season",
+   "text": "Temperatures ease, hotels and restaurants come back to life, and the holidays bring a festive crowd."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "4 nights",
+   "title": "Palm Springs essentials",
+   "photo": "photo-1785024773247-1e3d7fc81ee9",
+   "days": [
+    [
+     "Day 1",
+     "Arrive at PSP, poolside afternoon, dinner downtown"
+    ],
+    [
+     "Day 2",
+     "Mid-century architecture tour and Uptown Design District"
+    ],
+    [
+     "Day 3",
+     "Indian Canyons hike, Aerial Tramway at sunset"
+    ],
+    [
+     "Day 4",
+     "Spa morning, Sunnylands gardens, El Paseo"
+    ]
+   ],
+   "points": [
+    [
+     33.8303,
+     -116.5453,
+     "Palm Springs"
+    ],
+    [
+     33.8372,
+     -116.614,
+     "Aerial Tramway"
+    ],
+    [
+     33.7397,
+     -116.4128,
+     "Rancho Mirage"
+    ]
+   ]
+  },
+  {
+   "nights": "6 nights",
+   "title": "Desert resorts & Joshua Tree",
+   "photo": "photo-1669694575282-03ed7faf6360",
+   "days": [
+    [
+     "Nights 1–3",
+     "Palm Springs: architecture, tramway, Indian Canyons"
+    ],
+    [
+     "Day 4",
+     "Guided day in Joshua Tree National Park, stargazing on the way back"
+    ],
+    [
+     "Nights 4–6",
+     "Move down valley to a La Quinta or Rancho Mirage resort for golf, tennis and spa"
+    ]
+   ],
+   "points": [
+    [
+     33.8303,
+     -116.5453,
+     "Palm Springs"
+    ],
+    [
+     34.0119,
+     -116.1675,
+     "Joshua Tree National Park"
+    ],
+    [
+     33.6634,
+     -116.31,
+     "La Quinta"
+    ]
+   ]
+  },
+  {
+   "nights": "8–9 nights",
+   "title": "Los Angeles & the desert",
+   "photo": "photo-1530479920821-9199623d027f",
+   "days": [
+    [
+     "Nights 1–4",
+     "Los Angeles: Beverly Hills, the Getty, Santa Monica and Malibu"
+    ],
+    [
+     "Nights 5–9",
+     "Drive about 2 hours to Palm Springs for the essentials above at a slower pace"
+    ],
+    [
+     "",
+     "Option: add a night in Joshua Tree or finish in San Diego"
+    ]
+   ],
+   "points": [
+    [
+     34.0736,
+     -118.4004,
+     "Beverly Hills"
+    ],
+    [
+     34.0259,
+     -118.7798,
+     "Malibu"
+    ],
+    [
+     33.8303,
+     -116.5453,
+     "Palm Springs"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "The Ritz-Carlton, Rancho Mirage",
+   "text": "Set on a bluff above the valley with wide desert views, a large spa and bighorn sheep often seen on the hillside."
+  },
+  {
+   "name": "Parker Palm Springs",
+   "text": "A playful, design-led retreat by Jonathan Adler with lawn games, gardens and a lively bar scene."
+  },
+  {
+   "name": "La Quinta Resort & Club",
+   "text": "A 1926 Spanish Colonial landmark with casitas, dozens of pools and mountain golf courses."
+  }
+ ],
+ "ports": [],
+ "faq": [
+  [
+   "When is the best time to visit Palm Springs?",
+   "October through May. January to April is peak season, with warm days and cool nights; summer is very hot, though resort pools and lower demand appeal to some travelers."
+  ],
+  [
+   "How do I get to Palm Springs?",
+   "Palm Springs International Airport (PSP) has nonstop flights from many US cities, mainly in season. Los Angeles is about two hours by car, depending on traffic."
+  ],
+  [
+   "Can I combine Palm Springs with Joshua Tree and Los Angeles?",
+   "Yes. Joshua Tree National Park is about an hour from Palm Springs, and Los Angeles is about two hours, so a week easily covers the city, the desert resorts and a day in the park."
+  ]
+ ],
+ "photo_credits": [
+  "caroline_ross",
+  "desertlivin",
+  "jhiroshige",
+  "yoavaziz",
+  "loganvoss",
+  "robert2301",
+  "cedricletsch",
+  "owens",
+  "nocturnecapture",
+  "aranmtnez",
+  "Tim Cheung"
+ ]
 }
