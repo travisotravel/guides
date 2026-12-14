@@ -12,3 +12,4 @@ left=sorted(set(re.findall(r'href="(/preview-site/[^"]*)"',s)))
 left=[l for l in left if '/assets/' not in l]
 print('preview links left:',left)
 open(ROOT+'/cruises/index.html','w').write(s); print('live ok',len(s))
+import sys as _s, os as _o; _s.path.insert(0, _o.path.join(_o.path.dirname(_o.path.abspath(__file__)), '..', 'site')); import add_ga; add_ga.run()
