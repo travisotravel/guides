@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-<head><!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-KPWMVK8EBD"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-KPWMVK8EBD');</script>
+<head><!--tvga--><!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-KPWMVK8EBD"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-KPWMVK8EBD');</script><script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||typeof gtag!=='function')return;var h=a.href,n=/calendar\.app\.google/.test(h)?'book_call_click':/go\.travisotravel\.com\/book/.test(h)?'book_direct_click':/go\.travisotravel\.com\/intake/.test(h)?'intake_click':/^mailto:/.test(h)?'email_click':/^tel:/.test(h)?'phone_click':/withfaye\.com/.test(h)?'insurance_click':'';if(n)gtag('event',n,{link_text:(a.textContent||'').trim().slice(0,80),link_url:h.split('?')[0]});},true);</script><!--/tvga-->
 <meta charset="utf-8"><meta name="google-site-verification" content="TEta1tM7fMYXUnXKjL0g_Z3kBngLKuXI8AlGrRZNV7Q">
 <title>Cruise Search by Date, Ship Guides &amp; Deck Plans | Traviso</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -823,7 +823,7 @@ class Component extends DCLogic {
     Promise.all([
       send(EJ.clientTemplate, Object.assign({}, common, { to_email: em, to_name: nm, sailings_rows: clientRows })),
       send(EJ.ryanTemplate, Object.assign({}, common, { lead_name: nm || '(no name)', lead_email: em, requested_at: now.toLocaleString('en-US', { timeZone: 'America/New_York', dateStyle: 'medium', timeStyle: 'short' }) + ' ET', sailings_cards: ryanCards, subject_line: 'New cruise quote request: ' + (nm || em) + ' (' + em + ')', lead_label: 'CRUISE QUOTE', headline: (nm || 'A client') + ' wants a quote on ' + st.cmp.length + ' ' + (st.cmp.length === 1 ? 'sailing' : 'sailings'), details_html: '<p style="font-family:Arial,sans-serif;font-size:14px;margin:0 0 12px"><a href="' + url + '">View the exact quote they received &rarr;</a></p>' + ryanCards, footer_note: 'Fares as of ' + (st.idx ? st.idx.asof : '') + '.' })),
-    ]).then(() => this.setState({ qSending: false, qSent: em }))
+    ]).then(() => { if (typeof window.gtag === 'function') window.gtag('event', 'generate_lead', { lead_type: 'cruise quote', sailings: st.cmp.length }); this.setState({ qSending: false, qSent: em }); })
       .catch(() => this.setState({ qSending: false, qErr: 'Sorry, that did not send. Please try again, or tap "Email Ryan about these sailings" below.' }));
   }
   cmpVals(money, offersOf) {

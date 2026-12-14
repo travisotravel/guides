@@ -36,7 +36,14 @@
     return fetch('https://api.emailjs.com/api/v1.0/email/send', {
       method: 'POST', headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ service_id: EJ.serviceId, template_id: EJ.template, user_id: EJ.publicKey, template_params: p })
-    }).then(function (r) { if (!r.ok) throw new Error('send'); });
+    }).then(function (r) { if (!r.ok) throw new Error('send'); track(kind, extra && extra.lead_type); });
+  }
+
+  // Google Analytics: every lead that reaches Ryan is counted (generate_lead / sign_up).
+  function track(kind, type) {
+    if (typeof window.gtag !== 'function') return;
+    if (kind === 'Insider List signup') window.gtag('event', 'sign_up', { method: 'Insider List' });
+    else window.gtag('event', 'generate_lead', { lead_type: type || kind, page_title: document.title.replace(/\s*[|·–-].*$/, '') });
   }
 
   // Wires a form: collect() returns {kind, name, email, fields, optIn}; done() shows the thank-you.
@@ -80,16 +87,24 @@
     [].forEach.call(document.querySelectorAll('form.f'), function (form) {
       form.removeAttribute('onsubmit');
       var b = form.querySelector('button'); if (b && !b.type) b.type = 'submit'; if (b) b.setAttribute('type', 'submit');
-      var ins = form.querySelectorAll('input:not([name=company_website])');
+      var ins = form.querySelectorAll('input:not([name=company_website]):not([data-label]):not(.tv-opt)');
       if (ins[0]) { ins[0].autocomplete = 'name'; ins[0].setAttribute('aria-label', 'Name'); }
       if (ins[1]) { ins[1].type = 'email'; ins[1].required = true; ins[1].autocomplete = 'email'; ins[1].setAttribute('aria-label', 'Email'); }
+      if (!form.querySelector('input.tv-opt') && b) {
+        var lab = document.createElement('label'); lab.className = 'tv-optl';
+        lab.style.cssText = 'font-weight:400;text-transform:none;letter-spacing:0;display:flex;gap:8px;align-items:flex-start;font-size:13px;line-height:1.45;color:inherit;opacity:.85;margin:2px 0 4px;cursor:pointer;width:100%';
+        lab.innerHTML = '<input type="checkbox" class="tv-opt" style="width:auto;margin:3px 0 0;flex:none"> <span>Also send me the Traviso Insider List: hotel perks and travel offers. Unsubscribe anytime.</span>';
+        form.insertBefore(lab, b);
+      }
       var h1 = document.querySelector('h1');
       wire(form, function (f) {
-        var i = f.querySelectorAll('input:not([name=company_website])'), name = i[0] ? i[0].value.trim() : '', email = i[1] ? i[1].value.trim() : '';
-        return { kind: 'trip request', name: name, email: email,
-          fields: [['Name', name], ['Email', email], ['Destination', h1 ? h1.textContent.trim() : ''], ['Their trip', val(f, 'textarea')]] };
+        var i = f.querySelectorAll('input:not([name=company_website]):not([data-label]):not(.tv-opt)'), name = i[0] ? i[0].value.trim() : '', email = i[1] ? i[1].value.trim() : '';
+        var dest = f.getAttribute('data-dest') || (h1 ? h1.textContent.trim() : ''), opt = f.querySelector('input.tv-opt');
+        var more = [].map.call(f.querySelectorAll('[data-label]'), function (el) { return [el.getAttribute('data-label'), el.value.trim()]; });
+        return { kind: f.getAttribute('data-kind') || 'trip request', name: name, email: email, optIn: !!(opt && opt.checked),
+          fields: [['Name', name], ['Email', email], [f.getAttribute('data-dest-label') || 'Destination', dest]].concat(more).concat([['Their trip', val(f, 'textarea')], ['Insider List', opt && opt.checked ? 'Yes, opted in' : 'No']]) };
       }, function (f) {
-        f.innerHTML = '<div style="padding:22px;border-radius:10px;background:#F9F3E3;border:1px solid #E8D5A8"><b style="font:400 20px \'Fjalla One\',Arial,sans-serif;text-transform:uppercase;letter-spacing:.04em">Thank you!</b><p style="margin:8px 0 0">Your trip request is on its way to Ryan. He’ll reply personally, usually within one business day.</p></div>';
+        f.innerHTML = '<div style="padding:22px;border-radius:10px;background:#F9F3E3;border:1px solid #E8D5A8"><b style="font:400 20px \'Fjalla One\',Arial,sans-serif;text-transform:uppercase;letter-spacing:.04em">Thank you!</b><p style="margin:8px 0 0">Your request is on its way to Ryan. He’ll reply personally, usually within one business day.</p></div>';
       });
     });
   }
