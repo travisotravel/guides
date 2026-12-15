@@ -159,11 +159,11 @@ def page(sp, tpl, G):
                 w = w.replace('<h3>' + e(full) + '</h3>', '<h3>' + e(short) + '</h3>')
             for name, blurb in sp.get('where_blurbs', {}).items():
                 w = re.sub(r'(<h3>' + re.escape(e(name)) + r'</h3><p>)[^<]*', lambda m: m.group(1) + e(blurb), w)
-            w = ('<style>.grid6{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}'
-                 '.grid6 .dest{min-height:400px;margin:0}.grid6 .dest .t{margin:10px;padding:14px;height:150px;box-sizing:border-box;width:calc(100% - 20px)}'
-                 '.grid6 .dest h3{font-size:20px;line-height:1.1}'
+            w = ('<style>.grid6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}'
+                 '.grid6 .dest{min-height:340px;margin:0}.grid6 .dest .t{margin:14px;padding:16px 18px;height:104px;box-sizing:border-box;width:calc(100% - 28px)}'
+                 '.grid6 .dest h3{font-size:24px;line-height:1.1}.grid6 .dest p{font-size:14px}'
                  '.grid6 .dest p{font-size:13px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}'
-                 '@media(max-width:1100px){.grid6{grid-template-columns:repeat(3,minmax(0,1fr))}}'
+                 '@media(max-width:900px){.grid6{grid-template-columns:repeat(2,minmax(0,1fr))}}'
                  '@media(max-width:640px){.grid6{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.grid6 .dest{min-height:300px}.grid6 .dest .t{height:128px}.grid6 .dest h3{font-size:18px}}</style>') + w
             k = body.find('</section>') + len('</section>')
             body = body[:k] + w.replace('<section id="where">', '<section id="where" style="padding-top:48px;padding-bottom:56px">', 1) + body[k:]
