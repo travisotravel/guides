@@ -1,0 +1,291 @@
+{
+ "slug": "courmayeur",
+ "name": "Courmayeur & the Aosta Valley",
+ "short": "Courmayeur",
+ "eyebrow": "Italy",
+ "country": "Italy",
+ "region": "Europe",
+ "map": {
+  "countries": [
+   "Italy"
+  ],
+  "lat": 45.7967,
+  "lng": 6.969
+ },
+ "title": "Courmayeur Travel Guide: Skiing, Spa, Itineraries & Hotels | Traviso",
+ "meta_description": "Plan a Courmayeur trip: skiing below Mont Blanc, the Skyway cable car, Val Ferret, thermal spas at Pré-Saint-Didier, Aosta's castles and the best hotels.",
+ "og_description": "Italy's side of Mont Blanc: chic après-ski, long lunches and thermal pools, under three hours from Milan.",
+ "ld_description": "Courmayeur is an Alpine resort town in Italy's Aosta Valley, at the foot of Mont Blanc and linked to Chamonix by the Mont Blanc Tunnel.",
+ "attractions": [
+  "Skyway Monte Bianco",
+  "Via Roma",
+  "Val Ferret",
+  "QC Terme Pré-Saint-Didier",
+  "Fénis Castle"
+ ],
+ "hero": "photo-1695641063707-b7c8df6003de",
+ "lede": "Mont Blanc from the Italian side: skiing with long mountain lunches, a cable car into the glaciers and thermal pools with views of the peaks.",
+ "about": [
+  "Courmayeur sits at the head of Italy's Aosta Valley, directly below the south face of Mont Blanc. It is smaller and more stylish than Chamonix across the tunnel, with a pedestrian main street of boutiques and cafés, slopeside restaurants known for long lunches, and the Skyway Monte Bianco, a rotating cable car that climbs to Punta Helbronner on the glacier. Down the valley are thermal spas, Roman Aosta and a string of medieval castles.",
+  "It suits families with mixed interests, couples and anyone who wants skiing plus spa, shopping and food. Non-skiers have plenty to do, and it is an easy add-on to Milan, Turin or Chamonix."
+ ],
+ "tips": [
+  "Ride the Skyway Monte Bianco early on a clear morning; the views from Punta Helbronner are best before afternoon clouds build.",
+  "Book an evening session at QC Terme in Pré-Saint-Didier for outdoor thermal pools under the snowy peaks.",
+  "Plan a day through the Mont Blanc Tunnel to Chamonix; it is only about 20 minutes away by car."
+ ],
+ "glance": [
+  [
+   "Country",
+   "Italy"
+  ],
+  [
+   "Region",
+   "Aosta Valley"
+  ],
+  [
+   "Airports",
+   "Milan Malpensa (MXP), Turin (TRN) or Geneva (GVA)"
+  ],
+  [
+   "From Milan",
+   "About 2.5–3 hours by car"
+  ],
+  [
+   "Best for",
+   "Skiing, spa, families, food"
+  ],
+  [
+   "Ideal stay",
+   "4–7 nights"
+  ],
+  [
+   "Pair with",
+   "Chamonix, Milan, Lake Como"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Courmayeur village",
+   "text": "A compact old town around the pedestrian Via Roma, lined with boutiques, wine bars and pastry shops.",
+   "photo": "photo-1599848207499-2ff9ef58c78f"
+  },
+  {
+   "name": "Skyway Monte Bianco",
+   "text": "A rotating cable car from Pontal d'Entrèves up to Punta Helbronner at about 11,300 feet, facing the summit of Mont Blanc.",
+   "photo": "photo-1630313759127-74ce46326bb5"
+  },
+  {
+   "name": "The ski area",
+   "text": "Slopes above town around Plan Checrouit, known for scenic runs, off-piste below Mont Blanc and long lunches at mountain huts.",
+   "photo": "photo-1724357346459-c38590cb2a7e"
+  },
+  {
+   "name": "Val Ferret & Val Veny",
+   "text": "Two side valleys at the foot of the massif, with cross-country skiing and snowshoeing in winter and hiking in summer.",
+   "photo": "photo-1600417144323-4b616efd9bdf"
+  },
+  {
+   "name": "Pré-Saint-Didier",
+   "text": "A village just down the valley, home to QC Terme's thermal pools and saunas with mountain views.",
+   "photo": "photo-1670677230403-f266a6b18083"
+  },
+  {
+   "name": "Aosta & the castles",
+   "text": "The Roman city of Aosta and medieval castles such as Fénis line the valley, about 40 minutes away.",
+   "photo": "photo-1688846876720-6791d28ed608"
+  }
+ ],
+ "when_intro": "Courmayeur is a year-round resort: snowy winters for skiing and spa days, and green summers for hiking.",
+ "seasons": [
+  {
+   "months": "Dec – Jan",
+   "title": "Holiday season",
+   "text": "Festive lights and the busiest weeks for skiing. Book hotels and restaurants early."
+  },
+  {
+   "months": "Feb – Apr",
+   "title": "Peak skiing",
+   "text": "Reliable snow, sunnier days and the best spring skiing."
+  },
+  {
+   "months": "Jun – Sep",
+   "title": "Summer",
+   "text": "Hiking in Val Ferret, the Skyway, and the Tour du Mont Blanc trail."
+  },
+  {
+   "months": "Oct – Nov",
+   "title": "Quiet season",
+   "text": "Autumn color and harvest in the valley, though some hotels and lifts close."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "4 nights",
+   "title": "Courmayeur ski & spa",
+   "photo": "photo-1658751455905-735664192e38",
+   "days": [
+    [
+     "Day 1",
+     "Arrive from Milan, evening on Via Roma"
+    ],
+    [
+     "Day 2",
+     "Ski the Courmayeur slopes, lunch at a mountain hut"
+    ],
+    [
+     "Day 3",
+     "Skyway Monte Bianco in the morning, QC Terme in the evening"
+    ],
+    [
+     "Day 4",
+     "Snowshoeing in Val Ferret"
+    ]
+   ],
+   "points": [
+    [
+     45.6306,
+     8.7231,
+     "Milan Malpensa"
+    ],
+    [
+     45.7967,
+     6.969,
+     "Courmayeur"
+    ],
+    [
+     45.816,
+     6.953,
+     "Skyway Monte Bianco"
+    ],
+    [
+     45.748,
+     7.001,
+     "Pré-Saint-Didier"
+    ]
+   ]
+  },
+  {
+   "nights": "6 nights",
+   "title": "Courmayeur & Chamonix",
+   "photo": "photo-1641699012391-19268914eb00",
+   "days": [
+    [
+     "Days 1–3",
+     "Courmayeur: skiing, the Skyway and spa"
+    ],
+    [
+     "Day 4",
+     "Through the tunnel to Chamonix and the Aiguille du Midi"
+    ],
+    [
+     "Day 5",
+     "Aosta and Fénis Castle"
+    ],
+    [
+     "Day 6",
+     "Shopping on Via Roma before departure"
+    ]
+   ],
+   "points": [
+    [
+     45.7967,
+     6.969,
+     "Courmayeur"
+    ],
+    [
+     45.9237,
+     6.8694,
+     "Chamonix"
+    ],
+    [
+     45.737,
+     7.315,
+     "Aosta"
+    ],
+    [
+     45.737,
+     7.492,
+     "Fénis Castle"
+    ]
+   ]
+  },
+  {
+   "nights": "8 nights",
+   "title": "Milan & Mont Blanc",
+   "photo": "photo-1709224708264-5373a1f65f86",
+   "days": [
+    [
+     "Days 1–2",
+     "Milan: the Duomo, the Last Supper and shopping"
+    ],
+    [
+     "Days 3–7",
+     "Courmayeur, with a day in Chamonix"
+    ],
+    [
+     "Day 8",
+     "Back to Milan for departure"
+    ]
+   ],
+   "points": [
+    [
+     45.4642,
+     9.19,
+     "Milan"
+    ],
+    [
+     45.7967,
+     6.969,
+     "Courmayeur"
+    ],
+    [
+     45.9237,
+     6.8694,
+     "Chamonix"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Le Massif",
+   "text": "A contemporary five-star hotel in the center of Courmayeur, steps from the ski lift, with a large spa."
+  },
+  {
+   "name": "Grand Hotel Royal e Golf",
+   "text": "A classic hotel on the main street with mountain-view rooms and a heated outdoor pool."
+  },
+  {
+   "name": "Relais Mont Blanc Hotel & Spa",
+   "text": "A family-friendly hotel in La Salle, just down the valley, with a big spa and Mont Blanc views."
+  }
+ ],
+ "ports": [],
+ "faq": [
+  [
+   "Courmayeur or Chamonix?",
+   "Courmayeur is smaller and more polished, with better food and shopping. Chamonix is bigger, livelier and better for serious mountaineering. They are only 20 minutes apart, so many trips include both."
+  ],
+  [
+   "How do I get to Courmayeur?",
+   "Fly into Milan Malpensa or Turin and drive about 2.5 to 3 hours, or fly into Geneva and drive through the Mont Blanc Tunnel in under two hours."
+  ],
+  [
+   "Is Courmayeur good for non-skiers?",
+   "Yes. The Skyway, thermal spas, shopping on Via Roma, snowshoeing in Val Ferret and day trips to Aosta give non-skiers plenty to do."
+  ]
+ ],
+ "photo_credits": [
+  "jddartphotographer",
+  "alice_deny",
+  "design_maffeis",
+  "alexiacouillar",
+  "anafrantz",
+  "bucatino",
+  "researchingfra",
+  "dicimijo",
+  "daletollefson",
+  "vincent_61"
+ ]
+}
