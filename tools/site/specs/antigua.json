@@ -1,0 +1,282 @@
+{
+ "slug": "antigua",
+ "name": "Antigua & Barbuda",
+ "short": "Antigua",
+ "eyebrow": "Caribbean",
+ "country": "Antigua and Barbuda",
+ "region": "The Americas",
+ "map": {
+  "countries": [],
+  "lat": 17.0608,
+  "lng": -61.7964
+ },
+ "title": "Antigua & Barbuda Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+ "meta_description": "Plan an Antigua trip: 365 beaches, English Harbour and Shirley Heights, Jumby Bay, sailing week and Barbuda's pink sand, the best months to go and luxury hotels.",
+ "og_description": "A beach for every day of the year, a historic sailing harbor and private-island resorts.",
+ "ld_description": "Antigua and Barbuda is a twin-island nation in the eastern Caribbean, known for its many beaches, Nelson's Dockyard in English Harbour and its sailing heritage.",
+ "attractions": [
+  "Nelson's Dockyard",
+  "Shirley Heights",
+  "Half Moon Bay",
+  "Jumby Bay",
+  "Barbuda's Pink Sand Beach"
+ ],
+ "hero": "photo-1753114089234-3d57fdf57a7a",
+ "lede": "A beach for every day of the year, Georgian sailing harbors and private-island resorts, with direct flights from the US.",
+ "about": [
+  "Antigua is a rolling island in the Leeward Islands with an indented coastline that creates dozens of sheltered bays and white-sand beaches. English Harbour, home to the UNESCO-listed Nelson's Dockyard, is one of the Caribbean's great yachting centers, and the island's resorts range from all-inclusives to some of the region's most exclusive private-island hideaways. Sister island Barbuda, a short flight or boat ride north, has miles of empty pink-tinged sand.",
+  "It suits couples, honeymooners and sailors, and families at the larger resorts. It pairs well with St. Barts, Anguilla or an Eastern Caribbean cruise."
+ ],
+ "tips": [
+  "Go up to Shirley Heights on a Sunday evening for the sunset views over English Harbour and the steel band.",
+  "Charter a catamaran for a day around the island; the east coast's Green Island and Nonsuch Bay are best reached by boat.",
+  "If sailing interests you, time a trip for Antigua Sailing Week in late April or early May."
+ ],
+ "glance": [
+  [
+   "Country",
+   "Antigua and Barbuda"
+  ],
+  [
+   "Capital",
+   "St. John's"
+  ],
+  [
+   "Airport",
+   "V.C. Bird International (ANU)"
+  ],
+  [
+   "From Miami",
+   "About 3 hours by air"
+  ],
+  [
+   "Best for",
+   "Beaches, couples, sailing"
+  ],
+  [
+   "Ideal stay",
+   "5–7 nights"
+  ],
+  [
+   "Pair with",
+   "Barbuda, St. Barts, Anguilla"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "English Harbour",
+   "text": "The island's historic sailing harbor, home to Nelson's Dockyard, superyachts and waterfront restaurants.",
+   "photo": "photo-1582300857444-5ddd87c86797"
+  },
+  {
+   "name": "Shirley Heights & Falmouth",
+   "text": "The hilltop lookout over English and Falmouth harbors, best at sunset, with marinas and restaurants below.",
+   "photo": "photo-1771373119629-8f73d660cb7d"
+  },
+  {
+   "name": "St. John's",
+   "text": "The colorful capital and cruise port, with a market, Redcliffe Quay and the twin-towered cathedral.",
+   "photo": "photo-1580163489852-7304adad7770"
+  },
+  {
+   "name": "The west coast beaches",
+   "text": "Dickenson Bay, Galley Bay and Darkwood are calm, sunset-facing beaches with many of the larger resorts.",
+   "photo": "photo-1654043621928-c29594c13336"
+  },
+  {
+   "name": "Jumby Bay & the offshore islands",
+   "text": "Long Island, home to Jumby Bay, and the islets off the northeast coast are reached only by boat.",
+   "photo": "photo-1652800326931-3ce2618d6e15"
+  },
+  {
+   "name": "Nonsuch Bay & the east coast",
+   "text": "A breezy, protected bay with Green Island, kitesurfing and quieter boutique hotels. Half Moon Bay is nearby.",
+   "photo": "photo-1771373447088-a0d8d75703b0"
+  }
+ ],
+ "when_intro": "Antigua is warm and sunny all year, with the driest weather from December to April and steady trade winds.",
+ "seasons": [
+  {
+   "months": "Dec – Apr",
+   "title": "Peak season",
+   "text": "Dry and breezy, with the Antigua Classic Yacht Regatta and Sailing Week around April and May."
+  },
+  {
+   "months": "May – Jun",
+   "title": "Shoulder value",
+   "text": "Warm, mostly dry and quieter, with good hotel rates."
+  },
+  {
+   "months": "Jul – Aug",
+   "title": "Carnival summer",
+   "text": "Antigua Carnival peaks around Emancipation Day in early August. Hot and lively."
+  },
+  {
+   "months": "Sep – Nov",
+   "title": "Quiet season",
+   "text": "Hurricane season; some smaller hotels close for part of the fall."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "4 nights",
+   "title": "Antigua essentials",
+   "photo": "photo-1706105551132-b78c2483c267",
+   "days": [
+    [
+     "Day 1",
+     "Arrive and settle in on the west coast"
+    ],
+    [
+     "Day 2",
+     "Nelson's Dockyard and sunset at Shirley Heights"
+    ],
+    [
+     "Day 3",
+     "Catamaran day to Green Island"
+    ],
+    [
+     "Day 4",
+     "Beach morning before departure"
+    ]
+   ],
+   "points": [
+    [
+     17.136,
+     -61.794,
+     "Dickenson Bay"
+    ],
+    [
+     17.007,
+     -61.764,
+     "Nelson's Dockyard"
+    ],
+    [
+     17.005,
+     -61.752,
+     "Shirley Heights"
+    ],
+    [
+     17.075,
+     -61.674,
+     "Green Island"
+    ]
+   ]
+  },
+  {
+   "nights": "6 nights",
+   "title": "Harbors & private island",
+   "photo": "photo-1698368334936-0426573eef3b",
+   "days": [
+    [
+     "Days 1–3",
+     "English Harbour: the dockyard, Shirley Heights and Pigeon Point Beach"
+    ],
+    [
+     "Day 4",
+     "St. John's market and Redcliffe Quay"
+    ],
+    [
+     "Days 5–6",
+     "Jumby Bay by boat for two nights"
+    ]
+   ],
+   "points": [
+    [
+     17.007,
+     -61.764,
+     "English Harbour"
+    ],
+    [
+     17.121,
+     -61.846,
+     "St. John's"
+    ],
+    [
+     17.16,
+     -61.76,
+     "Jumby Bay"
+    ]
+   ]
+  },
+  {
+   "nights": "8 nights",
+   "title": "Antigua & Barbuda",
+   "photo": "photo-1651594861655-dfdf3e485552",
+   "days": [
+    [
+     "Days 1–5",
+     "Antigua: English Harbour, a catamaran day and west coast beaches"
+    ],
+    [
+     "Day 6",
+     "Short flight to Barbuda"
+    ],
+    [
+     "Days 7–8",
+     "Pink Sand Beach and the frigate bird sanctuary"
+    ]
+   ],
+   "points": [
+    [
+     17.007,
+     -61.764,
+     "English Harbour"
+    ],
+    [
+     17.136,
+     -61.794,
+     "Dickenson Bay"
+    ],
+    [
+     17.61,
+     -61.82,
+     "Barbuda"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Jumby Bay Island",
+   "text": "An Oetker Collection resort on its own 300-acre private island, reached by a short boat ride."
+  },
+  {
+   "name": "Curtain Bluff",
+   "text": "A family-owned classic on two beaches in the south, known for its wine cellar and tennis."
+  },
+  {
+   "name": "Hermitage Bay",
+   "text": "An adults-only, all-inclusive hideaway of hillside and beachfront cottages on the west coast."
+  }
+ ],
+ "ports": [
+  "Antigua"
+ ],
+ "faq": [
+  [
+   "When is the best time to visit Antigua?",
+   "December to April is the driest and most popular time, with sailing regattas in April and May. May and June offer good value and similar weather."
+  ],
+  [
+   "How do I get to Antigua?",
+   "Nonstop flights reach V.C. Bird International from Miami, New York, Charlotte and other US cities. Barbuda is a short flight or a 90-minute ferry from St. John's."
+  ],
+  [
+   "Is Antigua good for families?",
+   "Yes. The calm west coast beaches and the larger resorts suit families; several have kids' clubs and shallow water."
+  ]
+ ],
+ "photo_credits": [
+  "tjohare",
+  "rickjam",
+  "shinzan",
+  "pjhauser",
+  "rnrlon",
+  "madh1969",
+  "jcorl",
+  "anniethingspossible"
+ ],
+ "cruise_intro": "Eastern Caribbean sailings often call at St. John's, a short drive from English Harbour.",
+ "cruise_name": "Antigua"
+}

@@ -1,0 +1,293 @@
+{
+ "slug": "st-augustine-amelia-island",
+ "name": "St. Augustine & Amelia Island",
+ "short": "St. Augustine",
+ "eyebrow": "Florida",
+ "country": "United States",
+ "region": "The Americas",
+ "map": {
+  "countries": [
+   "United States of America"
+  ],
+  "lat": 29.8947,
+  "lng": -81.3145
+ },
+ "title": "St. Augustine & Amelia Island Travel Guide: Itineraries & Hotels | Traviso",
+ "meta_description": "Plan a trip to St. Augustine and Amelia Island: America's oldest city, Flagler's Gilded Age hotels, quiet Atlantic beaches, itineraries and top hotels.",
+ "og_description": "America's oldest city and a Gilded Age island, on Northeast Florida's quiet Atlantic coast.",
+ "ld_description": "St. Augustine, founded in 1565, is the oldest continuously inhabited European-founded city in the United States; Amelia Island is a barrier island to the north near Fernandina Beach.",
+ "attractions": [
+  "Castillo de San Marcos",
+  "Flagler College",
+  "St. George Street",
+  "St. Augustine Lighthouse",
+  "Fernandina Beach Historic District"
+ ],
+ "hero": "photo-1494112399815-f895b47a0404",
+ "lede": "Spanish colonial streets, Gilded Age landmarks and wide, quiet Atlantic beaches, in Traviso's own backyard.",
+ "about": [
+  "Northeast Florida is a world away from the theme parks. St. Augustine, founded by the Spanish in 1565, has a coquina-stone fort, cobbled lanes and Henry Flagler's grand Spanish Renaissance hotels, now a college and museums. An hour north, Amelia Island pairs 13 miles of beach with the Victorian town of Fernandina Beach, golf and two of Florida's best resorts.",
+  "It suits couples, history lovers and families looking for an easy beach and culture weekend, and it is a natural add-on to Charleston and Savannah on a Southern road trip."
+ ],
+ "tips": [
+  "Walk St. Augustine early or in the evening; St. George Street is busiest midday.",
+  "Climb the St. Augustine Lighthouse for the view over Anastasia Island and the inlet.",
+  "On Amelia Island, take a boat tour of the Cumberland Sound to spot wild horses on Cumberland Island."
+ ],
+ "glance": [
+  [
+   "Country",
+   "United States"
+  ],
+  [
+   "Main towns",
+   "St. Augustine, Fernandina Beach"
+  ],
+  [
+   "Airport",
+   "Jacksonville (JAX)"
+  ],
+  [
+   "From Jacksonville",
+   "About 45 minutes to either"
+  ],
+  [
+   "Best for",
+   "Couples, history, beach weekends"
+  ],
+  [
+   "Ideal stay",
+   "3–5 nights"
+  ],
+  [
+   "Pair with",
+   "Charleston, Savannah, Orlando"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Historic St. Augustine",
+   "text": "The Spanish colonial heart of the city, with St. George Street, the Plaza de la Constitución and the old city gates.",
+   "photo": "photo-1719426514402-856635fd75b4"
+  },
+  {
+   "name": "Flagler's St. Augustine",
+   "text": "Henry Flagler's 1880s hotels, now Flagler College and the Lightner Museum, are among the finest Gilded Age buildings in Florida.",
+   "photo": "photo-1719426145691-25323e6d9207"
+  },
+  {
+   "name": "Castillo de San Marcos",
+   "text": "A 17th-century coquina fort on the bay, the oldest masonry fort in the continental US.",
+   "photo": "photo-1616262274928-849a4de86134"
+  },
+  {
+   "name": "Anastasia Island & the lighthouse",
+   "text": "Across the Bridge of Lions, with the striped lighthouse, St. Augustine Beach and Anastasia State Park.",
+   "photo": "photo-1719425809677-72b27e85514e"
+  },
+  {
+   "name": "Vilano & Ponte Vedra",
+   "text": "Quiet beaches and dunes north of the city, with golf and resorts at Ponte Vedra Beach.",
+   "photo": "photo-1586227889348-f22f79a15738"
+  },
+  {
+   "name": "Amelia Island & Fernandina Beach",
+   "text": "A barrier island with long beaches, a Victorian downtown, marsh views and the Amelia Island Concours in March.",
+   "photo": "photo-1642400086346-98a2a6adcbe9"
+  }
+ ],
+ "when_intro": "Northeast Florida has mild winters and hot summers. Spring and fall are the sweet spot for walking and beach days.",
+ "seasons": [
+  {
+   "months": "Mar – May",
+   "title": "Spring",
+   "text": "Warm days, azaleas and the best time for walking the old town."
+  },
+  {
+   "months": "Jun – Aug",
+   "title": "Summer beaches",
+   "text": "Hot and humid with afternoon storms; best for beach days."
+  },
+  {
+   "months": "Sep – Nov",
+   "title": "Fall",
+   "text": "Warm water and cooler evenings, with fewer crowds after Labor Day."
+  },
+  {
+   "months": "Dec – Feb",
+   "title": "Nights of Lights",
+   "text": "Mild and quiet, with St. Augustine lit by millions of white lights for the holidays."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "3 nights",
+   "title": "St. Augustine weekend",
+   "photo": "photo-1759018458561-5065f26e5d0f",
+   "days": [
+    [
+     "Day 1",
+     "Arrive, evening walk along St. George Street"
+    ],
+    [
+     "Day 2",
+     "Castillo de San Marcos, Flagler College and the Lightner Museum"
+    ],
+    [
+     "Day 3",
+     "Lighthouse and Anastasia Island beach"
+    ]
+   ],
+   "points": [
+    [
+     29.898,
+     -81.312,
+     "St. George Street"
+    ],
+    [
+     29.8978,
+     -81.3112,
+     "Castillo de San Marcos"
+    ],
+    [
+     29.8915,
+     -81.315,
+     "Flagler College"
+    ],
+    [
+     29.8856,
+     -81.2886,
+     "St. Augustine Lighthouse"
+    ]
+   ]
+  },
+  {
+   "nights": "4 nights",
+   "title": "Amelia Island escape",
+   "photo": "photo-1705521905608-c7ef39cb01cc",
+   "days": [
+    [
+     "Day 1",
+     "Arrive, sunset over the marsh"
+    ],
+    [
+     "Day 2",
+     "Beach and spa"
+    ],
+    [
+     "Day 3",
+     "Fernandina Beach and a Cumberland Sound boat tour"
+    ],
+    [
+     "Day 4",
+     "Golf or a bike ride before departure"
+    ]
+   ],
+   "points": [
+    [
+     30.494,
+     -81.688,
+     "Jacksonville (JAX)"
+    ],
+    [
+     30.54,
+     -81.438,
+     "Amelia Island"
+    ],
+    [
+     30.67,
+     -81.463,
+     "Fernandina Beach"
+    ]
+   ]
+  },
+  {
+   "nights": "7 nights",
+   "title": "Southern coast road trip",
+   "photo": "photo-1647197848363-616e2e1d6c75",
+   "days": [
+    [
+     "Days 1–2",
+     "Charleston"
+    ],
+    [
+     "Days 3–4",
+     "Savannah"
+    ],
+    [
+     "Day 5",
+     "Amelia Island"
+    ],
+    [
+     "Days 6–7",
+     "St. Augustine"
+    ]
+   ],
+   "points": [
+    [
+     32.7765,
+     -79.9311,
+     "Charleston"
+    ],
+    [
+     32.0809,
+     -81.0912,
+     "Savannah"
+    ],
+    [
+     30.67,
+     -81.463,
+     "Fernandina Beach"
+    ],
+    [
+     29.8947,
+     -81.3145,
+     "St. Augustine"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "The Ritz-Carlton, Amelia Island",
+   "text": "An oceanfront resort with a long beach, golf and one of Florida's best spas."
+  },
+  {
+   "name": "Omni Amelia Island Resort",
+   "text": "A family-friendly resort on the island's south end, with beach, marsh and a village of shops."
+  },
+  {
+   "name": "The Lodge & Club at Ponte Vedra Beach",
+   "text": "A small oceanfront hotel with Mediterranean-style rooms between Jacksonville and St. Augustine."
+  }
+ ],
+ "ports": [],
+ "faq": [
+  [
+   "How far is St. Augustine from Amelia Island?",
+   "About an hour and 15 minutes by car, passing Jacksonville. Both are about 45 minutes from Jacksonville International Airport."
+  ],
+  [
+   "When is the best time to visit St. Augustine?",
+   "Spring and fall have the most comfortable weather for walking. From late November to January, Nights of Lights makes the old city especially festive."
+  ],
+  [
+   "Can I combine St. Augustine with Charleston and Savannah?",
+   "Yes. They form a classic Southern coastal road trip, about four hours from Charleston to St. Augustine with Savannah in between."
+  ]
+ ],
+ "photo_credits": [
+  "lance_asper",
+  "michaeljvega",
+  "danielhombre19",
+  "kristinwilson",
+  "tebull5",
+  "byheatherdoty",
+  "heatonthetrail",
+  "philipsdavis"
+ ],
+ "fora_story": {
+  "title": "Southern Charm Road Trip: Charleston to St. Augustine",
+  "url": "https://www.foratravel.com/guides/38MPN7/southern-charm-road-trip-charleston-to-st-augustine-ryan-ali"
+ }
+}

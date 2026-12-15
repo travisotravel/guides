@@ -1,0 +1,304 @@
+{
+ "slug": "kerala",
+ "name": "Kerala",
+ "short": "Kerala",
+ "eyebrow": "India",
+ "country": "India",
+ "region": "Asia & Pacific",
+ "map": {
+  "countries": [
+   "India"
+  ],
+  "lat": 9.4981,
+  "lng": 76.3388
+ },
+ "title": "Kerala Travel Guide: Backwaters, Munnar, Itineraries & Hotels | Traviso",
+ "meta_description": "Plan a Kerala trip: houseboats on the backwaters, Munnar's tea hills, Fort Kochi, wildlife at Periyar and Ayurveda by the sea, the best months to go and hotels.",
+ "og_description": "Houseboats on palm-fringed backwaters, misty tea hills and Ayurveda in South India.",
+ "ld_description": "Kerala is a state on India's tropical southwest coast, known for its backwaters, tea plantations, spice trade history and Ayurvedic traditions.",
+ "attractions": [
+  "The backwaters of Alleppey",
+  "Munnar tea estates",
+  "Fort Kochi",
+  "Periyar Tiger Reserve",
+  "Kathakali dance"
+ ],
+ "hero": "photo-1772729134950-7db4b3a7be4e",
+ "lede": "Slow houseboat days on palm-fringed backwaters, misty tea hills and the gentle pace of India's tropical south.",
+ "about": [
+  "Kerala runs along India's southwestern Malabar Coast, between the Arabian Sea and the Western Ghats mountains. Its backwaters, a maze of canals and lagoons, are best explored by private houseboat, while the hills around Munnar are carpeted in tea. Fort Kochi reflects centuries of spice trading, with Portuguese, Dutch and British history, and Ayurveda and Kathakali dance are part of daily life.",
+  "It suits couples, wellness travelers and anyone looking for a gentler introduction to India. It pairs well with Rajasthan, the Golden Triangle or the Maldives."
+ ],
+ "tips": [
+  "Book a private houseboat for one night rather than a day cruise; the backwaters are most magical at dusk and dawn.",
+  "See a Kathakali performance in Fort Kochi and arrive early to watch the dancers apply their makeup.",
+  "For Ayurveda, plan at least five to seven nights at a dedicated retreat; short treatments are relaxing, but real programs take time."
+ ],
+ "glance": [
+  [
+   "Country",
+   "India"
+  ],
+  [
+   "State",
+   "Kerala"
+  ],
+  [
+   "Airports",
+   "Kochi (COK) or Thiruvananthapuram (TRV)"
+  ],
+  [
+   "Kochi to Munnar",
+   "About 4 hours by car"
+  ],
+  [
+   "Best for",
+   "Couples, wellness, culture"
+  ],
+  [
+   "Ideal stay",
+   "7–10 nights"
+  ],
+  [
+   "Pair with",
+   "Rajasthan, the Golden Triangle, the Maldives"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "The Alleppey backwaters",
+   "text": "Canals, lagoons and rice paddies where private houseboats glide past villages and churches.",
+   "photo": "photo-1602216056096-3b40cc0c9944"
+  },
+  {
+   "name": "Kumarakom & Lake Vembanad",
+   "text": "A quieter lakeside area of resorts and bird sanctuaries on the edge of the backwaters.",
+   "photo": "photo-1704365159747-1f7b8913044f"
+  },
+  {
+   "name": "Munnar",
+   "text": "Cool hill country at about 5,000 feet, covered in tea estates, waterfalls and misty viewpoints.",
+   "photo": "photo-1777532996402-9f6104b73d7e"
+  },
+  {
+   "name": "Fort Kochi",
+   "text": "A historic port of spice warehouses, Chinese fishing nets, colonial churches and Kathakali theaters.",
+   "photo": "photo-1597735881932-d9664c9bbcea"
+  },
+  {
+   "name": "Thekkady & Periyar",
+   "text": "A wildlife reserve in the Western Ghats with elephants, spice plantations and boat safaris on the lake.",
+   "photo": "photo-1583513645242-25a32d451084"
+  },
+  {
+   "name": "The coast & Ayurveda",
+   "text": "Kovalam and Varkala's cliffs and beaches, with many of the state's best Ayurvedic retreats.",
+   "photo": "photo-1593693411515-c20261bcad6e"
+  }
+ ],
+ "when_intro": "Kerala is tropical, with two monsoons. October to March is the best time to visit; the monsoon months are lush and favored for Ayurveda.",
+ "seasons": [
+  {
+   "months": "Oct – Nov",
+   "title": "Post-monsoon",
+   "text": "Green landscapes, full waterfalls and the start of the main season."
+  },
+  {
+   "months": "Dec – Feb",
+   "title": "Peak season",
+   "text": "Dry and pleasant, ideal for the backwaters, hills and beaches."
+  },
+  {
+   "months": "Mar – May",
+   "title": "Hot season",
+   "text": "Hot and humid on the coast; Munnar is cooler."
+  },
+  {
+   "months": "Jun – Sep",
+   "title": "Monsoon",
+   "text": "Heavy rain and lush scenery, the traditional season for Ayurveda programs, and the Onam festival."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "6 nights",
+   "title": "Kerala highlights",
+   "photo": "photo-1766671966028-618f17c3c51f",
+   "days": [
+    [
+     "Days 1–2",
+     "Fort Kochi: spice markets, fishing nets and Kathakali"
+    ],
+    [
+     "Days 3–4",
+     "Munnar's tea estates"
+    ],
+    [
+     "Day 5",
+     "Overnight private houseboat on the backwaters"
+    ],
+    [
+     "Day 6",
+     "Kumarakom and departure"
+    ]
+   ],
+   "points": [
+    [
+     9.9658,
+     76.2421,
+     "Fort Kochi"
+    ],
+    [
+     10.0889,
+     77.0595,
+     "Munnar"
+    ],
+    [
+     9.4981,
+     76.3388,
+     "Alleppey"
+    ],
+    [
+     9.6177,
+     76.43,
+     "Kumarakom"
+    ]
+   ]
+  },
+  {
+   "nights": "9 nights",
+   "title": "Hills, wildlife & water",
+   "photo": "photo-1783068293579-ef1c7fe73eb9",
+   "days": [
+    [
+     "Days 1–2",
+     "Fort Kochi"
+    ],
+    [
+     "Days 3–4",
+     "Munnar"
+    ],
+    [
+     "Days 5–6",
+     "Thekkady and Periyar"
+    ],
+    [
+     "Day 7",
+     "Houseboat on the backwaters"
+    ],
+    [
+     "Days 8–9",
+     "Kumarakom"
+    ]
+   ],
+   "points": [
+    [
+     9.9658,
+     76.2421,
+     "Fort Kochi"
+    ],
+    [
+     10.0889,
+     77.0595,
+     "Munnar"
+    ],
+    [
+     9.6031,
+     77.1615,
+     "Thekkady"
+    ],
+    [
+     9.4981,
+     76.3388,
+     "Alleppey"
+    ],
+    [
+     9.6177,
+     76.43,
+     "Kumarakom"
+    ]
+   ]
+  },
+  {
+   "nights": "12 nights",
+   "title": "Kerala & Ayurveda",
+   "photo": "photo-1593693397690-362cb9666fc2",
+   "days": [
+    [
+     "Days 1–5",
+     "Kochi, Munnar and the backwaters"
+    ],
+    [
+     "Days 6–12",
+     "A week-long Ayurveda program by the sea"
+    ]
+   ],
+   "points": [
+    [
+     9.9658,
+     76.2421,
+     "Fort Kochi"
+    ],
+    [
+     10.0889,
+     77.0595,
+     "Munnar"
+    ],
+    [
+     9.4981,
+     76.3388,
+     "Alleppey"
+    ],
+    [
+     8.4,
+     76.979,
+     "Kovalam"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Brunton Boatyard",
+   "text": "A CGH Earth hotel in a restored boatyard on the harbor in Fort Kochi, facing the Chinese fishing nets."
+  },
+  {
+   "name": "Kumarakom Lake Resort",
+   "text": "Heritage villas with private pools along Lake Vembanad, on the edge of the backwaters."
+  },
+  {
+   "name": "Taj Malabar Resort & Spa, Cochin",
+   "text": "A heritage hotel on the tip of Willingdon Island with harbor views."
+  }
+ ],
+ "ports": [
+  "Cochin"
+ ],
+ "faq": [
+  [
+   "When is the best time to visit Kerala?",
+   "October to March has the most pleasant weather. The monsoon from June to September is lush and traditional for Ayurveda."
+  ],
+  [
+   "Is a houseboat worth it?",
+   "Yes. A private overnight houseboat with a cook is the most relaxing way to see the backwaters at sunset and sunrise."
+  ],
+  [
+   "Can I combine Kerala with the Maldives?",
+   "Yes. Short flights connect Kochi and Thiruvananthapuram to Malé, so a beach finish is easy."
+  ]
+ ],
+ "photo_credits": [
+  "theushakiran",
+  "pavi_thra_",
+  "swastikarora",
+  "abhi_ram_7",
+  "milimilism",
+  "sreeharid1",
+  "whatsabhidoing",
+  "anjithpaul",
+  "gurthb"
+ ],
+ "cruise_intro": "Some Asia and world cruises call at Kochi, with Fort Kochi a short ride from the port.",
+ "cruise_name": "Kochi"
+}

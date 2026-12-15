@@ -1,0 +1,289 @@
+{
+ "slug": "curacao",
+ "name": "Curaçao",
+ "short": "Curaçao",
+ "eyebrow": "Caribbean",
+ "country": "Curaçao",
+ "region": "The Americas",
+ "map": {
+  "countries": [],
+  "lat": 12.1696,
+  "lng": -68.99
+ },
+ "title": "Curaçao Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+ "meta_description": "Plan a Curaçao trip: Willemstad's colorful waterfront, west end beaches and coves, Klein Curaçao, diving, itineraries and the best hotels on the island.",
+ "og_description": "A colorful Dutch Caribbean capital, cove beaches and world-class diving, below the hurricane belt.",
+ "ld_description": "Curaçao is a Dutch Caribbean island off the coast of Venezuela, known for the UNESCO-listed colonial waterfront of Willemstad, its cove beaches and its reefs.",
+ "attractions": [
+  "Handelskade, Willemstad",
+  "Queen Emma Bridge",
+  "Playa Kenepa",
+  "Christoffel National Park",
+  "Klein Curaçao"
+ ],
+ "hero": "photo-1636517031771-46f4032c895f",
+ "lede": "Pastel Dutch waterfronts, small cove beaches and clear water for diving, safely south of the hurricane belt.",
+ "about": [
+  "Curaçao is the largest of the ABC islands, about 40 miles off Venezuela. Willemstad, its capital, is a UNESCO World Heritage city of colorful Dutch colonial buildings on either side of a harbor channel crossed by the floating Queen Emma Bridge. Along the coast, small coves with clear water and coral reefs make it one of the best shore-diving and snorkeling islands in the Caribbean.",
+  "It suits couples, divers and travelers looking for culture alongside beaches, and it is a reliable choice in the fall because it lies outside the usual hurricane path. It pairs well with Aruba or Bonaire."
+ ],
+ "tips": [
+  "Rent a car or hire a driver for a west end day: Playa Kenepa, Playa Lagun and Cas Abao are all within a short drive.",
+  "Take a boat to Klein Curaçao early and snorkel with turtles off the uninhabited island.",
+  "Walk Willemstad at sunset when the waterfront buildings glow and the bridge swings open for ships."
+ ],
+ "glance": [
+  [
+   "Country",
+   "Curaçao (Kingdom of the Netherlands)"
+  ],
+  [
+   "Capital",
+   "Willemstad"
+  ],
+  [
+   "Airport",
+   "Curaçao International (CUR)"
+  ],
+  [
+   "From Miami",
+   "About 2.5 hours by air"
+  ],
+  [
+   "Best for",
+   "Diving, couples, culture"
+  ],
+  [
+   "Ideal stay",
+   "5–7 nights"
+  ],
+  [
+   "Pair with",
+   "Aruba, Bonaire"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Punda, Willemstad",
+   "text": "The historic heart of the capital, with the famous Handelskade waterfront, museums, cafés and the oldest synagogue in continuous use in the Americas.",
+   "photo": "photo-1770966879244-ed0f37621aa6"
+  },
+  {
+   "name": "Otrobanda & Pietermaai",
+   "text": "Across the bridge, Otrobanda's lanes and the restored mansions of Pietermaai hold the city's best boutique hotels and restaurants.",
+   "photo": "photo-1760984611184-7cea2575b56b"
+  },
+  {
+   "name": "The west end beaches",
+   "text": "Playa Kenepa, Playa Lagun and Playa Piskado are small coves of white sand and clear water, some with turtles.",
+   "photo": "photo-1760984425552-231eff1769da"
+  },
+  {
+   "name": "Shete Boka & Christoffel Park",
+   "text": "The wild north coast, with crashing waves, sea caves and the hike up Mount Christoffel, the island's highest point.",
+   "photo": "photo-1613331134165-1445f441513c"
+  },
+  {
+   "name": "Spanish Water & Jan Thiel",
+   "text": "A sheltered bay and resort area southeast of Willemstad, popular for boating, beach clubs and dinner.",
+   "photo": "photo-1612425643044-fa658a575344"
+  },
+  {
+   "name": "Klein Curaçao",
+   "text": "An uninhabited islet with a lighthouse and a long white beach, reached by boat for snorkeling and swimming.",
+   "photo": "photo-1612425642874-e980375fe57f"
+  }
+ ],
+ "when_intro": "Curaçao is warm, dry and breezy all year and lies south of the main hurricane belt, so any month works well.",
+ "seasons": [
+  {
+   "months": "Dec – Apr",
+   "title": "Peak season",
+   "text": "Sunny and breezy, with Carnival in February or March."
+  },
+  {
+   "months": "May – Jun",
+   "title": "Shoulder value",
+   "text": "Good value, fewer travelers and clear water."
+  },
+  {
+   "months": "Jul – Aug",
+   "title": "Summer",
+   "text": "Hot and breezy, with the Curaçao North Sea Jazz Festival in late summer."
+  },
+  {
+   "months": "Sep – Nov",
+   "title": "Diving season",
+   "text": "The calmest seas and best diving; a good alternative when other islands are in hurricane season."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "4 nights",
+   "title": "Willemstad & the coves",
+   "photo": "photo-1705094264181-6a35705f2dc9",
+   "days": [
+    [
+     "Day 1",
+     "Arrive, evening walk along the Handelskade"
+    ],
+    [
+     "Day 2",
+     "Punda, Otrobanda and Pietermaai"
+    ],
+    [
+     "Day 3",
+     "West end beaches: Kenepa and Lagun"
+    ],
+    [
+     "Day 4",
+     "Boat day to Klein Curaçao"
+    ]
+   ],
+   "points": [
+    [
+     12.105,
+     -68.933,
+     "Willemstad"
+    ],
+    [
+     12.369,
+     -69.153,
+     "Playa Kenepa"
+    ],
+    [
+     12.317,
+     -69.152,
+     "Playa Lagun"
+    ],
+    [
+     11.99,
+     -68.645,
+     "Klein Curaçao"
+    ]
+   ]
+  },
+  {
+   "nights": "6 nights",
+   "title": "Curaçao in depth",
+   "photo": "photo-1760731814033-1ec2bb2de253",
+   "days": [
+    [
+     "Days 1–2",
+     "Willemstad and its museums"
+    ],
+    [
+     "Day 3",
+     "Christoffel Park and Shete Boka"
+    ],
+    [
+     "Day 4",
+     "Snorkeling and beaches on the west end"
+    ],
+    [
+     "Days 5–6",
+     "Spanish Water and a sunset sail"
+    ]
+   ],
+   "points": [
+    [
+     12.105,
+     -68.933,
+     "Willemstad"
+    ],
+    [
+     12.35,
+     -69.137,
+     "Christoffel Park"
+    ],
+    [
+     12.369,
+     -69.153,
+     "Playa Kenepa"
+    ],
+    [
+     12.075,
+     -68.86,
+     "Spanish Water"
+    ]
+   ]
+  },
+  {
+   "nights": "8 nights",
+   "title": "Curaçao & Aruba",
+   "photo": "photo-1760984491447-0a36394d48a9",
+   "days": [
+    [
+     "Days 1–5",
+     "Curaçao: Willemstad, coves and Klein Curaçao"
+    ],
+    [
+     "Day 6",
+     "Short flight to Aruba"
+    ],
+    [
+     "Days 7–8",
+     "Eagle Beach and Arikok National Park"
+    ]
+   ],
+   "points": [
+    [
+     12.105,
+     -68.933,
+     "Willemstad"
+    ],
+    [
+     12.369,
+     -69.153,
+     "Playa Kenepa"
+    ],
+    [
+     12.548,
+     -70.058,
+     "Eagle Beach, Aruba"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Baoase Luxury Resort",
+   "text": "A small, adults-leaning resort of Balinese-style villas on a private lagoon."
+  },
+  {
+   "name": "Avila Beach Hotel",
+   "text": "A historic, family-owned hotel on its own beach, a short walk from Willemstad."
+  },
+  {
+   "name": "Sandals Royal Curaçao",
+   "text": "An all-inclusive for couples on Santa Barbara Beach, with overwater bungalows."
+  }
+ ],
+ "ports": [
+  "Willemstad"
+ ],
+ "faq": [
+  [
+   "When is the best time to visit Curaçao?",
+   "Any time of year. It is warm and dry year-round and lies south of the main hurricane belt, which makes it a strong choice for the fall."
+  ],
+  [
+   "How do I get to Curaçao?",
+   "Nonstop flights run from Miami and seasonally from other US cities, plus Amsterdam. Aruba and Bonaire are short flights away."
+  ],
+  [
+   "Is Curaçao good for snorkeling and diving?",
+   "Yes. Reefs start right off many beaches, so you can snorkel or shore dive easily, and Klein Curaçao is excellent for turtles."
+  ]
+ ],
+ "photo_credits": [
+  "colemarshall",
+  "travelling_mo",
+  "limamauro23",
+  "harrson",
+  "stephanvds",
+  "saragracecreat"
+ ],
+ "cruise_intro": "Southern Caribbean cruises call at Willemstad, where ships dock right beside the colorful waterfront.",
+ "cruise_name": "Curaçao"
+}

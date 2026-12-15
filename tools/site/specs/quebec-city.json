@@ -1,0 +1,281 @@
+{
+ "slug": "quebec-city",
+ "name": "Québec City",
+ "short": "Québec City",
+ "eyebrow": "Canada",
+ "country": "Canada",
+ "region": "The Americas",
+ "map": {
+  "countries": [
+   "Canada"
+  ],
+  "lat": 46.8139,
+  "lng": -71.208
+ },
+ "title": "Québec City Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+ "meta_description": "Plan a Québec City trip: the walled Old Town, Château Frontenac, Petit-Champlain, Montmorency Falls, Charlevoix and the Winter Carnival, plus the best hotels.",
+ "og_description": "A walled French-speaking city on a cliff above the St. Lawrence, an easy flight from the East Coast.",
+ "ld_description": "Québec City is the capital of the Canadian province of Quebec and the only walled city north of Mexico, with a UNESCO-listed Old Town above the St. Lawrence River.",
+ "attractions": [
+  "Fairmont Le Château Frontenac",
+  "Quartier Petit-Champlain",
+  "The Citadelle",
+  "Plains of Abraham",
+  "Montmorency Falls"
+ ],
+ "hero": "photo-1764911866769-bc27bb312c6f",
+ "lede": "Cobbled lanes, fortified walls and French bistros on a cliff above the St. Lawrence: Europe, a short flight from the US.",
+ "about": [
+  "Québec City, founded in 1608, is one of the oldest cities in North America and the only one north of Mexico to keep its fortified walls. The Old Town, a UNESCO World Heritage site, is split between the Upper Town around the Château Frontenac and the Lower Town's cobbled Petit-Champlain quarter by the river. It feels distinctly French, with bistros, boutiques and an easy, walkable pace.",
+  "It suits couples, families and anyone wanting a taste of Europe without the long flight. It pairs well with Montreal, Charlevoix or a fall foliage cruise on the St. Lawrence."
+ ],
+ "tips": [
+  "Take the funicular between the Upper and Lower Towns, or walk down the steep Breakneck Stairs.",
+  "Visit in February for the Winter Carnival and the Hôtel de Glace ice hotel just outside the city.",
+  "Drive out to Île d'Orléans for farm stands, cideries and sugar shacks, especially in fall."
+ ],
+ "glance": [
+  [
+   "Country",
+   "Canada"
+  ],
+  [
+   "Province",
+   "Quebec"
+  ],
+  [
+   "Airport",
+   "Québec City Jean Lesage (YQB)"
+  ],
+  [
+   "From Montreal",
+   "About 3 hours by car or train"
+  ],
+  [
+   "Best for",
+   "Couples, history, food, winter"
+  ],
+  [
+   "Ideal stay",
+   "3–5 nights"
+  ],
+  [
+   "Pair with",
+   "Montreal, Charlevoix, a St. Lawrence cruise"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "The Upper Town",
+   "text": "Château Frontenac, the Dufferin Terrace boardwalk, the city walls and narrow lanes of restaurants and shops.",
+   "photo": "photo-1783456026561-1c8a6aa4e4ca"
+  },
+  {
+   "name": "Petit-Champlain & the Lower Town",
+   "text": "The oldest commercial street in North America, with boutiques, cafés and Place Royale at the river's edge.",
+   "photo": "photo-1761209355691-e571a7ec1ee1"
+  },
+  {
+   "name": "The Citadelle & Plains of Abraham",
+   "text": "A star-shaped fortress still used by the military, beside the vast park where the 1759 battle was fought.",
+   "photo": "photo-1710881710078-d25d578fedc3"
+  },
+  {
+   "name": "Saint-Roch & Saint-Jean-Baptiste",
+   "text": "Lively neighborhoods outside the walls with the city's newest restaurants, bars and shops.",
+   "photo": "photo-1524022523577-9005d7ae69d3"
+  },
+  {
+   "name": "Île d'Orléans",
+   "text": "A rural island 15 minutes from town, with farms, cideries, vineyards and old stone churches.",
+   "photo": "photo-1611509764259-f9a981d3a438"
+  },
+  {
+   "name": "Montmorency Falls & Charlevoix",
+   "text": "Waterfalls taller than Niagara just outside the city, then an hour or so to the mountains and villages of Charlevoix.",
+   "photo": "photo-1600229876145-bf6b400a2c9b"
+  }
+ ],
+ "when_intro": "Québec City is lovely in every season, from snowy Carnival to green summers and blazing fall color.",
+ "seasons": [
+  {
+   "months": "Dec – Mar",
+   "title": "Winter wonderland",
+   "text": "Snow, Christmas markets and the Winter Carnival in February. Bring serious cold-weather gear."
+  },
+  {
+   "months": "Apr – May",
+   "title": "Spring",
+   "text": "Maple syrup season at the sugar shacks, and quieter streets."
+  },
+  {
+   "months": "Jun – Aug",
+   "title": "Summer festivals",
+   "text": "Warm days, outdoor terraces and the Festival d'été music festival in July."
+  },
+  {
+   "months": "Sep – Oct",
+   "title": "Fall color",
+   "text": "Foliage, harvest season on Île d'Orléans and St. Lawrence cruise calls."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "3 nights",
+   "title": "Québec City weekend",
+   "photo": "photo-1764911866779-eb31067c0e5f",
+   "days": [
+    [
+     "Day 1",
+     "Arrive, sunset on the Dufferin Terrace"
+    ],
+    [
+     "Day 2",
+     "Upper and Lower Towns, the Citadelle and the Plains of Abraham"
+    ],
+    [
+     "Day 3",
+     "Montmorency Falls and Île d'Orléans"
+    ]
+   ],
+   "points": [
+    [
+     46.8119,
+     -71.205,
+     "Château Frontenac"
+    ],
+    [
+     46.8106,
+     -71.203,
+     "Petit-Champlain"
+    ],
+    [
+     46.8899,
+     -71.1474,
+     "Montmorency Falls"
+    ],
+    [
+     46.918,
+     -71.03,
+     "Île d'Orléans"
+    ]
+   ]
+  },
+  {
+   "nights": "5 nights",
+   "title": "Québec City & Charlevoix",
+   "photo": "photo-1780194895724-0aeac7025f5d",
+   "days": [
+    [
+     "Days 1–3",
+     "Québec City"
+    ],
+    [
+     "Day 4",
+     "Drive the St. Lawrence to Charlevoix"
+    ],
+    [
+     "Day 5",
+     "Baie-Saint-Paul galleries and whale watching in season"
+    ]
+   ],
+   "points": [
+    [
+     46.8139,
+     -71.208,
+     "Québec City"
+    ],
+    [
+     47.44,
+     -70.5,
+     "Baie-Saint-Paul"
+    ],
+    [
+     47.65,
+     -70.15,
+     "La Malbaie"
+    ]
+   ]
+  },
+  {
+   "nights": "7 nights",
+   "title": "Montreal & Québec City",
+   "photo": "photo-1558486517-1025f6d30fc3",
+   "days": [
+    [
+     "Days 1–3",
+     "Montreal: Old Montreal, the Plateau and Mount Royal"
+    ],
+    [
+     "Day 4",
+     "Train to Québec City"
+    ],
+    [
+     "Days 5–7",
+     "Québec City and Île d'Orléans"
+    ]
+   ],
+   "points": [
+    [
+     45.5017,
+     -73.5673,
+     "Montreal"
+    ],
+    [
+     46.8139,
+     -71.208,
+     "Québec City"
+    ],
+    [
+     46.918,
+     -71.03,
+     "Île d'Orléans"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Fairmont Le Château Frontenac",
+   "text": "The city's landmark castle hotel above the river, with views from the best rooms over the St. Lawrence."
+  },
+  {
+   "name": "Auberge Saint-Antoine",
+   "text": "A Relais & Châteaux hotel in the Lower Town, built around an archaeological site, with excellent dining."
+  },
+  {
+   "name": "Fairmont Le Manoir Richelieu",
+   "text": "A grand resort on a clifftop in Charlevoix, overlooking the St. Lawrence."
+  }
+ ],
+ "ports": [
+  "Quebec"
+ ],
+ "faq": [
+  [
+   "When is the best time to visit Québec City?",
+   "Summer and early fall have the warmest weather and the most events, while February brings the Winter Carnival for those who love snow."
+  ],
+  [
+   "Do I need to speak French?",
+   "French is the main language, but English is widely spoken in hotels, restaurants and shops in the Old Town."
+  ],
+  [
+   "How do I get there?",
+   "Fly into Québec City or take the train or drive from Montreal in about three hours. Nonstop flights run from several US cities."
+  ]
+ ],
+ "photo_credits": [
+  "shotfromdeep",
+  "arpitamukh1",
+  "hannahrdg",
+  "nathan_feyssat",
+  "sondoce_fotogr",
+  "julie_boulange",
+  "livwdj",
+  "panjabseyon",
+  "matt_j"
+ ],
+ "cruise_intro": "Canada and New England cruises call at Québec City, often overnight, with ships docking beside the Old Town.",
+ "cruise_name": "Québec City"
+}

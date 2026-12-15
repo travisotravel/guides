@@ -1,0 +1,260 @@
+{
+ "slug": "disneyland-paris",
+ "name": "Disneyland Paris",
+ "short": "Disneyland Paris",
+ "eyebrow": "France",
+ "country": "France",
+ "region": "Europe",
+ "map": {
+  "countries": [
+   "France"
+  ],
+  "lat": 48.8722,
+  "lng": 2.7758
+ },
+ "title": "Disneyland Paris Guide: Parks, Hotels & Paris Pairing Tips | Traviso",
+ "meta_description": "Plan a Disneyland Paris trip: Disneyland Park, Disney Adventure World, the newly reimagined Disneyland Hotel, how to pair it with Paris and the best time to go.",
+ "og_description": "Europe's Disney, 40 minutes from central Paris, easy to pair with a Paris stay.",
+ "ld_description": "Disneyland Paris is a theme park resort in Marne-la-Vallée, east of Paris, with Disneyland Park, a second park, hotels and the Disney Village.",
+ "attractions": [
+  "Disneyland Park",
+  "Sleeping Beauty Castle (Le Château de la Belle au Bois Dormant)",
+  "Disney Adventure World",
+  "Disneyland Hotel",
+  "Disney Village"
+ ],
+ "hero": "photo-1605443790760-18c6121939d3",
+ "lede": "A storybook castle and two parks, a short train ride from central Paris, so the kids get Disney and the grown-ups get Paris.",
+ "about": [
+  "Disneyland Paris sits in Marne-la-Vallée, about 40 minutes east of central Paris by train. Its castle park is considered one of the most beautiful Disney parks in the world, with detailed European touches throughout. The second park, formerly Walt Disney Studios, has been reimagined as Disney Adventure World. The Disneyland Hotel at the park entrance has been fully renovated with a royal theme.",
+  "It suits families visiting Paris and Disney fans exploring Europe. Two park days plus a few nights in Paris is the ideal combination."
+ ],
+ "tips": [
+  "Stay at the Disneyland Hotel for park-entrance convenience and extra early access, then move to Paris for the rest of the trip.",
+  "Take the RER A train or a private car from Paris; TGV trains also connect directly from Charles de Gaulle airport.",
+  "Visit midweek and outside French school holidays for much shorter lines."
+ ],
+ "glance": [
+  [
+   "Country",
+   "France"
+  ],
+  [
+   "Location",
+   "Marne-la-Vallée, east of Paris"
+  ],
+  [
+   "Airport",
+   "Paris Charles de Gaulle (CDG)"
+  ],
+  [
+   "From central Paris",
+   "About 40 minutes by train"
+  ],
+  [
+   "Best for",
+   "Families, Disney fans"
+  ],
+  [
+   "Ideal stay",
+   "2–3 nights, plus Paris"
+  ],
+  [
+   "Pair with",
+   "Paris, London, Normandy"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Disneyland Park",
+   "text": "The castle park, with five lands, classic rides and the nightly fireworks over the castle.",
+   "photo": "photo-1605443791607-80a259dd3c3c"
+  },
+  {
+   "name": "Main Street, U.S.A.",
+   "text": "A Victorian-style entrance street with covered arcades, cafés and shops.",
+   "photo": "photo-1599076978500-38f6ba2ccd97"
+  },
+  {
+   "name": "Fantasyland",
+   "text": "The castle courtyard and the classic fairy-tale rides, with a dragon beneath the castle.",
+   "photo": "photo-1690097232120-a59669ee0989"
+  },
+  {
+   "name": "Disney Adventure World",
+   "text": "The reimagined second park, formerly Walt Disney Studios Park, with new lands and a lake.",
+   "photo": "photo-1605713635131-60df11253e9f"
+  },
+  {
+   "name": "Disneyland Hotel",
+   "text": "The pink Victorian hotel at the park entrance, renovated with themed suites and royal touches.",
+   "photo": "photo-1762357171945-856f4c3e4b15"
+  },
+  {
+   "name": "Disney Village",
+   "text": "An entertainment district of restaurants and shops beside the train station and the lake.",
+   "photo": "photo-1599076980652-7ee5b5fd633a"
+  }
+ ],
+ "when_intro": "Paris has four distinct seasons. Disneyland Paris is open all year, with seasonal festivals and Christmas decorations.",
+ "seasons": [
+  {
+   "months": "Mar – May",
+   "title": "Spring",
+   "text": "Mild weather and spring festivals; busy around Easter."
+  },
+  {
+   "months": "Jun – Aug",
+   "title": "Summer",
+   "text": "Long days and late fireworks, but the busiest months."
+  },
+  {
+   "months": "Sep – Oct",
+   "title": "Fall & Halloween",
+   "text": "Pleasant weather and Halloween decorations, with quieter weekdays."
+  },
+  {
+   "months": "Nov – Feb",
+   "title": "Christmas & winter",
+   "text": "Christmas decorations from mid-November, then quieter, cold weeks in January."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "2 nights",
+   "title": "Disneyland Paris getaway",
+   "photo": "photo-1779608609317-3be78de4bdaf",
+   "days": [
+    [
+     "Day 1",
+     "Disneyland Park and the fireworks"
+    ],
+    [
+     "Day 2",
+     "Disney Adventure World and Disney Village"
+    ]
+   ],
+   "points": [
+    [
+     48.8722,
+     2.7758,
+     "Disneyland Park"
+    ],
+    [
+     48.868,
+     2.78,
+     "Disney Adventure World"
+    ]
+   ]
+  },
+  {
+   "nights": "5 nights",
+   "title": "Paris & Disney",
+   "photo": "photo-1779608806392-ef4183661cf3",
+   "days": [
+    [
+     "Days 1–3",
+     "Paris: the Eiffel Tower, the Seine and the Louvre"
+    ],
+    [
+     "Days 4–5",
+     "Disneyland Paris"
+    ]
+   ],
+   "points": [
+    [
+     48.8584,
+     2.2945,
+     "Eiffel Tower"
+    ],
+    [
+     48.8606,
+     2.3376,
+     "Louvre"
+    ],
+    [
+     48.8722,
+     2.7758,
+     "Disneyland Paris"
+    ]
+   ]
+  },
+  {
+   "nights": "8 nights",
+   "title": "London, Paris & Disney",
+   "photo": "photo-1774744799470-c2cbddfebf92",
+   "days": [
+    [
+     "Days 1–3",
+     "London"
+    ],
+    [
+     "Day 4",
+     "Eurostar to Paris"
+    ],
+    [
+     "Days 5–6",
+     "Paris"
+    ],
+    [
+     "Days 7–8",
+     "Disneyland Paris"
+    ]
+   ],
+   "points": [
+    [
+     51.5074,
+     -0.1278,
+     "London"
+    ],
+    [
+     48.8566,
+     2.3522,
+     "Paris"
+    ],
+    [
+     48.8722,
+     2.7758,
+     "Disneyland Paris"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Disneyland Hotel",
+   "text": "The resort's flagship at the park entrance, renovated with royal-themed rooms and suites."
+  },
+  {
+   "name": "Le Bristol Paris",
+   "text": "A palace hotel on the Rue du Faubourg Saint-Honoré with a rooftop pool and a famous family welcome."
+  },
+  {
+   "name": "Shangri-La Paris",
+   "text": "A former royal residence with Eiffel Tower views from many rooms, for the Paris part of the trip."
+  }
+ ],
+ "ports": [],
+ "faq": [
+  [
+   "How many days do I need at Disneyland Paris?",
+   "Two days covers both parks well. One day works for a quick visit to the castle park."
+  ],
+  [
+   "How do I get there from Paris?",
+   "Take the RER A train in about 40 minutes or a private car. TGV trains run directly from Charles de Gaulle airport."
+  ],
+  [
+   "Should I stay at Disneyland or in Paris?",
+   "Do both: one or two nights at the Disneyland Hotel, then move into Paris."
+  ]
+ ],
+ "photo_credits": [
+  "bastien_nvs",
+  "thomas_evraert",
+  "t3k",
+  "opiekhov",
+  "auroras13",
+  "oscarbai"
+ ]
+}

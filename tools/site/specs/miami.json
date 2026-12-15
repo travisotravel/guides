@@ -1,287 +1,291 @@
 {
-  "slug": "miami",
-  "name": "Miami & Miami Beach",
-  "short": "Miami",
-  "eyebrow": "Florida, USA",
-  "country": "United States of America",
-  "region": "The Americas",
-  "map": {
-    "countries": [
-      "United States of America"
-    ],
-    "lat": 25.7907,
-    "lng": -80.13
-  },
-  "title": "Miami Travel Guide: When to Go, Itineraries & Hotels | Traviso",
-  "meta_description": "Plan Miami and Miami Beach: South Beach Art Deco, Wynwood, the Design District, Little Havana and the Keys, with seasons, sample itineraries and the best hotels.",
-  "og_description": "Beaches, Art Deco, art and Latin flavor in Miami and Miami Beach.",
-  "ld_description": "Miami is a city on Florida's southeast coast, and Miami Beach is the barrier-island city across Biscayne Bay known for its beaches and Art Deco Historic District.",
-  "attractions": [
-    "Art Deco Historic District",
-    "Wynwood Walls",
-    "Vizcaya Museum & Gardens",
-    "Little Havana",
-    "Pérez Art Museum Miami"
+ "slug": "miami",
+ "name": "Miami & Miami Beach",
+ "short": "Miami",
+ "eyebrow": "Florida, USA",
+ "country": "United States of America",
+ "region": "The Americas",
+ "map": {
+  "countries": [
+   "United States of America"
   ],
-  "hero": "photo-1589083130544-0d6a2926e519",
-  "lede": "Warm winter sun, wide Atlantic beaches, pastel Art Deco and a Latin American soul, with art, dining and nightlife to match.",
-  "about": [
-    "Miami spreads along Biscayne Bay on Florida's southeast coast, with Miami Beach on the barrier island across the water. The beach side has the Art Deco Historic District, miles of sand and the big resort hotels, while the mainland has the skyline of Brickell, the murals of Wynwood, the luxury boutiques of the Design District and the Cuban heart of Little Havana. It is warm enough for the beach almost all winter, a few hours' flight from most of the US.",
-    "It suits couples, families, art lovers and anyone after a warm long weekend. Miami pairs naturally with the Florida Keys, Palm Beach, the Everglades, or a Caribbean cruise from PortMiami."
+  "lat": 25.7907,
+  "lng": -80.13
+ },
+ "title": "Miami Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+ "meta_description": "Plan Miami and Miami Beach: South Beach Art Deco, Wynwood, the Design District, Little Havana and the Keys, with seasons, itineraries and the best hotels.",
+ "og_description": "Beaches, Art Deco, art and Latin flavor in Miami and Miami Beach.",
+ "ld_description": "Miami is a city on Florida's southeast coast, and Miami Beach is the barrier-island city across Biscayne Bay known for its beaches and Art Deco Historic District.",
+ "attractions": [
+  "Art Deco Historic District",
+  "Wynwood Walls",
+  "Vizcaya Museum & Gardens",
+  "Little Havana",
+  "Pérez Art Museum Miami"
+ ],
+ "hero": "photo-1589083130544-0d6a2926e519",
+ "lede": "Warm winter sun, wide Atlantic beaches, pastel Art Deco and a Latin American soul, with art, dining and nightlife to match.",
+ "about": [
+  "Miami spreads along Biscayne Bay on Florida's southeast coast, with Miami Beach on the barrier island across the water. The beach side has the Art Deco Historic District, miles of sand and the big resort hotels, while the mainland has the skyline of Brickell, the murals of Wynwood, the luxury boutiques of the Design District and the Cuban heart of Little Havana. It is warm enough for the beach almost all winter, a few hours' flight from most of the US.",
+  "It suits couples, families, art lovers and anyone after a warm long weekend. Miami pairs naturally with the Florida Keys, Palm Beach, the Everglades, or a Caribbean cruise from PortMiami."
+ ],
+ "tips": [
+  "Choose your beach by mood: South Beach for energy and Art Deco, Mid-Beach for the big resorts, Surfside and Bal Harbour for quiet sand and top shopping.",
+  "Book early for Art Basel Miami Beach in early December, when the best hotels and restaurant tables sell out months ahead.",
+  "Spend a morning at Vizcaya Museum & Gardens, then lunch in Coconut Grove under the banyan trees."
+ ],
+ "glance": [
+  [
+   "Country",
+   "United States"
   ],
-  "tips": [
-    "Choose your beach by mood: South Beach for energy and Art Deco, Mid-Beach for the big resorts, Surfside and Bal Harbour for quiet sand and top shopping.",
-    "Book early for Art Basel Miami Beach in early December, when the best hotels and restaurant tables sell out months ahead.",
-    "Spend a morning at Vizcaya Museum & Gardens, then lunch in Coconut Grove under the banyan trees."
+  [
+   "Main areas",
+   "Miami Beach, Miami"
   ],
-  "glance": [
-    [
-      "Country",
-      "United States"
-    ],
-    [
-      "Main areas",
-      "Miami Beach, Miami"
-    ],
-    [
-      "Airport",
-      "Miami (MIA)"
-    ],
-    [
-      "From New York",
-      "About 3 hours by air"
-    ],
-    [
-      "Best for",
-      "Couples, beaches, art & food"
-    ],
-    [
-      "Ideal stay",
-      "3–7 nights"
-    ],
-    [
-      "Pair with",
-      "The Keys, Palm Beach, a cruise"
-    ]
+  [
+   "Airport",
+   "Miami (MIA)"
   ],
-  "regions": [
-    {
-      "name": "South Beach",
-      "text": "The Art Deco Historic District along Ocean Drive and Collins Avenue, Lincoln Road's shops and the liveliest stretch of beach. South of Fifth is calmer, with excellent restaurants.",
-      "photo": "photo-1784253622017-dfa7b8857eac"
-    },
-    {
-      "name": "Mid-Beach, Surfside & Bal Harbour",
-      "text": "Quieter, wider beaches, the Faena District and landmark resorts, then Surfside and Bal Harbour to the north with the Four Seasons at The Surf Club and Bal Harbour Shops.",
-      "photo": "photo-1562517634-baa2da3acfbf"
-    },
-    {
-      "name": "Brickell & Downtown",
-      "text": "Miami's glassy financial district, with rooftop bars and restaurants. Downtown has the Pérez Art Museum Miami and the Frost Museum of Science on the bay.",
-      "photo": "photo-1726928654010-4e7d2326d532"
-    },
-    {
-      "name": "Wynwood & the Design District",
-      "text": "Wynwood's warehouses are covered in murals, led by the Wynwood Walls. Next door, the Design District has luxury flagships, galleries and some of Miami's best restaurants.",
-      "photo": "photo-1560319469-77fc0e9c39c9"
-    },
-    {
-      "name": "Little Havana",
-      "text": "Calle Ocho's cafecito windows, cigar shops, Domino Park and live Latin music at night. The best introduction to Miami's Cuban culture.",
-      "photo": "photo-1772455171046-07234d29c82a"
-    },
-    {
-      "name": "Coconut Grove & Key Biscayne",
-      "text": "Leafy Coconut Grove has Vizcaya's Italian Renaissance-style villa and gardens. Across the causeway, Key Biscayne has calm beaches and the Cape Florida lighthouse.",
-      "photo": "photo-1574129081787-3e233dc507e3"
-    }
+  [
+   "From New York",
+   "About 3 hours by air"
   ],
-  "when_intro": "Miami's high season runs from December to April, with warm, dry days. Summer is hot and humid with afternoon storms, and hurricane season runs from June to November.",
-  "seasons": [
-    {
-      "months": "Dec – Feb",
-      "title": "Peak winter season",
-      "text": "Warm, dry and sunny, with Art Basel Miami Beach in early December and the holiday crowds. The busiest and most expensive time."
-    },
-    {
-      "months": "Mar – Apr",
-      "title": "Spring",
-      "text": "Still dry and beach-perfect. Spring break, Miami Music Week and Miami Open tennis keep things lively."
-    },
-    {
-      "months": "May – Jun",
-      "title": "Early summer",
-      "text": "Hotter and quieter, with the Formula 1 Miami Grand Prix in spring. The rainy season begins in June."
-    },
-    {
-      "months": "Jul – Nov",
-      "title": "Summer & hurricane season",
-      "text": "Hot, humid and the best hotel value, with Miami Spice restaurant deals in August and September. Hurricane risk peaks from August to October."
-    }
+  [
+   "Best for",
+   "Couples, beaches, art & food"
   ],
-  "itineraries": [
-    {
-      "nights": "3 nights",
-      "title": "Miami long weekend",
-      "photo": "photo-1774238357104-dbe2b5ad0209",
-      "days": [
-        [
-          "Day 1",
-          "Arrive, beach afternoon, dinner in South of Fifth"
-        ],
-        [
-          "Day 2",
-          "Art Deco walk, Wynwood Walls, dinner in the Design District"
-        ],
-        [
-          "Day 3",
-          "Vizcaya and Coconut Grove, Little Havana in the evening"
-        ]
-      ],
-      "points": [
-        [
-          25.7826,
-          -80.1341,
-          "South Beach"
-        ],
-        [
-          25.801,
-          -80.1994,
-          "Wynwood"
-        ],
-        [
-          25.7443,
-          -80.2105,
-          "Vizcaya"
-        ],
-        [
-          25.7656,
-          -80.2191,
-          "Little Havana"
-        ]
-      ]
-    },
-    {
-      "nights": "6 nights",
-      "title": "Miami & the Florida Keys",
-      "photo": "photo-1740990556921-6131d2a9d16c",
-      "days": [
-        [
-          "Nights 1–3",
-          "Miami Beach: the long weekend above"
-        ],
-        [
-          "Nights 4–6",
-          "Drive the Overseas Highway to Islamorada or Key West: snorkeling, fishing and sunsets"
-        ],
-        [
-          "",
-          "Option: an airboat tour of the Everglades on the way"
-        ]
-      ],
-      "points": [
-        [
-          25.7907,
-          -80.13,
-          "Miami Beach"
-        ],
-        [
-          25.0865,
-          -80.4473,
-          "Key Largo"
-        ],
-        [
-          24.9243,
-          -80.6278,
-          "Islamorada"
-        ],
-        [
-          24.5551,
-          -81.78,
-          "Key West"
-        ]
-      ]
-    },
-    {
-      "nights": "7–10 nights",
-      "title": "Miami, Palm Beach & a cruise",
-      "photo": "photo-1535498730771-e735b998cd64",
-      "days": [
-        [
-          "Nights 1–2",
-          "Palm Beach: Worth Avenue and the Norton Museum of Art in West Palm Beach"
-        ],
-        [
-          "Nights 3–4",
-          "Miami Beach before sailing"
-        ],
-        [
-          "Nights 5–10",
-          "Caribbean or Bahamas cruise from PortMiami"
-        ]
-      ],
-      "points": [
-        [
-          26.7056,
-          -80.0364,
-          "Palm Beach"
-        ],
-        [
-          25.7907,
-          -80.13,
-          "Miami Beach"
-        ],
-        [
-          25.7781,
-          -80.171,
-          "PortMiami"
-        ]
-      ]
-    }
+  [
+   "Ideal stay",
+   "3–7 nights"
   ],
-  "hotels": [
-    {
-      "name": "Four Seasons Hotel at The Surf Club",
-      "text": "A restored 1930 beach club in Surfside, with Richard Meier towers, oceanfront cabanas and Le Sirenuse's Italian restaurant."
-    },
-    {
-      "name": "Faena Hotel Miami Beach",
-      "text": "A theatrical Mid-Beach hotel designed with Baz Luhrmann and Catherine Martin, with its own cabaret theater and Tierra Santa spa."
-    },
-    {
-      "name": "The Setai, Miami Beach",
-      "text": "A serene Asian-inspired retreat on Collins Avenue, with three oceanfront pools and acclaimed service."
-    }
-  ],
-  "ports": [
-    "Miami"
-  ],
-  "cruise_name": "Miami",
-  "cruise_intro": "PortMiami is one of the world's busiest cruise ports, with year-round sailings to the Bahamas, the Caribbean and beyond.",
-  "faq": [
-    [
-      "When is the best time to visit Miami?",
-      "December to April has the best weather: warm, sunny and dry. Late spring and fall are quieter with better hotel value, and summer is hot and humid, with hurricane season peaking from August to October."
-    ],
-    [
-      "Should I stay in Miami Beach or Miami?",
-      "Most leisure travelers stay in Miami Beach, on the ocean: South Beach for energy, Mid-Beach or Surfside for quieter resorts. Brickell and the mainland suit travelers focused on dining, business or the Design District."
-    ],
-    [
-      "Can I combine Miami with a cruise?",
-      "Yes. PortMiami is minutes from downtown, so spend two or three nights before or after your sailing. Many clients add a night in Palm Beach or a few days in the Florida Keys."
-    ]
-  ],
-  "photo_credits": [
-    "antoniocphoto",
-    "hectorfalcon",
-    "shenley",
-    "ronancolinmia",
-    "brucebmax",
-    "pixtresa",
-    "junojo",
-    "jair0g0nza",
-    "zoshuacolah",
-    "muzammilo"
+  [
+   "Pair with",
+   "The Keys, Palm Beach, a cruise"
   ]
+ ],
+ "regions": [
+  {
+   "name": "South Beach",
+   "text": "The Art Deco Historic District along Ocean Drive and Collins Avenue, Lincoln Road's shops and the liveliest stretch of beach. South of Fifth is calmer, with excellent restaurants.",
+   "photo": "photo-1784253622017-dfa7b8857eac"
+  },
+  {
+   "name": "Mid-Beach, Surfside & Bal Harbour",
+   "text": "Quieter, wider beaches, the Faena District and landmark resorts, then Surfside and Bal Harbour to the north with the Four Seasons at The Surf Club and Bal Harbour Shops.",
+   "photo": "photo-1562517634-baa2da3acfbf"
+  },
+  {
+   "name": "Brickell & Downtown",
+   "text": "Miami's glassy financial district, with rooftop bars and restaurants. Downtown has the Pérez Art Museum Miami and the Frost Museum of Science on the bay.",
+   "photo": "photo-1726928654010-4e7d2326d532"
+  },
+  {
+   "name": "Wynwood & the Design District",
+   "text": "Wynwood's warehouses are covered in murals, led by the Wynwood Walls. Next door, the Design District has luxury flagships, galleries and some of Miami's best restaurants.",
+   "photo": "photo-1560319469-77fc0e9c39c9"
+  },
+  {
+   "name": "Little Havana",
+   "text": "Calle Ocho's cafecito windows, cigar shops, Domino Park and live Latin music at night. The best introduction to Miami's Cuban culture.",
+   "photo": "photo-1772455171046-07234d29c82a"
+  },
+  {
+   "name": "Coconut Grove & Key Biscayne",
+   "text": "Leafy Coconut Grove has Vizcaya's Italian Renaissance-style villa and gardens. Across the causeway, Key Biscayne has calm beaches and the Cape Florida lighthouse.",
+   "photo": "photo-1574129081787-3e233dc507e3"
+  }
+ ],
+ "when_intro": "Miami's high season runs from December to April, with warm, dry days. Summer is hot and humid with afternoon storms, and hurricane season runs from June to November.",
+ "seasons": [
+  {
+   "months": "Dec – Feb",
+   "title": "Peak winter season",
+   "text": "Warm, dry and sunny, with Art Basel Miami Beach in early December and the holiday crowds. The busiest and most expensive time."
+  },
+  {
+   "months": "Mar – Apr",
+   "title": "Spring",
+   "text": "Still dry and beach-perfect. Spring break, Miami Music Week and Miami Open tennis keep things lively."
+  },
+  {
+   "months": "May – Jun",
+   "title": "Early summer",
+   "text": "Hotter and quieter, with the Formula 1 Miami Grand Prix in spring. The rainy season begins in June."
+  },
+  {
+   "months": "Jul – Nov",
+   "title": "Summer & hurricane season",
+   "text": "Hot, humid and the best hotel value, with Miami Spice restaurant deals in August and September. Hurricane risk peaks from August to October."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "3 nights",
+   "title": "Miami long weekend",
+   "photo": "photo-1774238357104-dbe2b5ad0209",
+   "days": [
+    [
+     "Day 1",
+     "Arrive, beach afternoon, dinner in South of Fifth"
+    ],
+    [
+     "Day 2",
+     "Art Deco walk, Wynwood Walls, dinner in the Design District"
+    ],
+    [
+     "Day 3",
+     "Vizcaya and Coconut Grove, Little Havana in the evening"
+    ]
+   ],
+   "points": [
+    [
+     25.7826,
+     -80.1341,
+     "South Beach"
+    ],
+    [
+     25.801,
+     -80.1994,
+     "Wynwood"
+    ],
+    [
+     25.7443,
+     -80.2105,
+     "Vizcaya"
+    ],
+    [
+     25.7656,
+     -80.2191,
+     "Little Havana"
+    ]
+   ]
+  },
+  {
+   "nights": "6 nights",
+   "title": "Miami & the Florida Keys",
+   "photo": "photo-1740990556921-6131d2a9d16c",
+   "days": [
+    [
+     "Nights 1–3",
+     "Miami Beach: the long weekend above"
+    ],
+    [
+     "Nights 4–6",
+     "Drive the Overseas Highway to Islamorada or Key West: snorkeling, fishing and sunsets"
+    ],
+    [
+     "",
+     "Option: an airboat tour of the Everglades on the way"
+    ]
+   ],
+   "points": [
+    [
+     25.7907,
+     -80.13,
+     "Miami Beach"
+    ],
+    [
+     25.0865,
+     -80.4473,
+     "Key Largo"
+    ],
+    [
+     24.9243,
+     -80.6278,
+     "Islamorada"
+    ],
+    [
+     24.5551,
+     -81.78,
+     "Key West"
+    ]
+   ]
+  },
+  {
+   "nights": "7–10 nights",
+   "title": "Miami, Palm Beach & a cruise",
+   "photo": "photo-1535498730771-e735b998cd64",
+   "days": [
+    [
+     "Nights 1–2",
+     "Palm Beach: Worth Avenue and the Norton Museum of Art in West Palm Beach"
+    ],
+    [
+     "Nights 3–4",
+     "Miami Beach before sailing"
+    ],
+    [
+     "Nights 5–10",
+     "Caribbean or Bahamas cruise from PortMiami"
+    ]
+   ],
+   "points": [
+    [
+     26.7056,
+     -80.0364,
+     "Palm Beach"
+    ],
+    [
+     25.7907,
+     -80.13,
+     "Miami Beach"
+    ],
+    [
+     25.7781,
+     -80.171,
+     "PortMiami"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Four Seasons Hotel at The Surf Club",
+   "text": "A restored 1930 beach club in Surfside, with Richard Meier towers, oceanfront cabanas and Le Sirenuse's Italian restaurant."
+  },
+  {
+   "name": "Faena Hotel Miami Beach",
+   "text": "A theatrical Mid-Beach hotel designed with Baz Luhrmann and Catherine Martin, with its own cabaret theater and Tierra Santa spa."
+  },
+  {
+   "name": "The Setai, Miami Beach",
+   "text": "A serene Asian-inspired retreat on Collins Avenue, with three oceanfront pools and acclaimed service."
+  }
+ ],
+ "ports": [
+  "Miami"
+ ],
+ "cruise_name": "Miami",
+ "cruise_intro": "PortMiami is one of the world's busiest cruise ports, with year-round sailings to the Bahamas, the Caribbean and beyond.",
+ "faq": [
+  [
+   "When is the best time to visit Miami?",
+   "December to April has the best weather: warm, sunny and dry. Late spring and fall are quieter with better hotel value, and summer is hot and humid, with hurricane season peaking from August to October."
+  ],
+  [
+   "Should I stay in Miami Beach or Miami?",
+   "Most leisure travelers stay in Miami Beach, on the ocean: South Beach for energy, Mid-Beach or Surfside for quieter resorts. Brickell and the mainland suit travelers focused on dining, business or the Design District."
+  ],
+  [
+   "Can I combine Miami with a cruise?",
+   "Yes. PortMiami is minutes from downtown, so spend two or three nights before or after your sailing. Many clients add a night in Palm Beach or a few days in the Florida Keys."
+  ]
+ ],
+ "photo_credits": [
+  "antoniocphoto",
+  "hectorfalcon",
+  "shenley",
+  "ronancolinmia",
+  "brucebmax",
+  "pixtresa",
+  "junojo",
+  "jair0g0nza",
+  "zoshuacolah",
+  "muzammilo"
+ ],
+ "fora_story": {
+  "title": "Ultimate VIP Guide to Art Basel in Miami Beach",
+  "url": "https://www.foratravel.com/guides/MS4DQW/ultimate-vip-guide-to-art-basel-in-miami-beach-ryan-ali"
+ }
 }

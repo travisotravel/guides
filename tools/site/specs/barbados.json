@@ -1,0 +1,293 @@
+{
+ "slug": "barbados",
+ "name": "Barbados",
+ "short": "Barbados",
+ "eyebrow": "Caribbean",
+ "country": "Barbados",
+ "region": "The Americas",
+ "map": {
+  "countries": [],
+  "lat": 13.1939,
+  "lng": -59.5432
+ },
+ "title": "Barbados Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+ "meta_description": "Plan a Barbados trip: the Platinum Coast, Bridgetown, rum distilleries, turtles and the wild east coast, the best months to go, itineraries and hotels.",
+ "og_description": "The Platinum Coast, rum, cricket and turtles in clear water, with a very British polish.",
+ "ld_description": "Barbados is an island nation in the eastern Caribbean known for its west coast beaches, historic Bridgetown, rum heritage and the rugged Atlantic coast at Bathsheba.",
+ "attractions": [
+  "Historic Bridgetown and its Garrison",
+  "Harrison's Cave",
+  "Bathsheba",
+  "Mount Gay Rum Visitor Centre",
+  "Oistins Fish Fry"
+ ],
+ "hero": "photo-1682289570915-5d6e41ade8bc",
+ "lede": "Calm west coast beaches, rum heritage and a dash of British polish, on the most easterly island in the Caribbean.",
+ "about": [
+  "Barbados is a coral island in the far east of the Caribbean, with two very different coasts: the calm, sunset-facing west coast known as the Platinum Coast, and the wild Atlantic shoreline at Bathsheba. Bridgetown and its Garrison are a UNESCO World Heritage site, and the island is the birthplace of rum, with distilleries open for tastings. Afternoon tea, polo and cricket give it a distinctly British feel.",
+  "It suits couples, families and longer winter stays, and it is a favorite with travelers from the UK and the US East Coast. It pairs well with Grenada, St. Lucia or the Grenadines."
+ ],
+ "tips": [
+  "Swim with sea turtles off the west coast on a morning catamaran trip, when the water is calmest.",
+  "Go to the Oistins Fish Fry on a Friday night for grilled fish and music with locals.",
+  "For the holidays, book west coast hotels nine to twelve months ahead; Christmas and New Year sell out early."
+ ],
+ "glance": [
+  [
+   "Country",
+   "Barbados"
+  ],
+  [
+   "Capital",
+   "Bridgetown"
+  ],
+  [
+   "Airport",
+   "Grantley Adams International (BGI)"
+  ],
+  [
+   "From Miami",
+   "About 3.5 hours by air"
+  ],
+  [
+   "Best for",
+   "Couples, families, food & rum"
+  ],
+  [
+   "Ideal stay",
+   "5–8 nights"
+  ],
+  [
+   "Pair with",
+   "St. Lucia, Grenada, the Grenadines"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "The Platinum Coast",
+   "text": "The calm west coast between Holetown and Speightstown, lined with the island's grand hotels and beach restaurants.",
+   "photo": "photo-1773218370247-df79a8a91317"
+  },
+  {
+   "name": "Bridgetown & the Garrison",
+   "text": "The capital, with Parliament, Carlisle Bay and the historic Garrison Savannah, a UNESCO World Heritage site.",
+   "photo": "photo-1759521053821-e941b1168858"
+  },
+  {
+   "name": "Holetown",
+   "text": "The first English settlement on the island, now a lively strip of restaurants, boutiques and Limegrove shopping.",
+   "photo": "photo-1636728157814-17e3dd6cc94c"
+  },
+  {
+   "name": "The south coast & Oistins",
+   "text": "Livelier and more casual, with surf at Freights Bay, guesthouses, and the Friday-night Oistins Fish Fry.",
+   "photo": "photo-1626023523650-f9fe5e85cacc"
+  },
+  {
+   "name": "Bathsheba & the east coast",
+   "text": "Dramatic Atlantic scenery with giant boulders, crashing surf and the Andromeda Botanic Gardens. Not for swimming, but unforgettable.",
+   "photo": "photo-1773412042981-d1a5070b60ad"
+  },
+  {
+   "name": "Speightstown & the north",
+   "text": "A quieter fishing town with old waterfront buildings, and dramatic cliffs and the Animal Flower Cave further north.",
+   "photo": "photo-1636532975297-1a2385782f4e"
+  }
+ ],
+ "when_intro": "Barbados is warm year-round. The dry season from December to April is peak, and summer brings Crop Over, the island's biggest festival.",
+ "seasons": [
+  {
+   "months": "Dec – Apr",
+   "title": "Peak season",
+   "text": "Dry and sunny, with polo, the Holetown Festival and the busiest hotel season."
+  },
+  {
+   "months": "May – Jun",
+   "title": "Shoulder value",
+   "text": "Warm and mostly dry, with better rates and quieter beaches."
+  },
+  {
+   "months": "Jul – Aug",
+   "title": "Crop Over",
+   "text": "The island's carnival season, ending with Grand Kadooment in early August."
+  },
+  {
+   "months": "Sep – Nov",
+   "title": "Quiet season",
+   "text": "The wettest months, though Barbados sits south of the usual hurricane track."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "5 nights",
+   "title": "Platinum Coast escape",
+   "photo": "photo-1686374714550-f5f1ec2d98b9",
+   "days": [
+    [
+     "Day 1",
+     "Arrive and settle in on the west coast"
+    ],
+    [
+     "Day 2",
+     "Catamaran trip to swim with turtles"
+    ],
+    [
+     "Day 3",
+     "Bridgetown, the Garrison and a rum tasting"
+    ],
+    [
+     "Day 4",
+     "Bathsheba and the east coast by private driver"
+    ],
+    [
+     "Day 5",
+     "Beach morning before departure"
+    ]
+   ],
+   "points": [
+    [
+     13.19,
+     -59.64,
+     "Holetown"
+    ],
+    [
+     13.097,
+     -59.614,
+     "Bridgetown"
+    ],
+    [
+     13.212,
+     -59.523,
+     "Bathsheba"
+    ]
+   ]
+  },
+  {
+   "nights": "7 nights",
+   "title": "Barbados in depth",
+   "photo": "photo-1636728150922-e7361791595a",
+   "days": [
+    [
+     "Days 1–3",
+     "West coast beaches and turtles"
+    ],
+    [
+     "Day 4",
+     "Harrison's Cave and Hunte's Gardens"
+    ],
+    [
+     "Day 5",
+     "Speightstown and the north coast"
+    ],
+    [
+     "Day 6",
+     "South coast lunch and the Oistins Fish Fry"
+    ],
+    [
+     "Day 7",
+     "Spa and departure"
+    ]
+   ],
+   "points": [
+    [
+     13.19,
+     -59.64,
+     "Holetown"
+    ],
+    [
+     13.165,
+     -59.576,
+     "Harrison's Cave"
+    ],
+    [
+     13.249,
+     -59.644,
+     "Speightstown"
+    ],
+    [
+     13.063,
+     -59.541,
+     "Oistins"
+    ]
+   ]
+  },
+  {
+   "nights": "9 nights",
+   "title": "Barbados & the Grenadines",
+   "photo": "photo-1566159269137-ccf6e35a126e",
+   "days": [
+    [
+     "Days 1–5",
+     "Barbados: the Platinum Coast, Bridgetown and Bathsheba"
+    ],
+    [
+     "Day 6",
+     "Short flight to Mustique or Canouan"
+    ],
+    [
+     "Days 7–9",
+     "The Grenadines: quiet beaches and sailing"
+    ]
+   ],
+   "points": [
+    [
+     13.19,
+     -59.64,
+     "Holetown"
+    ],
+    [
+     13.212,
+     -59.523,
+     "Bathsheba"
+    ],
+    [
+     12.88,
+     -61.19,
+     "Mustique"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Sandy Lane",
+   "text": "The legendary west coast resort, with a beautiful beach, three golf courses and a famous spa."
+  },
+  {
+   "name": "Fairmont Royal Pavilion",
+   "text": "An elegant, adults-leaning resort where every room faces the calm west coast water."
+  },
+  {
+   "name": "Cobblers Cove",
+   "text": "A Relais & Châteaux hotel of suites in a pink former plantation house, intimate and very English."
+  }
+ ],
+ "ports": [
+  "Bridgetown"
+ ],
+ "faq": [
+  [
+   "When is the best time to visit Barbados?",
+   "December to April has the driest weather and the most events. Late spring is excellent value, and late July and early August bring Crop Over."
+  ],
+  [
+   "How do I get to Barbados?",
+   "Nonstop flights reach Grantley Adams International from Miami, New York, Charlotte, Boston and other US cities, plus London."
+  ],
+  [
+   "Which coast should I stay on?",
+   "Stay on the calm west coast for beaches and fine dining, or the south coast for a more casual, lively feel. The east coast is for sightseeing rather than swimming."
+  ]
+ ],
+ "photo_credits": [
+  "leviarnold",
+  "truart_design",
+  "rjvphotography",
+  "tomjur",
+  "vesperklm",
+  "bruceb_uk",
+  "davidcainphoto"
+ ],
+ "cruise_intro": "Southern Caribbean sailings often call at Bridgetown, and some begin or end there.",
+ "cruise_name": "Barbados"
+}

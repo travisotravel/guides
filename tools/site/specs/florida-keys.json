@@ -1,0 +1,288 @@
+{
+ "slug": "florida-keys",
+ "name": "The Florida Keys & Key West",
+ "short": "the Florida Keys",
+ "eyebrow": "Florida",
+ "country": "United States",
+ "region": "The Americas",
+ "map": {
+  "countries": [],
+  "lat": 24.5551,
+  "lng": -81.78
+ },
+ "title": "Florida Keys & Key West Travel Guide: Itineraries & Hotels | Traviso",
+ "meta_description": "Plan a Florida Keys trip: the Overseas Highway, Islamorada fishing, Bahia Honda, Key West's Old Town and the Dry Tortugas, the best months to go and hotels.",
+ "og_description": "The Overseas Highway, turquoise flats and Key West sunsets, an easy drive from Miami.",
+ "ld_description": "The Florida Keys are a chain of coral islands off the southern tip of Florida, linked by the Overseas Highway and ending at Key West.",
+ "attractions": [
+  "Overseas Highway & Seven Mile Bridge",
+  "John Pennekamp Coral Reef State Park",
+  "Bahia Honda State Park",
+  "Mallory Square",
+  "Dry Tortugas National Park"
+ ],
+ "hero": "photo-1740990556921-6131d2a9d16c",
+ "lede": "One of America's great drives, across turquoise water to laid-back island towns and Key West's famous sunsets.",
+ "about": [
+  "The Florida Keys stretch about 120 miles from Key Largo to Key West, linked by the Overseas Highway and its 42 bridges. Along the way are sportfishing towns, coral reefs, state park beaches and small resorts on the water. Key West, at the end of the road, is a walkable Old Town of gingerbread houses, bars, art galleries and nightly sunset celebrations.",
+  "It suits couples, families and fishing and diving enthusiasts, and it works brilliantly as a road trip from Miami. It also pairs with an Everglades day or a Caribbean cruise from Miami or Fort Lauderdale."
+ ],
+ "tips": [
+  "Drive down in daylight so you can see the water from the Seven Mile Bridge, and stop at Bahia Honda for a swim.",
+  "Book the Dry Tortugas ferry or seaplane well ahead; daily capacity is limited by the National Park Service.",
+  "In Key West, stay in Old Town so you can walk or bike everywhere, and skip the car for those nights."
+ ],
+ "glance": [
+  [
+   "Country",
+   "United States"
+  ],
+  [
+   "Main town",
+   "Key West"
+  ],
+  [
+   "Airports",
+   "Miami (MIA) or Key West (EYW)"
+  ],
+  [
+   "From Miami",
+   "About 3.5–4 hours by car to Key West"
+  ],
+  [
+   "Best for",
+   "Road trips, fishing, couples"
+  ],
+  [
+   "Ideal stay",
+   "4–7 nights"
+  ],
+  [
+   "Pair with",
+   "Miami, the Everglades, a Caribbean cruise"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Key Largo",
+   "text": "The first of the Keys, home to John Pennekamp Coral Reef State Park and some of the best snorkeling and diving in the US.",
+   "photo": "photo-1601136939973-5b5dc52a16cb"
+  },
+  {
+   "name": "Islamorada",
+   "text": "The sportfishing capital of the world, with marinas, waterfront restaurants and calm flats for paddleboarding.",
+   "photo": "photo-1776382497386-845a6999158e"
+  },
+  {
+   "name": "Marathon & the Seven Mile Bridge",
+   "text": "The middle Keys, with the famous bridge, the Turtle Hospital and family-friendly beaches.",
+   "photo": "photo-1776028440401-7abe54e2f556"
+  },
+  {
+   "name": "Bahia Honda & the Lower Keys",
+   "text": "Quieter islands with one of Florida's best state park beaches and the Key deer refuge on Big Pine Key.",
+   "photo": "photo-1524594081293-190a2fe0baae"
+  },
+  {
+   "name": "Key West Old Town",
+   "text": "Duval Street, the Hemingway Home, Mallory Square sunsets and lanes of conch houses, all walkable or bikeable.",
+   "photo": "photo-1787817718659-284271076a2f"
+  },
+  {
+   "name": "Dry Tortugas",
+   "text": "A remote national park 70 miles west of Key West, with Fort Jefferson and clear water, reached by ferry or seaplane.",
+   "photo": "photo-1531429957-9e7c26e39c84"
+  }
+ ],
+ "when_intro": "The Keys are warmest and driest in winter and spring. Summer is hot and humid with afternoon storms, and hurricane season runs June to November.",
+ "seasons": [
+  {
+   "months": "Dec – Apr",
+   "title": "Peak season",
+   "text": "Dry, warm and sunny, with the best weather and highest rates."
+  },
+  {
+   "months": "May – Jun",
+   "title": "Shoulder value",
+   "text": "Warm water, calm seas and good fishing, with lower rates."
+  },
+  {
+   "months": "Jul – Aug",
+   "title": "Summer",
+   "text": "Hot and humid with afternoon storms, plus lobster mini-season in late July."
+  },
+  {
+   "months": "Sep – Nov",
+   "title": "Quiet season",
+   "text": "Peak hurricane season; Fantasy Fest in Key West in late October."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "3 nights",
+   "title": "Key West escape",
+   "photo": "photo-1782498270999-41096e312619",
+   "days": [
+    [
+     "Day 1",
+     "Fly into Key West, sunset at Mallory Square"
+    ],
+    [
+     "Day 2",
+     "Old Town by bike: the Hemingway Home and the Southernmost Point"
+    ],
+    [
+     "Day 3",
+     "Day trip to the Dry Tortugas"
+    ]
+   ],
+   "points": [
+    [
+     24.559,
+     -81.755,
+     "Key West (EYW)"
+    ],
+    [
+     24.56,
+     -81.807,
+     "Mallory Square"
+    ],
+    [
+     24.628,
+     -82.873,
+     "Dry Tortugas"
+    ]
+   ]
+  },
+  {
+   "nights": "5 nights",
+   "title": "Overseas Highway road trip",
+   "photo": "photo-1617202830798-cf48261fb70d",
+   "days": [
+    [
+     "Day 1",
+     "Drive from Miami to Islamorada"
+    ],
+    [
+     "Day 2",
+     "Snorkel at John Pennekamp"
+    ],
+    [
+     "Day 3",
+     "Seven Mile Bridge and Bahia Honda"
+    ],
+    [
+     "Days 4–5",
+     "Key West Old Town"
+    ]
+   ],
+   "points": [
+    [
+     25.7617,
+     -80.1918,
+     "Miami"
+    ],
+    [
+     25.126,
+     -80.408,
+     "Key Largo"
+    ],
+    [
+     24.924,
+     -80.628,
+     "Islamorada"
+    ],
+    [
+     24.655,
+     -81.278,
+     "Bahia Honda"
+    ],
+    [
+     24.5551,
+     -81.78,
+     "Key West"
+    ]
+   ]
+  },
+  {
+   "nights": "7 nights",
+   "title": "Miami & the Keys",
+   "photo": "photo-1782498270946-61527bc4c026",
+   "days": [
+    [
+     "Days 1–2",
+     "Miami Beach"
+    ],
+    [
+     "Days 3–4",
+     "Islamorada: fishing and the flats"
+    ],
+    [
+     "Days 5–7",
+     "Key West and the Dry Tortugas"
+    ]
+   ],
+   "points": [
+    [
+     25.7907,
+     -80.13,
+     "Miami Beach"
+    ],
+    [
+     24.924,
+     -80.628,
+     "Islamorada"
+    ],
+    [
+     24.5551,
+     -81.78,
+     "Key West"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "The Moorings Village",
+   "text": "Cottages and houses in a coconut grove on the water in Islamorada, private and barefoot-chic."
+  },
+  {
+   "name": "Little Palm Island Resort & Spa",
+   "text": "An adults-only private island of thatched bungalows, reached only by boat or seaplane."
+  },
+  {
+   "name": "The Reach Key West, Curio Collection by Hilton",
+   "text": "A resort on one of the few natural beaches in Old Town Key West."
+  }
+ ],
+ "ports": [
+  "Key West"
+ ],
+ "faq": [
+  [
+   "When is the best time to visit the Florida Keys?",
+   "December to April has the driest and most pleasant weather. May and June are good value with calm water for fishing and snorkeling."
+  ],
+  [
+   "How long is the drive from Miami to Key West?",
+   "About 3.5 to 4 hours without stops, but most travelers take a day or more to enjoy the towns along the way."
+  ],
+  [
+   "Are there good beaches in the Keys?",
+   "The Keys are better known for reefs and flats than beaches, but Bahia Honda State Park, Sombrero Beach and Fort Zachary Taylor in Key West are excellent."
+  ]
+ ],
+ "photo_credits": [
+  "zoshuacolah",
+  "sandbarproductions",
+  "jair0g0nza",
+  "rigel_s_lens",
+  "jorgeluis",
+  "goodguyale",
+  "jwheeler5759",
+  "mickkirch",
+  "bradenegli"
+ ],
+ "cruise_intro": "Many Western Caribbean sailings from Florida call at Key West, docking near Mallory Square.",
+ "cruise_name": "Key West"
+}

@@ -1,0 +1,285 @@
+{
+ "slug": "scottsdale-sedona",
+ "name": "Scottsdale & Sedona",
+ "short": "Scottsdale & Sedona",
+ "eyebrow": "Arizona",
+ "country": "United States",
+ "region": "The Americas",
+ "map": {
+  "countries": [
+   "United States of America"
+  ],
+  "lat": 34.8697,
+  "lng": -111.761
+ },
+ "title": "Scottsdale & Sedona Travel Guide: When to Go, Itineraries & Resorts | Traviso",
+ "meta_description": "Plan a Scottsdale and Sedona trip: desert spa resorts, golf, Old Town, red rock hikes, Cathedral Rock and Oak Creek Canyon, the best months to go and resorts.",
+ "og_description": "Desert spa resorts, golf and red rock canyons, two hours apart in Arizona.",
+ "ld_description": "Scottsdale is a desert resort city near Phoenix, Arizona; Sedona, about two hours north, is known for its red sandstone formations and canyon scenery.",
+ "attractions": [
+  "Old Town Scottsdale",
+  "Desert Botanical Garden",
+  "Cathedral Rock",
+  "Oak Creek Canyon",
+  "Taliesin West"
+ ],
+ "hero": "photo-1767072629946-d4d7fa81d6f0",
+ "lede": "Sonoran desert spa resorts and golf, then red rock canyons and stargazing two hours north.",
+ "about": [
+  "Scottsdale and Sedona make one of America's best warm-weather pairings. Scottsdale has world-class desert resorts, spas, golf and a lively Old Town, all with saguaro cactus and mountain views. Sedona, two hours north, sits among towering red sandstone buttes, with hiking, jeep tours, wellness retreats and wineries in the Verde Valley.",
+  "It suits couples, friends' trips, golf groups and wellness travelers. It pairs well with the Grand Canyon, about two hours from Sedona."
+ ],
+ "tips": [
+  "Hike early in the day, especially from May to September, and carry more water than you think.",
+  "In Sedona, book a private jeep tour on the rough back roads around Broken Arrow for views you can't reach on foot.",
+  "Plan Scottsdale for winter and spring, when the resorts are at their best and spring training baseball is on."
+ ],
+ "glance": [
+  [
+   "Country",
+   "United States"
+  ],
+  [
+   "State",
+   "Arizona"
+  ],
+  [
+   "Airport",
+   "Phoenix Sky Harbor (PHX)"
+  ],
+  [
+   "Scottsdale to Sedona",
+   "About 2 hours by car"
+  ],
+  [
+   "Best for",
+   "Spa, golf, hiking, couples"
+  ],
+  [
+   "Ideal stay",
+   "5–7 nights"
+  ],
+  [
+   "Pair with",
+   "The Grand Canyon, Santa Fe, Palm Springs"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Old Town Scottsdale",
+   "text": "Galleries, Western shops, restaurants and nightlife, a short drive from the major resorts.",
+   "photo": "photo-1617407867245-f1315ab14d98"
+  },
+  {
+   "name": "Camelback Mountain",
+   "text": "The landmark peak between Scottsdale and Phoenix, with a challenging summit hike and several grand resorts at its base.",
+   "photo": "photo-1638398417467-cb47fd47f716"
+  },
+  {
+   "name": "The Sonoran Desert",
+   "text": "Saguaro forests, the Desert Botanical Garden, Taliesin West and desert trails in the McDowell Sonoran Preserve.",
+   "photo": "photo-1783211645687-a88d729a2121"
+  },
+  {
+   "name": "Sedona's red rocks",
+   "text": "Bell Rock, Courthouse Butte and dozens of trails through red sandstone, with views from almost every road.",
+   "photo": "photo-1617771431802-58b6aaf93399"
+  },
+  {
+   "name": "Cathedral Rock & Oak Creek",
+   "text": "Sedona's most photographed formation and the shaded creek canyon north of town, beautiful in fall color.",
+   "photo": "photo-1765375230161-3503cf96b6b3"
+  },
+  {
+   "name": "The Verde Valley",
+   "text": "Wineries, the old mining town of Jerome on the hillside and ancient cliff dwellings.",
+   "photo": "photo-1579408795979-966a21467a34"
+  }
+ ],
+ "when_intro": "The desert is at its best from October to May. Summer in Scottsdale is very hot, though Sedona is cooler at higher elevation.",
+ "seasons": [
+  {
+   "months": "Oct – Nov",
+   "title": "Fall",
+   "text": "Warm days, cool nights and autumn color in Oak Creek Canyon."
+  },
+  {
+   "months": "Dec – Feb",
+   "title": "Winter sun",
+   "text": "Mild, sunny days in Scottsdale, perfect for golf and spas. Sedona can see a dusting of snow."
+  },
+  {
+   "months": "Mar – Apr",
+   "title": "Peak spring",
+   "text": "Wildflowers, spring training baseball and the busiest resort season."
+  },
+  {
+   "months": "May – Sep",
+   "title": "Summer value",
+   "text": "Very hot in Scottsdale, with great resort rates; monsoon storms in late summer."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "4 nights",
+   "title": "Scottsdale spa escape",
+   "photo": "photo-1757677320433-14e797fa3e3e",
+   "days": [
+    [
+     "Day 1",
+     "Arrive, sunset at the resort"
+    ],
+    [
+     "Day 2",
+     "Spa and golf"
+    ],
+    [
+     "Day 3",
+     "Desert Botanical Garden and Taliesin West"
+    ],
+    [
+     "Day 4",
+     "Old Town Scottsdale before departure"
+    ]
+   ],
+   "points": [
+    [
+     33.4342,
+     -112.0116,
+     "Phoenix (PHX)"
+    ],
+    [
+     33.46,
+     -111.944,
+     "Desert Botanical Garden"
+    ],
+    [
+     33.606,
+     -111.845,
+     "Taliesin West"
+    ],
+    [
+     33.494,
+     -111.926,
+     "Old Town Scottsdale"
+    ]
+   ]
+  },
+  {
+   "nights": "6 nights",
+   "title": "Scottsdale & Sedona",
+   "photo": "photo-1638398415609-14d9b0fee25e",
+   "days": [
+    [
+     "Days 1–3",
+     "Scottsdale: resort, spa and golf"
+    ],
+    [
+     "Day 4",
+     "Drive north to Sedona"
+    ],
+    [
+     "Days 5–6",
+     "Red rock hikes, jeep tour and Verde Valley wineries"
+    ]
+   ],
+   "points": [
+    [
+     33.494,
+     -111.926,
+     "Scottsdale"
+    ],
+    [
+     34.8697,
+     -111.761,
+     "Sedona"
+    ],
+    [
+     34.83,
+     -111.788,
+     "Cathedral Rock"
+    ],
+    [
+     34.748,
+     -112.114,
+     "Jerome"
+    ]
+   ]
+  },
+  {
+   "nights": "8 nights",
+   "title": "Desert & Grand Canyon",
+   "photo": "photo-1766858067102-9ea9eef58d28",
+   "days": [
+    [
+     "Days 1–3",
+     "Scottsdale"
+    ],
+    [
+     "Days 4–6",
+     "Sedona and Oak Creek Canyon"
+    ],
+    [
+     "Days 7–8",
+     "Grand Canyon South Rim"
+    ]
+   ],
+   "points": [
+    [
+     33.494,
+     -111.926,
+     "Scottsdale"
+    ],
+    [
+     34.8697,
+     -111.761,
+     "Sedona"
+    ],
+    [
+     36.0544,
+     -112.1401,
+     "Grand Canyon"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "The Phoenician, a Luxury Collection Resort",
+   "text": "A grand resort at the base of Camelback Mountain, with golf, pools and a large spa."
+  },
+  {
+   "name": "Four Seasons Resort Scottsdale at Troon North",
+   "text": "Casitas among boulders and saguaros in the high desert, beside Pinnacle Peak."
+  },
+  {
+   "name": "Enchantment Resort",
+   "text": "A Sedona retreat in Boynton Canyon, with the Mii amo spa and red rock views from every casita."
+  }
+ ],
+ "ports": [],
+ "faq": [
+  [
+   "When is the best time to visit Scottsdale and Sedona?",
+   "October to May. Winter is ideal for Scottsdale, while spring and fall are best for Sedona's hiking."
+  ],
+  [
+   "How far is Sedona from Scottsdale?",
+   "About two hours by car, through the high desert on Interstate 17."
+  ],
+  [
+   "Can I add the Grand Canyon?",
+   "Yes. The South Rim is about two hours from Sedona, so it fits easily as a two-night extension."
+  ]
+ ],
+ "photo_credits": [
+  "danbegel",
+  "onthesearchfor",
+  "tyreljohnson",
+  "emilyirenephot",
+  "anthony_melone",
+  "ospreyivy",
+  "mundojr",
+  "marius241001"
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "slug": "universal-studios-hollywood",
+ "name": "Universal Studios Hollywood",
+ "short": "Universal Studios Hollywood",
+ "eyebrow": "Los Angeles, California",
+ "country": "United States",
+ "region": "The Americas",
+ "map": {
+  "countries": [
+   "United States of America"
+  ],
+  "lat": 34.1381,
+  "lng": -118.3534
+ },
+ "title": "Universal Studios Hollywood Guide: Studio Tour, Tips & Hotels | Traviso",
+ "meta_description": "Plan a Universal Studios Hollywood visit: the Studio Tour, the Upper and Lower Lots, Super Nintendo World, VIP Experience tips and the best LA hotels nearby.",
+ "og_description": "A working film studio and theme park in the hills above Hollywood.",
+ "ld_description": "Universal Studios Hollywood is a film studio and theme park in Los Angeles County, California, known for its Studio Tour of working backlots and soundstages.",
+ "attractions": [
+  "Studio Tour",
+  "The Wizarding World of Harry Potter",
+  "Super Nintendo World",
+  "Jurassic World – The Ride",
+  "Universal CityWalk"
+ ],
+ "hero": "photo-1644485263962-14eb1d11052a",
+ "lede": "Ride through working film sets on the famous Studio Tour, then hit the rides on a hillside above Hollywood.",
+ "about": [
+  "Universal Studios Hollywood is both a theme park and a working film and television studio. Its signature Studio Tour takes guests through backlots and real soundstages, and the park is split between the Upper Lot and the Lower Lot, connected by long escalators. It's an easy day from anywhere in Los Angeles, and the VIP Experience adds private guided access to backlots and front-of-line entry.",
+  "It suits families with kids and teens, film fans and anyone spending a few days in Los Angeles. It pairs well with Disneyland and a beach stay in Santa Monica or Malibu."
+ ],
+ "tips": [
+  "Book the VIP Experience for a private guide, backlot access and front-of-line entry; it's the best way to do the park in one day.",
+  "Take the Studio Tour early, before the lines build.",
+  "Stay in Beverly Hills or Santa Monica and plan the park as a day trip by private car."
+ ],
+ "glance": [
+  [
+   "Country",
+   "United States"
+  ],
+  [
+   "Location",
+   "Universal City, Los Angeles"
+  ],
+  [
+   "Airports",
+   "Burbank (BUR) or Los Angeles (LAX)"
+  ],
+  [
+   "From Beverly Hills",
+   "About 20–30 minutes by car"
+  ],
+  [
+   "Best for",
+   "Families, teens, film fans"
+  ],
+  [
+   "Ideal stay",
+   "1–2 days within an LA trip"
+  ],
+  [
+   "Pair with",
+   "Disneyland, Santa Monica, Malibu"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "The Upper Lot",
+   "text": "Rides, shows and Hogsmeade at the top of the hill, with views over the San Fernando Valley.",
+   "photo": "photo-1773353681034-3736f0fde648"
+  },
+  {
+   "name": "The Studio Tour",
+   "text": "A tram ride through famous backlots and active soundstages, with special effects along the way.",
+   "photo": "photo-1648633183851-1407829c4540"
+  },
+  {
+   "name": "The Lower Lot",
+   "text": "Down the long escalators, with Jurassic World, the Transformers ride and Super Nintendo World.",
+   "photo": "photo-1625643263245-c6d54c071ebc"
+  },
+  {
+   "name": "Hogsmeade",
+   "text": "The snow-capped village and castle of The Wizarding World of Harry Potter.",
+   "photo": "photo-1665256452834-20c2d868cd01"
+  },
+  {
+   "name": "Universal CityWalk",
+   "text": "Restaurants, shops and a cinema at the park entrance, open into the evening.",
+   "photo": "photo-1773355578855-0150ae6f20ad"
+  },
+  {
+   "name": "Hollywood",
+   "text": "The Hollywood Sign, the Walk of Fame and Griffith Observatory are a short drive away.",
+   "photo": "photo-1501103777042-0aeb4df8ff8f"
+  }
+ ],
+ "when_intro": "Los Angeles is mild all year. Weekdays outside school holidays are the quietest days at the park.",
+ "seasons": [
+  {
+   "months": "Jan – Mar",
+   "title": "Quiet season",
+   "text": "Mild weather and lighter crowds on weekdays."
+  },
+  {
+   "months": "Apr – May",
+   "title": "Spring",
+   "text": "Pleasant, but busy around spring break."
+  },
+  {
+   "months": "Jun – Aug",
+   "title": "Summer",
+   "text": "Warm and busiest, with long park hours."
+  },
+  {
+   "months": "Sep – Dec",
+   "title": "Fall & holidays",
+   "text": "Halloween Horror Nights in the fall, then holiday events in December."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "1 night",
+   "title": "Universal day",
+   "photo": "photo-1626052241435-379d97c3c355",
+   "days": [
+    [
+     "Day 1",
+     "Studio Tour first, Upper Lot rides, then the Lower Lot"
+    ],
+    [
+     "",
+     "Option: VIP Experience for a private guide and front-of-line access"
+    ]
+   ],
+   "points": [
+    [
+     34.1381,
+     -118.3534,
+     "Universal Studios Hollywood"
+    ],
+    [
+     34.136,
+     -118.353,
+     "CityWalk"
+    ]
+   ]
+  },
+  {
+   "nights": "4 nights",
+   "title": "LA with kids",
+   "photo": "photo-1612150138589-f41b112ef7a3",
+   "days": [
+    [
+     "Day 1",
+     "Arrive, Santa Monica Pier"
+    ],
+    [
+     "Day 2",
+     "Universal Studios Hollywood"
+    ],
+    [
+     "Day 3",
+     "Griffith Observatory and the Hollywood Sign"
+    ],
+    [
+     "Day 4",
+     "Beach morning in Malibu"
+    ]
+   ],
+   "points": [
+    [
+     34.0094,
+     -118.4973,
+     "Santa Monica Pier"
+    ],
+    [
+     34.1381,
+     -118.3534,
+     "Universal Studios"
+    ],
+    [
+     34.1184,
+     -118.3004,
+     "Griffith Observatory"
+    ],
+    [
+     34.0259,
+     -118.7798,
+     "Malibu"
+    ]
+   ]
+  },
+  {
+   "nights": "7 nights",
+   "title": "Universal, Disneyland & the coast",
+   "photo": "photo-1590604493788-b8192a3bd4d6",
+   "days": [
+    [
+     "Days 1–2",
+     "Beverly Hills and Universal Studios Hollywood"
+    ],
+    [
+     "Days 3–5",
+     "Disneyland Resort"
+    ],
+    [
+     "Days 6–7",
+     "Laguna Beach"
+    ]
+   ],
+   "points": [
+    [
+     34.0736,
+     -118.4004,
+     "Beverly Hills"
+    ],
+    [
+     34.1381,
+     -118.3534,
+     "Universal Studios"
+    ],
+    [
+     33.8121,
+     -117.919,
+     "Disneyland"
+    ],
+    [
+     33.5427,
+     -117.7854,
+     "Laguna Beach"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "The Beverly Hills Hotel",
+   "text": "The legendary pink hotel on Sunset Boulevard, with bungalows and a famous pool."
+  },
+  {
+   "name": "Waldorf Astoria Beverly Hills",
+   "text": "A modern hotel with a rooftop pool and views across the city, near Rodeo Drive."
+  },
+  {
+   "name": "Hotel Bel-Air",
+   "text": "A secluded garden hideaway in Bel-Air, with Swan Lake and garden suites."
+  }
+ ],
+ "ports": [],
+ "faq": [
+  [
+   "How long do I need at Universal Studios Hollywood?",
+   "One full day covers the main rides and the Studio Tour, especially with Express or the VIP Experience."
+  ],
+  [
+   "Is the VIP Experience worth it?",
+   "For many families, yes. It includes a private guide, behind-the-scenes backlot areas, front-of-line access and lunch."
+  ],
+  [
+   "Where should I stay?",
+   "Beverly Hills or Santa Monica make a great base for Universal, the beaches and the rest of Los Angeles."
+  ]
+ ],
+ "photo_credits": [
+  "esther_ykim",
+  "yuta129",
+  "ingridmartinus",
+  "tommaomaoer",
+  "philipwhite",
+  "martinjernberg",
+  "emanuelekstrom",
+  "jredl"
+ ]
+}

@@ -1,0 +1,275 @@
+{
+ "slug": "universal-orlando",
+ "name": "Universal Orlando & Epic Universe",
+ "short": "Universal Orlando",
+ "eyebrow": "Orlando, Florida",
+ "country": "United States",
+ "region": "The Americas",
+ "map": {
+  "countries": [
+   "United States of America"
+  ],
+  "lat": 28.4744,
+  "lng": -81.4677
+ },
+ "title": "Universal Orlando & Epic Universe Guide: Parks, Hotels & Tips | Traviso",
+ "meta_description": "Plan a Universal Orlando trip: Universal Studios Florida, Islands of Adventure, Epic Universe and Volcano Bay, the best on-site hotels and Express Pass tips.",
+ "og_description": "Three theme parks, Epic Universe and the best thrill rides in Orlando, with hotels steps away.",
+ "ld_description": "Universal Orlando Resort is a theme park resort in Orlando, Florida, with Universal Studios Florida, Islands of Adventure, Epic Universe and Volcano Bay.",
+ "attractions": [
+  "Universal Studios Florida",
+  "Universal's Islands of Adventure",
+  "Epic Universe",
+  "Volcano Bay",
+  "CityWalk"
+ ],
+ "hero": "photo-1618945373370-7bde4f8dd9c3",
+ "lede": "Three theme parks including Epic Universe, a water park and Orlando's best thrill rides, with walkable hotels and Express Pass.",
+ "about": [
+  "Universal Orlando Resort sits about 15 minutes from Walt Disney World and is the destination for movie-themed lands and big thrill rides. Universal Studios Florida and Islands of Adventure are linked by train, Epic Universe opened in 2025 as an entirely new park, and Volcano Bay is a tropical water park. Several hotels are within walking distance or a short boat ride of the parks.",
+  "It suits families with older kids and teens, thrill-seekers and groups of adult friends. It pairs perfectly with a few days at Walt Disney World."
+ ],
+ "tips": [
+  "Stay at a Premier hotel such as Portofino Bay or the Hard Rock Hotel; Universal Express Unlimited is included and saves hours in line.",
+  "Give Epic Universe its own full day, and arrive early for Early Park Admission if your hotel includes it.",
+  "Book Volcano Bay cabanas in advance on hot days; they sell out and give you a base for the day."
+ ],
+ "glance": [
+  [
+   "Country",
+   "United States"
+  ],
+  [
+   "Location",
+   "Orlando, Florida"
+  ],
+  [
+   "Airport",
+   "Orlando International (MCO)"
+  ],
+  [
+   "From Walt Disney World",
+   "About 15–20 minutes by car"
+  ],
+  [
+   "Best for",
+   "Teens, thrill rides, groups"
+  ],
+  [
+   "Ideal stay",
+   "3–5 nights"
+  ],
+  [
+   "Pair with",
+   "Walt Disney World, Florida beaches"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Universal Studios Florida",
+   "text": "The original park, with movie-based rides, Diagon Alley and the Hogwarts Express to Islands of Adventure.",
+   "photo": "photo-1565699752279-a3e990a2ab3d"
+  },
+  {
+   "name": "Islands of Adventure",
+   "text": "Themed islands with some of Orlando's biggest coasters, Hogsmeade and Jurassic World VelociCoaster.",
+   "photo": "photo-1616262373426-18bfa28bafab"
+  },
+  {
+   "name": "Epic Universe",
+   "text": "Universal's newest park, opened in 2025, with five immersive worlds around a central hub.",
+   "photo": "photo-1761319656680-4dcf48060125"
+  },
+  {
+   "name": "The thrill rides",
+   "text": "High-speed coasters and simulator rides across all three parks; Express Pass makes them easy to repeat.",
+   "photo": "photo-1621445944472-f252571005b6"
+  },
+  {
+   "name": "CityWalk",
+   "text": "Restaurants, bars, live music and a cinema between the parks and the hotels, open late.",
+   "photo": "photo-1761313896471-64d424990465"
+  },
+  {
+   "name": "The on-site hotels",
+   "text": "From Portofino Bay's Italian harbor to the Hard Rock Hotel, with water taxis and walking paths to the parks.",
+   "photo": "photo-1569789010436-421d71a9fc38"
+  }
+ ],
+ "when_intro": "Orlando is warm most of the year. Crowds follow school holidays, and summer brings heat and afternoon storms.",
+ "seasons": [
+  {
+   "months": "Jan – Feb",
+   "title": "Quieter winter",
+   "text": "Mild weather and lower crowds, with Mardi Gras events in February and March."
+  },
+  {
+   "months": "Mar – May",
+   "title": "Spring",
+   "text": "Pleasant weather; busy around spring break and Easter."
+  },
+  {
+   "months": "Jun – Aug",
+   "title": "Summer",
+   "text": "Hot and busy, ideal for Volcano Bay. Plan indoor rides for afternoon storms."
+  },
+  {
+   "months": "Sep – Dec",
+   "title": "Fall & holidays",
+   "text": "Halloween Horror Nights in the fall, then holiday celebrations in December."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "3 nights",
+   "title": "Universal weekend",
+   "photo": "photo-1618945372420-2470ece5277c",
+   "days": [
+    [
+     "Day 1",
+     "Universal Studios Florida"
+    ],
+    [
+     "Day 2",
+     "Islands of Adventure via the Hogwarts Express"
+    ],
+    [
+     "Day 3",
+     "Epic Universe"
+    ]
+   ],
+   "points": [
+    [
+     28.4752,
+     -81.4686,
+     "Universal Studios Florida"
+    ],
+    [
+     28.4719,
+     -81.4702,
+     "Islands of Adventure"
+    ],
+    [
+     28.44,
+     -81.45,
+     "Epic Universe"
+    ]
+   ]
+  },
+  {
+   "nights": "5 nights",
+   "title": "All of Universal",
+   "photo": "photo-1621473909625-6a62ef5bedf7",
+   "days": [
+    [
+     "Days 1–2",
+     "Universal Studios and Islands of Adventure"
+    ],
+    [
+     "Day 3",
+     "Volcano Bay and the hotel pool"
+    ],
+    [
+     "Day 4",
+     "Epic Universe"
+    ],
+    [
+     "Day 5",
+     "Favorite rides again with Express Pass"
+    ]
+   ],
+   "points": [
+    [
+     28.4752,
+     -81.4686,
+     "Universal Studios Florida"
+    ],
+    [
+     28.4719,
+     -81.4702,
+     "Islands of Adventure"
+    ],
+    [
+     28.462,
+     -81.471,
+     "Volcano Bay"
+    ],
+    [
+     28.44,
+     -81.45,
+     "Epic Universe"
+    ]
+   ]
+  },
+  {
+   "nights": "8 nights",
+   "title": "Universal & Disney",
+   "photo": "photo-1774033074207-c5cb480b9334",
+   "days": [
+    [
+     "Days 1–4",
+     "Universal Orlando and Epic Universe"
+    ],
+    [
+     "Days 5–8",
+     "Walt Disney World"
+    ]
+   ],
+   "points": [
+    [
+     28.4744,
+     -81.4677,
+     "Universal Orlando"
+    ],
+    [
+     28.44,
+     -81.45,
+     "Epic Universe"
+    ],
+    [
+     28.4177,
+     -81.5812,
+     "Magic Kingdom"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Loews Portofino Bay Hotel",
+   "text": "A recreation of an Italian seaside village on a harbor, with Express Unlimited included and water taxis to the parks."
+  },
+  {
+   "name": "Hard Rock Hotel at Universal Orlando",
+   "text": "The closest hotel to the parks, with Express Unlimited included and a large beach-style pool."
+  },
+  {
+   "name": "Universal Helios Grand Hotel",
+   "text": "Epic Universe's own hotel, with direct access into the park."
+  }
+ ],
+ "ports": [],
+ "faq": [
+  [
+   "How many days do I need at Universal Orlando?",
+   "Three to four days covers Universal Studios, Islands of Adventure and Epic Universe; add a day for Volcano Bay."
+  ],
+  [
+   "Is Express Pass worth it?",
+   "In busy seasons, yes. Staying at a Premier hotel includes Express Unlimited for the two original parks, which often pays for itself."
+  ],
+  [
+   "Universal or Disney?",
+   "Many families do both: Universal for thrill rides and teens, Disney for younger kids and classic attractions."
+  ]
+ ],
+ "photo_credits": [
+  "aditya1702",
+  "darshanp9",
+  "danielhombre19",
+  "studiopayne",
+  "itai_a",
+  "guneetj",
+  "hockyninja22"
+ ]
+}

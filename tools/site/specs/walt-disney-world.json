@@ -1,0 +1,292 @@
+{
+ "slug": "walt-disney-world",
+ "name": "Walt Disney World",
+ "short": "Walt Disney World",
+ "eyebrow": "Orlando, Florida",
+ "country": "United States",
+ "region": "The Americas",
+ "map": {
+  "countries": [
+   "United States of America"
+  ],
+  "lat": 28.3852,
+  "lng": -81.5639
+ },
+ "title": "Walt Disney World Guide: Parks, Hotels & Planning Tips | Traviso",
+ "meta_description": "Plan a Walt Disney World vacation: the four parks, Lightning Lane strategy, the best Disney and nearby luxury hotels, dining, and when to go, from a travel advisor.",
+ "og_description": "Four theme parks, two water parks and a resort the size of a city, planned the easy way.",
+ "ld_description": "Walt Disney World Resort near Orlando, Florida, is the world's largest theme park resort, with four theme parks, two water parks and dozens of hotels.",
+ "attractions": [
+  "Magic Kingdom",
+  "EPCOT",
+  "Disney's Hollywood Studios",
+  "Disney's Animal Kingdom",
+  "Disney Springs"
+ ],
+ "hero": "photo-1597466599360-3b9775841aec",
+ "lede": "Four theme parks, two water parks and dozens of resorts. With the right plan, the hotel, dining and ride times take care of themselves.",
+ "about": [
+  "Walt Disney World covers roughly 25,000 acres southwest of Orlando and includes four theme parks: Magic Kingdom, EPCOT, Hollywood Studios and Animal Kingdom, plus two water parks, Disney Springs and more than 25 Disney hotels. A great trip comes down to planning: choosing the right hotel, booking dining at the 60-day window and using Lightning Lane to cut waits.",
+  "It suits families with kids of every age, multigenerational groups and adult Disney fans. It pairs well with Universal Orlando, a Disney cruise from Port Canaveral or a few beach days on the Gulf or Atlantic coast."
+ ],
+ "tips": [
+  "Book Disney dining reservations as soon as your 60-day window opens, especially character meals and signature restaurants.",
+  "Stay at a Disney hotel to get Early Theme Park Entry every day, or at the Four Seasons for luxury with easy access.",
+  "Plan one park per day with a midday break at the hotel pool; it keeps everyone happier through the evening fireworks."
+ ],
+ "glance": [
+  [
+   "Country",
+   "United States"
+  ],
+  [
+   "Location",
+   "Lake Buena Vista, near Orlando"
+  ],
+  [
+   "Airport",
+   "Orlando International (MCO)"
+  ],
+  [
+   "From the airport",
+   "About 30 minutes by car"
+  ],
+  [
+   "Best for",
+   "Families, groups, celebrations"
+  ],
+  [
+   "Ideal stay",
+   "5–7 nights"
+  ],
+  [
+   "Pair with",
+   "Universal Orlando, a Disney cruise, Florida beaches"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Magic Kingdom",
+   "text": "The classic castle park, with Main Street, U.S.A., Fantasyland and the nightly fireworks. Best for younger kids and first-timers.",
+   "photo": "photo-1770589475155-1f8eb2e29ddc"
+  },
+  {
+   "name": "EPCOT",
+   "text": "Spaceship Earth, thrill rides and the World Showcase's 11 country pavilions, with seasonal food and wine festivals.",
+   "photo": "photo-1777298954178-4088bd3bd025"
+  },
+  {
+   "name": "Disney's Hollywood Studios",
+   "text": "The park for big thrill rides and immersive lands, with Tower of Terror, Rock 'n' Roller Coaster and evening shows.",
+   "photo": "photo-1770589880237-41f6c533ba38"
+  },
+  {
+   "name": "Disney's Animal Kingdom",
+   "text": "Part zoo, part theme park, built around the Tree of Life, with Kilimanjaro Safaris and the lands of Pandora.",
+   "photo": "photo-1710097729154-04321dd5522a"
+  },
+  {
+   "name": "Animal Kingdom Lodge & the savanna",
+   "text": "A resort hotel where rooms overlook savannas with giraffes, zebras and antelope, one of Disney's most memorable stays.",
+   "photo": "photo-1710098213586-b68a2107d8b1"
+  },
+  {
+   "name": "The resorts & Disney Springs",
+   "text": "Monorail and lakeside resorts, boats and Skyliner gondolas between hotels, and Disney Springs for shopping and dining.",
+   "photo": "photo-1584765844382-5521d1a0e534"
+  }
+ ],
+ "when_intro": "Central Florida is warm most of the year. Crowds follow school calendars, so the best months are about avoiding holidays as much as weather.",
+ "seasons": [
+  {
+   "months": "Jan – Feb",
+   "title": "Quieter winter",
+   "text": "Mild weather and lighter crowds outside holiday weekends; EPCOT's Festival of the Arts."
+  },
+  {
+   "months": "Mar – May",
+   "title": "Spring",
+   "text": "Warm and pleasant but busy around spring break and Easter. EPCOT's Flower & Garden Festival."
+  },
+  {
+   "months": "Jun – Aug",
+   "title": "Summer",
+   "text": "Hot, humid and busy, with daily afternoon storms. Plan pool breaks."
+  },
+  {
+   "months": "Sep – Dec",
+   "title": "Fall & holidays",
+   "text": "Quieter in September, then EPCOT's Food & Wine and holiday decorations; the weeks around Christmas are the busiest of the year."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "4 nights",
+   "title": "Disney long weekend",
+   "photo": "photo-1632754120060-5a14b0dd5ace",
+   "days": [
+    [
+     "Day 1",
+     "Arrive, settle in, dinner at Disney Springs"
+    ],
+    [
+     "Day 2",
+     "Magic Kingdom and the fireworks"
+    ],
+    [
+     "Day 3",
+     "EPCOT"
+    ],
+    [
+     "Day 4",
+     "Hollywood Studios before departure"
+    ]
+   ],
+   "points": [
+    [
+     28.4312,
+     -81.3081,
+     "Orlando (MCO)"
+    ],
+    [
+     28.4177,
+     -81.5812,
+     "Magic Kingdom"
+    ],
+    [
+     28.3747,
+     -81.5494,
+     "EPCOT"
+    ],
+    [
+     28.3575,
+     -81.5582,
+     "Hollywood Studios"
+    ]
+   ]
+  },
+  {
+   "nights": "6 nights",
+   "title": "All four parks",
+   "photo": "photo-1778608898601-3e266a695871",
+   "days": [
+    [
+     "Day 1",
+     "Arrive and pool time"
+    ],
+    [
+     "Day 2",
+     "Magic Kingdom"
+    ],
+    [
+     "Day 3",
+     "Animal Kingdom, dinner at the lodge"
+    ],
+    [
+     "Day 4",
+     "Rest day: water park or spa"
+    ],
+    [
+     "Days 5–6",
+     "EPCOT and Hollywood Studios"
+    ]
+   ],
+   "points": [
+    [
+     28.4177,
+     -81.5812,
+     "Magic Kingdom"
+    ],
+    [
+     28.3553,
+     -81.5901,
+     "Animal Kingdom"
+    ],
+    [
+     28.3747,
+     -81.5494,
+     "EPCOT"
+    ],
+    [
+     28.3575,
+     -81.5582,
+     "Hollywood Studios"
+    ]
+   ]
+  },
+  {
+   "nights": "9 nights",
+   "title": "Disney, Universal & a cruise",
+   "photo": "photo-1548415379-2a02d93a79e0",
+   "days": [
+    [
+     "Days 1–4",
+     "Walt Disney World"
+    ],
+    [
+     "Days 5–6",
+     "Universal Orlando and Epic Universe"
+    ],
+    [
+     "Days 7–9",
+     "Short Disney cruise from Port Canaveral"
+    ]
+   ],
+   "points": [
+    [
+     28.4177,
+     -81.5812,
+     "Magic Kingdom"
+    ],
+    [
+     28.4744,
+     -81.4677,
+     "Universal Orlando"
+    ],
+    [
+     28.41,
+     -80.62,
+     "Port Canaveral"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Four Seasons Resort Orlando at Walt Disney World Resort",
+   "text": "A luxury resort inside the Disney property, with a lazy river, rooftop fireworks views and easy park access."
+  },
+  {
+   "name": "Disney's Grand Floridian Resort & Spa",
+   "text": "Disney's Victorian-style flagship on the monorail, minutes from Magic Kingdom."
+  },
+  {
+   "name": "Waldorf Astoria Orlando",
+   "text": "A quieter, elegant hotel inside the Disney area, with golf and a large spa."
+  }
+ ],
+ "ports": [],
+ "faq": [
+  [
+   "How many days do I need at Walt Disney World?",
+   "Four to five park days covers all four parks with some breathing room. Add a rest day or water park day for younger kids."
+  ],
+  [
+   "Is it worth staying at a Disney hotel?",
+   "Disney hotels give you Early Theme Park Entry and easy transport. The Four Seasons inside the resort offers more space and luxury with similar convenience."
+  ],
+  [
+   "When should I book?",
+   "Book the hotel as early as possible, ideally 9 to 12 months ahead for holidays, then dining 60 days before arrival."
+  ]
+ ],
+ "photo_credits": [
+  "kitera",
+  "flicksbygurdaa",
+  "codybeaudoin",
+  "nickfuentes_",
+  "sushioutlaw",
+  "macornelsen",
+  "nlangerdev"
+ ]
+}

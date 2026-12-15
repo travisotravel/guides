@@ -1,0 +1,285 @@
+{
+ "slug": "new-orleans",
+ "name": "New Orleans",
+ "short": "New Orleans",
+ "eyebrow": "Louisiana",
+ "country": "United States",
+ "region": "The Americas",
+ "map": {
+  "countries": [
+   "United States of America"
+  ],
+  "lat": 29.9511,
+  "lng": -90.0715
+ },
+ "title": "New Orleans Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+ "meta_description": "Plan a New Orleans trip: the French Quarter, Garden District, Frenchmen Street jazz, Creole dining, Mardi Gras and Jazz Fest, itineraries and hotels.",
+ "og_description": "Jazz, Creole cooking and wrought-iron balconies in America's most distinctive city.",
+ "ld_description": "New Orleans is a city in Louisiana on the Mississippi River, known for its French Quarter, jazz, Creole and Cajun cuisine, and Mardi Gras.",
+ "attractions": [
+  "French Quarter",
+  "Jackson Square",
+  "Garden District",
+  "Frenchmen Street",
+  "The National WWII Museum"
+ ],
+ "hero": "photo-1771868557440-ab1f8e4d6006",
+ "lede": "Live jazz on every corner, Creole cooking, wrought-iron balconies and a calendar of festivals unlike anywhere else in America.",
+ "about": [
+  "New Orleans sits in a bend of the Mississippi River and feels unlike any other American city. The French Quarter's Creole townhouses and balconies, the oak-shaded mansions of the Garden District and live music from brass bands to jazz clubs give it a strong sense of place. Its restaurants, from grand Creole dining rooms to po'boy counters, are reason enough to go.",
+  "It suits couples, friends' trips and celebrations, food lovers and music fans. It pairs well with a Mississippi River cruise or a drive out to the plantation country and bayous."
+ ],
+ "tips": [
+  "Book the big festivals early: hotels for Mardi Gras and Jazz Fest sell out many months ahead.",
+  "Skip Bourbon Street at night and head to Frenchmen Street in the Marigny for the best live jazz.",
+  "Ride the St. Charles streetcar to the Garden District and walk past the mansions to Lafayette Cemetery."
+ ],
+ "glance": [
+  [
+   "Country",
+   "United States"
+  ],
+  [
+   "State",
+   "Louisiana"
+  ],
+  [
+   "Airport",
+   "Louis Armstrong New Orleans International (MSY)"
+  ],
+  [
+   "From New York",
+   "About 3 hours by air"
+  ],
+  [
+   "Best for",
+   "Food, music, celebrations"
+  ],
+  [
+   "Ideal stay",
+   "3–5 nights"
+  ],
+  [
+   "Pair with",
+   "A Mississippi River cruise, Nashville, Memphis"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "The French Quarter",
+   "text": "The original city, with Creole townhouses, iron balconies, courtyards, antique shops and classic restaurants.",
+   "photo": "photo-1767468200550-e6945e9b7f5f"
+  },
+  {
+   "name": "Jackson Square",
+   "text": "The heart of the Quarter, with St. Louis Cathedral, street artists and Café du Monde for beignets nearby.",
+   "photo": "photo-1775227970630-9c03b7406132"
+  },
+  {
+   "name": "The Garden District",
+   "text": "Antebellum mansions, oak-lined streets and Lafayette Cemetery No. 1, best explored on foot.",
+   "photo": "photo-1568693059993-a239b9cd4957"
+  },
+  {
+   "name": "Frenchmen Street & the Marigny",
+   "text": "The city's best strip for live jazz, with small clubs and bars just downriver from the Quarter.",
+   "photo": "photo-1525994886773-080587e161c2"
+  },
+  {
+   "name": "The Warehouse District",
+   "text": "Galleries, the National WWII Museum and many of the city's newest restaurants and hotels.",
+   "photo": "photo-1640583430339-f83d93e77413"
+  },
+  {
+   "name": "Uptown & the streetcar",
+   "text": "The St. Charles streetcar line runs past Audubon Park, Tulane and Loyola, and the shops of Magazine Street.",
+   "photo": "photo-1578506971248-38ad15eb77a0"
+  }
+ ],
+ "when_intro": "New Orleans is best from fall through spring. Summers are hot and humid, and the city runs on a calendar of festivals.",
+ "seasons": [
+  {
+   "months": "Jan – Mar",
+   "title": "Carnival season",
+   "text": "Parades build to Mardi Gras, usually in February or early March. Book hotels early."
+  },
+  {
+   "months": "Apr – May",
+   "title": "Festival season",
+   "text": "French Quarter Fest and Jazz Fest, with warm, pleasant weather."
+  },
+  {
+   "months": "Jun – Sep",
+   "title": "Summer",
+   "text": "Hot, humid and quieter, with good hotel rates and Essence Fest around July 4."
+  },
+  {
+   "months": "Oct – Dec",
+   "title": "Fall & holidays",
+   "text": "Comfortable weather, Halloween and holiday Réveillon dinners."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "3 nights",
+   "title": "New Orleans long weekend",
+   "photo": "photo-1771868598214-da083d3d95d0",
+   "days": [
+    [
+     "Day 1",
+     "French Quarter walk, dinner at a Creole institution"
+    ],
+    [
+     "Day 2",
+     "Streetcar to the Garden District, jazz on Frenchmen Street"
+    ],
+    [
+     "Day 3",
+     "National WWII Museum and the Warehouse District"
+    ]
+   ],
+   "points": [
+    [
+     29.9584,
+     -90.0644,
+     "French Quarter"
+    ],
+    [
+     29.929,
+     -90.084,
+     "Garden District"
+    ],
+    [
+     29.964,
+     -90.058,
+     "Frenchmen Street"
+    ],
+    [
+     29.943,
+     -90.07,
+     "WWII Museum"
+    ]
+   ]
+  },
+  {
+   "nights": "5 nights",
+   "title": "Food & music",
+   "photo": "photo-1767112316652-c1764153c1fe",
+   "days": [
+    [
+     "Days 1–2",
+     "French Quarter and a cooking class"
+    ],
+    [
+     "Day 3",
+     "Garden District and Magazine Street"
+    ],
+    [
+     "Day 4",
+     "Swamp tour and plantation country"
+    ],
+    [
+     "Day 5",
+     "Jazz brunch before departure"
+    ]
+   ],
+   "points": [
+    [
+     29.9584,
+     -90.0644,
+     "French Quarter"
+    ],
+    [
+     29.929,
+     -90.084,
+     "Garden District"
+    ],
+    [
+     30.004,
+     -90.786,
+     "Plantation country"
+    ]
+   ]
+  },
+  {
+   "nights": "8 nights",
+   "title": "New Orleans & a river cruise",
+   "photo": "photo-1544078042-81e5cc35e72a",
+   "days": [
+    [
+     "Days 1–2",
+     "New Orleans before sailing"
+    ],
+    [
+     "Days 3–8",
+     "Lower Mississippi river cruise to Memphis"
+    ]
+   ],
+   "points": [
+    [
+     29.9511,
+     -90.0715,
+     "New Orleans"
+    ],
+    [
+     30.4515,
+     -91.1871,
+     "Baton Rouge"
+    ],
+    [
+     31.5604,
+     -91.4032,
+     "Natchez"
+    ],
+    [
+     35.1495,
+     -90.049,
+     "Memphis"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "The Ritz-Carlton, New Orleans",
+   "text": "A grand hotel in a former department store on the edge of the French Quarter, with a large spa."
+  },
+  {
+   "name": "Hotel Peter & Paul",
+   "text": "A boutique hotel in a restored church, rectory and schoolhouse in the Marigny."
+  },
+  {
+   "name": "Four Seasons Hotel New Orleans",
+   "text": "A modern luxury hotel in a riverfront tower near the French Quarter, with Chemin à la Mer restaurant."
+  }
+ ],
+ "ports": [
+  "New Orleans"
+ ],
+ "faq": [
+  [
+   "When is the best time to visit New Orleans?",
+   "October to May has the most comfortable weather. Mardi Gras and Jazz Fest are spectacular but busy, so book hotels months ahead."
+  ],
+  [
+   "Where should I stay in New Orleans?",
+   "The French Quarter puts you in the middle of everything; the Warehouse District and the Marigny are a short walk away and a bit quieter."
+  ],
+  [
+   "Can I combine New Orleans with a cruise?",
+   "Yes. Caribbean cruises leave from the city, and Mississippi river cruises sail upriver toward Memphis."
+  ]
+ ],
+ "photo_credits": [
+  "fujiphilm",
+  "sashamatveeva",
+  "manuoda",
+  "rosiekerr",
+  "robsonhmorgan",
+  "starsraining",
+  "chelseaaudiber",
+  "arunkuchibhotl"
+ ],
+ "cruise_intro": "Western Caribbean cruises sail from New Orleans, and river ships run the Lower Mississippi from here.",
+ "cruise_name": "New Orleans"
+}

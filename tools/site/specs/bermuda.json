@@ -1,0 +1,299 @@
+{
+ "slug": "bermuda",
+ "name": "Bermuda",
+ "short": "Bermuda",
+ "eyebrow": "North Atlantic",
+ "country": "Bermuda",
+ "region": "The Americas",
+ "map": {
+  "countries": [],
+  "lat": 32.3078,
+  "lng": -64.7505
+ },
+ "title": "Bermuda Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+ "meta_description": "Plan a Bermuda trip: pink-sand beaches, Hamilton and St. George's, cruising from the Northeast, Royal Naval Dockyard, the best months to go and luxury hotels.",
+ "og_description": "Pink sand, pastel cottages and turquoise coves, two hours from the East Coast.",
+ "ld_description": "Bermuda is a British Overseas Territory in the North Atlantic, known for its pink-sand beaches, pastel cottages and historic town of St. George.",
+ "attractions": [
+  "Horseshoe Bay",
+  "Historic St. George's",
+  "Royal Naval Dockyard",
+  "Crystal Caves",
+  "Elbow Beach"
+ ],
+ "hero": "photo-1667978754074-0be1bba96981",
+ "lede": "Pink-sand beaches, pastel cottages and turquoise coves, about two hours from New York or a short cruise from Boston.",
+ "about": [
+  "Bermuda is a fishhook-shaped chain of islands in the North Atlantic, about 650 miles off North Carolina. It is known for pink-tinged beaches on the South Shore, pastel houses with white stepped roofs, and an easy, very British pace. St. George's is a UNESCO World Heritage town, and the Royal Naval Dockyard at the west end is where cruise ships dock.",
+  "It suits couples, families and solo travelers who want a short, polished getaway from the East Coast. Cruising from Boston, New York or Baltimore is one of the easiest ways to go."
+ ],
+ "tips": [
+  "Rent an electric mini car or a scooter, or use taxis and ferries; visitors cannot rent regular cars.",
+  "Visit Horseshoe Bay early, then walk the South Shore trail east to quieter coves like Warwick Long Bay.",
+  "On a cruise, ships stay docked at the Dockyard overnight, so you get evenings ashore in Hamilton or St. George's."
+ ],
+ "glance": [
+  [
+   "Country",
+   "Bermuda (British Overseas Territory)"
+  ],
+  [
+   "Capital",
+   "Hamilton"
+  ],
+  [
+   "Airport",
+   "L.F. Wade International (BDA)"
+  ],
+  [
+   "From New York",
+   "About 2 hours by air"
+  ],
+  [
+   "Best for",
+   "Couples, solo travelers, cruises"
+  ],
+  [
+   "Ideal stay",
+   "4–6 nights"
+  ],
+  [
+   "Pair with",
+   "New York, Boston, a cruise from the Northeast"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Hamilton",
+   "text": "The compact capital on a harbor, with Front Street shops, restaurants and ferries across the sound.",
+   "photo": "photo-1584558627374-247f6e3cba13"
+  },
+  {
+   "name": "St. George's",
+   "text": "The UNESCO-listed old town at the east end, with narrow lanes, 17th-century churches and colorful houses.",
+   "photo": "photo-1773201361288-2d7ff6c333b5"
+  },
+  {
+   "name": "The South Shore beaches",
+   "text": "Horseshoe Bay, Warwick Long Bay and Elbow Beach have pink-tinged sand, coves and limestone outcrops.",
+   "photo": "photo-1682449145088-2d531c6917be"
+  },
+  {
+   "name": "Royal Naval Dockyard",
+   "text": "A former naval base at the west end, now the cruise port, with the National Museum of Bermuda and shops.",
+   "photo": "photo-1612559578668-138b25f61f82"
+  },
+  {
+   "name": "Tucker's Town & the east",
+   "text": "An exclusive enclave of golf clubs and coves, near the Crystal Caves and Tobacco Bay.",
+   "photo": "photo-1780406021249-a080382608f4"
+  },
+  {
+   "name": "Somerset & the west",
+   "text": "A quiet residential end of the island with bays for swimming, the railway trail and small harbors.",
+   "photo": "photo-1580841835291-725127daf42a"
+  }
+ ],
+ "when_intro": "Bermuda has a subtropical climate. Summer is the beach season; spring and fall are mild and ideal for golf and sightseeing.",
+ "seasons": [
+  {
+   "months": "May – Jun",
+   "title": "Early summer",
+   "text": "Warm, uncrowded beaches and the start of the main cruise season."
+  },
+  {
+   "months": "Jul – Oct",
+   "title": "Peak beach season",
+   "text": "The warmest water and the busiest cruise months, from Boston, New York and Baltimore. Hurricane season peaks in September."
+  },
+  {
+   "months": "Nov – Mar",
+   "title": "Mild winter",
+   "text": "Cool, breezy and quiet, good for golf, walking and lower hotel rates. Too cool for most swimmers."
+  },
+  {
+   "months": "Apr",
+   "title": "Spring shoulder",
+   "text": "Pleasant weather, blooming gardens and the start of the season."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "4 nights",
+   "title": "Bermuda long weekend",
+   "photo": "photo-1759684546919-5124743bc31f",
+   "days": [
+    [
+     "Day 1",
+     "Arrive and settle in on the South Shore"
+    ],
+    [
+     "Day 2",
+     "Horseshoe Bay and the South Shore coves"
+    ],
+    [
+     "Day 3",
+     "St. George's and the Crystal Caves"
+    ],
+    [
+     "Day 4",
+     "Hamilton by ferry before departure"
+    ]
+   ],
+   "points": [
+    [
+     32.254,
+     -64.825,
+     "Horseshoe Bay"
+    ],
+    [
+     32.382,
+     -64.678,
+     "St. George's"
+    ],
+    [
+     32.344,
+     -64.709,
+     "Crystal Caves"
+    ],
+    [
+     32.294,
+     -64.782,
+     "Hamilton"
+    ]
+   ]
+  },
+  {
+   "nights": "5 nights",
+   "title": "Cruise from the Northeast",
+   "photo": "photo-1752149626417-d99e960a7f8e",
+   "days": [
+    [
+     "Days 1–2",
+     "At sea from Boston or New York"
+    ],
+    [
+     "Day 3",
+     "Dock at the Royal Naval Dockyard"
+    ],
+    [
+     "Day 4",
+     "Beaches and St. George's"
+    ],
+    [
+     "Day 5",
+     "Sail home"
+    ]
+   ],
+   "points": [
+    [
+     42.348,
+     -71.041,
+     "Boston"
+    ],
+    [
+     32.327,
+     -64.834,
+     "Royal Naval Dockyard"
+    ],
+    [
+     32.382,
+     -64.678,
+     "St. George's"
+    ]
+   ]
+  },
+  {
+   "nights": "6 nights",
+   "title": "Bermuda in depth",
+   "photo": "photo-1780051215278-5de8a4fd19af",
+   "days": [
+    [
+     "Days 1–2",
+     "Hamilton and the harbor"
+    ],
+    [
+     "Day 3",
+     "Dockyard and Somerset by ferry"
+    ],
+    [
+     "Day 4",
+     "South Shore beaches"
+    ],
+    [
+     "Days 5–6",
+     "St. George's, Tobacco Bay and golf"
+    ]
+   ],
+   "points": [
+    [
+     32.294,
+     -64.782,
+     "Hamilton"
+    ],
+    [
+     32.327,
+     -64.834,
+     "Dockyard"
+    ],
+    [
+     32.254,
+     -64.825,
+     "Horseshoe Bay"
+    ],
+    [
+     32.382,
+     -64.678,
+     "St. George's"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Rosewood Bermuda",
+   "text": "A resort at Tucker's Town with a private beach club, golf and a large spa."
+  },
+  {
+   "name": "The Loren at Pink Beach",
+   "text": "A modern, design-led hotel on the South Shore, set above two private beaches."
+  },
+  {
+   "name": "Hamilton Princess & Beach Club",
+   "text": "A Fairmont-managed landmark on Hamilton Harbour, with an art collection and a South Shore beach club."
+  }
+ ],
+ "ports": [
+  "Bermuda"
+ ],
+ "faq": [
+  [
+   "When is the best time to visit Bermuda?",
+   "May to October is beach season. April and November are mild and quieter, and winter suits golf and sightseeing more than swimming."
+  ],
+  [
+   "Is a cruise to Bermuda a good idea?",
+   "Yes. Ships from the Northeast stay docked for two to three days, so you get evenings ashore without flying."
+  ],
+  [
+   "Can I rent a car in Bermuda?",
+   "No. Visitors can rent small electric cars or scooters, and use taxis, buses and ferries."
+  ]
+ ],
+ "photo_credits": [
+  "luckybeanz",
+  "shotbykino",
+  "bttsg",
+  "nicolene02",
+  "benjaminelliot",
+  "seitamaaphotog",
+  "opixels",
+  "hifromashley"
+ ],
+ "cruise_intro": "Cruises from Boston, New York, Baltimore and Cape Liberty dock at the Royal Naval Dockyard, often for two or three days.",
+ "cruise_name": "Bermuda",
+ "fora_story": {
+  "title": "Why Every Solo Traveler Should Cruise to Bermuda",
+  "url": "https://www.foratravel.com/trip-reports/NBHAJH/why-every-solo-traveler-should-cruise-to-bermuda-ryan-ali"
+ }
+}

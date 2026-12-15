@@ -1,0 +1,308 @@
+{
+ "slug": "tasmania",
+ "name": "Tasmania",
+ "short": "Tasmania",
+ "eyebrow": "Australia",
+ "country": "Australia",
+ "region": "Asia & Pacific",
+ "map": {
+  "countries": [
+   "Australia"
+  ],
+  "lat": -42.0409,
+  "lng": 146.8087
+ },
+ "title": "Tasmania Travel Guide: Wineglass Bay, Cradle Mountain & Lodges | Traviso",
+ "meta_description": "Plan a Tasmania trip: Hobart and MONA, Wineglass Bay, Cradle Mountain, the Bay of Fires, Bruny Island food and wine, the best months to go and luxury lodges.",
+ "og_description": "Wild coasts, ancient forests and some of Australia's best food and wine, one hour from Melbourne.",
+ "ld_description": "Tasmania is an island state south of mainland Australia, known for its wilderness, national parks, the MONA museum and its food and wine.",
+ "attractions": [
+  "Wineglass Bay",
+  "Cradle Mountain",
+  "MONA (Museum of Old and New Art)",
+  "Bay of Fires",
+  "Port Arthur Historic Site"
+ ],
+ "hero": "photo-1634393470083-128d2940d965",
+ "lede": "Granite peaks, empty white beaches, ancient rainforest and a food and wine scene to match, an hour from Melbourne.",
+ "about": [
+  "Tasmania is Australia's island state, a little larger than West Virginia, and almost half of it is protected as national park or wilderness. The east coast has Wineglass Bay and the orange-lichened boulders of the Bay of Fires; the center has Cradle Mountain and alpine lakes; and Hobart combines a historic waterfront with MONA, one of the world's most talked-about museums. Oysters, cool-climate wine and whisky are everywhere.",
+  "It suits couples, active travelers and food lovers, and works well as an extension to Sydney or Melbourne."
+ ],
+ "tips": [
+  "Drive yourself or hire a guide; distances are manageable, but roads wind, so allow extra time.",
+  "Book Saffire Freycinet and the Bay of Fires Lodge Walk early; both have very limited capacity.",
+  "Take the fast ferry to MONA from Hobart's waterfront and plan at least half a day there."
+ ],
+ "glance": [
+  [
+   "Country",
+   "Australia"
+  ],
+  [
+   "Capital",
+   "Hobart"
+  ],
+  [
+   "Airports",
+   "Hobart (HBA) or Launceston (LST)"
+  ],
+  [
+   "From Melbourne",
+   "About 1 hour by air"
+  ],
+  [
+   "Best for",
+   "Nature, food & wine, couples"
+  ],
+  [
+   "Ideal stay",
+   "6–9 nights"
+  ],
+  [
+   "Pair with",
+   "Melbourne, Sydney, New Zealand"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Hobart & MONA",
+   "text": "A historic harbor city below kunanyi/Mount Wellington, with the Salamanca Market and the MONA museum upriver.",
+   "photo": "photo-1627110466624-436b91b5d20b"
+  },
+  {
+   "name": "Freycinet & Wineglass Bay",
+   "text": "A granite peninsula on the east coast with the famous curved white beach of Wineglass Bay.",
+   "photo": "photo-1770690654027-2767d9915efb"
+  },
+  {
+   "name": "Cradle Mountain",
+   "text": "A jagged peak above Dove Lake in the World Heritage-listed wilderness, with walks and wombats.",
+   "photo": "photo-1534853878021-7fb609562749"
+  },
+  {
+   "name": "The Bay of Fires",
+   "text": "White beaches and granite boulders covered in orange lichen along the northeast coast.",
+   "photo": "photo-1620962427047-7bb126260abd"
+  },
+  {
+   "name": "Bruny Island",
+   "text": "A short ferry from Hobart, with oysters, cheese, wildlife and dramatic sea cliffs.",
+   "photo": "photo-1777858345079-c62e05622a0c"
+  },
+  {
+   "name": "Launceston & the Tamar Valley",
+   "text": "Tasmania's second city, Cataract Gorge and the cool-climate wineries of the Tamar Valley.",
+   "photo": "photo-1628221083642-60aa1cb73e12"
+  }
+ ],
+ "when_intro": "Seasons are the reverse of the US. Summer (December to February) is warmest and busiest; fall brings color and harvest.",
+ "seasons": [
+  {
+   "months": "Dec – Feb",
+   "title": "Summer",
+   "text": "Long, mild days, ideal for walking and beaches, and the Taste of Summer festival in Hobart."
+  },
+  {
+   "months": "Mar – May",
+   "title": "Fall",
+   "text": "Calm, settled weather, autumn color and harvest season."
+  },
+  {
+   "months": "Jun – Aug",
+   "title": "Winter",
+   "text": "Cold with snow on the mountains, cozy lodges and the Dark Mofo festival in June."
+  },
+  {
+   "months": "Sep – Nov",
+   "title": "Spring",
+   "text": "Wildflowers, newborn wildlife and fewer travelers."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "5 nights",
+   "title": "Hobart & Freycinet",
+   "photo": "photo-1774516534382-abe560def7bb",
+   "days": [
+    [
+     "Days 1–2",
+     "Hobart: Salamanca, MONA and the waterfront"
+    ],
+    [
+     "Day 3",
+     "Bruny Island food and wildlife"
+    ],
+    [
+     "Days 4–5",
+     "Freycinet and the Wineglass Bay lookout"
+    ]
+   ],
+   "points": [
+    [
+     -42.8821,
+     147.3272,
+     "Hobart"
+    ],
+    [
+     -42.813,
+     147.262,
+     "MONA"
+    ],
+    [
+     -43.3,
+     147.32,
+     "Bruny Island"
+    ],
+    [
+     -42.15,
+     148.3,
+     "Freycinet"
+    ]
+   ]
+  },
+  {
+   "nights": "8 nights",
+   "title": "Tasmania circuit",
+   "photo": "photo-1770691199225-aa36ee93b577",
+   "days": [
+    [
+     "Days 1–2",
+     "Hobart and MONA"
+    ],
+    [
+     "Days 3–4",
+     "Freycinet"
+    ],
+    [
+     "Day 5",
+     "Bay of Fires"
+    ],
+    [
+     "Day 6",
+     "Launceston and the Tamar Valley"
+    ],
+    [
+     "Days 7–8",
+     "Cradle Mountain"
+    ]
+   ],
+   "points": [
+    [
+     -42.8821,
+     147.3272,
+     "Hobart"
+    ],
+    [
+     -42.15,
+     148.3,
+     "Freycinet"
+    ],
+    [
+     -41.05,
+     148.3,
+     "Bay of Fires"
+    ],
+    [
+     -41.4332,
+     147.1441,
+     "Launceston"
+    ],
+    [
+     -41.645,
+     145.95,
+     "Cradle Mountain"
+    ]
+   ]
+  },
+  {
+   "nights": "10 nights",
+   "title": "Melbourne & Tasmania",
+   "photo": "photo-1617766643842-bb3fc12dffc8",
+   "days": [
+    [
+     "Days 1–3",
+     "Melbourne"
+    ],
+    [
+     "Day 4",
+     "Fly to Hobart"
+    ],
+    [
+     "Days 5–7",
+     "Hobart and Freycinet"
+    ],
+    [
+     "Days 8–10",
+     "Cradle Mountain and Launceston"
+    ]
+   ],
+   "points": [
+    [
+     -37.8136,
+     144.9631,
+     "Melbourne"
+    ],
+    [
+     -42.8821,
+     147.3272,
+     "Hobart"
+    ],
+    [
+     -42.15,
+     148.3,
+     "Freycinet"
+    ],
+    [
+     -41.645,
+     145.95,
+     "Cradle Mountain"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Saffire Freycinet",
+   "text": "An all-inclusive lodge of suites facing the Hazards mountains, with guided experiences included."
+  },
+  {
+   "name": "Cradle Mountain Lodge",
+   "text": "Cabins in the forest at the edge of Cradle Mountain-Lake St Clair National Park."
+  },
+  {
+   "name": "The Tasman, a Luxury Collection Hotel",
+   "text": "A Hobart hotel spanning heritage buildings and a new wing, near the waterfront."
+  }
+ ],
+ "ports": [
+  "Hobart"
+ ],
+ "faq": [
+  [
+   "When is the best time to visit Tasmania?",
+   "December to April has the warmest and most settled weather. March and April are especially lovely, with autumn color."
+  ],
+  [
+   "How many days do I need?",
+   "Six to nine days covers Hobart, the east coast and Cradle Mountain without rushing."
+  ],
+  [
+   "How do I get to Tasmania?",
+   "Fly from Melbourne or Sydney to Hobart or Launceston in about an hour, or take the overnight ferry from Melbourne."
+  ]
+ ],
+ "photo_credits": [
+  "miekelauren",
+  "lochieriordan",
+  "blaireddieau",
+  "letsersgo",
+  "cdevereux",
+  "unclpenguin",
+  "josiebrownphot",
+  "neonwangphotog",
+  "_zacferguson_"
+ ],
+ "cruise_intro": "Australia and New Zealand cruises often call at Hobart, docking near Salamanca Place.",
+ "cruise_name": "Tasmania"
+}

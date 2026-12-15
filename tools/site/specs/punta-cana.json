@@ -1,0 +1,285 @@
+{
+ "slug": "punta-cana",
+ "name": "Punta Cana & Cap Cana",
+ "short": "Punta Cana",
+ "eyebrow": "Dominican Republic",
+ "country": "Dominican Republic",
+ "region": "The Americas",
+ "map": {
+  "countries": [
+   "Dominican Rep."
+  ],
+  "lat": 18.5601,
+  "lng": -68.3725
+ },
+ "title": "Punta Cana Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+ "meta_description": "Plan a Punta Cana trip: Bávaro and Cap Cana beaches, Saona Island, Casa de Campo, all-inclusives versus luxury villas, the best months to go and top hotels.",
+ "og_description": "Long palm-lined beaches, easy nonstop flights and everything from all-inclusives to private villas.",
+ "ld_description": "Punta Cana is a beach resort region on the eastern tip of the Dominican Republic, known for its long white-sand beaches, golf and resorts.",
+ "attractions": [
+  "Bávaro Beach",
+  "Juanillo Beach, Cap Cana",
+  "Saona Island",
+  "Altos de Chavón",
+  "Hoyo Azul"
+ ],
+ "hero": "photo-1637576305711-23d3b0f72881",
+ "lede": "Miles of white sand, short nonstop flights and every kind of resort, from family all-inclusives to private Cap Cana villas.",
+ "about": [
+  "Punta Cana covers the eastern tip of the Dominican Republic, where long beaches of white sand face the Atlantic and the Caribbean. Its international airport is one of the busiest in the region, with nonstops from much of the US. Beyond Bávaro's big resorts, the gated Cap Cana community and Casa de Campo in La Romana add luxury villas, marinas and championship golf.",
+  "It suits families, groups and celebrations, and anyone who wants an easy, great-value beach trip. It pairs with a few nights in Santo Domingo's colonial zone."
+ ],
+ "tips": [
+  "For a quieter stay with better water, choose Cap Cana or Juanillo over the busiest parts of Bávaro.",
+  "Book a private catamaran to Saona Island rather than a group tour; you can reach the natural pool before the crowds.",
+  "For groups and families, a staffed villa at Cap Cana or Casa de Campo can cost less per person than several hotel rooms."
+ ],
+ "glance": [
+  [
+   "Country",
+   "Dominican Republic"
+  ],
+  [
+   "Main area",
+   "Bávaro & Cap Cana"
+  ],
+  [
+   "Airport",
+   "Punta Cana International (PUJ)"
+  ],
+  [
+   "From Miami",
+   "About 2 hours by air"
+  ],
+  [
+   "Best for",
+   "Families, groups, all-inclusive"
+  ],
+  [
+   "Ideal stay",
+   "5–7 nights"
+  ],
+  [
+   "Pair with",
+   "Santo Domingo, Casa de Campo"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Bávaro",
+   "text": "The long main beach of Punta Cana, lined with palm trees and most of the large all-inclusive resorts.",
+   "photo": "photo-1705507972578-78537a2dda73"
+  },
+  {
+   "name": "Cap Cana",
+   "text": "A gated resort community south of the airport, with Juanillo Beach, a marina, golf and the most exclusive hotels and villas.",
+   "photo": "photo-1635450695849-bde4bea19b5f"
+  },
+  {
+   "name": "Saona Island",
+   "text": "Part of a national park off the southeast coast, with palm-lined beaches and a shallow natural pool full of starfish.",
+   "photo": "photo-1781901340491-4b7220d28f2f"
+  },
+  {
+   "name": "La Romana & Casa de Campo",
+   "text": "A sprawling resort with the famous Teeth of the Dog golf course, a marina and the stone village of Altos de Chavón.",
+   "photo": "photo-1546708973-b339540b5162"
+  },
+  {
+   "name": "Macao & Uvero Alto",
+   "text": "A wilder stretch north of Bávaro with surfable waves at Macao Beach and newer resorts.",
+   "photo": "photo-1692017827893-f97d95397b49"
+  },
+  {
+   "name": "Santo Domingo",
+   "text": "The capital, about two and a half hours away, with the UNESCO-listed Colonial Zone, the first European city in the Americas.",
+   "photo": "photo-1619680939776-4eadd78709a4"
+  }
+ ],
+ "when_intro": "Punta Cana is warm all year. December to April is driest and busiest; summer is hotter and good value.",
+ "seasons": [
+  {
+   "months": "Dec – Apr",
+   "title": "Peak season",
+   "text": "Dry, sunny and breezy. Spring break and the holidays book up early."
+  },
+  {
+   "months": "May – Jun",
+   "title": "Shoulder value",
+   "text": "Warm, mostly dry and quieter, with good rates."
+  },
+  {
+   "months": "Jul – Aug",
+   "title": "Summer family time",
+   "text": "Hotter, with short showers and good family rates."
+  },
+  {
+   "months": "Sep – Nov",
+   "title": "Quiet season",
+   "text": "Hurricane season, with the lowest rates and fewer travelers."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "4 nights",
+   "title": "Punta Cana long weekend",
+   "photo": "photo-1781901227396-34e5fc040091",
+   "days": [
+    [
+     "Day 1",
+     "Arrive, beach afternoon"
+    ],
+    [
+     "Day 2",
+     "Private catamaran to Saona Island"
+    ],
+    [
+     "Day 3",
+     "Hoyo Azul cenote and Juanillo Beach"
+    ],
+    [
+     "Day 4",
+     "Spa and departure"
+    ]
+   ],
+   "points": [
+    [
+     18.567,
+     -68.363,
+     "Punta Cana (PUJ)"
+    ],
+    [
+     18.157,
+     -68.705,
+     "Saona Island"
+    ],
+    [
+     18.432,
+     -68.405,
+     "Hoyo Azul"
+    ],
+    [
+     18.46,
+     -68.405,
+     "Juanillo Beach"
+    ]
+   ]
+  },
+  {
+   "nights": "6 nights",
+   "title": "Cap Cana & Casa de Campo",
+   "photo": "photo-1729530687669-9cc04a5e6f63",
+   "days": [
+    [
+     "Days 1–3",
+     "Cap Cana: Juanillo Beach, golf and the marina"
+    ],
+    [
+     "Day 4",
+     "Transfer to Casa de Campo"
+    ],
+    [
+     "Days 5–6",
+     "Altos de Chavón, golf and Catalina Island"
+    ]
+   ],
+   "points": [
+    [
+     18.46,
+     -68.405,
+     "Cap Cana"
+    ],
+    [
+     18.417,
+     -68.944,
+     "Casa de Campo"
+    ],
+    [
+     18.426,
+     -68.92,
+     "Altos de Chavón"
+    ]
+   ]
+  },
+  {
+   "nights": "8 nights",
+   "title": "Beaches & Santo Domingo",
+   "photo": "photo-1570737543098-0983d88f796d",
+   "days": [
+    [
+     "Days 1–5",
+     "Punta Cana and Saona Island"
+    ],
+    [
+     "Day 6",
+     "Drive to Santo Domingo"
+    ],
+    [
+     "Days 7–8",
+     "The Colonial Zone, dinner and museums"
+    ]
+   ],
+   "points": [
+    [
+     18.582,
+     -68.406,
+     "Bávaro"
+    ],
+    [
+     18.157,
+     -68.705,
+     "Saona Island"
+    ],
+    [
+     18.473,
+     -69.883,
+     "Santo Domingo"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Eden Roc Cap Cana",
+   "text": "A Relais & Châteaux resort of suites and villas with private pools, beside the Cap Cana marina."
+  },
+  {
+   "name": "Sanctuary Cap Cana",
+   "text": "An adults-only all-inclusive on a peninsula with Spanish colonial-style architecture."
+  },
+  {
+   "name": "Casa de Campo Resort & Villas",
+   "text": "A 7,000-acre resort with staffed villas, Teeth of the Dog golf and a full marina."
+  }
+ ],
+ "ports": [
+  "La Romana"
+ ],
+ "faq": [
+  [
+   "When is the best time to visit Punta Cana?",
+   "December to April has the most sunshine and the least rain. May and June are good value before the hottest months."
+  ],
+  [
+   "All-inclusive or not?",
+   "Bávaro is all-inclusive country and great value for families. For better food and privacy, Cap Cana or a staffed villa often works better."
+  ],
+  [
+   "How far is Santo Domingo?",
+   "About two and a half hours by car, so it works as a two-night add-on at the start or end of a beach stay."
+  ]
+ ],
+ "photo_credits": [
+  "jonesaroundthe",
+  "cyberkaly",
+  "rodrigocastro_",
+  "_miltiadis_",
+  "jprefer",
+  "victorrosario",
+  "dannydegroot",
+  "andreasfelske",
+  "nextvoyage_pl"
+ ],
+ "cruise_intro": "Some Caribbean cruises call at La Romana, close to Casa de Campo and Altos de Chavón.",
+ "cruise_name": "La Romana"
+}

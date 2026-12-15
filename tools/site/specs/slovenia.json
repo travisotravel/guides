@@ -1,0 +1,308 @@
+{
+ "slug": "slovenia",
+ "name": "Slovenia",
+ "short": "Slovenia",
+ "eyebrow": "Central Europe",
+ "country": "Slovenia",
+ "region": "Europe",
+ "map": {
+  "countries": [
+   "Slovenia"
+  ],
+  "lat": 46.3683,
+  "lng": 14.1146
+ },
+ "title": "Slovenia Travel Guide: Lake Bled, Ljubljana, Itineraries & Hotels | Traviso",
+ "meta_description": "Plan a Slovenia trip: Lake Bled's island church, Ljubljana, the Julian Alps and Soča Valley, Piran on the coast, the best months to go and boutique hotels.",
+ "og_description": "Alpine lakes, a storybook capital and a sliver of Adriatic coast, all within two hours.",
+ "ld_description": "Slovenia is a small country in Central Europe between the Alps and the Adriatic, known for Lake Bled, its capital Ljubljana and the Julian Alps.",
+ "attractions": [
+  "Lake Bled and Bled Island",
+  "Ljubljana Old Town",
+  "Lake Bohinj",
+  "Postojna Cave",
+  "Piran"
+ ],
+ "hero": "photo-1562083589-3bf71182e9c2",
+ "lede": "An island church on an Alpine lake, a car-free riverside capital and an emerald river valley, packed into one small country.",
+ "about": [
+  "Slovenia packs Alpine scenery, a lively small capital, caves, vineyards and a short stretch of Adriatic coast into a country you can cross in about three hours. Lake Bled, with its island church and clifftop castle, is the icon, but Lake Bohinj, the Soča Valley and the wine hills of Goriška Brda are just as memorable. Ljubljana is green, walkable and full of riverside cafés.",
+  "It suits couples, active travelers and food lovers, and it pairs naturally with Venice, Croatia, Austria or the Dolomites."
+ ],
+ "tips": [
+  "Take a traditional pletna boat to Bled Island early in the morning before the day-trippers arrive.",
+  "Book a table at one of the Soča Valley's acclaimed restaurants well ahead; the region has become a serious food destination.",
+  "Drive the Vršič Pass between Kranjska Gora and the Soča Valley in summer; it is closed in winter."
+ ],
+ "glance": [
+  [
+   "Country",
+   "Slovenia"
+  ],
+  [
+   "Capital",
+   "Ljubljana"
+  ],
+  [
+   "Airports",
+   "Ljubljana (LJU), Venice (VCE) or Zagreb (ZAG)"
+  ],
+  [
+   "From Venice",
+   "About 2.5 hours by car to Ljubljana"
+  ],
+  [
+   "Best for",
+   "Couples, active trips, food"
+  ],
+  [
+   "Ideal stay",
+   "5–7 nights"
+  ],
+  [
+   "Pair with",
+   "Venice, Croatia, Austria"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Lake Bled",
+   "text": "The postcard lake with its island church, cliff-top castle and famous cream cake, at the foot of the Julian Alps.",
+   "photo": "photo-1781976443869-ecddd8f533f1"
+  },
+  {
+   "name": "Ljubljana",
+   "text": "A small, car-free capital with a castle above the river, dragon bridges, open-air markets and riverside cafés.",
+   "photo": "photo-1534754359223-fab5b6eadfdf"
+  },
+  {
+   "name": "Lake Bohinj & Triglav",
+   "text": "A larger, wilder lake inside Triglav National Park, with hiking, waterfalls and a cable car up Vogel.",
+   "photo": "photo-1599988610848-fbfaf90ce4e7"
+  },
+  {
+   "name": "The Soča Valley",
+   "text": "An emerald river running through mountain gorges, with rafting, hiking, World War I history and excellent restaurants.",
+   "photo": "photo-1599129194878-aae4bd2b779d"
+  },
+  {
+   "name": "Piran & the coast",
+   "text": "A Venetian-style old town on a peninsula, with a waterfront square and views across the Adriatic.",
+   "photo": "photo-1774166487979-8a920ccd12ee"
+  },
+  {
+   "name": "The Karst & Goriška Brda",
+   "text": "Postojna and Škocjan caves, Lipica's white horses and hilltop wine villages along the Italian border.",
+   "photo": "photo-1786039368933-13f904b25ff0"
+  }
+ ],
+ "when_intro": "Slovenia is at its best from late spring to early fall. Winter brings skiing and Christmas markets in Ljubljana.",
+ "seasons": [
+  {
+   "months": "Apr – May",
+   "title": "Spring",
+   "text": "Waterfalls in full flow, wildflowers and quiet lakes."
+  },
+  {
+   "months": "Jun – Aug",
+   "title": "Summer",
+   "text": "Swimming in the lakes, mountain hikes and festivals. Bled is busiest in July and August."
+  },
+  {
+   "months": "Sep – Oct",
+   "title": "Harvest",
+   "text": "Golden forests, grape harvest in the wine regions and fewer visitors."
+  },
+  {
+   "months": "Nov – Mar",
+   "title": "Winter",
+   "text": "Ljubljana's Christmas markets and skiing in Kranjska Gora."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "4 nights",
+   "title": "Ljubljana & Bled",
+   "photo": "photo-1762947240409-044b75367e55",
+   "days": [
+    [
+     "Day 1",
+     "Arrive in Ljubljana, evening by the river"
+    ],
+    [
+     "Day 2",
+     "Ljubljana Castle and the central market"
+    ],
+    [
+     "Day 3",
+     "Lake Bled: island church and the castle"
+    ],
+    [
+     "Day 4",
+     "Lake Bohinj and Savica waterfall"
+    ]
+   ],
+   "points": [
+    [
+     46.0569,
+     14.5058,
+     "Ljubljana"
+    ],
+    [
+     46.3683,
+     14.1146,
+     "Lake Bled"
+    ],
+    [
+     46.2775,
+     13.8863,
+     "Lake Bohinj"
+    ]
+   ]
+  },
+  {
+   "nights": "7 nights",
+   "title": "Slovenia loop",
+   "photo": "photo-1520900828798-002c1800f31a",
+   "days": [
+    [
+     "Days 1–2",
+     "Ljubljana"
+    ],
+    [
+     "Days 3–4",
+     "Lake Bled and Bohinj"
+    ],
+    [
+     "Day 5",
+     "Vršič Pass to the Soča Valley"
+    ],
+    [
+     "Day 6",
+     "Goriška Brda wineries"
+    ],
+    [
+     "Day 7",
+     "Postojna Cave and Piran"
+    ]
+   ],
+   "points": [
+    [
+     46.0569,
+     14.5058,
+     "Ljubljana"
+    ],
+    [
+     46.3683,
+     14.1146,
+     "Lake Bled"
+    ],
+    [
+     46.254,
+     13.588,
+     "Kobarid"
+    ],
+    [
+     45.98,
+     13.53,
+     "Goriška Brda"
+    ],
+    [
+     45.5285,
+     13.568,
+     "Piran"
+    ]
+   ]
+  },
+  {
+   "nights": "9 nights",
+   "title": "Venice, Slovenia & Istria",
+   "photo": "photo-1783843078489-8658ad7df247",
+   "days": [
+    [
+     "Days 1–2",
+     "Venice"
+    ],
+    [
+     "Days 3–4",
+     "Piran and the Karst"
+    ],
+    [
+     "Days 5–6",
+     "Ljubljana"
+    ],
+    [
+     "Days 7–9",
+     "Lake Bled and the Julian Alps"
+    ]
+   ],
+   "points": [
+    [
+     45.4408,
+     12.3155,
+     "Venice"
+    ],
+    [
+     45.5285,
+     13.568,
+     "Piran"
+    ],
+    [
+     46.0569,
+     14.5058,
+     "Ljubljana"
+    ],
+    [
+     46.3683,
+     14.1146,
+     "Lake Bled"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Vila Bled",
+   "text": "Tito's former summer residence on the shore of Lake Bled, with gardens and views of the island."
+  },
+  {
+   "name": "Grand Hotel Toplice",
+   "text": "A classic lakefront hotel in Bled with thermal spring water and views across to the castle."
+  },
+  {
+   "name": "Hiša Franko",
+   "text": "A celebrated restaurant with rooms in the Soča Valley, a destination in its own right for food lovers."
+  }
+ ],
+ "ports": [
+  "Koper"
+ ],
+ "faq": [
+  [
+   "When is the best time to visit Slovenia?",
+   "May, June and September have warm weather with fewer crowds. July and August are busiest at Lake Bled."
+  ],
+  [
+   "How many days do I need?",
+   "Five to seven days covers Ljubljana, Bled, Bohinj, the Soča Valley and the coast at a relaxed pace."
+  ],
+  [
+   "Can I combine Slovenia with Croatia or Italy?",
+   "Yes. Venice, Trieste and Istria are within two hours, and Zagreb is about two hours from Ljubljana."
+  ]
+ ],
+ "photo_credits": [
+  "arnaudsteckle",
+  "vticia",
+  "martino_pietro",
+  "find_something",
+  "miharekar",
+  "timdavhen",
+  "spajk",
+  "johnny_slav",
+  "starpollen",
+  "keymini"
+ ],
+ "cruise_intro": "Some Adriatic and Mediterranean cruises call at Koper, a short drive from Piran and Ljubljana.",
+ "cruise_name": "Koper"
+}

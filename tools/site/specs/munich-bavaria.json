@@ -1,0 +1,299 @@
+{
+ "slug": "munich-bavaria",
+ "name": "Munich & Bavaria",
+ "short": "Bavaria",
+ "eyebrow": "Germany",
+ "country": "Germany",
+ "region": "Europe",
+ "map": {
+  "countries": [
+   "Germany"
+  ],
+  "lat": 48.1351,
+  "lng": 11.582
+ },
+ "title": "Munich & Bavaria Travel Guide: Castles, Alps, Itineraries & Hotels | Traviso",
+ "meta_description": "Plan a Munich and Bavaria trip: Neuschwanstein, the Bavarian Alps, Oktoberfest, Christmas markets and the Romantic Road, the best months to go and grand hotels.",
+ "og_description": "Beer gardens, fairy-tale castles, Alpine lakes and Christmas markets in Germany's south.",
+ "ld_description": "Bavaria is Germany's largest state, in the southeast of the country, with Munich as its capital and the Bavarian Alps along its southern border.",
+ "attractions": [
+  "Neuschwanstein Castle",
+  "Munich Residenz",
+  "Marienplatz",
+  "Zugspitze",
+  "Königssee"
+ ],
+ "hero": "photo-1759785725711-2f36a59a08de",
+ "lede": "Munich's beer gardens and palaces, then fairy-tale castles, Alpine lakes and painted villages in Germany's south.",
+ "about": [
+  "Bavaria is the Germany of the imagination: half-timbered towns, onion-domed churches, Alpine meadows and King Ludwig II's castles. Munich, its capital, combines royal palaces and world-class museums with beer halls and the Englischer Garten. Within two hours are Neuschwanstein, Garmisch-Partenkirchen and the Zugspitze, Berchtesgaden's Königssee and the medieval towns of the Romantic Road.",
+  "It suits families, couples and multi-generational groups, and it is wonderful at Christmas. It pairs well with Salzburg, Vienna, Switzerland or a Danube river cruise."
+ ],
+ "tips": [
+  "Book timed tickets for Neuschwanstein well ahead; same-day tickets often sell out in summer.",
+  "For Oktoberfest, reserve hotels nine to twelve months ahead and arrange a tent table through a specialist.",
+  "Visit the Christmas markets on weekdays in late November or early December, before the busiest weekends."
+ ],
+ "glance": [
+  [
+   "Country",
+   "Germany"
+  ],
+  [
+   "Capital",
+   "Munich"
+  ],
+  [
+   "Airport",
+   "Munich (MUC)"
+  ],
+  [
+   "Munich to Neuschwanstein",
+   "About 2 hours by car"
+  ],
+  [
+   "Best for",
+   "Families, culture, Christmas"
+  ],
+  [
+   "Ideal stay",
+   "5–8 nights"
+  ],
+  [
+   "Pair with",
+   "Salzburg, Vienna, Switzerland"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Munich's Altstadt",
+   "text": "Marienplatz, the Glockenspiel, Viktualienmarkt and the great beer halls, all within walking distance.",
+   "photo": "photo-1586015078685-6462ea6d8ebc"
+  },
+  {
+   "name": "Royal Munich",
+   "text": "The Residenz palace, Nymphenburg Palace and the art museums of the Kunstareal.",
+   "photo": "photo-1775601258810-9d0c4152d75a"
+  },
+  {
+   "name": "Neuschwanstein & Füssen",
+   "text": "Ludwig II's fairy-tale castle above the Alpine foothills, with Hohenschwangau Castle and lakes nearby.",
+   "photo": "photo-1780474980674-b03c882a8d34"
+  },
+  {
+   "name": "Garmisch & the Zugspitze",
+   "text": "An Alpine resort town below Germany's highest peak, with hiking in summer and skiing in winter.",
+   "photo": "photo-1541843713287-e0d5de49a384"
+  },
+  {
+   "name": "The Romantic Road",
+   "text": "A route of walled medieval towns such as Rothenburg ob der Tauber and Dinkelsbühl.",
+   "photo": "photo-1768557599254-2e99860b6ad6"
+  },
+  {
+   "name": "Berchtesgaden & Königssee",
+   "text": "A dramatic corner of the Alps near Salzburg, with boat trips on the emerald Königssee.",
+   "photo": "photo-1558329876-208cbb15ab67"
+  }
+ ],
+ "when_intro": "Bavaria shines in summer and early fall, and again at Christmas. Winter brings skiing in the Alps.",
+ "seasons": [
+  {
+   "months": "May – Jun",
+   "title": "Spring & beer gardens",
+   "text": "Green meadows, long evenings and beer gardens opening for the season."
+  },
+  {
+   "months": "Jul – Aug",
+   "title": "Summer in the Alps",
+   "text": "Warm days for hiking and lake swimming; the busiest time at Neuschwanstein."
+  },
+  {
+   "months": "Sep – Oct",
+   "title": "Oktoberfest",
+   "text": "Oktoberfest runs from mid-September to the first weekend of October, with autumn color in the Alps."
+  },
+  {
+   "months": "Nov – Mar",
+   "title": "Christmas & ski",
+   "text": "Christmas markets from late November, then skiing in Garmisch and the Alps."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "4 nights",
+   "title": "Munich & Neuschwanstein",
+   "photo": "photo-1649609765902-254a227dc960",
+   "days": [
+    [
+     "Day 1",
+     "Arrive, Marienplatz and a beer hall dinner"
+    ],
+    [
+     "Day 2",
+     "The Residenz and the Englischer Garten"
+    ],
+    [
+     "Day 3",
+     "Private day trip to Neuschwanstein"
+    ],
+    [
+     "Day 4",
+     "Viktualienmarkt before departure"
+    ]
+   ],
+   "points": [
+    [
+     48.1374,
+     11.5755,
+     "Marienplatz"
+    ],
+    [
+     48.141,
+     11.578,
+     "Residenz"
+    ],
+    [
+     47.5576,
+     10.7498,
+     "Neuschwanstein"
+    ]
+   ]
+  },
+  {
+   "nights": "7 nights",
+   "title": "Bavaria by car",
+   "photo": "photo-1623345805780-8f01f714e65f",
+   "days": [
+    [
+     "Days 1–2",
+     "Munich"
+    ],
+    [
+     "Day 3",
+     "Rothenburg ob der Tauber on the Romantic Road"
+    ],
+    [
+     "Day 4",
+     "Neuschwanstein and Füssen"
+    ],
+    [
+     "Days 5–6",
+     "Garmisch and the Zugspitze"
+    ],
+    [
+     "Day 7",
+     "Back to Munich"
+    ]
+   ],
+   "points": [
+    [
+     48.1351,
+     11.582,
+     "Munich"
+    ],
+    [
+     49.377,
+     10.179,
+     "Rothenburg"
+    ],
+    [
+     47.5576,
+     10.7498,
+     "Neuschwanstein"
+    ],
+    [
+     47.492,
+     11.095,
+     "Garmisch-Partenkirchen"
+    ]
+   ]
+  },
+  {
+   "nights": "9 nights",
+   "title": "Bavaria, Salzburg & Vienna",
+   "photo": "photo-1781986129757-4dadaff67a13",
+   "days": [
+    [
+     "Days 1–3",
+     "Munich and Neuschwanstein"
+    ],
+    [
+     "Days 4–5",
+     "Berchtesgaden and the Königssee"
+    ],
+    [
+     "Days 6–7",
+     "Salzburg"
+    ],
+    [
+     "Days 8–9",
+     "Train to Vienna"
+    ]
+   ],
+   "points": [
+    [
+     48.1351,
+     11.582,
+     "Munich"
+    ],
+    [
+     47.561,
+     12.975,
+     "Königssee"
+    ],
+    [
+     47.8095,
+     13.055,
+     "Salzburg"
+    ],
+    [
+     48.2082,
+     16.3738,
+     "Vienna"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Vier Jahreszeiten Kempinski München",
+   "text": "A grand hotel on Maximilianstrasse since 1858, close to the opera and the Residenz."
+  },
+  {
+   "name": "Mandarin Oriental, Munich",
+   "text": "A small, elegant hotel in the old town with a rooftop pool and views across Munich."
+  },
+  {
+   "name": "Schloss Elmau",
+   "text": "A celebrated retreat in a remote Alpine valley near Garmisch, with spas, concerts and a huge library."
+  }
+ ],
+ "ports": [],
+ "faq": [
+  [
+   "When is the best time to visit Bavaria?",
+   "June to early October for the Alps and beer gardens, and late November to Christmas for the markets."
+  ],
+  [
+   "Can I visit Neuschwanstein as a day trip from Munich?",
+   "Yes. It is about two hours each way; book timed tickets in advance and go with a private driver for flexibility."
+  ],
+  [
+   "Can I combine Bavaria with Austria?",
+   "Yes. Salzburg is about 90 minutes from Munich, and Innsbruck and Vienna are easy by train."
+  ]
+ ],
+ "photo_credits": [
+  "gnomezgrave",
+  "trancepole",
+  "intricateexplo",
+  "enchponnt",
+  "markusspiske",
+  "alainr",
+  "mariodobelmann",
+  "anastasiya_dal",
+  "electerious",
+  "artemfotor"
+ ]
+}

@@ -1,0 +1,294 @@
+{
+ "slug": "cayman-islands",
+ "name": "The Cayman Islands",
+ "short": "Cayman",
+ "eyebrow": "Caribbean",
+ "country": "Cayman Islands",
+ "region": "The Americas",
+ "map": {
+  "countries": [],
+  "lat": 19.3133,
+  "lng": -81.2546
+ },
+ "title": "Cayman Islands Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+ "meta_description": "Plan a Cayman Islands trip: Seven Mile Beach, Stingray City, the Cayman Cookout, diving the Brac, the best months to go, itineraries and luxury hotels.",
+ "og_description": "Seven Mile Beach, Stingray City and some of the Caribbean's best dining, an easy nonstop from the US.",
+ "ld_description": "The Cayman Islands are a British Overseas Territory in the western Caribbean made up of Grand Cayman, Cayman Brac and Little Cayman, known for beaches, diving and dining.",
+ "attractions": [
+  "Seven Mile Beach",
+  "Stingray City",
+  "Rum Point",
+  "Queen Elizabeth II Botanic Park",
+  "Bloody Bay Wall, Little Cayman"
+ ],
+ "hero": "photo-1694059243966-ba36b71d661c",
+ "lede": "Calm turquoise water, Seven Mile Beach and the Caribbean's most serious food scene, a short nonstop from much of the US.",
+ "about": [
+  "The Cayman Islands sit south of Cuba in the western Caribbean: Grand Cayman, where almost everyone stays, and the much quieter Cayman Brac and Little Cayman about 80 miles away. Grand Cayman pairs Seven Mile Beach and its resorts with Stingray City, reef snorkeling right off the sand and a restaurant scene that hosts the Cayman Cookout every January. It is safe, English-speaking, uses the US dollar widely and is easy to reach.",
+  "It suits families, couples and anyone who wants a polished, low-stress beach trip with great food. Divers add a few nights on Little Cayman for Bloody Bay Wall. It pairs well with a Western Caribbean cruise or a stop in Miami."
+ ],
+ "tips": [
+  "Book a private boat to Stingray City early in the morning, before the cruise-ship excursions arrive.",
+  "Reserve Cayman Cookout events as soon as tickets open in the fall; the chef dinners and beach events sell out first.",
+  "Ask for a high-floor ocean-view room on Seven Mile Beach; sunsets face west over the water."
+ ],
+ "glance": [
+  [
+   "Country",
+   "Cayman Islands (British Overseas Territory)"
+  ],
+  [
+   "Main town",
+   "George Town"
+  ],
+  [
+   "Airport",
+   "Owen Roberts International (GCM)"
+  ],
+  [
+   "From Miami",
+   "About 1 hour 15 minutes by air"
+  ],
+  [
+   "Best for",
+   "Beaches, families, food, diving"
+  ],
+  [
+   "Ideal stay",
+   "4–7 nights"
+  ],
+  [
+   "Pair with",
+   "Miami, Jamaica, a Western Caribbean cruise"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Seven Mile Beach",
+   "text": "The island's long west-facing beach, lined with the main resorts and restaurants. Calm, clear water makes it ideal for swimming and paddleboarding.",
+   "photo": "photo-1694059243963-6086b1497b92"
+  },
+  {
+   "name": "Stingray City & the North Sound",
+   "text": "A shallow sandbar in the North Sound where southern stingrays gather in waist-deep water. Most boat trips add snorkeling at Coral Gardens.",
+   "photo": "photo-1675829604010-509cca710300"
+  },
+  {
+   "name": "George Town",
+   "text": "The capital and cruise port, with duty-free shopping, waterfront restaurants and the National Gallery nearby. Busy on ship days, quiet in the evenings.",
+   "photo": "photo-1649955055605-12256bf171e8"
+  },
+  {
+   "name": "Rum Point & the North Side",
+   "text": "A laid-back corner with shallow water, hammocks and beach bars, reached by car or by boat across the North Sound. Starfish Point is close by.",
+   "photo": "photo-1632645488229-7aacbf2b4038"
+  },
+  {
+   "name": "East End",
+   "text": "The rugged, less developed side of Grand Cayman, with blowholes, the Botanic Park, the Crystal Caves and quieter boutique resorts.",
+   "photo": "photo-1514476539041-12fdaab41d70"
+  },
+  {
+   "name": "Cayman Brac & Little Cayman",
+   "text": "The Sister Islands, a short flight away. Little Cayman has some of the Caribbean's best wall diving at Bloody Bay; the Brac has bluffs, caves and hiking.",
+   "photo": "photo-1650509010045-70888b02ffa8"
+  }
+ ],
+ "when_intro": "The weather is warm all year. December to April is dry and sunny; summer is hotter and quieter, and hurricane season runs June to November.",
+ "seasons": [
+  {
+   "months": "Dec – Apr",
+   "title": "Peak season",
+   "text": "Dry, breezy and sunny, with the Cayman Cookout in January. Book hotels well ahead for the holidays."
+  },
+  {
+   "months": "May – Jun",
+   "title": "Shoulder value",
+   "text": "Still dry, warmer water and better hotel availability."
+  },
+  {
+   "months": "Jul – Aug",
+   "title": "Summer family time",
+   "text": "Hot and humid with calm seas, popular for family trips and diving."
+  },
+  {
+   "months": "Sep – Nov",
+   "title": "Quiet season",
+   "text": "The peak of hurricane season. Some restaurants close for a few weeks; travel insurance matters."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "4 nights",
+   "title": "Grand Cayman long weekend",
+   "photo": "photo-1752787285677-360edcaf8829",
+   "days": [
+    [
+     "Day 1",
+     "Arrive, settle in on Seven Mile Beach, sunset dinner in Camana Bay"
+    ],
+    [
+     "Day 2",
+     "Private boat to Stingray City, Starfish Point and Rum Point"
+    ],
+    [
+     "Day 3",
+     "Beach day, then a chef's table dinner"
+    ],
+    [
+     "Day 4",
+     "East End drive: Botanic Park and Crystal Caves"
+    ]
+   ],
+   "points": [
+    [
+     19.335,
+     -81.385,
+     "Seven Mile Beach"
+    ],
+    [
+     19.38,
+     -81.308,
+     "Stingray City"
+    ],
+    [
+     19.37,
+     -81.272,
+     "Rum Point"
+    ],
+    [
+     19.311,
+     -81.164,
+     "Botanic Park"
+    ]
+   ]
+  },
+  {
+   "nights": "6 nights",
+   "title": "Beach, food & reef",
+   "photo": "photo-1622561722733-658777b6ff47",
+   "days": [
+    [
+     "Days 1–2",
+     "Seven Mile Beach, snorkeling at Cemetery Reef and dinner in Camana Bay"
+    ],
+    [
+     "Day 3",
+     "Stingray City and the North Sound by private boat"
+    ],
+    [
+     "Day 4",
+     "George Town, the National Gallery and a rum tasting"
+    ],
+    [
+     "Days 5–6",
+     "Two nights at a quieter East End resort"
+    ]
+   ],
+   "points": [
+    [
+     19.335,
+     -81.385,
+     "Seven Mile Beach"
+    ],
+    [
+     19.38,
+     -81.308,
+     "Stingray City"
+    ],
+    [
+     19.295,
+     -81.381,
+     "George Town"
+    ],
+    [
+     19.3,
+     -81.1,
+     "East End"
+    ]
+   ]
+  },
+  {
+   "nights": "8 nights",
+   "title": "Grand Cayman & Little Cayman",
+   "photo": "photo-1694059243893-eebbc7df5372",
+   "days": [
+    [
+     "Days 1–4",
+     "Grand Cayman: Seven Mile Beach, Stingray City, Rum Point"
+    ],
+    [
+     "Day 5",
+     "Short flight to Little Cayman"
+    ],
+    [
+     "Days 6–7",
+     "Wall dives or snorkeling at Bloody Bay and Point of Sand"
+    ],
+    [
+     "Day 8",
+     "Fly back via Grand Cayman"
+    ]
+   ],
+   "points": [
+    [
+     19.335,
+     -81.385,
+     "Seven Mile Beach"
+    ],
+    [
+     19.38,
+     -81.308,
+     "Stingray City"
+    ],
+    [
+     19.66,
+     -80.08,
+     "Little Cayman"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "The Ritz-Carlton, Grand Cayman",
+   "text": "The island's grande dame on Seven Mile Beach, with a Greg Norman golf course and a strong kids' program."
+  },
+  {
+   "name": "Kimpton Seafire Resort + Spa",
+   "text": "A design-led resort at the quieter north end of Seven Mile Beach, with excellent restaurants and spa."
+  },
+  {
+   "name": "Palm Heights Grand Cayman",
+   "text": "A stylish boutique hotel on Seven Mile Beach with a social pool scene and great food."
+  }
+ ],
+ "ports": [
+  "Grand Cayman"
+ ],
+ "faq": [
+  [
+   "When is the best time to visit the Cayman Islands?",
+   "December to April is the driest and sunniest period, and January brings the Cayman Cookout food festival. May and June are good value with similar weather."
+  ],
+  [
+   "How do I get to Grand Cayman?",
+   "Nonstop flights run from Miami, Atlanta, Charlotte, New York and several other US cities. Little Cayman and Cayman Brac are a short Cayman Airways flight from Grand Cayman."
+  ],
+  [
+   "Is Grand Cayman good for families?",
+   "Yes. Seven Mile Beach has calm, clear water, the large resorts have kids' clubs, and outings like Stingray City suit all ages."
+  ]
+ ],
+ "photo_credits": [
+  "connerbaker",
+  "shotbykino",
+  "seefromthesky",
+  "sirajmv",
+  "marcbabin",
+  "ernests",
+  "ronnyrondonph"
+ ],
+ "cruise_intro": "Many Western Caribbean sailings call at Grand Cayman, with guests tendered into George Town.",
+ "cruise_name": "Grand Cayman"
+}

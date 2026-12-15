@@ -1,0 +1,287 @@
+{
+ "slug": "hudson-valley-berkshires",
+ "name": "Hudson Valley & the Berkshires",
+ "short": "the Hudson Valley",
+ "eyebrow": "New York & Massachusetts",
+ "country": "United States",
+ "region": "The Americas",
+ "map": {
+  "countries": [
+   "United States of America"
+  ],
+  "lat": 41.927,
+  "lng": -73.9124
+ },
+ "title": "Hudson Valley & Berkshires Travel Guide: Itineraries & Hotels | Traviso",
+ "meta_description": "Plan a Hudson Valley and Berkshires trip: river towns, farm dining, Dia Beacon and Storm King, Tanglewood, fall foliage, itineraries and country hotels.",
+ "og_description": "River towns, farm dining, art and fall foliage, a short drive from New York City.",
+ "ld_description": "The Hudson Valley stretches north from New York City along the Hudson River; the Berkshires are a hilly region of western Massachusetts known for culture and country inns.",
+ "attractions": [
+  "Storm King Art Center",
+  "Dia Beacon",
+  "Walkway Over the Hudson",
+  "Tanglewood",
+  "Hancock Shaker Village"
+ ],
+ "hero": "photo-1716892711764-df1fbf5f2bb5",
+ "lede": "Historic river towns, farm-to-table dining, world-class art and blazing fall color, all within a few hours of Manhattan.",
+ "about": [
+  "The Hudson Valley runs north from New York City along one of America's most scenic rivers, past Gilded Age estates, small towns with antique shops and restaurants, and art destinations like Dia Beacon and Storm King. Just east, the Berkshires of western Massachusetts add Tanglewood, Jacob's Pillow, the Clark Art Institute and classic country inns. Together they make an easy, elegant escape by car or train.",
+  "It suits couples, food and art lovers and New York-based travelers looking for a long weekend. It pairs perfectly with a few nights in Manhattan."
+ ],
+ "tips": [
+  "Take Amtrak or Metro-North up the river from Manhattan; the view from the train along the Hudson is one of the best in the Northeast.",
+  "Book October weekends months ahead; foliage season is the busiest time for country hotels.",
+  "Reserve Tanglewood lawn or shed seats early for summer weekends."
+ ],
+ "glance": [
+  [
+   "Country",
+   "United States"
+  ],
+  [
+   "States",
+   "New York & Massachusetts"
+  ],
+  [
+   "Airports",
+   "New York (JFK, LGA), Albany (ALB)"
+  ],
+  [
+   "From Manhattan",
+   "1.5–3 hours by car or train"
+  ],
+  [
+   "Best for",
+   "Couples, food, art, foliage"
+  ],
+  [
+   "Ideal stay",
+   "3–5 nights"
+  ],
+  [
+   "Pair with",
+   "New York City, Boston"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Beacon & Cold Spring",
+   "text": "River towns with antique shops, Dia Beacon and hiking up Breakneck Ridge, easily reached by train.",
+   "photo": "photo-1607378383737-64475a7ddd99"
+  },
+  {
+   "name": "Rhinebeck & Hudson",
+   "text": "Historic main streets, Gilded Age estates along the river and some of the region's best restaurants and shops.",
+   "photo": "photo-1662996047421-ec4326c098b4"
+  },
+  {
+   "name": "The Catskills",
+   "text": "Mountain towns, waterfalls and farmhouse hotels west of the river.",
+   "photo": "photo-1603209506679-d53cc02d0b5a"
+  },
+  {
+   "name": "Poughkeepsie & the river",
+   "text": "The Walkway Over the Hudson, a former rail bridge turned park, and the FDR and Vanderbilt estates in Hyde Park.",
+   "photo": "photo-1604579230277-ad930b24a9a2"
+  },
+  {
+   "name": "Lenox & Stockbridge",
+   "text": "The cultural heart of the Berkshires, with Tanglewood, the Norman Rockwell Museum and grand country inns.",
+   "photo": "photo-1634745253423-70edec82027a"
+  },
+  {
+   "name": "The Berkshire countryside",
+   "text": "Rolling farmland, lakes and hills, with Williamstown's Clark Art Institute and MASS MoCA in North Adams.",
+   "photo": "photo-1651353907119-8067027c6dd5"
+  }
+ ],
+ "when_intro": "Each season brings something different: summer festivals, peak foliage in October, snowy winter weekends and spring blossoms.",
+ "seasons": [
+  {
+   "months": "Apr – May",
+   "title": "Spring",
+   "text": "Blossoming orchards, fewer visitors and good hotel availability."
+  },
+  {
+   "months": "Jun – Aug",
+   "title": "Summer culture",
+   "text": "Tanglewood, Jacob's Pillow and farm stands at their best."
+  },
+  {
+   "months": "Sep – Oct",
+   "title": "Foliage",
+   "text": "Apple picking and peak fall color, usually in early to mid-October. Book early."
+  },
+  {
+   "months": "Nov – Mar",
+   "title": "Winter",
+   "text": "Cozy inns, fireplaces and skiing at small mountains in the Catskills and Berkshires."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "3 nights",
+   "title": "Hudson Valley weekend",
+   "photo": "photo-1716892711770-014a52c0e21e",
+   "days": [
+    [
+     "Day 1",
+     "Train up the river, afternoon in Beacon and Dia Beacon"
+    ],
+    [
+     "Day 2",
+     "Storm King Art Center and a farm dinner"
+    ],
+    [
+     "Day 3",
+     "Rhinebeck and Hudson before heading home"
+    ]
+   ],
+   "points": [
+    [
+     41.5048,
+     -73.9696,
+     "Beacon"
+    ],
+    [
+     41.425,
+     -74.059,
+     "Storm King"
+    ],
+    [
+     41.927,
+     -73.9124,
+     "Rhinebeck"
+    ],
+    [
+     42.2529,
+     -73.791,
+     "Hudson"
+    ]
+   ]
+  },
+  {
+   "nights": "4 nights",
+   "title": "Berkshires culture",
+   "photo": "photo-1612210701697-9db3d8d6c5c5",
+   "days": [
+    [
+     "Day 1",
+     "Arrive in Lenox"
+    ],
+    [
+     "Day 2",
+     "The Mount and an evening at Tanglewood"
+    ],
+    [
+     "Day 3",
+     "The Clark Art Institute and Williamstown"
+    ],
+    [
+     "Day 4",
+     "Stockbridge and the Norman Rockwell Museum"
+    ]
+   ],
+   "points": [
+    [
+     42.3565,
+     -73.2846,
+     "Lenox"
+    ],
+    [
+     42.712,
+     -73.204,
+     "Williamstown"
+    ],
+    [
+     42.282,
+     -73.312,
+     "Stockbridge"
+    ]
+   ]
+  },
+  {
+   "nights": "6 nights",
+   "title": "The full loop",
+   "photo": "photo-1630284791466-70e3c81440ec",
+   "days": [
+    [
+     "Days 1–2",
+     "Beacon and Storm King"
+    ],
+    [
+     "Days 3–4",
+     "Rhinebeck and Hudson"
+    ],
+    [
+     "Days 5–6",
+     "Lenox and the Berkshires"
+    ]
+   ],
+   "points": [
+    [
+     41.5048,
+     -73.9696,
+     "Beacon"
+    ],
+    [
+     41.927,
+     -73.9124,
+     "Rhinebeck"
+    ],
+    [
+     42.2529,
+     -73.791,
+     "Hudson"
+    ],
+    [
+     42.3565,
+     -73.2846,
+     "Lenox"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Wildflower Farms, Auberge Resorts Collection",
+   "text": "A farm-to-table resort of cabins and cottages beneath the Shawangunk Ridge."
+  },
+  {
+   "name": "Blantyre",
+   "text": "A Relais & Châteaux Tudor-style mansion on 110 acres in Lenox, with fine dining and a spa."
+  },
+  {
+   "name": "Miraval Berkshires Resort & Spa",
+   "text": "A wellness resort on a historic Lenox estate with mountain views, yoga and spa programs."
+  }
+ ],
+ "ports": [],
+ "faq": [
+  [
+   "When is the best time to visit the Hudson Valley?",
+   "Fall foliage in early to mid-October is the most popular time. Summer is great for festivals, and spring is quieter with blossoming orchards."
+  ],
+  [
+   "Do I need a car?",
+   "A car is easiest for exploring, but the train from Manhattan reaches Beacon, Cold Spring, Rhinebeck and Hudson, and drivers can be arranged from there."
+  ],
+  [
+   "How far are the Berkshires from the Hudson Valley?",
+   "About an hour from Hudson to Lenox, so the two pair easily in one trip."
+  ]
+ ],
+ "photo_credits": [
+  "claybanks",
+  "nysuburbanhome",
+  "nikavalanche",
+  "dtrinksrph",
+  "gillenha",
+  "bonniekdesign"
+ ],
+ "fora_story": {
+  "title": "Hudson Valley in High Summer: A Curated Escape for the Senses",
+  "url": "https://www.foratravel.com/guides/6JHZ6B/hudson-valley-in-high-summer-a-curated-escape-for-the-senses-ryan-ali"
+ }
+}

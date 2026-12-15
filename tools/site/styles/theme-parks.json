@@ -1,0 +1,220 @@
+{
+ "slug": "theme-parks",
+ "name": "Theme park vacations",
+ "short": "theme park trips",
+ "h1": "Theme park vacations",
+ "title": "Disney, Universal & International Theme Park Vacations | Traviso Travel",
+ "meta_description": "How Traviso plans theme park trips: Walt Disney World, Universal Orlando and Epic Universe, Disneyland, Disneyland Paris, Tokyo DisneySea and Universal Japan.",
+ "card": "Disney, Universal and the world's best parks, with the hotels, dining and ride strategy handled.",
+ "hero": "photo-1770589514447-aed1a7d06b66",
+ "lede": "Disney, Universal and the best parks around the world, planned so you spend the day on rides, not in lines or on your phone.",
+ "intro_heading": "Theme park trips, planned properly",
+ "intro": [
+  "A great theme park trip is mostly won before you arrive. The right hotel decides how early you get in and how easily you get back for a midday swim; dining reservations open 60 days out at Walt Disney World; and Lightning Lane, Express Pass and VIP tours can turn a two-hour wait into ten minutes. Traviso handles all of it, from Walt Disney World and Universal Orlando's new Epic Universe to Disneyland in California.",
+  "Internationally, Tokyo DisneySea is often called the most beautiful theme park in the world, Disneyland Paris pairs perfectly with a few days in Paris, and Universal Studios Japan fits neatly into a Tokyo, Kyoto and Osaka trip. Ryan also plans Hong Kong Disneyland, Shanghai Disney Resort and Universal Studios Singapore as part of wider Asia itineraries, and Disney Cruise Line sailings before or after a park stay.",
+  "Booking through Traviso costs the same as booking direct for most hotels, and Fora Reserve properties such as the Four Seasons at Walt Disney World add perks like breakfast and a hotel credit. You get one person tracking every reservation, ticket and transfer."
+ ],
+ "tips": [
+  "Book Disney and Universal hotels as early as possible for school holidays; the best on-site rooms sell out 9 to 12 months ahead.",
+  "At Universal Orlando, Premier hotels include Express Unlimited for the two original parks, which can be worth more than the room upgrade.",
+  "Plan one park per day with a midday break; families who pace the days enjoy the evening shows far more."
+ ],
+ "perks": [
+  "Fora Reserve hotel perks where available, such as breakfast and a hotel credit (perks vary by property)",
+  "Park tickets, Lightning Lane and Express Pass strategy, and dining reservations booked at the right windows",
+  "VIP tours and private guides at Disney and Universal when the budget allows",
+  "Flights, private transfers and car seats arranged",
+  "Disney cruise and beach extensions added before or after the parks",
+  "One point of contact before and during the trip if plans change"
+ ],
+ "how_intro": "Here's how a theme park trip comes together with Traviso.",
+ "how": [
+  {
+   "title": "Who's coming",
+   "text": "Ages, heights for rides, must-do attractions and how many park days everyone really wants."
+  },
+  {
+   "title": "The right hotel",
+   "text": "On-site for early entry and easy breaks, or a luxury resort nearby, with perks where available."
+  },
+  {
+   "title": "The park plan",
+   "text": "Tickets, ride strategy, dining reservations and rest days mapped out day by day."
+  },
+  {
+   "title": "On-trip support",
+   "text": "One person to call if a flight changes, a reservation needs moving or the weather shifts the plan."
+  }
+ ],
+ "where_heading": "Where to go",
+ "where_intro": "Disney, Universal and the international parks worth the trip.",
+ "destinations": [
+  "walt-disney-world",
+  "universal-orlando",
+  "disneyland-resort",
+  "universal-studios-hollywood",
+  "disneyland-paris",
+  "tokyo-disney-universal-japan"
+ ],
+ "itin_heading": "Theme park itineraries",
+ "itineraries": [
+  {
+   "nights": "7 nights",
+   "title": "Orlando: Disney & Universal",
+   "photo": "photo-1667135550738-d6159a4b402a",
+   "days": [
+    [
+     "Nights 1–4",
+     "Walt Disney World: Magic Kingdom, EPCOT, Hollywood Studios and Animal Kingdom"
+    ],
+    [
+     "Nights 5–7",
+     "Universal Orlando with Express Unlimited, including a full day at Epic Universe"
+    ],
+    [
+     "",
+     "Fly in and out of Orlando (MCO), with private transfers"
+    ]
+   ],
+   "points": [
+    [
+     28.4312,
+     -81.3081,
+     "Orlando (MCO)"
+    ],
+    [
+     28.4177,
+     -81.5812,
+     "Magic Kingdom"
+    ],
+    [
+     28.4744,
+     -81.4677,
+     "Universal Orlando"
+    ],
+    [
+     28.44,
+     -81.45,
+     "Epic Universe"
+    ]
+   ]
+  },
+  {
+   "nights": "6 nights",
+   "title": "Paris & Disneyland Paris",
+   "photo": "photo-1779609975922-0b40db4c1152",
+   "days": [
+    [
+     "Nights 1–4",
+     "Paris: the Eiffel Tower, a Seine cruise and the Louvre"
+    ],
+    [
+     "Nights 5–6",
+     "Disneyland Hotel with two park days"
+    ],
+    [
+     "",
+     "TGV or private car back to Charles de Gaulle"
+    ]
+   ],
+   "points": [
+    [
+     48.8584,
+     2.2945,
+     "Eiffel Tower"
+    ],
+    [
+     48.8606,
+     2.3376,
+     "Louvre"
+    ],
+    [
+     48.8722,
+     2.7758,
+     "Disneyland Paris"
+    ]
+   ]
+  },
+  {
+   "nights": "10 nights",
+   "title": "Japan with kids",
+   "photo": "photo-1718293607479-89da01e1aabf",
+   "days": [
+    [
+     "Nights 1–4",
+     "Tokyo, with a day at Tokyo DisneySea and Fantasy Springs"
+    ],
+    [
+     "Nights 5–7",
+     "Bullet train to Kyoto"
+    ],
+    [
+     "Nights 8–10",
+     "Osaka and Universal Studios Japan"
+    ]
+   ],
+   "points": [
+    [
+     35.6762,
+     139.6503,
+     "Tokyo"
+    ],
+    [
+     35.6267,
+     139.8851,
+     "Tokyo DisneySea"
+    ],
+    [
+     35.0116,
+     135.7681,
+     "Kyoto"
+    ],
+    [
+     34.6654,
+     135.4323,
+     "Universal Studios Japan"
+    ]
+   ]
+  }
+ ],
+ "hotels_heading": "Theme park hotels to know",
+ "hotels": [
+  {
+   "name": "Four Seasons Resort Orlando at Walt Disney World Resort",
+   "text": "Luxury inside the Disney property, with a lazy river, rooftop fireworks views and Fora Reserve perks."
+  },
+  {
+   "name": "Disneyland Hotel, Disneyland Paris",
+   "text": "The pink Victorian hotel at the park gates, reimagined with royal-themed rooms and suites."
+  },
+  {
+   "name": "Tokyo DisneySea Fantasy Springs Hotel",
+   "text": "Disney's newest Tokyo hotel, connected directly to Fantasy Springs inside DisneySea."
+  }
+ ],
+ "faq": [
+  [
+   "Disney or Universal?",
+   "Many families do both. Disney suits younger kids and classic attractions; Universal and Epic Universe suit teens and thrill-seekers. In Orlando they are about 20 minutes apart."
+  ],
+  [
+   "How far ahead should I book?",
+   "For school holidays, book the hotel 9 to 12 months ahead. Disney dining opens 60 days before arrival, and Ryan books those for you."
+  ],
+  [
+   "Do you plan international parks?",
+   "Yes: Disneyland Paris, Tokyo Disney Resort, Universal Studios Japan, Hong Kong, Shanghai and Singapore, usually as part of a wider trip."
+  ],
+  [
+   "Does using an advisor cost more?",
+   "No. Hotel rates are the same as booking direct for most properties, and Fora Reserve hotels add perks."
+  ]
+ ],
+ "cta": "Ready to plan your theme park trip?",
+ "photo_credits": [
+  "flicksbygurdaa",
+  "sushioutlaw",
+  "auroras13",
+  "nandacoco"
+ ]
+}

@@ -13,7 +13,7 @@
   "lng": 2.1686
  },
  "title": "Barcelona Travel Guide: When to Go, Itineraries & Hotels | Traviso",
- "meta_description": "Plan a Barcelona trip: the Sagrada Família, Gaudí's Eixample, the Gothic Quarter, Park Güell and Montserrat, with the best months, sample itineraries and top hotels.",
+ "meta_description": "Plan a Barcelona trip: the Sagrada Família, Gaudí's Eixample, the Gothic Quarter, Park Güell and Montserrat, with the best months, itineraries and top hotels.",
  "og_description": "Gaudí, tapas and the Mediterranean in one walkable city.",
  "ld_description": "Barcelona is the capital of Catalonia in Spain, known for Antoni Gaudí's architecture including the Sagrada Família and Park Güell, its medieval Gothic Quarter, beaches and food scene.",
  "attractions": [
@@ -297,5 +297,9 @@
   "filipenobre",
   "loganvoss",
   "doriandussartd"
- ]
+ ],
+ "fora_story": {
+  "title": "Epicurean & Luxe Spain: From Barcelona to Marbella",
+  "url": "https://www.foratravel.com/guides/W3CYRA/epicurean-and-luxe-spain-from-barcelona-to-marbella-ryan-ali"
+ }
 }

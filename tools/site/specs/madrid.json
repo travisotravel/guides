@@ -1,0 +1,290 @@
+{
+ "slug": "madrid",
+ "name": "Madrid",
+ "short": "Madrid",
+ "eyebrow": "Spain",
+ "country": "Spain",
+ "region": "Europe",
+ "map": {
+  "countries": [
+   "Spain"
+  ],
+  "lat": 40.4168,
+  "lng": -3.7038
+ },
+ "title": "Madrid Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+ "meta_description": "Plan a Madrid trip: the Prado and the Golden Triangle of Art, Retiro Park, tapas and late dinners, Toledo and Segovia day trips, the best months to go and hotels.",
+ "og_description": "Grand boulevards, great art, late dinners and easy day trips to Toledo and Segovia.",
+ "ld_description": "Madrid is the capital of Spain, in the center of the country, known for the Prado Museum, Retiro Park, the Royal Palace and its food and nightlife.",
+ "attractions": [
+  "Prado Museum",
+  "Retiro Park",
+  "Royal Palace of Madrid",
+  "Plaza Mayor",
+  "Reina Sofía Museum"
+ ],
+ "hero": "photo-1543783207-ec64e4d95325",
+ "lede": "Three of the world's great art museums, leafy boulevards and a food scene that runs until well past midnight.",
+ "about": [
+  "Madrid is Spain's elegant, energetic capital. Its Golden Triangle of Art, the Prado, the Reina Sofía and the Thyssen-Bornemisza, sits along one grand boulevard, beside the green expanse of Retiro Park. Neighborhoods like La Latina, Salamanca and Chamberí each have their own character, and the city's tapas bars and late dinners are a highlight.",
+  "It suits couples, art and food lovers, and families, and it is the natural gateway for Toledo, Segovia, Andalusia by high-speed train and the rest of Spain."
+ ],
+ "tips": [
+  "Book the Prado for first entry and focus on Velázquez, Goya and Bosch; a private guide makes a big difference.",
+  "Eat on Spanish time: lunch around 2 p.m. and dinner after 9 p.m., with tapas in between.",
+  "Use the high-speed AVE trains for day trips; Toledo is about 30 minutes and Segovia about 30 minutes away."
+ ],
+ "glance": [
+  [
+   "Country",
+   "Spain"
+  ],
+  [
+   "Capital",
+   "Madrid"
+  ],
+  [
+   "Airport",
+   "Madrid-Barajas (MAD)"
+  ],
+  [
+   "From New York",
+   "About 7 hours by air"
+  ],
+  [
+   "Best for",
+   "Art, food, couples"
+  ],
+  [
+   "Ideal stay",
+   "3–5 nights"
+  ],
+  [
+   "Pair with",
+   "Andalusia, Barcelona, Lisbon"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Gran Vía & the center",
+   "text": "Madrid's grand avenue of early 20th-century buildings, rooftop bars, theaters and shopping.",
+   "photo": "photo-1570698473651-b2de99bae12f"
+  },
+  {
+   "name": "Retiro Park",
+   "text": "A huge park with a boating lake, the glass Palacio de Cristal and the rose garden, beside the museums.",
+   "photo": "photo-1771658340906-4d5486851d9b"
+  },
+  {
+   "name": "The Royal Palace & Habsburg Madrid",
+   "text": "The Royal Palace, Almudena Cathedral and Plaza Mayor, the old heart of the city.",
+   "photo": "photo-1539037116277-4db20889f2d4"
+  },
+  {
+   "name": "Salamanca",
+   "text": "The upscale shopping district, with designer boutiques, gourmet markets and elegant restaurants.",
+   "photo": "photo-1570135460230-1407222b82a2"
+  },
+  {
+   "name": "The Paseo del Arte",
+   "text": "The Prado, Reina Sofía and Thyssen museums, all within a short walk along the Paseo del Prado.",
+   "photo": "photo-1771658340868-af8f307d5b0e"
+  },
+  {
+   "name": "Toledo & Segovia",
+   "text": "Day trips to medieval Toledo on its river gorge, and Segovia with its Roman aqueduct and Alcázar.",
+   "photo": "photo-1509845350455-fb0c36048db1"
+  }
+ ],
+ "when_intro": "Spring and fall are ideal. Summer is very hot and many locals leave in August; winter is cool and sunny.",
+ "seasons": [
+  {
+   "months": "Mar – May",
+   "title": "Spring",
+   "text": "Warm, sunny days, terraces opening and the San Isidro festival in May."
+  },
+  {
+   "months": "Jun – Aug",
+   "title": "Summer",
+   "text": "Hot, especially in July and August, with late nights and outdoor cinema. Quieter in August."
+  },
+  {
+   "months": "Sep – Nov",
+   "title": "Fall",
+   "text": "Pleasant weather, the new arts season and harvest food."
+  },
+  {
+   "months": "Dec – Feb",
+   "title": "Winter",
+   "text": "Cool, crisp and sunny, with Christmas lights and fewer travelers."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "3 nights",
+   "title": "Madrid essentials",
+   "photo": "photo-1778671401408-18430561ab51",
+   "days": [
+    [
+     "Day 1",
+     "Arrive, Plaza Mayor and tapas in La Latina"
+    ],
+    [
+     "Day 2",
+     "The Prado and Retiro Park"
+    ],
+    [
+     "Day 3",
+     "Royal Palace, Reina Sofía and dinner in Salamanca"
+    ]
+   ],
+   "points": [
+    [
+     40.4155,
+     -3.7074,
+     "Plaza Mayor"
+    ],
+    [
+     40.4138,
+     -3.6921,
+     "Prado"
+    ],
+    [
+     40.4153,
+     -3.6845,
+     "Retiro Park"
+    ],
+    [
+     40.418,
+     -3.7143,
+     "Royal Palace"
+    ]
+   ]
+  },
+  {
+   "nights": "5 nights",
+   "title": "Madrid & day trips",
+   "photo": "photo-1585164917550-6f73d03dc019",
+   "days": [
+    [
+     "Days 1–2",
+     "Madrid's museums and neighborhoods"
+    ],
+    [
+     "Day 3",
+     "Toledo by high-speed train"
+    ],
+    [
+     "Day 4",
+     "Segovia's aqueduct and Alcázar"
+    ],
+    [
+     "Day 5",
+     "Salamanca shopping before departure"
+    ]
+   ],
+   "points": [
+    [
+     40.4168,
+     -3.7038,
+     "Madrid"
+    ],
+    [
+     39.8628,
+     -4.0273,
+     "Toledo"
+    ],
+    [
+     40.9429,
+     -4.1088,
+     "Segovia"
+    ]
+   ]
+  },
+  {
+   "nights": "9 nights",
+   "title": "Madrid & Andalusia",
+   "photo": "photo-1758945314702-d102a1b7ed98",
+   "days": [
+    [
+     "Days 1–3",
+     "Madrid"
+    ],
+    [
+     "Days 4–5",
+     "High-speed train to Córdoba"
+    ],
+    [
+     "Days 6–7",
+     "Seville"
+    ],
+    [
+     "Days 8–9",
+     "Granada and the Alhambra"
+    ]
+   ],
+   "points": [
+    [
+     40.4168,
+     -3.7038,
+     "Madrid"
+    ],
+    [
+     37.8882,
+     -4.7794,
+     "Córdoba"
+    ],
+    [
+     37.3891,
+     -5.9845,
+     "Seville"
+    ],
+    [
+     37.1773,
+     -3.5986,
+     "Granada"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Mandarin Oriental Ritz, Madrid",
+   "text": "The city's Belle Époque grande dame beside the Prado, fully restored with a glass-domed lounge."
+  },
+  {
+   "name": "Four Seasons Hotel Madrid",
+   "text": "Seven historic buildings joined near Puerta del Sol, with a rooftop terrace and a large spa."
+  },
+  {
+   "name": "Rosewood Villa Magna",
+   "text": "An elegant hotel on the Paseo de la Castellana, beside the Salamanca district."
+  }
+ ],
+ "ports": [],
+ "faq": [
+  [
+   "When is the best time to visit Madrid?",
+   "April to June and September to November have the best weather. July and August are very hot."
+  ],
+  [
+   "How many days do I need in Madrid?",
+   "Three days covers the main museums and neighborhoods; add two for Toledo and Segovia."
+  ],
+  [
+   "Can I combine Madrid with Barcelona or Seville?",
+   "Yes. High-speed trains reach Barcelona in about 2.5 hours and Seville in about 2.5 hours."
+  ]
+ ],
+ "photo_credits": [
+  "jorgefdezsalas",
+  "alevtakil",
+  "domix_629",
+  "florianwehde",
+  "alexazabache",
+  "victor_g",
+  "joelfilip",
+  "zamedyanskiy",
+  "lianhao"
+ ]
+}

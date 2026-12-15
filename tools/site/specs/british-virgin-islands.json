@@ -1,0 +1,295 @@
+{
+ "slug": "british-virgin-islands",
+ "name": "British Virgin Islands",
+ "short": "the BVI",
+ "eyebrow": "Caribbean",
+ "country": "British Virgin Islands",
+ "region": "The Americas",
+ "map": {
+  "countries": [],
+  "lat": 18.4207,
+  "lng": -64.64
+ },
+ "title": "British Virgin Islands Travel Guide: Sailing, Islands & Hotels | Traviso",
+ "meta_description": "Plan a British Virgin Islands trip: sailing between islands, The Baths on Virgin Gorda, Jost Van Dyke, Anegada lobster, the best months to go and luxury resorts.",
+ "og_description": "The Caribbean's sailing capital: sheltered water, short hops and island resorts.",
+ "ld_description": "The British Virgin Islands are a British Overseas Territory of about 60 islands east of Puerto Rico, famous for sailing, The Baths and island resorts.",
+ "attractions": [
+  "The Baths, Virgin Gorda",
+  "White Bay, Jost Van Dyke",
+  "Anegada",
+  "The Indians snorkel site",
+  "North Sound"
+ ],
+ "hero": "photo-1636977990373-e898771e3a8a",
+ "lede": "Sheltered water, short sails between green islands and barefoot beach bars: the Caribbean's great sailing playground.",
+ "about": [
+  "The British Virgin Islands are a cluster of about 60 islands and cays between Puerto Rico and Anguilla. Short distances and protected water make them the best place in the Caribbean to explore by yacht, whether on a crewed catamaran or between private-island resorts. Highlights include the granite boulders of The Baths, the beach bars of Jost Van Dyke and the reef-ringed flatness of Anegada.",
+  "It suits couples, families and groups of friends who love the water. Many travelers combine a crewed yacht charter with a few nights at a resort on Virgin Gorda."
+ ],
+ "tips": [
+  "Book a crewed catamaran charter nine to twelve months ahead for the holidays and spring break.",
+  "Reach The Baths early in the morning, before the day boats arrive, and walk the trail to Devil's Bay.",
+  "Most travelers fly into St. Thomas (USVI) or Beef Island (EIS); private boat transfers connect easily to the resorts."
+ ],
+ "glance": [
+  [
+   "Country",
+   "British Virgin Islands (British Overseas Territory)"
+  ],
+  [
+   "Main town",
+   "Road Town, Tortola"
+  ],
+  [
+   "Airport",
+   "Terrance B. Lettsome (EIS) or St. Thomas (STT)"
+  ],
+  [
+   "From St. Thomas",
+   "About 45–90 minutes by boat"
+  ],
+  [
+   "Best for",
+   "Sailing, couples, groups"
+  ],
+  [
+   "Ideal stay",
+   "7 nights"
+  ],
+  [
+   "Pair with",
+   "St. Thomas, St. John, Anguilla"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Tortola",
+   "text": "The largest island and main hub, with Road Town, Cane Garden Bay and the hilltop Sage Mountain National Park.",
+   "photo": "photo-1617709961064-7ebb1913f824"
+  },
+  {
+   "name": "Virgin Gorda & The Baths",
+   "text": "Home to The Baths, a beach of huge granite boulders, grottoes and pools, plus Spring Bay and Savannah Bay.",
+   "photo": "photo-1720016003104-56599f71c170"
+  },
+  {
+   "name": "Jost Van Dyke",
+   "text": "A tiny island famous for White Bay and its beach bars, a favorite stop for sailors.",
+   "photo": "photo-1561928932-248c3263a62a"
+  },
+  {
+   "name": "Anegada",
+   "text": "A flat coral island ringed by the Horseshoe Reef, with empty beaches, flamingos and grilled lobster.",
+   "photo": "photo-1547066884-3bd00fcf62f5"
+  },
+  {
+   "name": "North Sound",
+   "text": "A sheltered bay at the tip of Virgin Gorda, home to resorts, yacht clubs and water sports.",
+   "photo": "photo-1690681093819-52bd788160cf"
+  },
+  {
+   "name": "Norman & Peter Islands",
+   "text": "The southern islands, with The Indians and The Caves for snorkeling and sheltered anchorages.",
+   "photo": "photo-1622581646489-6066b5c697e9"
+  }
+ ],
+ "when_intro": "The BVI are warm all year with steady trade winds. December to May is peak sailing season; summer is calm and quieter.",
+ "seasons": [
+  {
+   "months": "Dec – Apr",
+   "title": "Peak season",
+   "text": "Dry and breezy, with ideal sailing conditions. Book yachts and resorts well ahead."
+  },
+  {
+   "months": "May – Jun",
+   "title": "Shoulder value",
+   "text": "Warm, calmer winds and lower rates, good for families."
+  },
+  {
+   "months": "Jul",
+   "title": "Calm summer",
+   "text": "Light winds and flat water, ideal for snorkeling and relaxed motoring between islands."
+  },
+  {
+   "months": "Aug – Nov",
+   "title": "Quiet season",
+   "text": "Hurricane season; some resorts and charter companies pause in September and October."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "5 nights",
+   "title": "Virgin Gorda resort stay",
+   "photo": "photo-1504659728239-b005b35c5d69",
+   "days": [
+    [
+     "Day 1",
+     "Boat transfer to Virgin Gorda"
+    ],
+    [
+     "Day 2",
+     "The Baths and Devil's Bay early"
+    ],
+    [
+     "Day 3",
+     "Day sail to Anegada for lobster lunch"
+    ],
+    [
+     "Days 4–5",
+     "Beaches and North Sound water sports"
+    ]
+   ],
+   "points": [
+    [
+     18.445,
+     -64.542,
+     "Beef Island"
+    ],
+    [
+     18.429,
+     -64.444,
+     "The Baths"
+    ],
+    [
+     18.73,
+     -64.35,
+     "Anegada"
+    ],
+    [
+     18.502,
+     -64.372,
+     "North Sound"
+    ]
+   ]
+  },
+  {
+   "nights": "7 nights",
+   "title": "Crewed catamaran charter",
+   "photo": "photo-1651697272884-8a7742ba4a38",
+   "days": [
+    [
+     "Day 1",
+     "Board in Tortola, sail to Norman Island"
+    ],
+    [
+     "Day 2",
+     "Snorkel The Indians, sail to Cooper Island"
+    ],
+    [
+     "Day 3",
+     "The Baths and Virgin Gorda"
+    ],
+    [
+     "Days 4–5",
+     "Anegada"
+    ],
+    [
+     "Days 6–7",
+     "Jost Van Dyke and back to Tortola"
+    ]
+   ],
+   "points": [
+    [
+     18.425,
+     -64.62,
+     "Road Town"
+    ],
+    [
+     18.32,
+     -64.615,
+     "Norman Island"
+    ],
+    [
+     18.429,
+     -64.444,
+     "The Baths"
+    ],
+    [
+     18.73,
+     -64.35,
+     "Anegada"
+    ],
+    [
+     18.444,
+     -64.75,
+     "Jost Van Dyke"
+    ]
+   ]
+  },
+  {
+   "nights": "9 nights",
+   "title": "Sail & stay",
+   "photo": "photo-1651697288412-3a12d19a1b0e",
+   "days": [
+    [
+     "Days 1–6",
+     "Crewed catamaran around the islands"
+    ],
+    [
+     "Days 7–9",
+     "Three nights at a Virgin Gorda resort"
+    ]
+   ],
+   "points": [
+    [
+     18.425,
+     -64.62,
+     "Road Town"
+    ],
+    [
+     18.444,
+     -64.75,
+     "Jost Van Dyke"
+    ],
+    [
+     18.487,
+     -64.4,
+     "Virgin Gorda"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Rosewood Little Dix Bay",
+   "text": "A storied Virgin Gorda resort on a calm crescent beach, refreshed with spacious, airy rooms."
+  },
+  {
+   "name": "Oil Nut Bay",
+   "text": "An eco-luxury resort of villas and suites on its own peninsula in North Sound."
+  },
+  {
+   "name": "Guana Island",
+   "text": "A private-island retreat with seven beaches and only a few dozen guests at a time."
+  }
+ ],
+ "ports": [
+  "Tortola"
+ ],
+ "faq": [
+  [
+   "When is the best time to visit the British Virgin Islands?",
+   "December to May offers the best sailing weather. May to July is quieter and good value, with lighter winds."
+  ],
+  [
+   "How do I get to the BVI?",
+   "Fly to St. Thomas (STT) and take a boat, or connect via San Juan or Antigua to Beef Island (EIS) near Road Town."
+  ],
+  [
+   "Do I need to know how to sail?",
+   "No. A crewed catamaran comes with a captain and a chef, so you can relax while the crew handles everything."
+  ]
+ ],
+ "photo_credits": [
+  "tomaltomasz",
+  "dlichota",
+  "slj1969",
+  "nick_rickert",
+  "kevinwolf",
+  "mbriney",
+  "corybjork"
+ ],
+ "cruise_intro": "Smaller ships and many Eastern Caribbean itineraries call at Road Town on Tortola.",
+ "cruise_name": "Tortola"
+}

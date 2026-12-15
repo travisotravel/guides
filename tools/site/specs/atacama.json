@@ -1,66 +1,323 @@
 {
-  "slug": "atacama",
-  "name": "Atacama Desert & Santiago",
-  "short": "Atacama",
-  "eyebrow": "Chile",
-  "country": "Chile",
-  "region": "The Americas",
-  "map": {"countries": ["Chile"], "lat": -22.9087, "lng": -68.1997},
-  "title": "Atacama Desert Travel Guide: When to Go, Itineraries & Hotels | Traviso",
-  "meta_description": "Plan a Chile trip to the Atacama Desert and Santiago: Valle de la Luna, El Tatio geysers, altiplano lagoons, stargazing, wine valleys, seasons and top lodges.",
-  "og_description": "Salt flats, geysers, flamingo lagoons and the clearest night skies on earth, plus Santiago and Chile's wine valleys.",
-  "ld_description": "The Atacama Desert in northern Chile is one of the driest places on earth, with salt flats, geysers, high-altitude lagoons and some of the world's clearest skies for stargazing.",
-  "attractions": ["Valle de la Luna", "El Tatio Geysers", "Laguna Chaxa", "Miscanti and Miñiques Lagoons", "Valparaíso"],
-  "hero": "photo-1508556276387-6aad93b32863",
-  "lede": "Moon-like valleys, steaming geysers at dawn, pink flamingos on salt lagoons and a night sky full of stars, in one of the driest places on earth.",
-  "about": [
-    "The Atacama Desert stretches across northern Chile between the Pacific and the Andes, and parts of it are among the driest places on the planet. Life centers on San Pedro de Atacama, an adobe oasis town at about 7,900 feet, surrounded by eroded valleys, salt flats, snowcapped volcanoes and high-altitude lagoons. The thin, dry air makes it one of the best places in the world to see the stars, which is why major observatories are based here. The top lodges include guided excursions, so days are spent hiking, biking or riding out to the landscapes, with afternoons by the pool.",
-    "It suits adventurous couples, families with older children, photographers and anyone who loves big landscapes. It pairs naturally with Santiago and the nearby wine valleys, Patagonia, Easter Island, Mendoza in Argentina or Bolivia's Uyuni salt flats."
+ "slug": "atacama",
+ "name": "Atacama Desert & Santiago",
+ "short": "Atacama",
+ "eyebrow": "Chile",
+ "country": "Chile",
+ "region": "The Americas",
+ "map": {
+  "countries": [
+   "Chile"
   ],
-  "tips": [
-    "Plan at least four nights in the Atacama and save the highest excursions, like El Tatio at over 14,000 feet, for after you've adjusted to the altitude.",
-    "Book a stargazing session on a moonless night; check the lunar calendar when choosing dates, since a full moon washes out the Milky Way.",
-    "Choose a lodge where excursions are included and guided, so you can tailor each day to your pace instead of joining big group tours."
+  "lat": -22.9087,
+  "lng": -68.1997
+ },
+ "title": "Atacama Desert Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+ "meta_description": "Plan a Chile trip to the Atacama Desert and Santiago: Valle de la Luna, El Tatio geysers, altiplano lagoons, stargazing, wine valleys, seasons and top lodges.",
+ "og_description": "Salt flats, geysers, flamingo lagoons and the clearest night skies on earth, plus Santiago and Chile's wine valleys.",
+ "ld_description": "The Atacama Desert in northern Chile is one of the driest places on earth, with salt flats, geysers, high-altitude lagoons and some of the world's clearest skies for stargazing.",
+ "attractions": [
+  "Valle de la Luna",
+  "El Tatio Geysers",
+  "Laguna Chaxa",
+  "Miscanti and Miñiques Lagoons",
+  "Valparaíso"
+ ],
+ "hero": "photo-1508556276387-6aad93b32863",
+ "lede": "Moon-like valleys, steaming geysers at dawn, pink flamingos on salt lagoons and a night sky full of stars, in one of the driest places on earth.",
+ "about": [
+  "The Atacama Desert stretches across northern Chile between the Pacific and the Andes, and parts of it are among the driest places on the planet. Life centers on San Pedro de Atacama, an adobe oasis town at about 7,900 feet, surrounded by eroded valleys, salt flats, snowcapped volcanoes and high-altitude lagoons. The thin, dry air makes it one of the best places in the world to see the stars, which is why major observatories are based here. The top lodges include guided excursions, so days are spent hiking, biking or riding out to the landscapes, with afternoons by the pool.",
+  "It suits adventurous couples, families with older children, photographers and anyone who loves big landscapes. It pairs naturally with Santiago and the nearby wine valleys, Patagonia, Easter Island, Mendoza in Argentina or Bolivia's Uyuni salt flats."
+ ],
+ "tips": [
+  "Plan at least four nights in the Atacama and save the highest excursions, like El Tatio at over 14,000 feet, for after you've adjusted to the altitude.",
+  "Book a stargazing session on a moonless night; check the lunar calendar when choosing dates, since a full moon washes out the Milky Way.",
+  "Choose a lodge where excursions are included and guided, so you can tailor each day to your pace instead of joining big group tours."
+ ],
+ "glance": [
+  [
+   "Country",
+   "Chile"
   ],
-  "glance": [["Country", "Chile"], ["Main town", "San Pedro de Atacama"], ["Airport", "Calama (CJC)"], ["From Santiago", "About 2 hours by air"], ["Best for", "Adventure, couples, stargazing"], ["Ideal stay", "7–10 nights with Santiago"], ["Pair with", "Patagonia, Mendoza, Easter Island"]],
-  "regions": [
-    {"name": "San Pedro & Valle de la Luna", "text": "The adobe town of San Pedro and the Valley of the Moon just outside it, with salt-crusted ridges, sand dunes and spectacular sunset viewpoints.", "photo": "photo-1557998983-d2cf1416263e"},
-    {"name": "Salar de Atacama", "text": "Chile's largest salt flat, south of San Pedro, where Andean flamingos feed in the shallow waters of Laguna Chaxa, best seen in the late afternoon.", "photo": "photo-1780942717266-89f2c771d895"},
-    {"name": "The altiplano lagoons", "text": "The deep-blue Miscanti and Miñiques lagoons at around 13,000 feet, framed by volcanoes and often with vicuñas grazing nearby.", "photo": "photo-1777824255951-a3c61e7de6f8"},
-    {"name": "El Tatio geysers", "text": "One of the largest geyser fields in the Southern Hemisphere, high in the Andes north of San Pedro. Visits start before dawn, when the steam columns are at their tallest.", "photo": "photo-1557998983-28d278fd3f8d"},
-    {"name": "Santiago", "text": "Chile's capital at the foot of the Andes, with the Lastarria and Bellavista neighborhoods, Pablo Neruda's house La Chascona, fine dining and views from Cerro San Cristóbal.", "photo": "photo-1689850543263-01a52ccc6943"},
-    {"name": "Valparaíso & the wine valleys", "text": "Colorful hillside Valparaíso, a UNESCO-listed port with old funiculars, about 90 minutes from Santiago, with the Casablanca and Colchagua wine valleys close by.", "photo": "photo-1490782300182-697b80ad4293"}
+  [
+   "Main town",
+   "San Pedro de Atacama"
   ],
-  "when_intro": "The Atacama is sunny and dry almost all year, with warm days and cold nights. Spring and fall are the most comfortable seasons.",
-  "seasons": [
-    {"months": "Sep – Nov", "title": "Spring", "text": "Clear skies, warm days and cool nights; an ideal time for both the desert and Santiago's wine country."},
-    {"months": "Dec – Feb", "title": "Summer", "text": "The warmest days and busiest season. Occasional summer storms in the high Andes can close some high-altitude roads, mostly in January and February."},
-    {"months": "Mar – May", "title": "Fall", "text": "Stable weather and grape harvest season in the central valleys. A favorite time to combine the desert and the wineries."},
-    {"months": "Jun – Aug", "title": "Winter", "text": "Very cold nights but crystal-clear days and excellent stargazing. Snow can dust the volcanoes, and there's skiing near Santiago."}
+  [
+   "Airport",
+   "Calama (CJC)"
   ],
-  "itineraries": [
-    {"nights": "5 nights", "title": "Atacama essentials", "photo": "photo-1599075283442-d67b14e4ce81",
-     "days": [["Day 1", "Fly Santiago to Calama, transfer to San Pedro; sunset in Valle de la Luna"], ["Day 2", "Salar de Atacama, flamingos at Laguna Chaxa"], ["Day 3", "Altiplano lagoons and village of Socaire; stargazing at night"], ["Day 4", "Pre-dawn visit to El Tatio geysers, hot springs on the way back"], ["Day 5", "Hike or bike the valleys around San Pedro"]],
-     "points": [[-22.4982, -68.9036, "Calama"], [-22.9087, -68.1997, "San Pedro"], [-23.2880, -68.1830, "Laguna Chaxa"], [-23.7380, -67.7680, "Miscanti"], [-22.3330, -68.0120, "El Tatio"]]},
-    {"nights": "8 nights", "title": "Santiago, wine & desert", "photo": "photo-1771870964921-9f51ae54745f",
-     "days": [["Nights 1–2", "Santiago: Lastarria, Cerro San Cristóbal, a Maipo Valley winery"], ["Day 3", "Day trip to Valparaíso via the Casablanca Valley"], ["Nights 3–7", "The Atacama, with a lodge's guided excursions"], ["Night 8", "Back to Santiago for the flight home"]],
-     "points": [[-33.4489, -70.6693, "Santiago"], [-33.3190, -71.4060, "Casablanca Valley"], [-33.0472, -71.6127, "Valparaíso"], [-22.9087, -68.1997, "San Pedro"]]},
-    {"nights": "12 nights", "title": "Desert to Patagonia", "photo": "photo-1729711666848-0ae04363d9b8",
-     "days": [["Nights 1–2", "Santiago"], ["Nights 3–6", "The Atacama"], ["Nights 7–10", "Torres del Paine in Patagonia"], ["Nights 11–12", "Colchagua Valley wine lodge"], ["", "Option: swap the wine finale for Mendoza across the Andes"]],
-     "points": [[-33.4489, -70.6693, "Santiago"], [-22.9087, -68.1997, "San Pedro"], [-50.9423, -73.4068, "Torres del Paine"], [-34.6390, -71.3650, "Colchagua"]]}
+  [
+   "From Santiago",
+   "About 2 hours by air"
   ],
-  "hotels": [
-    {"name": "Awasi Atacama", "text": "An intimate Relais & Châteaux lodge in San Pedro where every room has its own private guide and vehicle, so each day is planned around you."},
-    {"name": "Nayara Alto Atacama", "text": "A low-slung adobe-style lodge in the Catarpe Valley just outside San Pedro, with a spa, outdoor pools and its own observatory."},
-    {"name": "Mandarin Oriental, Santiago", "text": "A polished base in the Las Condes district with large rooms, a big outdoor pool and Andes views."}
+  [
+   "Best for",
+   "Adventure, couples, stargazing"
   ],
-  "ports": ["Valparaiso", "San Antonio", "Iquique", "Arica"],
-  "cruise_name": "Chile",
-  "cruise_intro": "South America and Patagonia cruises begin and end at San Antonio or Valparaíso near Santiago, and some voyages call at Iquique and Arica in the far north.",
-  "faq": [
-    ["When is the best time to visit the Atacama Desert?", "It's a year-round destination. Spring (September to November) and fall (March to May) are the most comfortable, with warm days and cool nights. Summer is busiest and can bring storms that close some high roads; winter has very cold nights but the clearest skies for stargazing."],
-    ["How do I get to the Atacama Desert?", "Fly to Santiago (SCL), about 8.5 hours overnight from Miami, then take a 2-hour domestic flight to Calama (CJC). San Pedro de Atacama is about 1.5 hours' drive from Calama, and lodges arrange the transfer."],
-    ["Will the altitude affect me in San Pedro?", "San Pedro sits at about 7,900 feet, and some excursions go above 14,000 feet. Most travelers adjust with an easy first day, plenty of water and the highest trips scheduled later in the stay. Anyone with health concerns should check with their doctor before traveling."]
+  [
+   "Ideal stay",
+   "7–10 nights with Santiago"
   ],
-  "photo_credits": ["jverdi", "jorgefdezsalas", "regardsdepierre", "frns", "chalogallardo", "loacfr", "brahan", "marekpiwnicki", "diegosmarines"]
+  [
+   "Pair with",
+   "Patagonia, Mendoza, Easter Island"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "San Pedro & Valle de la Luna",
+   "text": "The adobe town of San Pedro and the Valley of the Moon just outside it, with salt-crusted ridges, sand dunes and spectacular sunset viewpoints.",
+   "photo": "photo-1557998983-d2cf1416263e"
+  },
+  {
+   "name": "Salar de Atacama",
+   "text": "Chile's largest salt flat, south of San Pedro, where Andean flamingos feed in the shallow waters of Laguna Chaxa, best seen in the late afternoon.",
+   "photo": "photo-1780942717266-89f2c771d895"
+  },
+  {
+   "name": "The altiplano lagoons",
+   "text": "The deep-blue Miscanti and Miñiques lagoons at around 13,000 feet, framed by volcanoes and often with vicuñas grazing nearby.",
+   "photo": "photo-1777824255951-a3c61e7de6f8"
+  },
+  {
+   "name": "El Tatio geysers",
+   "text": "One of the largest geyser fields in the Southern Hemisphere, high in the Andes north of San Pedro. Visits start before dawn, when the steam columns are at their tallest.",
+   "photo": "photo-1557998983-28d278fd3f8d"
+  },
+  {
+   "name": "Santiago",
+   "text": "Chile's capital at the foot of the Andes, with the Lastarria and Bellavista neighborhoods, Pablo Neruda's house La Chascona, fine dining and views from Cerro San Cristóbal.",
+   "photo": "photo-1689850543263-01a52ccc6943"
+  },
+  {
+   "name": "Valparaíso & the wine valleys",
+   "text": "Colorful hillside Valparaíso, a UNESCO-listed port with old funiculars, about 90 minutes from Santiago, with the Casablanca and Colchagua wine valleys close by.",
+   "photo": "photo-1490782300182-697b80ad4293"
+  }
+ ],
+ "when_intro": "The Atacama is sunny and dry almost all year, with warm days and cold nights. Spring and fall are the most comfortable seasons.",
+ "seasons": [
+  {
+   "months": "Sep – Nov",
+   "title": "Spring",
+   "text": "Clear skies, warm days and cool nights; an ideal time for both the desert and Santiago's wine country."
+  },
+  {
+   "months": "Dec – Feb",
+   "title": "Summer",
+   "text": "The warmest days and busiest season. Occasional summer storms in the high Andes can close some high-altitude roads, mostly in January and February."
+  },
+  {
+   "months": "Mar – May",
+   "title": "Fall",
+   "text": "Stable weather and grape harvest season in the central valleys. A favorite time to combine the desert and the wineries."
+  },
+  {
+   "months": "Jun – Aug",
+   "title": "Winter",
+   "text": "Very cold nights but crystal-clear days and excellent stargazing. Snow can dust the volcanoes, and there's skiing near Santiago."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "5 nights",
+   "title": "Atacama essentials",
+   "photo": "photo-1599075283442-d67b14e4ce81",
+   "days": [
+    [
+     "Day 1",
+     "Fly Santiago to Calama, transfer to San Pedro; sunset in Valle de la Luna"
+    ],
+    [
+     "Day 2",
+     "Salar de Atacama, flamingos at Laguna Chaxa"
+    ],
+    [
+     "Day 3",
+     "Altiplano lagoons and village of Socaire; stargazing at night"
+    ],
+    [
+     "Day 4",
+     "Pre-dawn visit to El Tatio geysers, hot springs on the way back"
+    ],
+    [
+     "Day 5",
+     "Hike or bike the valleys around San Pedro"
+    ]
+   ],
+   "points": [
+    [
+     -22.4982,
+     -68.9036,
+     "Calama"
+    ],
+    [
+     -22.9087,
+     -68.1997,
+     "San Pedro"
+    ],
+    [
+     -23.288,
+     -68.183,
+     "Laguna Chaxa"
+    ],
+    [
+     -23.738,
+     -67.768,
+     "Miscanti"
+    ],
+    [
+     -22.333,
+     -68.012,
+     "El Tatio"
+    ]
+   ]
+  },
+  {
+   "nights": "8 nights",
+   "title": "Santiago, wine & desert",
+   "photo": "photo-1771870964921-9f51ae54745f",
+   "days": [
+    [
+     "Nights 1–2",
+     "Santiago: Lastarria, Cerro San Cristóbal, a Maipo Valley winery"
+    ],
+    [
+     "Day 3",
+     "Day trip to Valparaíso via the Casablanca Valley"
+    ],
+    [
+     "Nights 3–7",
+     "The Atacama, with a lodge's guided excursions"
+    ],
+    [
+     "Night 8",
+     "Back to Santiago for the flight home"
+    ]
+   ],
+   "points": [
+    [
+     -33.4489,
+     -70.6693,
+     "Santiago"
+    ],
+    [
+     -33.319,
+     -71.406,
+     "Casablanca Valley"
+    ],
+    [
+     -33.0472,
+     -71.6127,
+     "Valparaíso"
+    ],
+    [
+     -22.9087,
+     -68.1997,
+     "San Pedro"
+    ]
+   ]
+  },
+  {
+   "nights": "12 nights",
+   "title": "Desert to Patagonia",
+   "photo": "photo-1729711666848-0ae04363d9b8",
+   "days": [
+    [
+     "Nights 1–2",
+     "Santiago"
+    ],
+    [
+     "Nights 3–6",
+     "The Atacama"
+    ],
+    [
+     "Nights 7–10",
+     "Torres del Paine in Patagonia"
+    ],
+    [
+     "Nights 11–12",
+     "Colchagua Valley wine lodge"
+    ],
+    [
+     "",
+     "Option: swap the wine finale for Mendoza across the Andes"
+    ]
+   ],
+   "points": [
+    [
+     -33.4489,
+     -70.6693,
+     "Santiago"
+    ],
+    [
+     -22.9087,
+     -68.1997,
+     "San Pedro"
+    ],
+    [
+     -50.9423,
+     -73.4068,
+     "Torres del Paine"
+    ],
+    [
+     -34.639,
+     -71.365,
+     "Colchagua"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Awasi Atacama",
+   "text": "An intimate Relais & Châteaux lodge in San Pedro where every room has its own private guide and vehicle, so each day is planned around you."
+  },
+  {
+   "name": "Nayara Alto Atacama",
+   "text": "A low-slung adobe-style lodge in the Catarpe Valley just outside San Pedro, with a spa, outdoor pools and its own observatory."
+  },
+  {
+   "name": "Mandarin Oriental, Santiago",
+   "text": "A polished base in the Las Condes district with large rooms, a big outdoor pool and Andes views."
+  }
+ ],
+ "ports": [
+  "Valparaiso",
+  "San Antonio",
+  "Iquique",
+  "Arica"
+ ],
+ "cruise_name": "Chile",
+ "cruise_intro": "South America and Patagonia cruises begin and end at San Antonio or Valparaíso near Santiago, and some voyages call at Iquique and Arica in the far north.",
+ "faq": [
+  [
+   "When is the best time to visit the Atacama Desert?",
+   "It's a year-round destination. Spring (September to November) and fall (March to May) are the most comfortable, with warm days and cool nights. Summer is busiest and can bring storms that close some high roads; winter has very cold nights but the clearest skies for stargazing."
+  ],
+  [
+   "How do I get to the Atacama Desert?",
+   "Fly to Santiago (SCL), about 8.5 hours overnight from Miami, then take a 2-hour domestic flight to Calama (CJC). San Pedro de Atacama is about 1.5 hours' drive from Calama, and lodges arrange the transfer."
+  ],
+  [
+   "Will the altitude affect me in San Pedro?",
+   "San Pedro sits at about 7,900 feet, and some excursions go above 14,000 feet. Most travelers adjust with an easy first day, plenty of water and the highest trips scheduled later in the stay. Anyone with health concerns should check with their doctor before traveling."
+  ]
+ ],
+ "photo_credits": [
+  "jverdi",
+  "jorgefdezsalas",
+  "regardsdepierre",
+  "frns",
+  "chalogallardo",
+  "loacfr",
+  "brahan",
+  "marekpiwnicki",
+  "diegosmarines"
+ ],
+ "fora_story": {
+  "title": "Explora Atacama & Rapa Nui: One of the Most Extraordinary Journeys on Earth",
+  "url": "https://www.foratravel.com/trip-reports/ME6V2C/explora-atacama-and-rapa-nui-one-of-the-most-extraordinary-journeys-on-earth-ryan-ali"
+ }
 }

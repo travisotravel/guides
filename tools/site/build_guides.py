@@ -100,7 +100,7 @@ def page(spec, tpl, idx, rows):
         {"@type": "TouristDestination", "@id": url + "#place", "name": spec.get('place_name', name), "description": spec['ld_description'],
          **({"containedInPlace": {"@type": "Country", "name": spec['country']}} if spec.get('country') else {}),
          "includesAttraction": [{"@type": "TouristAttraction", "name": a} for a in spec.get('attractions', [])]},
-        {"@type": "Article", "headline": f"{name} travel guide: when to go, sample itineraries and hotels",
+        {"@type": "Article", "headline": f"{name} travel guide: when to go, itineraries and hotels",
          "author": {"@type": "Person", "name": "Ryan Ali", "url": f"{SITE}/#ryan"},
          "publisher": {"@type": "TravelAgency", "name": "Traviso Travel", "url": f"{SITE}/"},
          "about": {"@id": url + "#place"}, "dateModified": "2026-12-13"},
@@ -135,13 +135,16 @@ def page(spec, tpl, idx, rows):
     tips = ''.join(f'<li>{e(t)}</li>' for t in spec['tips'])
     faq = '\n'.join(f'  <details{" open" if i == 0 else ""}><summary>{e(q)}</summary><p>{e(a)}</p></details>' for i, (q, a) in enumerate(spec['faq']))
     about = ''.join(f'<p>{e(p)}</p>' for p in spec['about'])
+    fs = spec.get('fora_story')
+    story = (f'<p class="fstory" style="margin:16px 0 0;font-size:15px"><b style="font-size:12px;letter-spacing:.12em;color:var(--gold-d)">FROM RYAN\'S TRAVELS</b><br>'
+             f'<a href="{e(fs["url"])}" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">{e(fs["title"])}</a> → read Ryan\'s trip report on Fora</p>') if fs else ''
     body = f'''<section class="hero" style="padding:0;min-height:600px;background-image:url('{u(spec['hero'], 2000)}')">
  <div class="in">
   <div class="crumbs"><a href="../home/">Home</a> › <a href="../destinations/">Destinations</a> › {e(name)}</div>
   <p class="eyebrow">{e(spec['eyebrow'])}</p>
   <h1>{e(name)} travel guide</h1>
   <p class="lede">{e(spec['lede'])} Where to go, when to go, and how Ryan plans it.</p>
-  <div class="btns"><a class="btn solid" href="#plan">Plan my {e(spec.get('short', name))} trip</a><a class="btn" href="#itineraries">Sample itineraries</a></div>
+  <div class="btns"><a class="btn solid" href="#plan">Plan my {e(spec.get('short', name))} trip</a><a class="btn" href="#itineraries">Itineraries</a></div>
  </div>
 </section>
 
@@ -149,7 +152,7 @@ def page(spec, tpl, idx, rows):
  <div class="wrap two">
   <div class="prose">
    <h2>About {e(spec.get('about_name', name))}</h2>
-   {about}
+   {about}{story}
    <div class="ttips" style="border:1.5px solid #E8D5A8;border-radius:12px;padding:16px 18px;margin:20px 0;background:#F9F3E3"><b style="font-size:12px;letter-spacing:.12em;color:var(--gold-d)">TRAVISO INSIDER TIPS</b><ul style="margin:8px 0 0;padding-left:18px;font-size:15px;line-height:1.55">{tips}</ul></div>
   </div>
   <aside class="aside">
@@ -178,7 +181,7 @@ def page(spec, tpl, idx, rows):
 
 <section id="itineraries">
  <div class="wrap">
-  <div class="sec-h"><div><p class="eyebrow" style="color:var(--gold-d)">Sample itineraries</p><h2>Ways to do {e(spec.get('short', name))}</h2><p>Starting points, not packages. Ryan tailors each one to your dates, pace and hotels, and adds the perks.</p></div></div>
+  <div class="sec-h"><div><p class="eyebrow" style="color:var(--gold-d)">Itineraries</p><h2>Ways to do {e(spec.get('short', name))}</h2><p>Starting points, not packages. Ryan tailors each one to your dates, pace and hotels, and adds the perks.</p></div></div>
   <div class="grid3">
 {chr(10).join(itins)}
   </div>

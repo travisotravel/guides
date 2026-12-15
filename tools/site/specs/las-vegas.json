@@ -1,0 +1,282 @@
+{
+ "slug": "las-vegas",
+ "name": "Las Vegas",
+ "short": "Las Vegas",
+ "eyebrow": "Nevada",
+ "country": "United States",
+ "region": "The Americas",
+ "map": {
+  "countries": [
+   "United States of America"
+  ],
+  "lat": 36.1147,
+  "lng": -115.1728
+ },
+ "title": "Las Vegas Travel Guide: Hotels, Shows, Dining & Day Trips | Traviso",
+ "meta_description": "Plan a Las Vegas trip: the best resorts on the Strip, shows, restaurants and spas, Red Rock Canyon and the Grand Canyon by helicopter, plus when to go.",
+ "og_description": "Big resorts, big shows and world-class dining, with red rock desert just beyond the Strip.",
+ "ld_description": "Las Vegas is a resort city in the Nevada desert, known for the Las Vegas Strip, its casinos, entertainment and restaurants, and nearby national parks.",
+ "attractions": [
+  "The Las Vegas Strip",
+  "Bellagio Fountains",
+  "Fremont Street",
+  "Red Rock Canyon",
+  "Hoover Dam"
+ ],
+ "hero": "photo-1770696196572-b8f20887a08b",
+ "lede": "Headline shows, celebrity-chef dining and grand resorts, with red rock canyons and the Grand Canyon within easy reach.",
+ "about": [
+  "Las Vegas is much more than casinos. The Strip has some of America's largest resorts, residencies by major performers, Cirque du Soleil shows, and restaurants from many of the world's best-known chefs. Beyond the lights, Red Rock Canyon is 30 minutes away, and the Grand Canyon, Hoover Dam and Zion are within helicopter or driving distance.",
+  "It suits celebrations, friends' trips, conventions and couples. It pairs well with Zion and the Utah parks or a Grand Canyon helicopter flight."
+ ],
+ "tips": [
+  "Ask for a high-floor room facing the Strip or the Bellagio fountains; views vary dramatically by tower.",
+  "Book shows and top restaurants when you book the hotel; popular residencies and tasting menus sell out.",
+  "Plan outdoor trips like Red Rock Canyon for early morning, especially from May to September."
+ ],
+ "glance": [
+  [
+   "Country",
+   "United States"
+  ],
+  [
+   "State",
+   "Nevada"
+  ],
+  [
+   "Airport",
+   "Harry Reid International (LAS)"
+  ],
+  [
+   "From Los Angeles",
+   "About 1 hour by air"
+  ],
+  [
+   "Best for",
+   "Celebrations, shows, food"
+  ],
+  [
+   "Ideal stay",
+   "3–4 nights"
+  ],
+  [
+   "Pair with",
+   "Zion, the Grand Canyon, Los Angeles"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "The Strip",
+   "text": "Four miles of resorts, shows, restaurants and shopping along Las Vegas Boulevard.",
+   "photo": "photo-1596838132731-3301c3fd4317"
+  },
+  {
+   "name": "Center Strip & the fountains",
+   "text": "The heart of the Strip, where the Bellagio fountains dance every evening.",
+   "photo": "photo-1668261929011-4ade8c225292"
+  },
+  {
+   "name": "Downtown & Fremont Street",
+   "text": "Old Las Vegas, with neon signs, the Neon Museum and a growing arts district.",
+   "photo": "photo-1605833556294-ea5c7a74f57d"
+  },
+  {
+   "name": "Red Rock Canyon",
+   "text": "A conservation area of red sandstone cliffs and hiking trails 30 minutes west of the Strip.",
+   "photo": "photo-1617509763544-93d33c69a106"
+  },
+  {
+   "name": "Valley of Fire & the desert",
+   "text": "Nevada's oldest state park, with red sandstone and petroglyphs, about an hour northeast.",
+   "photo": "photo-1725853942071-5ae3be5fb5be"
+  },
+  {
+   "name": "Shows & dining",
+   "text": "Residencies, Cirque du Soleil, magic and comedy, and restaurants from leading chefs across the Strip.",
+   "photo": "photo-1634400139456-292e44ca5327"
+  }
+ ],
+ "when_intro": "Las Vegas is a desert city: spring and fall are ideal, summer is very hot, and winter is cool and sunny.",
+ "seasons": [
+  {
+   "months": "Mar – May",
+   "title": "Spring",
+   "text": "Warm days, pool season opening and comfortable hiking."
+  },
+  {
+   "months": "Jun – Aug",
+   "title": "Summer",
+   "text": "Very hot, often above 105°F. Pool clubs are busy; outdoor trips are early morning only."
+  },
+  {
+   "months": "Sep – Nov",
+   "title": "Fall",
+   "text": "Warm and pleasant, with major events and good hiking weather."
+  },
+  {
+   "months": "Dec – Feb",
+   "title": "Winter",
+   "text": "Cool and sunny, with holiday decorations and New Year's Eve on the Strip."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "3 nights",
+   "title": "Las Vegas weekend",
+   "photo": "photo-1600616366660-ba86bf0b3dfc",
+   "days": [
+    [
+     "Day 1",
+     "Arrive, dinner and a show"
+    ],
+    [
+     "Day 2",
+     "Spa, pool and a chef's tasting menu"
+    ],
+    [
+     "Day 3",
+     "Red Rock Canyon in the morning, Fremont Street at night"
+    ]
+   ],
+   "points": [
+    [
+     36.084,
+     -115.1537,
+     "Las Vegas (LAS)"
+    ],
+    [
+     36.1126,
+     -115.1767,
+     "Bellagio"
+    ],
+    [
+     36.135,
+     -115.427,
+     "Red Rock Canyon"
+    ],
+    [
+     36.1708,
+     -115.144,
+     "Fremont Street"
+    ]
+   ]
+  },
+  {
+   "nights": "4 nights",
+   "title": "Strip & Grand Canyon",
+   "photo": "photo-1772314323794-1480138dd3f9",
+   "days": [
+    [
+     "Days 1–2",
+     "Shows, dining and spa on the Strip"
+    ],
+    [
+     "Day 3",
+     "Helicopter to the Grand Canyon West Rim, past Hoover Dam"
+    ],
+    [
+     "Day 4",
+     "Pool day before departure"
+    ]
+   ],
+   "points": [
+    [
+     36.1147,
+     -115.1728,
+     "Las Vegas Strip"
+    ],
+    [
+     36.016,
+     -114.7377,
+     "Hoover Dam"
+    ],
+    [
+     36.012,
+     -113.811,
+     "Grand Canyon West"
+    ]
+   ]
+  },
+  {
+   "nights": "7 nights",
+   "title": "Vegas & Utah parks",
+   "photo": "photo-1549719176-7d13c19636e5",
+   "days": [
+    [
+     "Days 1–2",
+     "Las Vegas"
+    ],
+    [
+     "Day 3",
+     "Valley of Fire on the way to Zion"
+    ],
+    [
+     "Days 4–6",
+     "Zion National Park"
+    ],
+    [
+     "Day 7",
+     "Back to Las Vegas"
+    ]
+   ],
+   "points": [
+    [
+     36.1147,
+     -115.1728,
+     "Las Vegas"
+    ],
+    [
+     36.43,
+     -114.514,
+     "Valley of Fire"
+    ],
+    [
+     37.2982,
+     -113.0263,
+     "Zion"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Wynn Las Vegas",
+   "text": "A five-star resort with a golf course, a large spa and some of the best restaurants on the Strip."
+  },
+  {
+   "name": "Four Seasons Hotel Las Vegas",
+   "text": "A quiet, casino-free hotel within Mandalay Bay, with a private pool."
+  },
+  {
+   "name": "Waldorf Astoria Las Vegas",
+   "text": "A non-gaming hotel at CityCenter with Strip views from its 23rd-floor lobby and spa."
+  }
+ ],
+ "ports": [],
+ "faq": [
+  [
+   "When is the best time to visit Las Vegas?",
+   "March to May and September to November have the most comfortable weather. Summer is very hot."
+  ],
+  [
+   "Where should I stay on the Strip?",
+   "Center Strip puts you near the fountains and the most restaurants. For a quieter stay, choose a non-gaming hotel like the Four Seasons or Waldorf Astoria."
+  ],
+  [
+   "Can I visit the Grand Canyon from Las Vegas?",
+   "Yes. A helicopter flight reaches the West Rim in about an hour, or the South Rim is a full day by road or a short flight."
+  ]
+ ],
+ "photo_credits": [
+  "canon_guy84",
+  "kvnga",
+  "xgrt51m",
+  "grantcaiphoto",
+  "haliewestphoto",
+  "tomsnauticalmi",
+  "dustinbowdige",
+  "davidvives",
+  "sizzle_king",
+  "coffeebluv"
+ ]
+}

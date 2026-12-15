@@ -1,0 +1,284 @@
+{
+ "slug": "alula",
+ "name": "AlUla",
+ "short": "AlUla",
+ "eyebrow": "Saudi Arabia",
+ "country": "Saudi Arabia",
+ "region": "Africa & Middle East",
+ "map": {
+  "countries": [
+   "Saudi Arabia"
+  ],
+  "lat": 26.6083,
+  "lng": 37.9232
+ },
+ "title": "AlUla Travel Guide: Hegra, Desert Resorts & Itineraries | Traviso",
+ "meta_description": "Plan an AlUla trip: the Nabataean tombs of Hegra, Elephant Rock, Maraya, desert canyons and star-filled nights, the best months to go and luxury desert resorts.",
+ "og_description": "Nabataean tombs, sandstone canyons and some of the world's most dramatic desert resorts.",
+ "ld_description": "AlUla is a region of northwest Saudi Arabia known for Hegra, the kingdom's first UNESCO World Heritage site, and its sandstone desert landscapes.",
+ "attractions": [
+  "Hegra (Mada'in Salih)",
+  "Elephant Rock (Jabal AlFil)",
+  "Maraya",
+  "Dadan",
+  "AlUla Old Town"
+ ],
+ "hero": "photo-1772289935544-e5e6cf99adc9",
+ "lede": "Monumental Nabataean tombs, sandstone canyons and star-filled skies, in one of the world's most dramatic desert landscapes.",
+ "about": [
+  "AlUla is a desert valley in northwest Saudi Arabia that has been a crossroads of civilizations for thousands of years. Its headline site is Hegra, with more than 100 monumental tombs carved by the Nabataeans, the builders of Petra. Around it are towering sandstone outcrops, rock art, a mud-brick old town and a growing collection of design-led desert resorts.",
+  "It suits curious travelers, couples and photographers looking for somewhere new. It pairs well with Jordan's Petra and Wadi Rum, or with Dubai or Abu Dhabi."
+ ],
+ "tips": [
+  "Book Hegra tours in advance; access is by guided visit only.",
+  "Watch sunset at Elephant Rock, then stay for the stars; the skies are exceptionally dark.",
+  "Dress modestly in public areas, with shoulders and knees covered; resort dress is more relaxed."
+ ],
+ "glance": [
+  [
+   "Country",
+   "Saudi Arabia"
+  ],
+  [
+   "Region",
+   "Medina Province"
+  ],
+  [
+   "Airport",
+   "AlUla International (ULH)"
+  ],
+  [
+   "From Riyadh",
+   "About 1.5 hours by air"
+  ],
+  [
+   "Best for",
+   "Culture, couples, photography"
+  ],
+  [
+   "Ideal stay",
+   "3–5 nights"
+  ],
+  [
+   "Pair with",
+   "Jordan, Dubai, Riyadh"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Hegra",
+   "text": "Saudi Arabia's first UNESCO World Heritage site, with more than 100 tombs carved into sandstone by the Nabataeans.",
+   "photo": "photo-1629666841661-da4438989c4e"
+  },
+  {
+   "name": "Maraya & the Ashar Valley",
+   "text": "A mirrored concert hall reflecting the canyon around it, in a valley of resorts and sandstone cliffs.",
+   "photo": "photo-1738006996209-40401cbd3664"
+  },
+  {
+   "name": "Elephant Rock",
+   "text": "A giant sandstone formation shaped like an elephant, best visited at sunset with lounges set in the sand.",
+   "photo": "photo-1681419671941-aa9bc9df0bfb"
+  },
+  {
+   "name": "AlUla Old Town",
+   "text": "A mud-brick village of hundreds of homes, restored with cafés and shops along its lanes.",
+   "photo": "photo-1730917889738-cbaea7f9e4dc"
+  },
+  {
+   "name": "Dadan & Jabal Ikmah",
+   "text": "The ancient capital of the Dadan and Lihyan kingdoms, and a canyon of inscriptions known as an open-air library.",
+   "photo": "photo-1710555331394-6f096f01f213"
+  },
+  {
+   "name": "Sharaan Nature Reserve",
+   "text": "A protected area of canyons and plateaus being rewilded with native species.",
+   "photo": "photo-1609151712779-4f86b3de7308"
+  }
+ ],
+ "when_intro": "AlUla is a desert, so visit from October to April. Summers are extremely hot.",
+ "seasons": [
+  {
+   "months": "Oct – Nov",
+   "title": "Fall",
+   "text": "Warm days and cool nights, with the season's festivals beginning."
+  },
+  {
+   "months": "Dec – Feb",
+   "title": "Winter",
+   "text": "Mild days, chilly nights and the main festival season."
+  },
+  {
+   "months": "Mar – Apr",
+   "title": "Spring",
+   "text": "Warm and pleasant before the heat arrives."
+  },
+  {
+   "months": "May – Sep",
+   "title": "Summer",
+   "text": "Extremely hot; most visitors avoid these months."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "3 nights",
+   "title": "AlUla essentials",
+   "photo": "photo-1772289935965-10e9558d852c",
+   "days": [
+    [
+     "Day 1",
+     "Arrive, sunset at Elephant Rock"
+    ],
+    [
+     "Day 2",
+     "Guided visit to Hegra, evening at Maraya"
+    ],
+    [
+     "Day 3",
+     "Old Town, Dadan and Jabal Ikmah"
+    ]
+   ],
+   "points": [
+    [
+     26.486,
+     38.121,
+     "AlUla (ULH)"
+    ],
+    [
+     26.665,
+     37.947,
+     "Elephant Rock"
+    ],
+    [
+     26.784,
+     37.953,
+     "Hegra"
+    ],
+    [
+     26.615,
+     37.915,
+     "Old Town"
+    ]
+   ]
+  },
+  {
+   "nights": "5 nights",
+   "title": "AlUla in depth",
+   "photo": "photo-1772289935289-bebfacb3731b",
+   "days": [
+    [
+     "Days 1–2",
+     "Elephant Rock and the Old Town"
+    ],
+    [
+     "Day 3",
+     "Hegra"
+    ],
+    [
+     "Day 4",
+     "Hot-air balloon flight and Sharaan"
+    ],
+    [
+     "Day 5",
+     "Spa morning and departure"
+    ]
+   ],
+   "points": [
+    [
+     26.665,
+     37.947,
+     "Elephant Rock"
+    ],
+    [
+     26.784,
+     37.953,
+     "Hegra"
+    ],
+    [
+     26.646,
+     37.969,
+     "Dadan"
+    ],
+    [
+     26.4,
+     38.3,
+     "Sharaan"
+    ]
+   ]
+  },
+  {
+   "nights": "8 nights",
+   "title": "Petra & AlUla",
+   "photo": "photo-1687371836972-3485aad61187",
+   "days": [
+    [
+     "Days 1–3",
+     "Petra and Wadi Rum in Jordan"
+    ],
+    [
+     "Day 4",
+     "Fly to AlUla via Riyadh"
+    ],
+    [
+     "Days 5–8",
+     "AlUla: Hegra, the canyons and desert resorts"
+    ]
+   ],
+   "points": [
+    [
+     30.3285,
+     35.4444,
+     "Petra"
+    ],
+    [
+     29.573,
+     35.42,
+     "Wadi Rum"
+    ],
+    [
+     26.784,
+     37.953,
+     "Hegra"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Banyan Tree AlUla",
+   "text": "Tented villas in the Ashar Valley with private pools facing the sandstone cliffs."
+  },
+  {
+   "name": "Habitas AlUla",
+   "text": "Low-impact villas tucked into a canyon, with a focus on wellness and desert experiences."
+  },
+  {
+   "name": "Dar Tantora The House Hotel",
+   "text": "A boutique hotel in restored mud-brick homes in AlUla Old Town, lit by candlelight at night."
+  }
+ ],
+ "ports": [],
+ "faq": [
+  [
+   "When is the best time to visit AlUla?",
+   "October to April. Winter has mild days and cool nights; summer is extremely hot."
+  ],
+  [
+   "How do I get to AlUla?",
+   "Fly via Riyadh, Jeddah or Dubai into AlUla International Airport, about 30 minutes from the main resorts."
+  ],
+  [
+   "Can I combine AlUla with Petra?",
+   "Yes. Both were built by the Nabataeans, so pairing them makes a fascinating journey, with a connection through Riyadh or Amman."
+  ]
+ ],
+ "photo_credits": [
+  "nirhimi",
+  "shs3",
+  "jensaber",
+  "boukhithatem",
+  "shotbypurvangp",
+  "mk189",
+  "aesullivan2010"
+ ]
+}

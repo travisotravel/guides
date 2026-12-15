@@ -1,0 +1,284 @@
+{
+ "slug": "anguilla",
+ "name": "Anguilla",
+ "short": "Anguilla",
+ "eyebrow": "Caribbean",
+ "country": "Anguilla",
+ "region": "The Americas",
+ "map": {
+  "countries": [],
+  "lat": 18.2206,
+  "lng": -63.0686
+ },
+ "title": "Anguilla Travel Guide: When to Go, Itineraries & Hotels | Traviso",
+ "meta_description": "Plan an Anguilla trip: Meads Bay, Shoal Bay, Cap Juluca and Maundays Bay, boat days to Prickly Pear, the best months to go, itineraries and luxury hotels.",
+ "og_description": "Thirty-three beaches, no cruise ships and some of the Caribbean's best resorts.",
+ "ld_description": "Anguilla is a British Overseas Territory in the northeastern Caribbean, a low coral island known for its white-sand beaches, luxury resorts and restaurants.",
+ "attractions": [
+  "Shoal Bay East",
+  "Meads Bay",
+  "Maundays Bay",
+  "Prickly Pear Cays",
+  "Sandy Ground"
+ ],
+ "hero": "photo-1781961486868-077f7afc70a5",
+ "lede": "Powder-white beaches, calm turquoise water and no cruise ships, just a short boat ride from St. Martin.",
+ "about": [
+  "Anguilla is a small, flat coral island just north of St. Martin, ringed by more than 30 beaches. There are no cruise-ship docks and no high-rises, so the island stays quiet even in peak season. Days are about long lunches on the sand, boat trips to offshore cays and dinners at some of the best restaurants in the Caribbean.",
+  "It suits couples, honeymooners and families who want a beach vacation without crowds. It pairs easily with St. Barts or St. Martin by boat."
+ ],
+ "tips": [
+  "Fly into St. Martin (SXM) and take a private boat transfer to Anguilla; it takes about 30 minutes and is far easier than the public ferry.",
+  "Book a day sail to Prickly Pear Cays for snorkeling and a grilled lobster lunch on the beach.",
+  "Reserve dinner at the island's top restaurants a week or two ahead in high season."
+ ],
+ "glance": [
+  [
+   "Country",
+   "Anguilla (British Overseas Territory)"
+  ],
+  [
+   "Main town",
+   "The Valley"
+  ],
+  [
+   "Airport",
+   "Clayton J. Lloyd (AXA) or St. Martin (SXM)"
+  ],
+  [
+   "From St. Martin",
+   "About 30 minutes by private boat"
+  ],
+  [
+   "Best for",
+   "Beaches, couples, food"
+  ],
+  [
+   "Ideal stay",
+   "5–7 nights"
+  ],
+  [
+   "Pair with",
+   "St. Barts, St. Martin"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Meads Bay",
+   "text": "A long, calm crescent on the west end, home to several of the best resorts and beach restaurants. Ideal for swimming and sunset walks.",
+   "photo": "photo-1732817207979-b78bee396ddb"
+  },
+  {
+   "name": "Shoal Bay East",
+   "text": "Often ranked among the best beaches in the Caribbean, with soft sand, snorkeling off the reef and casual beach bars.",
+   "photo": "photo-1781961486888-3563e9f9c181"
+  },
+  {
+   "name": "Maundays Bay & Cove Bay",
+   "text": "The sheltered southwest bays around Cap Juluca, with shallow turquoise water and views across to St. Martin.",
+   "photo": "photo-1785300320566-68d68b7b77fc"
+  },
+  {
+   "name": "Sandy Ground",
+   "text": "A small harbor village of beach bars and live music, and the departure point for boats to Sandy Island.",
+   "photo": "photo-1551960052-feacdb5db157"
+  },
+  {
+   "name": "Island Harbour & the east",
+   "text": "A fishing village of colorful boats and seafood shacks on the quieter eastern end, with rocky coves nearby.",
+   "photo": "photo-1629060072086-d56e359c6974"
+  },
+  {
+   "name": "The offshore cays",
+   "text": "Prickly Pear Cays, Sandy Island and Little Bay are reached by boat for snorkeling, swimming and beach lunches.",
+   "photo": "photo-1732816634944-3f943b8dcc00"
+  }
+ ],
+ "when_intro": "Anguilla is warm and dry for much of the year. Winter is peak season; late spring is excellent value, and many resorts close for part of the fall.",
+ "seasons": [
+  {
+   "months": "Dec – Apr",
+   "title": "Peak season",
+   "text": "Sunny, breezy and dry. The holidays and February book up far in advance."
+  },
+  {
+   "months": "May – Jun",
+   "title": "Shoulder value",
+   "text": "Warm water, calm seas and lower rates, with far fewer travelers."
+  },
+  {
+   "months": "Jul – Aug",
+   "title": "Summer Festival",
+   "text": "Boat racing, music and beach parties during the Anguilla Summer Festival around early August."
+  },
+  {
+   "months": "Aug – Nov",
+   "title": "Quiet season",
+   "text": "Hurricane season, with several resorts closing for September and October."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "4 nights",
+   "title": "Anguilla long weekend",
+   "photo": "photo-1651697219057-7b44d777dc87",
+   "days": [
+    [
+     "Day 1",
+     "Boat transfer from St. Martin, sunset at Meads Bay"
+    ],
+    [
+     "Day 2",
+     "Shoal Bay East and lunch on the sand"
+    ],
+    [
+     "Day 3",
+     "Day sail to Prickly Pear Cays"
+    ],
+    [
+     "Day 4",
+     "Spa morning before departure"
+    ]
+   ],
+   "points": [
+    [
+     18.041,
+     -63.109,
+     "St. Martin (SXM)"
+    ],
+    [
+     18.179,
+     -63.153,
+     "Meads Bay"
+    ],
+    [
+     18.214,
+     -63.005,
+     "Shoal Bay East"
+    ],
+    [
+     18.263,
+     -63.176,
+     "Prickly Pear Cays"
+    ]
+   ]
+  },
+  {
+   "nights": "6 nights",
+   "title": "Beaches & boats",
+   "photo": "photo-1732817207228-7d53fec17f97",
+   "days": [
+    [
+     "Days 1–2",
+     "Settle in at Maundays Bay, beach and spa"
+    ],
+    [
+     "Day 3",
+     "Sandy Island by boat, evening in Sandy Ground"
+    ],
+    [
+     "Day 4",
+     "Prickly Pear Cays snorkeling day"
+    ],
+    [
+     "Days 5–6",
+     "Shoal Bay East and Island Harbour"
+    ]
+   ],
+   "points": [
+    [
+     18.162,
+     -63.157,
+     "Maundays Bay"
+    ],
+    [
+     18.201,
+     -63.121,
+     "Sandy Ground"
+    ],
+    [
+     18.263,
+     -63.176,
+     "Prickly Pear Cays"
+    ],
+    [
+     18.256,
+     -62.993,
+     "Island Harbour"
+    ]
+   ]
+  },
+  {
+   "nights": "8 nights",
+   "title": "Anguilla & St. Barts",
+   "photo": "photo-1615562778722-8eac48c76899",
+   "days": [
+    [
+     "Days 1–5",
+     "Anguilla: Meads Bay, Shoal Bay and the cays"
+    ],
+    [
+     "Day 6",
+     "Boat or short flight to St. Barts"
+    ],
+    [
+     "Days 7–8",
+     "St. Barts: Gustavia, Saline and Shell Beach"
+    ]
+   ],
+   "points": [
+    [
+     18.179,
+     -63.153,
+     "Meads Bay"
+    ],
+    [
+     18.214,
+     -63.005,
+     "Shoal Bay East"
+    ],
+    [
+     17.896,
+     -62.85,
+     "Gustavia, St. Barts"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Four Seasons Resort and Residences Anguilla",
+   "text": "A modern resort on the bluff between Barnes Bay and Meads Bay, with big villas and a strong family program."
+  },
+  {
+   "name": "Cap Juluca, A Belmond Hotel",
+   "text": "Whitewashed Moorish-style villas along Maundays Bay, one of the most beautiful beaches on the island."
+  },
+  {
+   "name": "Malliouhana, Auberge Resorts Collection",
+   "text": "A clifftop classic overlooking Meads Bay, with two beaches below and a calm, adults-friendly feel."
+  }
+ ],
+ "ports": [],
+ "faq": [
+  [
+   "When is the best time to visit Anguilla?",
+   "December to April has the most reliable weather. May through July is quieter and better value, with warm water and fewer travelers."
+  ],
+  [
+   "How do I get to Anguilla?",
+   "Most travelers fly into St. Martin (SXM) and take a private boat about 30 minutes to Anguilla. Small planes also fly into Anguilla's own airport from San Juan and nearby islands."
+  ],
+  [
+   "Can I combine Anguilla with St. Barts?",
+   "Yes. St. Barts is a short private boat ride or a quick flight via St. Martin, so it's easy to split a week between the two."
+  ]
+ ],
+ "photo_credits": [
+  "christheisland",
+  "sradams57",
+  "ramonkagie",
+  "jarrik",
+  "corybjork"
+ ]
+}

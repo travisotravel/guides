@@ -1,0 +1,300 @@
+{
+ "slug": "riviera-maya",
+ "name": "Riviera Maya & Tulum",
+ "short": "the Riviera Maya",
+ "eyebrow": "Mexico",
+ "country": "Mexico",
+ "region": "The Americas",
+ "map": {
+  "countries": [
+   "Mexico"
+  ],
+  "lat": 20.2114,
+  "lng": -87.4654
+ },
+ "title": "Riviera Maya & Tulum Travel Guide: Itineraries & Resorts | Traviso",
+ "meta_description": "Plan a Riviera Maya trip: Tulum's beach and ruins, cenote swims, Mayakoba, Playa Mujeres and Chichén Itzá, the best months to go, itineraries and resorts.",
+ "og_description": "Caribbean beaches, Maya ruins and cenote swims, from Cancún to Tulum.",
+ "ld_description": "The Riviera Maya is the Caribbean coast of Mexico's Quintana Roo state, from Cancún south to Tulum, known for its beaches, cenotes and Maya ruins.",
+ "attractions": [
+  "Tulum Archaeological Site",
+  "Chichén Itzá",
+  "Cenote Dos Ojos",
+  "Sian Ka'an Biosphere Reserve",
+  "Cozumel reefs"
+ ],
+ "hero": "photo-1504814532849-cff240bbc503",
+ "lede": "White-sand Caribbean beaches, freshwater cenotes and Maya cities in the jungle, from Playa Mujeres down to Tulum.",
+ "about": [
+  "The Riviera Maya runs south from Cancún along Mexico's Caribbean coast to Tulum and the Sian Ka'an Biosphere Reserve. It combines turquoise beaches and big resorts with the region's unique cenotes, freshwater sinkholes perfect for swimming, and Maya sites such as Tulum, Cobá and Chichén Itzá. Cancún's airport has nonstop flights from much of the US.",
+  "It suits families, couples and groups, from all-inclusive stays to design-led boutique hotels in Tulum. It pairs well with Mexico City or a cruise calling at Cozumel."
+ ],
+ "tips": [
+  "Visit Chichén Itzá or Tulum at opening time with a private guide, before the tour buses arrive.",
+  "Swim in a cenote in the morning, when the light shafts through the water and the pools are quiet.",
+  "Sargassum seaweed can arrive between spring and late summer; ask about the resort's cleanup before booking those months."
+ ],
+ "glance": [
+  [
+   "Country",
+   "Mexico"
+  ],
+  [
+   "State",
+   "Quintana Roo"
+  ],
+  [
+   "Airports",
+   "Cancún (CUN) or Tulum (TQO)"
+  ],
+  [
+   "From Miami",
+   "About 1.5 hours by air"
+  ],
+  [
+   "Best for",
+   "Families, couples, all-inclusive"
+  ],
+  [
+   "Ideal stay",
+   "5–7 nights"
+  ],
+  [
+   "Pair with",
+   "Mexico City, Mérida, Cozumel"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Tulum ruins",
+   "text": "A walled Maya city on a cliff above the sea, with a small beach below and one of the most dramatic settings of any ruin.",
+   "photo": "photo-1777268977436-b5d867a740b9"
+  },
+  {
+   "name": "Tulum beach",
+   "text": "A strip of boutique hotels, beach clubs and restaurants under the palms, with a bohemian, design-driven feel.",
+   "photo": "photo-1568548655200-b91935d692ab"
+  },
+  {
+   "name": "The cenotes",
+   "text": "Hundreds of freshwater sinkholes and caves inland, from open-air pools to cave systems like Dos Ojos.",
+   "photo": "photo-1763722682615-60ebd0ee2268"
+  },
+  {
+   "name": "Playa del Carmen & Mayakoba",
+   "text": "A lively beach town with ferries to Cozumel, next to Mayakoba's canal-laced luxury resorts.",
+   "photo": "photo-1520483601560-389dff434fdf"
+  },
+  {
+   "name": "Cancún & Playa Mujeres",
+   "text": "The hotel zone's beaches and, just north, the quieter Playa Mujeres and Costa Mujeres, with newer resorts.",
+   "photo": "photo-1501855901885-8b29fa615daf"
+  },
+  {
+   "name": "Chichén Itzá & Cobá",
+   "text": "Inland Maya cities: the great pyramid of El Castillo at Chichén Itzá, and Cobá's jungle-wrapped temples.",
+   "photo": "photo-1775159363607-c78429fe81af"
+  }
+ ],
+ "when_intro": "The Riviera Maya is warm year-round. Winter and spring are driest; summer is hot and humid, with hurricane season from June to November.",
+ "seasons": [
+  {
+   "months": "Dec – Apr",
+   "title": "Peak season",
+   "text": "Dry and sunny, with the best weather and highest demand at the holidays and spring break."
+  },
+  {
+   "months": "May – Jun",
+   "title": "Shoulder value",
+   "text": "Hotter, still mostly dry and good value, though sargassum may appear."
+  },
+  {
+   "months": "Jul – Aug",
+   "title": "Summer families",
+   "text": "Hot and humid with short storms, popular for family trips; whale sharks off Isla Mujeres."
+  },
+  {
+   "months": "Sep – Nov",
+   "title": "Quiet season",
+   "text": "Peak hurricane season and the lowest rates; Day of the Dead in early November."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "4 nights",
+   "title": "Tulum escape",
+   "photo": "photo-1546838849-6eb6269ae2db",
+   "days": [
+    [
+     "Day 1",
+     "Fly into Tulum, sunset on the beach"
+    ],
+    [
+     "Day 2",
+     "Tulum ruins at opening, afternoon at a beach club"
+    ],
+    [
+     "Day 3",
+     "Cenote swims and Cobá"
+    ],
+    [
+     "Day 4",
+     "Sian Ka'an boat tour"
+    ]
+   ],
+   "points": [
+    [
+     20.084,
+     -87.473,
+     "Tulum (TQO)"
+    ],
+    [
+     20.215,
+     -87.429,
+     "Tulum ruins"
+    ],
+    [
+     20.325,
+     -87.39,
+     "Dos Ojos"
+    ],
+    [
+     20.495,
+     -87.736,
+     "Cobá"
+    ],
+    [
+     19.9,
+     -87.6,
+     "Sian Ka'an"
+    ]
+   ]
+  },
+  {
+   "nights": "6 nights",
+   "title": "Mayakoba & the Maya world",
+   "photo": "photo-1665617366582-ad4847f7c439",
+   "days": [
+    [
+     "Days 1–3",
+     "Mayakoba resort and Playa del Carmen"
+    ],
+    [
+     "Day 4",
+     "Chichén Itzá with a private guide"
+    ],
+    [
+     "Days 5–6",
+     "Cenotes and Tulum"
+    ]
+   ],
+   "points": [
+    [
+     20.69,
+     -87.03,
+     "Mayakoba"
+    ],
+    [
+     20.6843,
+     -88.5678,
+     "Chichén Itzá"
+    ],
+    [
+     20.325,
+     -87.39,
+     "Dos Ojos"
+    ],
+    [
+     20.2114,
+     -87.4654,
+     "Tulum"
+    ]
+   ]
+  },
+  {
+   "nights": "7 nights",
+   "title": "Mexico City & the coast",
+   "photo": "photo-1568849676085-51415703900f",
+   "days": [
+    [
+     "Days 1–3",
+     "Mexico City: museums, markets and dining"
+    ],
+    [
+     "Day 4",
+     "Fly to Cancún"
+    ],
+    [
+     "Days 5–7",
+     "Playa Mujeres resort and a day trip to Isla Mujeres"
+    ]
+   ],
+   "points": [
+    [
+     19.4326,
+     -99.1332,
+     "Mexico City"
+    ],
+    [
+     21.036,
+     -86.877,
+     "Cancún"
+    ],
+    [
+     21.23,
+     -86.8,
+     "Playa Mujeres"
+    ],
+    [
+     21.232,
+     -86.731,
+     "Isla Mujeres"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Rosewood Mayakoba",
+   "text": "Suites with private plunge pools set along lagoons and the beach, with a celebrated spa."
+  },
+  {
+   "name": "Hotel Esencia",
+   "text": "A former private estate on a quiet beach at Xpu-Ha, intimate and relaxed."
+  },
+  {
+   "name": "Atelier Playa Mujeres",
+   "text": "An adults-only, all-inclusive resort with an art focus on the quiet beaches north of Cancún."
+  }
+ ],
+ "ports": [
+  "Cozumel"
+ ],
+ "faq": [
+  [
+   "When is the best time to visit the Riviera Maya?",
+   "December to April is the driest and sunniest. May and June are good value; sargassum can be a factor in spring and summer."
+  ],
+  [
+   "Should I stay in Tulum or near Cancún?",
+   "Tulum suits travelers who want boutique hotels and a bohemian feel. Mayakoba and Playa Mujeres are easier from Cancún airport and better for resorts and families."
+  ],
+  [
+   "Can I visit Chichén Itzá on a day trip?",
+   "Yes. It is about two to three hours from most of the coast. Go early with a private guide to avoid the heat and crowds."
+  ]
+ ],
+ "photo_credits": [
+  "thebrownspy",
+  "laszlooveges",
+  "tarafuco",
+  "eric0704",
+  "rpnickson",
+  "jennygasoline",
+  "jakobowens1",
+  "lauralabrie",
+  "alexazabache"
+ ],
+ "cruise_intro": "Most Western Caribbean cruises call at Cozumel, a ferry ride from Playa del Carmen.",
+ "cruise_name": "Cozumel"
+}

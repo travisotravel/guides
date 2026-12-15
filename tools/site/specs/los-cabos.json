@@ -1,0 +1,288 @@
+{
+ "slug": "los-cabos",
+ "name": "Los Cabos",
+ "short": "Los Cabos",
+ "eyebrow": "Mexico",
+ "country": "Mexico",
+ "region": "The Americas",
+ "map": {
+  "countries": [
+   "Mexico"
+  ],
+  "lat": 22.8905,
+  "lng": -109.9167
+ },
+ "title": "Los Cabos Travel Guide: When to Go, Itineraries & Resorts | Traviso",
+ "meta_description": "Plan a Los Cabos trip: El Arco, the Tourist Corridor's resorts, San José del Cabo, Todos Santos and whale season, the best months to go and luxury resorts.",
+ "og_description": "Where the desert meets the sea: luxury resorts, whale season and dramatic coastline.",
+ "ld_description": "Los Cabos is a resort region at the southern tip of Mexico's Baja California peninsula, including Cabo San Lucas, San José del Cabo and the Tourist Corridor.",
+ "attractions": [
+  "El Arco at Land's End",
+  "Playa del Amor",
+  "San José del Cabo Art District",
+  "Todos Santos",
+  "Cabo Pulmo National Park"
+ ],
+ "hero": "photo-1763846927786-2dabfffaa264",
+ "lede": "Desert mountains meeting the sea, whales offshore in winter and some of Mexico's finest resorts, a short flight from the West Coast.",
+ "about": [
+  "Los Cabos sits at the tip of the Baja Peninsula, where the Pacific meets the Sea of Cortez. Between lively Cabo San Lucas and the colonial town of San José del Cabo runs the Tourist Corridor, lined with luxury resorts, golf courses and coves. Inland are desert mountains, and offshore, humpback and gray whales arrive every winter.",
+  "It suits couples, honeymooners, golfers and groups celebrating, and it is one of the easiest luxury escapes from the West Coast and Texas. It pairs with Todos Santos or a few nights in La Paz."
+ ],
+ "tips": [
+  "Book a boat to El Arco and Lover's Beach early in the morning, when the water is calmest.",
+  "Go whale watching between mid-December and mid-April; humpbacks breach right off the coast.",
+  "Many Pacific-facing beaches are unsafe for swimming, so choose a resort on a swimmable cove if that matters to you."
+ ],
+ "glance": [
+  [
+   "Country",
+   "Mexico"
+  ],
+  [
+   "State",
+   "Baja California Sur"
+  ],
+  [
+   "Airport",
+   "Los Cabos International (SJD)"
+  ],
+  [
+   "From Los Angeles",
+   "About 2.5 hours by air"
+  ],
+  [
+   "Best for",
+   "Couples, golf, celebrations"
+  ],
+  [
+   "Ideal stay",
+   "4–7 nights"
+  ],
+  [
+   "Pair with",
+   "Todos Santos, La Paz, Mexico City"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "El Arco & Land's End",
+   "text": "The famous rock arch at the tip of the peninsula, with sea lions and Lover's Beach, reached by boat.",
+   "photo": "photo-1593655600619-a88c11180241"
+  },
+  {
+   "name": "Cabo San Lucas",
+   "text": "The lively marina town, with sportfishing boats, restaurants, nightlife and Medano Beach.",
+   "photo": "photo-1667766120406-7612c2b7fef2"
+  },
+  {
+   "name": "The Tourist Corridor",
+   "text": "The coastline between the two towns, with the region's top resorts, golf courses and coves like Chileno and Santa María.",
+   "photo": "photo-1588801092859-418d909759ad"
+  },
+  {
+   "name": "San José del Cabo",
+   "text": "A colonial town with a mission church, an art district with Thursday art walks and farm-to-table restaurants.",
+   "photo": "photo-1529528070131-eda9f3e90919"
+  },
+  {
+   "name": "Todos Santos & the Pacific",
+   "text": "An artsy town an hour north on the Pacific coast, with surf beaches, galleries and boutique hotels.",
+   "photo": "photo-1583196694969-9d12361fc647"
+  },
+  {
+   "name": "The East Cape",
+   "text": "The quieter Sea of Cortez coast, with Cabo Pulmo's protected reef and remote beaches.",
+   "photo": "photo-1702593496618-68fa8af7b5e1"
+  }
+ ],
+ "when_intro": "Los Cabos is sunny almost all year, with mild, dry winters and hot summers.",
+ "seasons": [
+  {
+   "months": "Dec – Apr",
+   "title": "Whale season",
+   "text": "Mild, dry and sunny, with humpbacks offshore. The busiest and most expensive months."
+  },
+  {
+   "months": "May – Jun",
+   "title": "Shoulder value",
+   "text": "Warm, dry and quieter, with good resort rates."
+  },
+  {
+   "months": "Jul – Aug",
+   "title": "Hot summer",
+   "text": "Hot and humid with warm water for diving; good family deals."
+  },
+  {
+   "months": "Sep – Nov",
+   "title": "Fall",
+   "text": "Hurricane risk peaks in September, then calm, warm weather in November."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "4 nights",
+   "title": "Cabo long weekend",
+   "photo": "photo-1763846927731-57a979ca1a34",
+   "days": [
+    [
+     "Day 1",
+     "Arrive and settle into the resort"
+    ],
+    [
+     "Day 2",
+     "Morning boat to El Arco, afternoon at the spa"
+    ],
+    [
+     "Day 3",
+     "San José del Cabo and the Thursday art walk"
+    ],
+    [
+     "Day 4",
+     "Beach before departure"
+    ]
+   ],
+   "points": [
+    [
+     23.1518,
+     -109.721,
+     "Los Cabos (SJD)"
+    ],
+    [
+     22.876,
+     -109.894,
+     "El Arco"
+    ],
+    [
+     23.061,
+     -109.697,
+     "San José del Cabo"
+    ]
+   ]
+  },
+  {
+   "nights": "6 nights",
+   "title": "Resort & whales",
+   "photo": "photo-1763846927880-5617bbe37308",
+   "days": [
+    [
+     "Days 1–2",
+     "Tourist Corridor resort"
+    ],
+    [
+     "Day 3",
+     "Whale watching (December to April)"
+    ],
+    [
+     "Day 4",
+     "Snorkel at Chileno or Santa María Bay"
+    ],
+    [
+     "Days 5–6",
+     "Golf, spa and a farm dinner"
+    ]
+   ],
+   "points": [
+    [
+     22.95,
+     -109.81,
+     "Tourist Corridor"
+    ],
+    [
+     22.8905,
+     -109.9167,
+     "Cabo San Lucas"
+    ],
+    [
+     22.947,
+     -109.805,
+     "Chileno Bay"
+    ],
+    [
+     23.061,
+     -109.697,
+     "San José del Cabo"
+    ]
+   ]
+  },
+  {
+   "nights": "7 nights",
+   "title": "Los Cabos & Todos Santos",
+   "photo": "photo-1594325865031-724f97b191ee",
+   "days": [
+    [
+     "Days 1–4",
+     "Los Cabos: El Arco, the Corridor and San José"
+    ],
+    [
+     "Day 5",
+     "Drive to Todos Santos"
+    ],
+    [
+     "Days 6–7",
+     "Galleries, surf beaches and sea turtle releases in season"
+    ]
+   ],
+   "points": [
+    [
+     22.95,
+     -109.81,
+     "Tourist Corridor"
+    ],
+    [
+     22.876,
+     -109.894,
+     "El Arco"
+    ],
+    [
+     23.446,
+     -110.226,
+     "Todos Santos"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Las Ventanas al Paraíso, A Rosewood Resort",
+   "text": "Suites with private plunge pools and telescopes for whale spotting, on the Corridor."
+  },
+  {
+   "name": "One&Only Palmilla",
+   "text": "A classic resort with one of the few swimmable beaches on the Corridor and excellent restaurants."
+  },
+  {
+   "name": "Le Blanc Spa Resort Los Cabos",
+   "text": "An adults-only, all-inclusive resort with suites facing the Sea of Cortez."
+  }
+ ],
+ "ports": [
+  "Cabo San Lucas"
+ ],
+ "faq": [
+  [
+   "When is the best time to visit Los Cabos?",
+   "December to April has mild, dry weather and whale watching. May and June are quieter and good value."
+  ],
+  [
+   "Can you swim at Cabo's beaches?",
+   "Some, but not all. Medano Beach, Chileno Bay, Santa María Bay and Palmilla are swimmable; many Pacific-facing beaches have dangerous surf."
+  ],
+  [
+   "How far is Todos Santos?",
+   "About an hour by car from Cabo San Lucas, ideal for a day trip or a two-night stay."
+  ]
+ ],
+ "photo_credits": [
+  "ernesto_sams",
+  "vxniamedina",
+  "joshwithers",
+  "alcabreramx",
+  "finding_dan",
+  "salvanavarro",
+  "carlosgilbert0",
+  "marcosamaniego"
+ ],
+ "cruise_intro": "Mexican Riviera cruises from Los Angeles and San Diego call at Cabo San Lucas, tendering into the marina.",
+ "cruise_name": "Cabo San Lucas"
+}

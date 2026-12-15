@@ -1,66 +1,294 @@
 {
-  "slug": "charleston-savannah",
-  "name": "Charleston & Savannah",
-  "short": "Charleston & Savannah",
-  "eyebrow": "South Carolina & Georgia, USA",
-  "country": "United States",
-  "region": "The Americas",
-  "map": {"countries": ["United States of America"], "lat": 32.4316, "lng": -80.6698},
-  "title": "Charleston & Savannah: When to Go, Itineraries & Hotels | Traviso",
-  "meta_description": "Plan Charleston and Savannah: historic districts, Lowcountry food, plantations and sea islands, the best seasons, sample itineraries and the top luxury hotels.",
-  "og_description": "Two of the South's most beautiful historic cities, two hours apart.",
-  "ld_description": "Charleston, South Carolina, and Savannah, Georgia, are historic port cities of the Southern Lowcountry, known for their architecture, squares and cuisine.",
-  "attractions": ["Rainbow Row", "Middleton Place", "Fort Sumter", "Forsyth Park", "Bonaventure Cemetery"],
-  "hero": "photo-1791617701893-bc042e517b04",
-  "lede": "Pastel townhouses, oak-shaded squares and some of the best food in the South, in two historic port cities a short drive apart.",
-  "about": [
-    "Charleston and Savannah are the twin jewels of the Lowcountry, the marshy coast of South Carolina and Georgia, about two hours apart by car. Charleston is the bigger dining destination, with Rainbow Row, the grand homes South of Broad, King Street's shops and historic plantations and gardens along the Ashley River. Savannah, laid out in 1733 around a grid of garden squares, is moodier and slower, with live oaks draped in Spanish moss, Forsyth Park and a lively riverfront.",
-    "It suits couples, food lovers, history buffs and girls' getaways, and it is an easy long weekend from much of the East Coast. Add a beach resort on Kiawah Island or a stay at Palmetto Bluff between the two cities."
+ "slug": "charleston-savannah",
+ "name": "Charleston & Savannah",
+ "short": "Charleston & Savannah",
+ "eyebrow": "South Carolina & Georgia, USA",
+ "country": "United States",
+ "region": "The Americas",
+ "map": {
+  "countries": [
+   "United States of America"
   ],
-  "tips": [
-    "Walk Charleston's South of Broad neighborhood early in the morning, then end at the Battery and White Point Garden as the light comes over the harbor.",
-    "Book dinner reservations for the top Charleston and Savannah restaurants as soon as your dates are set, especially on spring weekends.",
-    "Visit Middleton Place in spring for the azaleas and camellias in America's oldest landscaped gardens, and pair it with Magnolia Plantation or Drayton Hall nearby."
+  "lat": 32.4316,
+  "lng": -80.6698
+ },
+ "title": "Charleston & Savannah: When to Go, Itineraries & Hotels | Traviso",
+ "meta_description": "Plan Charleston and Savannah: historic districts, Lowcountry food, plantations and sea islands, the best seasons, itineraries and the top luxury hotels.",
+ "og_description": "Two of the South's most beautiful historic cities, two hours apart.",
+ "ld_description": "Charleston, South Carolina, and Savannah, Georgia, are historic port cities of the Southern Lowcountry, known for their architecture, squares and cuisine.",
+ "attractions": [
+  "Rainbow Row",
+  "Middleton Place",
+  "Fort Sumter",
+  "Forsyth Park",
+  "Bonaventure Cemetery"
+ ],
+ "hero": "photo-1791617701893-bc042e517b04",
+ "lede": "Pastel townhouses, oak-shaded squares and some of the best food in the South, in two historic port cities a short drive apart.",
+ "about": [
+  "Charleston and Savannah are the twin jewels of the Lowcountry, the marshy coast of South Carolina and Georgia, about two hours apart by car. Charleston is the bigger dining destination, with Rainbow Row, the grand homes South of Broad, King Street's shops and historic plantations and gardens along the Ashley River. Savannah, laid out in 1733 around a grid of garden squares, is moodier and slower, with live oaks draped in Spanish moss, Forsyth Park and a lively riverfront.",
+  "It suits couples, food lovers, history buffs and girls' getaways, and it is an easy long weekend from much of the East Coast. Add a beach resort on Kiawah Island or a stay at Palmetto Bluff between the two cities."
+ ],
+ "tips": [
+  "Walk Charleston's South of Broad neighborhood early in the morning, then end at the Battery and White Point Garden as the light comes over the harbor.",
+  "Book dinner reservations for the top Charleston and Savannah restaurants as soon as your dates are set, especially on spring weekends.",
+  "Visit Middleton Place in spring for the azaleas and camellias in America's oldest landscaped gardens, and pair it with Magnolia Plantation or Drayton Hall nearby."
+ ],
+ "glance": [
+  [
+   "States",
+   "South Carolina, Georgia"
   ],
-  "glance": [["States", "South Carolina, Georgia"], ["Main towns", "Charleston, Savannah"], ["Airports", "Charleston (CHS), Savannah (SAV)"], ["Between the two", "About 2 hours by car"], ["Best for", "Couples, food, history"], ["Ideal stay", "4–7 nights"], ["Pair with", "Kiawah Island, Palmetto Bluff, Sea Island"]],
-  "regions": [
-    {"name": "Charleston's historic district", "text": "Rainbow Row, the Battery and the grand houses South of Broad, with walking and carriage tours through cobbled lanes and churchyards.", "photo": "photo-1623608103491-2cd29188ab76"},
-    {"name": "King Street & the French Quarter", "text": "Charleston's shopping street, art galleries, the historic City Market and many of the restaurants that made the city a food destination.", "photo": "photo-1645749370049-9b6beda9f9bc"},
-    {"name": "Ashley River plantations", "text": "Middleton Place, Magnolia Plantation and Drayton Hall, with gardens, historic houses and important history of the enslaved people who lived and worked there.", "photo": "photo-1764779049863-be8a05fb064c"},
-    {"name": "Kiawah & the Sea Islands", "text": "Wide, quiet beaches and championship golf about 45 minutes from downtown Charleston, plus Sullivan's Island and Isle of Palms closer in.", "photo": "photo-1598461445380-5b3096cd8b3f"},
-    {"name": "Savannah's historic district", "text": "Twenty-two garden squares, Forsyth Park's fountain, Jones Street's townhouses and River Street's old cotton warehouses.", "photo": "photo-1780348545045-d8760fe95a33"},
-    {"name": "Beaufort & Palmetto Bluff", "text": "The Lowcountry between the cities: Beaufort's antebellum waterfront and the river-laced resort community of Palmetto Bluff near Bluffton.", "photo": "photo-1581507744157-934e0475b37a"}
+  [
+   "Main towns",
+   "Charleston, Savannah"
   ],
-  "when_intro": "Spring and fall are the best seasons. Summers are hot and humid, and winters are mild and quiet.",
-  "seasons": [
-    {"months": "Mar – May", "title": "Spring blooms", "text": "Azaleas, wisteria and warm days. Peak season, with the Charleston Wine + Food festival in March and Spoleto Festival USA in late spring."},
-    {"months": "Jun – Aug", "title": "Hot summer", "text": "Heat, humidity and afternoon storms. Better for beach resorts than long city walks."},
-    {"months": "Sep – Nov", "title": "Golden fall", "text": "Warm days, cooler evenings and oyster season starting. Hurricane season runs to November, so keep plans flexible early in the fall."},
-    {"months": "Dec – Feb", "title": "Mild & festive", "text": "Holiday decorations on historic homes, cool sunny days and the easiest restaurant reservations."}
+  [
+   "Airports",
+   "Charleston (CHS), Savannah (SAV)"
   ],
-  "itineraries": [
-    {"nights": "4 nights", "title": "Charleston essentials", "photo": "photo-1533852990198-bdd4082bf8c0",
-     "days": [["Day 1", "Arrive, evening walk to the Battery, dinner on King Street"], ["Day 2", "Historic district walking tour, Rainbow Row, harbor sunset sail"], ["Day 3", "Middleton Place and Magnolia Plantation on the Ashley River"], ["Day 4", "Fort Sumter by ferry, Shem Creek lunch in Mount Pleasant"]],
-     "points": [[32.7765, -79.9311, "Charleston"], [32.9006, -80.1378, "Middleton Place"], [32.7941, -79.8626, "Mount Pleasant"]]},
-    {"nights": "6 nights", "title": "Charleston & Savannah", "photo": "photo-1780348545392-3ccbad8ab0cf",
-     "days": [["Nights 1–3", "Charleston: the historic district, food and plantations"], ["Day 4", "Drive about 2 hours, stopping in Beaufort for lunch"], ["Nights 4–6", "Savannah: the squares, Forsyth Park, Bonaventure Cemetery and Wormsloe's oak avenue"]],
-     "points": [[32.7765, -79.9311, "Charleston"], [32.4316, -80.6698, "Beaufort"], [32.0809, -81.0912, "Savannah"]]},
-    {"nights": "9 nights", "title": "The Lowcountry in full", "photo": "photo-1592663283246-c843227611ce",
-     "days": [["Nights 1–3", "Charleston"], ["Nights 4–5", "Kiawah Island: beach, golf and bike rides"], ["Nights 6–7", "Palmetto Bluff: river cruises, kayaking and Lowcountry dinners"], ["Nights 8–9", "Savannah, then fly home from SAV"]],
-     "points": [[32.7765, -79.9311, "Charleston"], [32.6082, -80.0848, "Kiawah Island"], [32.1838, -80.8680, "Palmetto Bluff"], [32.0809, -81.0912, "Savannah"]]}
+  [
+   "Between the two",
+   "About 2 hours by car"
   ],
-  "hotels": [
-    {"name": "Hotel Bennett", "text": "A grand hotel on Marion Square in Charleston, with a rooftop pool, a pink-hued Champagne bar and a large spa."},
-    {"name": "The Sanctuary at Kiawah Island Golf Resort", "text": "An oceanfront hotel in the style of a seaside mansion, with a beachside spa and five golf courses on the island."},
-    {"name": "Montage Palmetto Bluff", "text": "A riverside resort set in 20,000 acres of Lowcountry forest and marsh between Charleston and Savannah, near Bluffton."}
+  [
+   "Best for",
+   "Couples, food, history"
   ],
-  "ports": ["Charleston", "Savannah"],
-  "cruise_name": "Charleston & Savannah",
-  "cruise_intro": "Charleston is both a homeport and a port of call on East Coast and Caribbean sailings, and small-ship coastal cruises call at Savannah too.",
-  "faq": [
-    ["When is the best time to visit Charleston and Savannah?", "March to May and October to November, when the weather is warm but not sticky. Spring is the most beautiful and the busiest, so book early."],
-    ["How far is Savannah from Charleston?", "About 110 miles, or roughly two hours by car. Beaufort and Palmetto Bluff make good stops along the way."],
-    ["Should I visit Charleston or Savannah?", "Both if you can. Charleston has more top restaurants and plantations to visit; Savannah is smaller, slower and especially atmospheric. Three nights in each is ideal."]
+  [
+   "Ideal stay",
+   "4–7 nights"
   ],
-  "photo_credits": ["samuelmalm", "leoheisenberg", "woomantsing", "goldencoastlife", "mitchmcm", "jonah_t", "kelseybirdcreative", "davidmartinjr", "tyleredic"]
+  [
+   "Pair with",
+   "Kiawah Island, Palmetto Bluff, Sea Island"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Charleston's historic district",
+   "text": "Rainbow Row, the Battery and the grand houses South of Broad, with walking and carriage tours through cobbled lanes and churchyards.",
+   "photo": "photo-1623608103491-2cd29188ab76"
+  },
+  {
+   "name": "King Street & the French Quarter",
+   "text": "Charleston's shopping street, art galleries, the historic City Market and many of the restaurants that made the city a food destination.",
+   "photo": "photo-1645749370049-9b6beda9f9bc"
+  },
+  {
+   "name": "Ashley River plantations",
+   "text": "Middleton Place, Magnolia Plantation and Drayton Hall, with gardens, historic houses and important history of the enslaved people who lived and worked there.",
+   "photo": "photo-1764779049863-be8a05fb064c"
+  },
+  {
+   "name": "Kiawah & the Sea Islands",
+   "text": "Wide, quiet beaches and championship golf about 45 minutes from downtown Charleston, plus Sullivan's Island and Isle of Palms closer in.",
+   "photo": "photo-1598461445380-5b3096cd8b3f"
+  },
+  {
+   "name": "Savannah's historic district",
+   "text": "Twenty-two garden squares, Forsyth Park's fountain, Jones Street's townhouses and River Street's old cotton warehouses.",
+   "photo": "photo-1780348545045-d8760fe95a33"
+  },
+  {
+   "name": "Beaufort & Palmetto Bluff",
+   "text": "The Lowcountry between the cities: Beaufort's antebellum waterfront and the river-laced resort community of Palmetto Bluff near Bluffton.",
+   "photo": "photo-1581507744157-934e0475b37a"
+  }
+ ],
+ "when_intro": "Spring and fall are the best seasons. Summers are hot and humid, and winters are mild and quiet.",
+ "seasons": [
+  {
+   "months": "Mar – May",
+   "title": "Spring blooms",
+   "text": "Azaleas, wisteria and warm days. Peak season, with the Charleston Wine + Food festival in March and Spoleto Festival USA in late spring."
+  },
+  {
+   "months": "Jun – Aug",
+   "title": "Hot summer",
+   "text": "Heat, humidity and afternoon storms. Better for beach resorts than long city walks."
+  },
+  {
+   "months": "Sep – Nov",
+   "title": "Golden fall",
+   "text": "Warm days, cooler evenings and oyster season starting. Hurricane season runs to November, so keep plans flexible early in the fall."
+  },
+  {
+   "months": "Dec – Feb",
+   "title": "Mild & festive",
+   "text": "Holiday decorations on historic homes, cool sunny days and the easiest restaurant reservations."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "4 nights",
+   "title": "Charleston essentials",
+   "photo": "photo-1533852990198-bdd4082bf8c0",
+   "days": [
+    [
+     "Day 1",
+     "Arrive, evening walk to the Battery, dinner on King Street"
+    ],
+    [
+     "Day 2",
+     "Historic district walking tour, Rainbow Row, harbor sunset sail"
+    ],
+    [
+     "Day 3",
+     "Middleton Place and Magnolia Plantation on the Ashley River"
+    ],
+    [
+     "Day 4",
+     "Fort Sumter by ferry, Shem Creek lunch in Mount Pleasant"
+    ]
+   ],
+   "points": [
+    [
+     32.7765,
+     -79.9311,
+     "Charleston"
+    ],
+    [
+     32.9006,
+     -80.1378,
+     "Middleton Place"
+    ],
+    [
+     32.7941,
+     -79.8626,
+     "Mount Pleasant"
+    ]
+   ]
+  },
+  {
+   "nights": "6 nights",
+   "title": "Charleston & Savannah",
+   "photo": "photo-1780348545392-3ccbad8ab0cf",
+   "days": [
+    [
+     "Nights 1–3",
+     "Charleston: the historic district, food and plantations"
+    ],
+    [
+     "Day 4",
+     "Drive about 2 hours, stopping in Beaufort for lunch"
+    ],
+    [
+     "Nights 4–6",
+     "Savannah: the squares, Forsyth Park, Bonaventure Cemetery and Wormsloe's oak avenue"
+    ]
+   ],
+   "points": [
+    [
+     32.7765,
+     -79.9311,
+     "Charleston"
+    ],
+    [
+     32.4316,
+     -80.6698,
+     "Beaufort"
+    ],
+    [
+     32.0809,
+     -81.0912,
+     "Savannah"
+    ]
+   ]
+  },
+  {
+   "nights": "9 nights",
+   "title": "The Lowcountry in full",
+   "photo": "photo-1592663283246-c843227611ce",
+   "days": [
+    [
+     "Nights 1–3",
+     "Charleston"
+    ],
+    [
+     "Nights 4–5",
+     "Kiawah Island: beach, golf and bike rides"
+    ],
+    [
+     "Nights 6–7",
+     "Palmetto Bluff: river cruises, kayaking and Lowcountry dinners"
+    ],
+    [
+     "Nights 8–9",
+     "Savannah, then fly home from SAV"
+    ]
+   ],
+   "points": [
+    [
+     32.7765,
+     -79.9311,
+     "Charleston"
+    ],
+    [
+     32.6082,
+     -80.0848,
+     "Kiawah Island"
+    ],
+    [
+     32.1838,
+     -80.868,
+     "Palmetto Bluff"
+    ],
+    [
+     32.0809,
+     -81.0912,
+     "Savannah"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Bennett",
+   "text": "A grand hotel on Marion Square in Charleston, with a rooftop pool, a pink-hued Champagne bar and a large spa."
+  },
+  {
+   "name": "The Sanctuary at Kiawah Island Golf Resort",
+   "text": "An oceanfront hotel in the style of a seaside mansion, with a beachside spa and five golf courses on the island."
+  },
+  {
+   "name": "Montage Palmetto Bluff",
+   "text": "A riverside resort set in 20,000 acres of Lowcountry forest and marsh between Charleston and Savannah, near Bluffton."
+  }
+ ],
+ "ports": [
+  "Charleston",
+  "Savannah"
+ ],
+ "cruise_name": "Charleston & Savannah",
+ "cruise_intro": "Charleston is both a homeport and a port of call on East Coast and Caribbean sailings, and small-ship coastal cruises call at Savannah too.",
+ "faq": [
+  [
+   "When is the best time to visit Charleston and Savannah?",
+   "March to May and October to November, when the weather is warm but not sticky. Spring is the most beautiful and the busiest, so book early."
+  ],
+  [
+   "How far is Savannah from Charleston?",
+   "About 110 miles, or roughly two hours by car. Beaufort and Palmetto Bluff make good stops along the way."
+  ],
+  [
+   "Should I visit Charleston or Savannah?",
+   "Both if you can. Charleston has more top restaurants and plantations to visit; Savannah is smaller, slower and especially atmospheric. Three nights in each is ideal."
+  ]
+ ],
+ "photo_credits": [
+  "samuelmalm",
+  "leoheisenberg",
+  "woomantsing",
+  "goldencoastlife",
+  "mitchmcm",
+  "jonah_t",
+  "kelseybirdcreative",
+  "davidmartinjr",
+  "tyleredic"
+ ],
+ "fora_story": {
+  "title": "Southern Charm Road Trip: Charleston to St. Augustine",
+  "url": "https://www.foratravel.com/guides/38MPN7/southern-charm-road-trip-charleston-to-st-augustine-ryan-ali"
+ }
 }

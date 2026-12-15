@@ -1,0 +1,262 @@
+{
+ "slug": "disneyland-resort",
+ "name": "Disneyland Resort",
+ "short": "Disneyland",
+ "eyebrow": "Anaheim, California",
+ "country": "United States",
+ "region": "The Americas",
+ "map": {
+  "countries": [
+   "United States of America"
+  ],
+  "lat": 33.8121,
+  "lng": -117.919
+ },
+ "title": "Disneyland Resort Guide: Parks, Hotels & Planning Tips | Traviso",
+ "meta_description": "Plan a Disneyland Resort trip in Anaheim: Disneyland Park, Disney California Adventure, the best on-site hotels, Lightning Lane tips and when to go.",
+ "og_description": "Walt's original park and Disney California Adventure, side by side and easy to walk.",
+ "ld_description": "Disneyland Resort in Anaheim, California, includes Disneyland Park, which opened in 1955, Disney California Adventure, Downtown Disney and three Disney hotels.",
+ "attractions": [
+  "Disneyland Park",
+  "Disney California Adventure",
+  "Sleeping Beauty Castle",
+  "Pixar Pier",
+  "Downtown Disney District"
+ ],
+ "hero": "photo-1759773910389-fca33f3aa034",
+ "lede": "Walt Disney's original 1955 park and Disney California Adventure, facing each other across one walkable plaza.",
+ "about": [
+  "Disneyland Resort in Anaheim is where it all began: Disneyland Park opened in 1955 and still has rides Walt Disney himself opened. Across the entrance plaza, Disney California Adventure celebrates California, Pixar and Marvel. Everything, including the three Disney hotels and Downtown Disney, is within walking distance, which makes it far easier to navigate than Walt Disney World.",
+  "It suits families, Disney fans and anyone wanting a two- or three-day park break, and it pairs well with Southern California beaches, Los Angeles or Universal Studios Hollywood."
+ ],
+ "tips": [
+  "Stay at Disney's Grand Californian; it has its own private entrance into Disney California Adventure.",
+  "Use a park hopper ticket; the two parks are a two-minute walk apart, so it's easy to switch in the afternoon.",
+  "Add two nights in Laguna Beach or Newport Beach for a relaxing finish after the parks."
+ ],
+ "glance": [
+  [
+   "Country",
+   "United States"
+  ],
+  [
+   "Location",
+   "Anaheim, California"
+  ],
+  [
+   "Airports",
+   "Orange County (SNA) or Los Angeles (LAX)"
+  ],
+  [
+   "From LAX",
+   "About 45–90 minutes by car"
+  ],
+  [
+   "Best for",
+   "Families, Disney fans"
+  ],
+  [
+   "Ideal stay",
+   "3–4 nights"
+  ],
+  [
+   "Pair with",
+   "Los Angeles, Laguna Beach, Universal Studios Hollywood"
+  ]
+ ],
+ "regions": [
+  {
+   "name": "Disneyland Park",
+   "text": "The original Magic Kingdom-style park, with Sleeping Beauty Castle, classic dark rides and Star Wars: Galaxy's Edge.",
+   "photo": "photo-1780039354039-db3ee87dec3d"
+  },
+  {
+   "name": "Main Street, U.S.A.",
+   "text": "The turn-of-the-century entrance street and the hub where the \"Partners\" statue of Walt and Mickey stands.",
+   "photo": "photo-1694612114830-f8fb3646f33e"
+  },
+  {
+   "name": "Disney California Adventure",
+   "text": "California-themed lands, Cars Land, Avengers Campus and the World of Color nighttime show.",
+   "photo": "photo-1610651687421-59c9de4a8002"
+  },
+  {
+   "name": "Pixar Pier",
+   "text": "A boardwalk of Pixar-themed rides on the lake, including the Incredicoaster and the big wheel.",
+   "photo": "photo-1545580492-8859ba8323f0"
+  },
+  {
+   "name": "Downtown Disney",
+   "text": "A walkable district of restaurants and shops between the parks and the hotels.",
+   "photo": "photo-1759773999019-ff4a66522a36"
+  },
+  {
+   "name": "Disney's Grand Californian",
+   "text": "A Craftsman-style lodge inside California Adventure, with its own park entrance.",
+   "photo": "photo-1618438594035-03a43b997d53"
+  }
+ ],
+ "when_intro": "Southern California is mild year-round. Crowds follow school holidays; weekdays outside summer are quietest.",
+ "seasons": [
+  {
+   "months": "Jan – Mar",
+   "title": "Quieter months",
+   "text": "Mild weather and lighter weekday crowds, with the Lunar New Year celebration."
+  },
+  {
+   "months": "Apr – May",
+   "title": "Spring",
+   "text": "Pleasant and busy around spring break; the Food & Wine Festival at California Adventure."
+  },
+  {
+   "months": "Jun – Aug",
+   "title": "Summer",
+   "text": "Warm, sunny and busiest, with long park hours."
+  },
+  {
+   "months": "Sep – Dec",
+   "title": "Fall & holidays",
+   "text": "Halloween Time from September, then holiday decorations through early January."
+  }
+ ],
+ "itineraries": [
+  {
+   "nights": "3 nights",
+   "title": "Disneyland weekend",
+   "photo": "photo-1682306359690-7f93057da38e",
+   "days": [
+    [
+     "Day 1",
+     "Disneyland Park and the fireworks"
+    ],
+    [
+     "Day 2",
+     "Disney California Adventure and World of Color"
+    ],
+    [
+     "Day 3",
+     "Park hopping to favorites"
+    ]
+   ],
+   "points": [
+    [
+     33.8121,
+     -117.919,
+     "Disneyland Park"
+    ],
+    [
+     33.8061,
+     -117.9209,
+     "California Adventure"
+    ],
+    [
+     33.809,
+     -117.923,
+     "Downtown Disney"
+    ]
+   ]
+  },
+  {
+   "nights": "5 nights",
+   "title": "Disneyland & the beach",
+   "photo": "photo-1759773999019-d0400a949c24",
+   "days": [
+    [
+     "Days 1–3",
+     "Both Disneyland parks"
+    ],
+    [
+     "Days 4–5",
+     "Laguna Beach: art galleries, tide pools and sunset dinners"
+    ]
+   ],
+   "points": [
+    [
+     33.8121,
+     -117.919,
+     "Disneyland"
+    ],
+    [
+     33.5427,
+     -117.7854,
+     "Laguna Beach"
+    ]
+   ]
+  },
+  {
+   "nights": "7 nights",
+   "title": "Southern California parks",
+   "photo": "photo-1645570004389-e4a700d7078d",
+   "days": [
+    [
+     "Days 1–3",
+     "Disneyland Resort"
+    ],
+    [
+     "Days 4–5",
+     "Universal Studios Hollywood"
+    ],
+    [
+     "Days 6–7",
+     "Santa Monica and Beverly Hills"
+    ]
+   ],
+   "points": [
+    [
+     33.8121,
+     -117.919,
+     "Disneyland"
+    ],
+    [
+     34.1381,
+     -118.3534,
+     "Universal Studios Hollywood"
+    ],
+    [
+     34.0195,
+     -118.4912,
+     "Santa Monica"
+    ]
+   ]
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Disney's Grand Californian Hotel & Spa",
+   "text": "A Craftsman-style lodge with a private entrance into Disney California Adventure."
+  },
+  {
+   "name": "Disneyland Hotel",
+   "text": "The original 1955 hotel, updated with themed suites and a monorail-themed pool."
+  },
+  {
+   "name": "Montage Laguna Beach",
+   "text": "A clifftop resort above the Pacific, an hour south and perfect for a few beach days after the parks."
+  }
+ ],
+ "ports": [],
+ "faq": [
+  [
+   "How many days do I need at Disneyland?",
+   "Two to three days covers both parks comfortably, with a park hopper to move between them."
+  ],
+  [
+   "Disneyland or Walt Disney World?",
+   "Disneyland is smaller and walkable, perfect for a few days. Walt Disney World is a full week with four parks and many more hotels."
+  ],
+  [
+   "Where should I stay?",
+   "The Grand Californian is the top pick for convenience, with a private park entrance. For a quieter finish, add Laguna Beach."
+  ]
+ ],
+ "photo_credits": [
+  "jakobowens1",
+  "enchantedinsid",
+  "stevedimatteo",
+  "clyde_he",
+  "brandialxndra",
+  "sworsie",
+  "tkom",
+  "kalebtapp"
+ ]
+}

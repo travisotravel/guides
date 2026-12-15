@@ -8,7 +8,7 @@ from build_guides import u, e, hotel, TEMPLATE, SITE  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 P = lambda *a: os.path.join(ROOT, *a)
-ORDER = ['honeymoons', 'family', 'groups-weddings', 'celebrations', 'ocean-cruises', 'river-expedition', 'solo',
+ORDER = ['honeymoons', 'family', 'theme-parks', 'groups-weddings', 'celebrations', 'ocean-cruises', 'river-expedition', 'solo',
          'lgbtq-travel', 'all-inclusive', 'villas']
 
 
@@ -82,7 +82,7 @@ def page(sp, tpl, G):
   <p class="eyebrow">Trip styles</p>
   <h1>{e(sp['h1'])}</h1>
   <p class="lede">{e(sp['lede'])}</p>
-  <div class="btns"><a class="btn solid" href="#plan">Start planning</a><a class="btn" href="#itineraries">Sample itineraries</a></div>
+  <div class="btns"><a class="btn solid" href="#plan">Start planning</a><a class="btn" href="#itineraries">Itineraries</a></div>
  </div>
 </section>
 
@@ -119,7 +119,7 @@ def page(sp, tpl, G):
 
 <section id="itineraries" class="cream">
  <div class="wrap">
-  <div class="sec-h"><div><p class="eyebrow" style="color:var(--gold-d)">Sample itineraries</p><h2>{e(sp['itin_heading'])}</h2><p>Starting points, not packages. Ryan tailors each one to your dates, pace and hotels, and adds the perks.</p></div></div>
+  <div class="sec-h"><div><p class="eyebrow" style="color:var(--gold-d)">Itineraries</p><h2>{e(sp['itin_heading'])}</h2><p>Starting points, not packages. Ryan tailors each one to your dates, pace and hotels, and adds the perks.</p></div></div>
   <div class="grid3">
 {chr(10).join(itins)}
   </div>
@@ -151,11 +151,11 @@ def hub(specs, tpl):
     url = f'{SITE}/trip-styles/'
     ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Trip styles", "url": url}
     head, nav, foot = shell(tpl, 'Trip Styles: Honeymoons, Family, Groups, Cruises & More | Traviso Travel',
-                            'Honeymoons, family trips, group celebrations, cruises, solo travel and more: how Traviso Travel plans each style of trip, with sample itineraries and hotels.',
+                            'Honeymoons, family trips, group celebrations, cruises, solo travel and more: how Traviso Travel plans each style of trip, with itineraries and hotels.',
                             url, u(specs[0]['hero'], 1200), ld)
     foot = re.sub(r'Destination photos via Unsplash:[^<]*', 'Photos via Unsplash.', foot, count=1)
     cards = ''.join(f'<a class="dest" href="{s["slug"]}/" style="background-image:url(\'{u(s["hero"], 900)}\')"><div class="t"><h3>{e(s["name"])}</h3><p>{e(s["card"])}</p></div></a>' for s in specs)
-    body = f'''<section class="hero" style="padding:0;min-height:480px;background-image:url('{u(specs[0]['hero'], 2000)}')"><div class="in"><div class="crumbs"><a href="../home/">Home</a> › Trip styles</div><p class="eyebrow">Trip styles</p><h1>How do you want to travel?</h1><p class="lede">Every trip style, planned the Traviso way: what's included, how Ryan plans it, sample itineraries and the hotels to book.</p><div class="btns"><a class="btn solid" href="#plan">Plan my trip</a></div></div></section>
+    body = f'''<section class="hero" style="padding:0;min-height:480px;background-image:url('{u(specs[0]['hero'], 2000)}')"><div class="in"><div class="crumbs"><a href="../home/">Home</a> › Trip styles</div><p class="eyebrow">Trip styles</p><h1>How do you want to travel?</h1><p class="lede">Every trip style, planned the Traviso way: what's included, how Ryan plans it, itineraries and the hotels to book.</p><div class="btns"><a class="btn solid" href="#plan">Plan my trip</a></div></div></section>
 <section><div class="wrap"><div class="grid3">{cards}</div></div></section>
 <section id="plan" class="dark"><div class="wrap" style="text-align:center"><h2 style="text-transform:uppercase">Not sure which style fits?</h2><p style="color:#d9d4ca;max-width:640px;margin:12px auto 24px">Tell Ryan what you have in mind and he'll suggest the right kind of trip, places and hotels.</p><a class="btn gold" href="https://calendar.app.google/tvFMJVp1KqiW3yre7">Book a planning call</a></div></section>
 '''

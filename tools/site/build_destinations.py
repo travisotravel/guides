@@ -77,7 +77,7 @@ def main():
     just = ''
     if fresh:
         just = ('<section id="new" class="cream"><div class="wrap"><div class="sec-h"><div><p class="eyebrow" style="color:var(--gold-d)">Just added</p>'
-                '<h2>New destination guides</h2><p>The latest guides from Ryan, with sample itineraries, hotels and perks.</p></div></div>'
+                '<h2>New destination guides</h2><p>The latest guides from Ryan, with itineraries, hotels and perks.</p></div></div>'
                 '<div class="grid3">' + ''.join(card(g, today) for g in fresh) + '</div></div></section>')
     regions = []
     for i, (k, v) in enumerate(SECTIONS):
