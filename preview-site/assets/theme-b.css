@@ -152,3 +152,7 @@ header.top .drop a.btn.solid,header.top .drop a.btn.solid *{color:#fff!important
 .mega a.btn{display:flex;align-items:center;justify-content:center;text-align:center;padding:0 22px}
 .mega .side a.card.th{display:flex;gap:12px;align-items:center}
 .mega .side a.card.th img{width:56px;height:56px;border-radius:8px;object-fit:cover;flex:none}
+/* keep the top menu on one line with the Safari item (901–1200px) */
+header.top .nav>li>a{white-space:nowrap}
+@media (max-width:1200px){header.top .nav{margin-left:16px!important}header.top .nav>li>a{padding:0 8px;letter-spacing:.08em!important;font-size:12.5px!important}}
+@media (max-width:1060px){header.top .nav>li>a{padding:0 6px;letter-spacing:.04em!important;font-size:12px!important}header.top .tools .btn{padding:0 16px}header.top .logo img{height:38px}}

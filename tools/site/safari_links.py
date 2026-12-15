@@ -58,9 +58,23 @@ def add_links(s):
         if side:
             new = re.sub(r'<a class="card"((?: data-sf="side")?) href="([^"]+)">(.*?)</a>', lambda x: th(type('m', (), {'group': lambda self, i: [x.group(0), x.group(2), x.group(3), x.group(1)][i]})()), side.group(0), flags=re.S)
             s = s[:side.start()] + new + s[side.end():]
+    # top nav: a Safari dropdown after Cruises
+    if 'data-sf="nav"' not in s:
+        g = lambda slug: f'{pre}{slug}/'
+        nav = (f'<li data-sf="nav"><a href="{sf}">Safari</a>\n    <div class="drop"><div class="wrap mini">\n'
+               f'     <a href="{sf}"><b>Safari Finder</b><small>Pick your animals, find your Wild Match</small></a>\n'
+               f'     <a href="{sf}#signature"><b>Signature safaris</b><small>10 routes, day by day</small></a>\n'
+               f'     <a href="{sf}#pricing"><b>What a safari costs</b><small>The Lion, The Rhino, The Gorilla</small></a>\n'
+               f'     <a href="{g("kenya-tanzania")}"><b>Kenya &amp; Tanzania</b><small>The Great Migration</small></a>\n'
+               f'     <a href="{g("rwanda")}"><b>Rwanda</b><small>Gorilla trekking</small></a>\n'
+               f'     <a href="{g("botswana-victoria-falls")}"><b>Botswana &amp; Victoria Falls</b><small>The Okavango Delta</small></a>\n'
+               f'     <a href="{g("cape-town-winelands")}"><b>South Africa</b><small>Big Five &amp; Cape Town</small></a>\n'
+               f'     <a href="{g("namibia")}"><b>Namibia</b><small>Dunes &amp; desert wildlife</small></a>\n'
+               f'    </div></div></li>\n   ')
+        s = re.sub(r'(<ul class="nav"[^>]*>.*?<a href="[^"]*cruises/">Cruises</a>.*?</li>\s*)(<li>)', lambda x: x.group(1) + nav + x.group(2), s, count=1, flags=re.S)
     # mobile menu
     if 'data-sf="mm"' not in s:
-        s = re.sub(r'(<details class="mm">.*?<a href="[^"]*trip-styles/">Trip Styles</a>)', lambda x: x.group(1) + f'<a data-sf="mm" href="{sf}">Safari Finder</a>', s, count=1, flags=re.S)
+        s = re.sub(r'(<details class="mm">.*?<a href="[^"]*trip-styles/">Trip Styles</a>)', lambda x: x.group(1) + f'<a data-sf="mm" href="{sf}">Safari</a>', s, count=1, flags=re.S)
     # footer, Destinations column
     if 'data-sf="ft"' not in s:
         s = re.sub(r'(<footer>.*?<h4>Destinations</h4>.*?)(</div>)', lambda x: x.group(1) + f'<a data-sf="ft" href="{sf}">Safari Finder</a>' + x.group(2), s, count=1, flags=re.S)
@@ -80,6 +94,8 @@ def home_bits(s):
         band = band.replace('<a class="btn" href="../safari-finder/">Find my Wild Match</a>', '<a class="btn" href="../safari-finder/">Find my Wild Match</a> <a class="sfb-2" href="../safari-finder/#signature">Browse 10 signature safaris →</a>')
         band = band.replace('.sfb .btn{', '.sfb-2{color:#E9CF94;margin-left:16px;font:400 14px var(--fj);letter-spacing:.1em;text-transform:uppercase}.sfb .btn{')
         s = s[:i] + '\n' + band + s[i:]
+    if '<!--SF-NAVFIT-->' not in s:
+        s = s.replace('</head>', '<!--SF-NAVFIT--><style>.nav>li>a{white-space:nowrap}@media (max-width:1200px){.nav>li>a{padding:0 8px!important;letter-spacing:.08em!important;font-size:12.5px!important}}@media (max-width:1060px){.nav>li>a{padding:0 6px!important;letter-spacing:.04em!important;font-size:12px!important}}</style>\n</head>', 1)
     if '<!--SF-BALLOON-->' not in s:
         s = s.replace('</body>', BALLOON + '</body>', 1)
     return s
