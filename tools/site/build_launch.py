@@ -128,7 +128,7 @@ def main():
     open(os.path.join(ROOT, 'sitemap.xml'), 'w').write('\n'.join(sm) + '\n')
     open(os.path.join(ROOT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
     print(len(pages), 'pages published;', len(set(urls)), 'URLs in sitemap')
-    import sys as _s; _s.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import add_ga; add_ga.run()
+    import sys as _s; _s.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import add_ga; add_ga.run(); import add_social; add_social.run()
 
 
 if __name__ == '__main__':
