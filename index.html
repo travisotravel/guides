@@ -104,8 +104,6 @@ header.top{position:sticky;top:0;z-index:50;background:rgba(253,251,246,.96);bac
 .mini{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;font-size:14px}
 .mini a{text-decoration:none;display:block;padding:4px 0}.mini b{font-weight:600}.mini small{display:block;color:var(--muted)}
 .tools{display:flex;align-items:center;gap:8px}
-.ml{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 10px;font:400 13px var(--fj,'Fjalla One'),'Arial Narrow',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#fff;text-decoration:none;white-space:nowrap}.ml:hover{text-decoration:underline;text-underline-offset:4px}
-@media(max-width:900px){.ml{display:none}}
 .ic{width:44px;height:44px;border-radius:22px;border:1px solid var(--line);background:var(--card);display:flex;align-items:center;justify-content:center;cursor:pointer;position:relative}
 .ic .n{position:absolute;top:-4px;right:-4px;background:var(--gold);font-size:11px;font-weight:600;border-radius:9px;min-width:18px;height:18px;display:none;align-items:center;justify-content:center;padding:0 4px}
 .burger{display:none}
@@ -152,7 +150,6 @@ header.top{position:sticky;top:0;z-index:50;background:rgba(253,251,246,.96);bac
    <button class="ic" id="sOpen" aria-label="Search destinations, ships and offers"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
    <button class="ic" id="slOpen" aria-label="My shortlist"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg><span class="n" id="slN">0</span></button>
    <button class="ic burger" id="mOpen" aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-   <a class="ml" href="https://portal.travisotravel.com/"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>My trip</a>
    <a class="btn" href="#plan">Plan my trip</a>
   </div>
  </div>
@@ -643,7 +640,7 @@ footer{border-top:1px solid var(--line);padding:64px 0 28px;font-size:14px}
   <div><h4>Destinations</h4><a href="/destinations/madeira/">Madeira</a><a href="/destinations/azores/">The Azores</a><a href="/destinations/portugal/">Portugal</a><a href="/destinations/amalfi-coast/">Amalfi Coast</a><a href="/destinations/japan/">Japan</a><a href="/destinations/caribbean/">The Caribbean</a></div>
   <div><h4>Cruises</h4><a href="/cruises/#dates">Search by date</a><a href="/cruises/">Ship guides</a><a href="/viking/">River cruises</a><a href="/hx/">Expedition cruises</a></div>
   <div><h4>Hotels &amp; perks</h4><a href="/insider-offers/">Insider Offers</a><a href="https://go.travisotravel.com/book">Book direct &amp; save</a><a href="https://www.withfaye.com/quote/offer?utm_campaign=RyanAliForaTravel&amp;utm_source=ForaTravel&amp;utm_medium=bd-traveladvisors&amp;utm_term=glinda" target="_blank" rel="noopener">Travel insurance quote</a></div>
-  <div><h4>Traviso</h4><a href="#about">About Ryan</a><a href="#how">How it works</a><a href="#faq">FAQ</a><a href="#plan">Contact</a><a href="https://portal.travisotravel.com/">Client trip login</a><a href="https://www.instagram.com/travisotravel/">Instagram</a></div>
+  <div><h4>Traviso</h4><a href="#about">About Ryan</a><a href="#how">How it works</a><a href="/blog/">Travel journal</a><a href="#faq">FAQ</a><a href="#plan">Contact</a><a href="https://www.instagram.com/travisotravel/">Instagram</a></div>
  </div>
  <div class="legal"><span>© 2026 Traviso Travel LLC · Fora Travel affiliate · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></span><span><a href="#">Privacy</a> · <a href="#">Terms</a> · Photos: Unsplash and cruise line media</span></div>
 </div></footer>
@@ -660,7 +657,7 @@ footer{border-top:1px solid var(--line);padding:64px 0 28px;font-size:14px}
 .x{float:right;border:0;background:none;font-size:28px;cursor:pointer;width:44px;height:44px}
 </style>
 <div class="ov" id="sOv" role="dialog" aria-modal="true" aria-label="Search"><div class="ovp"><button class="x" data-close aria-label="Close search">×</button><label for="sIn" style="font-weight:600">Search destinations, cruise lines, ships and offers</label><input id="sIn" placeholder="Try Madeira, Explora, honeymoon, Japan…" style="margin-top:8px"><div class="res" id="sRes"></div></div></div>
-<div class="ov" id="mOv" role="dialog" aria-modal="true" aria-label="Menu"><div class="ovp"><button class="x" data-close aria-label="Close menu">×</button><nav class="mnav" style="clear:both"><a href="#destinations">Destinations</a><a href="/cruises/">Cruises</a><a href="#offers">Hotels &amp; Perks</a><a href="/trip-styles/">Trip Styles</a><a href="#when">Where to go when</a><a href="#about">About Ryan</a><a href="#plan">Plan my trip</a><a href="https://portal.travisotravel.com/">My trip (client login)</a></nav></div></div>
+<div class="ov" id="mOv" role="dialog" aria-modal="true" aria-label="Menu"><div class="ovp"><button class="x" data-close aria-label="Close menu">×</button><nav class="mnav" style="clear:both"><a href="#destinations">Destinations</a><a href="/cruises/">Cruises</a><a href="#offers">Hotels &amp; Perks</a><a href="/trip-styles/">Trip Styles</a><a href="#when">Where to go when</a><a href="#about">About Ryan</a><a href="#plan">Plan my trip</a></nav></div></div>
 
 <style>
 .mega h4,.fcols h4{font:500 13px 'Oswald','Arial Narrow',sans-serif;text-transform:uppercase;letter-spacing:.14em}
