@@ -143,6 +143,14 @@ def page(sp, tpl, G):
 <section id="plan" class="dark">
  <div class="wrap contact">
   <div><p class="eyebrow">Plan with Ryan</p><h2 style="font-size:40px;text-transform:uppercase">{e(sp['cta'])}</h2><p style="color:#d9d4ca;font-size:17px">Tell us your dates, who's traveling and what you have in mind. Ryan will shape the trip, add hotel perks and handle flights, transfers and the details.</p><div class="btns" style="margin-top:18px"><a class="btn gold" href="https://calendar.app.google/tvFMJVp1KqiW3yre7">Book a planning call</a></div>'''
+    if sp.get('where_first'):
+        m = re.search(r'\n<section id="where">.*?</section>\n', body, re.S)
+        if m:
+            w = m.group(0)
+            body = body.replace(w, '\n', 1)
+            k = body.find('</section>') + len('</section>')
+            body = body[:k] + w + body[k:]
+            body = body.replace('<a class="btn" href="#itineraries">Itineraries</a>', '<a class="btn" href="#where">' + e(sp.get('where_button', 'Where to go')) + '</a>', 1)
     plan_tail = tpl[tpl.find('<a class="faye"', tpl.find('<section id="plan"')):tpl.find('<footer')]
     return deeper(head + nav) + body.replace('href="../home/"', 'href="../../home/"').replace('href="../trip-styles/"', 'href="../"').replace('href="../destinations/"', 'href="../../destinations/"') + deeper(plan_tail + foot)
 

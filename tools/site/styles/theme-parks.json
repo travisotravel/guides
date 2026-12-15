@@ -46,7 +46,7 @@
    "text": "One person to call if a flight changes, a reservation needs moving or the weather shifts the plan."
   }
  ],
- "where_heading": "Where to go",
+ "where_heading": "Choose your park",
  "where_intro": "Disney, Universal and the international parks worth the trip.",
  "destinations": [
   "walt-disney-world",
@@ -216,5 +216,7 @@
   "sushioutlaw",
   "auroras13",
   "nandacoco"
- ]
+ ],
+ "where_first": true,
+ "where_button": "See the parks"
 }
