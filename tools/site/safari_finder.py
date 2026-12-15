@@ -18,7 +18,7 @@ DRAFT = False
 IMG = '../assets/img/safari/'
 NAME = 'Wild Match Safari Finder'
 CREDITS = ('Wildlife photos via Unsplash: Jorge Tung, Dmitrii Zhodzishskii, David Clode, Catherine Merlin, Fabrizio Frigeni, Zeke Tucker, '
-           'Sweder Breet, Joe McDaniel, Casey Allen, Morgan Nott, Datingjungle, Colours of Mauritius.')
+           'Sweder Breet, Joe McDaniel, Casey Allen, Morgan Nott, Datingjungle, Colours of Mauritius, Simone Dinoia, Andrew Liu.')
 FINE = ('Sample itineraries and price ranges are estimates for planning only: per person, two sharing, not including international flights. '
         'Final pricing, availability and inclusions are confirmed in your written quote. Entry, health and permit rules change; '
         'Ryan confirms current requirements when you book.')
@@ -63,7 +63,7 @@ ANIMALS = [
 ]
 AREAS = [('kt', 'Kenya & Tanzania', 'The Migration, the Serengeti, the Crater'), ('rw', 'Rwanda & Uganda', 'Gorillas and chimps'),
          ('za', 'South Africa', 'Big Five reserves + Cape Town'), ('bw', 'Botswana & Zimbabwe', 'The Delta, Chobe, the Falls'),
-         ('na', 'Namibia', 'Dunes, desert wildlife, Etosha')]
+         ('na', 'Namibia', 'Dunes, desert wildlife, Etosha'), ('zm', 'Zambia', 'Walking safaris, leopards, wild dogs')]
 ADDONS = [('zanzibar', 'Zanzibar', '+3–5 nights'), ('seychelles', 'Seychelles', '+4–6 nights'), ('mauritius', 'Mauritius', '+4–6 nights'),
           ('capetown', 'Cape Town', '+3 nights'), ('falls', 'Victoria Falls', '+2 nights')]
 TIERS = [('lion', 'The Lion', 'Classic', 'Great camps in prime areas, shared vehicles, expert guides.'),
@@ -210,6 +210,111 @@ TRIPS = [
       last=('Day 11', 'Home, or Cape Town to finish', 'Fly home via Johannesburg, or add a few days in Cape Town.'),
       addons=['capetown'], guide=('namibia', 'Namibia guide'),
       not_incl=['International flights', 'Travel insurance', 'Gratuities for guides and staff', 'Optional extras like scenic flights or hot-air ballooning']),
+ dict(id='ken', slug='kenya-classic', hero='amb', title='Classic Kenya: Amboseli, Laikipia & the Mara', short='Classic Kenya', country='Kenya', nights=10,
+      best='Best Jan–Feb, Jun–Oct', months='ppgoogppppgg', regf=1.0, areas=['kt'], animals={'ele': 3, 'big5': 3, 'cats': 3, 'mig': 2},
+      route='Nairobi → Amboseli → Laikipia → Masai Mara', alt='Elephants on the plains',
+      lede='Elephants under Kilimanjaro, rhino and wild dogs on the Laikipia conservancies, then big cats in the Masai Mara.',
+      why=('Why January–February and June–October', 'Both dry seasons bring easy game viewing, clear views of Kilimanjaro from Amboseli and, from July, the herds in the Mara.'),
+      see=['Elephant', 'Black & white rhino', 'Lion', 'Leopard', 'Wild dogs', 'Reticulated giraffe'],
+      book='Conservancy camps are small, so the best ones go early for July to October.',
+      glance=[('10', 'nights'), ('1', 'country'), ('4', 'stops'), ('3', 'small-plane flights'), ('Easy', 'pace'), ('First safari, photographers', 'best for')],
+      stops=[S('1 night', 'Day 1', 'Arrive Nairobi', 'Met at the airport, then a quiet night to reset before the bush.', None, 'Private meet-and-greet at Nairobi airport.',
+               ['Rest after the long-haul flight', 'Optional: elephant orphanage or Giraffe Centre visit'], ['Airport transfer'], None, -1.2921, 36.8219),
+             S('3 nights', 'Days 2–4', 'Amboseli', 'Big-tusked elephants with Kilimanjaro on the horizon.', 'amb',
+               "Short bush flight from Nairobi's Wilson Airport.", ['Elephant herds in the swamps', 'Kilimanjaro views at sunrise', 'Maasai community visit'],
+               ['Game drives', 'Sundowners'], None, -2.6527, 37.2606),
+             S('3 nights', 'Days 5–7', 'Laikipia', 'Private conservancies with rhino, wild dogs and northern species.', 'rhino2',
+               'Bush flight north to the Laikipia plateau.', ['Rhino tracking on a conservancy', 'Night drives and walking safaris', 'Camel or horseback outings, where offered'],
+               ['Game drives', 'Night drives', 'Bush walks'], None, 0.3, 36.8),
+             S('3 nights', 'Days 8–10', 'Masai Mara', 'Big-cat country, with the river crossings in season.', 'cats',
+               'Bush flight across to the Mara.', ['Lion, leopard and cheetah sightings', 'Migration crossings from July to October', 'Optional hot-air balloon at sunrise'],
+               ['Game drives', 'Bush breakfast'], ['Fairmont Mara Safari Club'], -1.4061, 35.0109)],
+      last=('Day 11', 'Home, or Zanzibar to finish', 'Fly home from Nairobi, or add a beach finish on Zanzibar.'),
+      addons=['zanzibar', 'seychelles'], guide=('kenya-tanzania', 'Kenya & Tanzania safari guide'),
+      not_incl=['International flights', 'Visas or e-travel authorizations', 'Travel insurance', 'Gratuities for guides and staff', 'Optional extras like the balloon safari']),
+ dict(id='calv', slug='serengeti-calving-season', hero='cats', title='Tanzania: The Calving Season', short='Serengeti Calving Season', country='Tanzania', nights=9,
+      best='Best Jan–Mar', months='ppgooooooogg', regf=1.0, areas=['kt'], animals={'mig': 3, 'cats': 3, 'big5': 2, 'ele': 2},
+      route='Arusha → Tarangire → Ngorongoro → Southern Serengeti', alt='Leopard resting on an acacia branch',
+      lede='Hundreds of thousands of newborn wildebeest on the southern plains, and the predators that follow them.',
+      why=('Why January to March', 'The herds gather on the short-grass plains of the southern Serengeti to give birth, drawing lions, cheetahs and hyenas. Green, dramatic and quieter than July.'),
+      see=['Calving herds', 'Cheetah', 'Lion', 'Elephant', 'Hyena', 'Black rhino (crater)'],
+      book='A smart way to see the Migration with fewer vehicles. Book southern Serengeti camps early.',
+      glance=[('9', 'nights'), ('1', 'country'), ('4', 'stops'), ('2', 'small-plane flights'), ('Easy', 'pace'), ('Photographers, repeat travelers', 'best for')],
+      stops=[S('1 night', 'Day 1', 'Arrive Arusha', 'Met at Kilimanjaro airport for a relaxed first night on a coffee farm.', None, 'Met on arrival at Kilimanjaro International.',
+               ['Rest after the long-haul flight'], ['Airport transfer'], None, -3.3869, 36.683),
+             S('2 nights', 'Days 2–3', 'Tarangire', 'Baobabs and big elephant herds.', 'ele',
+               'Road transfer or a short flight.', ['Elephant herds among the baobabs', 'Walking safaris, where offered'], ['Game drives'], None, -3.8333, 36.0),
+             S('2 nights', 'Days 4–5', 'Ngorongoro Highlands', 'A full day inside the crater, your best chance at black rhino.', 'big5',
+               'Scenic drive up into the highlands.', ['A full day inside the crater', 'Black rhino, lions and flamingos'], ['Crater day trip'], ['Elewana The Manor at Ngorongoro'], -3.2, 35.5),
+             S('4 nights', 'Days 6–9', 'Southern Serengeti', 'Mobile camps follow the herds across the calving grounds.', 'mig',
+               'Short drive or flight onto the southern plains.', ['Newborn wildebeest by the thousand', 'Cheetah and lion hunts', 'Picnic lunches out on the plains'],
+               ['Game drives', 'Sundowners'], None, -3.0, 35.0)],
+      last=('Day 10', 'Home, or Zanzibar to finish', 'Fly home from Kilimanjaro, or add a beach finish on Zanzibar.'),
+      addons=['zanzibar'], guide=('kenya-tanzania', 'Kenya & Tanzania safari guide'),
+      not_incl=['International flights', 'Visas or e-travel authorizations', 'Travel insurance', 'Gratuities for guides and staff']),
+ dict(id='uga', slug='uganda-gorillas-chimps', hero='chimp2', title='Uganda: Gorillas, Chimps & Tree-Climbing Lions', short='Uganda Primates', country='Uganda', nights=10,
+      best='Best Jun–Sep, Dec–Feb', months='ggoooppppgog', regf=0.85, areas=['rw'], animals={'gor': 3, 'chimp': 3, 'big5': 1, 'cats': 2, 'ele': 1},
+      route='Entebbe → Kibale Forest → Queen Elizabeth → Bwindi', alt='Chimpanzee in the forest',
+      lede='Chimp tracking in Kibale, the tree-climbing lions of Ishasha, then a gorilla trek in Bwindi Impenetrable Forest.',
+      why=('Why the drier months', 'Forest trails are easier and the trekking more comfortable from June to September and December to February.'),
+      see=['Mountain gorillas', 'Chimpanzees', 'Tree-climbing lions', 'Elephant', 'Hippo', 'Shoebill (on request)'],
+      book='Gorilla and chimp permits are limited each day, so they are secured as soon as dates are set.', permit=True, permit_note='gorilla permits are extra (US$800 per person per trek in Uganda in 2026)',
+      glance=[('10', 'nights'), ('1', 'country'), ('4', 'stops'), ('3', 'small-plane flights'), ('Moderate', 'pace (forest hikes)'), ('Primate lovers, adventurers', 'best for')],
+      stops=[S('1 night', 'Day 1', 'Arrive Entebbe', 'Met at the airport for a quiet night on Lake Victoria.', None, 'Met on arrival at Entebbe International.',
+               ['Rest after the long-haul flight'], ['Airport transfer'], None, 0.0424, 32.4435),
+             S('2 nights', 'Days 2–3', 'Kibale Forest', 'Chimp tracking in one of Africa’s richest primate forests.', 'chimp2',
+               'Short scheduled flight west.', ['Chimpanzee tracking with expert guides', 'Bigodi wetland walk'], ['Guided trek'], None, 0.4400, 30.3600),
+             S('3 nights', 'Days 4–6', 'Queen Elizabeth National Park', 'Boat safaris on the Kazinga Channel and the lions of Ishasha.', 'cats',
+               'Scenic drive south through crater-lake country.', ['Kazinga Channel boat safari', 'Tree-climbing lions in Ishasha', 'Elephant and hippo along the shore'],
+               ['Game drives', 'Boat safari'], None, -0.1, 29.9),
+             S('4 nights', 'Days 7–10', 'Bwindi Impenetrable Forest', 'Your gorilla trek, with time for a community walk.', 'gor',
+               'Drive or short flight to Bwindi.', ['Your gorilla trek: an hour with a habituated family', 'Optional second trek', 'Batwa community visit'],
+               ['Guided trek', 'Porter'], None, -1.0, 29.7)],
+      last=('Day 11', 'Home, or Zanzibar to finish', 'Fly home from Entebbe, or add a beach finish on Zanzibar.'),
+      addons=['zanzibar', 'seychelles'], guide=('rwanda', 'Rwanda guide'),
+      gtk_extra=('Permits & age', 'Gorilla trekkers must be 15 or older, and chimp trekkers usually 12 or older. A moderate level of fitness helps.'),
+      not_incl=['International flights', 'Gorilla and chimp permits (quoted separately)', 'Visas or e-travel authorizations', 'Travel insurance', 'Gratuities for guides, trackers and staff']),
+ dict(id='zam', slug='zambia-walking-safari', hero='dogs2', title='Zambia: Walking Safaris & the Zambezi', short='Zambia Walking Safari', country='Zambia', nights=10,
+      best='Best Jun–Oct', months='oooogppppppo', regf=0.9, areas=['zm'], animals={'dogs': 3, 'cats': 3, 'ele': 2, 'big5': 2},
+      route='Lusaka → South Luangwa → Lower Zambezi → Victoria Falls', alt='African wild dogs',
+      lede='The home of the walking safari: leopards and wild dogs in South Luangwa, canoeing on the Lower Zambezi, then Victoria Falls.',
+      why=('Why June to October', 'As the bush dries out, wildlife gathers along the rivers and walking is at its best. Victoria Falls is still full from June to August.'),
+      see=['Leopard', 'Wild dogs', 'Lion', 'Elephant', 'Hippo', 'Thornicroft’s giraffe'],
+      book='Bush camps are tiny and seasonal, so the best dates go early.',
+      glance=[('10', 'nights'), ('1–2', 'countries'), ('4', 'stops'), ('3', 'small-plane flights'), ('Active', 'pace (walking)'), ('Repeat safari-goers', 'best for')],
+      stops=[S('1 night', 'Day 1', 'Arrive Lusaka', 'Met at the airport for a relaxed first night.', None, 'Met on arrival at Lusaka International.',
+               ['Rest after the long-haul flight'], ['Airport transfer'], None, -15.3875, 28.3228),
+             S('4 nights', 'Days 2–5', 'South Luangwa', 'Walking safaris and night drives in leopard country.', 'dogs2',
+               'Scheduled flight to Mfuwe.', ['Walking safaris with armed guides', 'Night drives for leopard', 'Wild dog and lion sightings'],
+               ['Game drives', 'Night drives', 'Bush walks'], None, -13.1, 31.6),
+             S('3 nights', 'Days 6–8', 'Lower Zambezi', 'Canoeing past elephants and hippos on the river.', 'ele',
+               'Light-aircraft flight south.', ['Canoe safaris on the Zambezi', 'Boat safaris and tiger fishing', 'Game drives along the floodplain'],
+               ['Canoe safaris', 'Game drives'], None, -15.6, 29.6),
+             S('2 nights', 'Days 9–10', 'Victoria Falls', 'A guided tour of the Falls and a sunset cruise on the Zambezi.', None,
+               'Flight to Livingstone.', ['Guided tour of the Falls', 'Sunset cruise on the Zambezi', 'Optional helicopter flight over the Falls'],
+               ['Falls tour', 'Sunset cruise'], None, -17.9243, 25.8572)],
+      last=('Day 11', 'Home, or Cape Town to finish', 'Fly home via Johannesburg, or add a few days in Cape Town.'),
+      addons=['capetown', 'mauritius'], guide=('botswana-victoria-falls', 'Botswana & Victoria Falls guide'),
+      not_incl=['International flights', 'Visas where required', 'Travel insurance', 'Gratuities for guides and staff', 'Optional extras like Falls helicopter flights']),
+ dict(id='fam', slug='south-africa-family-safari', hero='rhino2', title='South Africa: Malaria-Free Family Safari', short='Family Safari & Cape Town', country='South Africa', nights=9,
+      best='Good all year', months='gggggpppppgg', regf=0.8, areas=['za'], animals={'big5': 3, 'ele': 2, 'cats': 2, 'sea': 3}, family=True,
+      route='Cape Town → Eastern Cape (malaria-free) → Winelands', alt='Rhino mother and calf',
+      lede='Big Five game drives in a malaria-free reserve, built for families, plus penguins, Table Mountain and the Winelands.',
+      why=('Why it works all year', 'Malaria-free reserves in the Eastern Cape and North West mean no anti-malaria tablets for little ones. Cape Town shines in summer (Nov–Mar).'),
+      see=['Lion', 'Elephant', 'Rhino', 'Buffalo', 'Leopard', 'Penguins & seasonal whales'],
+      book='Family suites and private vehicles are limited, especially over school holidays.',
+      glance=[('9', 'nights'), ('1', 'country'), ('3', 'stops'), ('1', 'domestic flight'), ('Easy', 'pace'), ('Families with young kids', 'best for')],
+      stops=[S('3 nights', 'Days 1–3', 'Cape Town', 'Table Mountain, the Cape Peninsula and the penguins at Boulders Beach.', 'sea',
+               'Private transfer from Cape Town International.', ['Table Mountain and the Cape Peninsula', 'Penguins at Boulders Beach', 'Waterfront aquarium'],
+               ['Airport transfer', 'Peninsula tour'], ['Mount Nelson, A Belmond Hotel'], -33.9249, 18.4241),
+             S('4 nights', 'Days 4–7', 'Eastern Cape reserve (malaria-free)', 'Big Five drives with kids’ programs and family suites.', 'rhino2',
+               'Short flight to Port Elizabeth (Gqeberha), then a transfer.', ['Big Five game drives', 'Junior ranger programs', 'Private vehicle for your family'],
+               ['Game drives', 'Kids’ activities'], None, -33.4, 26.4),
+             S('2 nights', 'Days 8–9', 'Cape Winelands', 'Farm stays, gardens and long lunches.', None,
+               'Fly back to Cape Town, then about an hour inland.', ['Farm and garden tours', 'Long lunches among the vineyards'], ['Transfers'], ['Babylonstoren'], -33.83, 18.93)],
+      last=('Day 10', 'Home, or Mauritius to finish', 'Fly home via Johannesburg, or add an island finish.'),
+      addons=['mauritius', 'falls'], guide=('cape-town-winelands', 'Cape Town & the Winelands guide'),
+      not_incl=['International flights', 'Travel insurance', 'Gratuities for guides, rangers and staff']),
 ]
 for t in TRIPS:
     for s in t['stops']:
@@ -282,7 +387,7 @@ DATA = dict(months=MONTHS, animals=[dict(id=a, name=n, where=w, alt=al) for a, n
             tiers=[dict(id=a, name=n, kind=k, note=d) for a, n, k, d in TIERS], price=PRICE,
             trips=[dict(id=t['id'], slug=t['slug'], title=t['title'], short=t['short'], country=t['country'], nights=t['nights'], best=t['best'],
                         months=t['months'], regf=t['regf'], areas=t['areas'], animals=t['animals'], route=t['route'], hero=t['hero'],
-                        permit=bool(t.get('permit')), addons=t['addons'], see=t['see'][:4]) for t in TRIPS])
+                        permit=bool(t.get('permit')), family=bool(t.get('family')), addons=t['addons'], see=t['see'][:4]) for t in TRIPS])
 os.makedirs(OUT, exist_ok=True)
 open(os.path.join(P, 'assets', 'safari-data.js'), 'w').write('/* generated by tools/site/safari_finder.py: edit there, not here */\nwindow.SAFARI=' + json.dumps(DATA, ensure_ascii=False) + ';\n')
 
@@ -308,7 +413,7 @@ def head(title, desc, canon, img, depth, extra_ld=None):
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link rel="stylesheet" href="{up}assets/site.css?v=6">
 <link rel="stylesheet" href="{up}assets/theme-b.css?v=9">
-<link rel="stylesheet" href="{up}assets/safari-finder.css?v=2">
+<link rel="stylesheet" href="{up}assets/safari-finder.css?v=3">
 <link rel="icon" href="{up}assets/img/icon.png">
 {''.join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False) + '</script>' for x in ld)}
 </head>
@@ -323,8 +428,8 @@ def foot(depth, scripts=''):
     f = chrome(FOOTER, depth).replace('Destination photos via Unsplash.', 'Destination photos via Unsplash. ' + CREDITS)
     return f'''{f}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
-<script src="{up}assets/safari-data.js?v=1"></script>
-<script src="{up}assets/safari-finder.js?v=1"></script>
+<script src="{up}assets/safari-data.js?v=2"></script>
+<script src="{up}assets/safari-finder.js?v=2"></script>
 {scripts}
 <script src="{up}assets/theme-b.js?v=6"></script>
 <script src="{up}assets/leads.js?v=3" defer></script>
@@ -395,7 +500,7 @@ def tier_prices(trip, depth):
     return f'''<div class="sf-pricebox" data-pricebox>
  <div class="sf-seg" role="group" aria-label="Season"><button type="button" class="on" data-s="peak">Peak</button><button type="button" data-s="shoulder">Shoulder</button><button type="button" data-s="green">Green season</button></div>
  <div class="sf-tiers">{cols}</div>
- <p class="sf-fine">Estimated per person, two sharing, for {trip['nights']} nights including bush flights and transfers. Not including international flights{', and gorilla permits are extra (US$1,500 per person per trek in Rwanda in 2026)' if trip.get('permit') else ''}. Ranges, not quotes.</p>
+ <p class="sf-fine">Estimated per person, two sharing, for {trip['nights']} nights including bush flights and transfers. Not including international flights{(', and ' + trip.get('permit_note', 'gorilla permits are extra (US$1,500 per person per trek in Rwanda in 2026)')) if trip.get('permit') else ''}. Ranges, not quotes.</p>
 </div>'''
 
 
@@ -597,7 +702,7 @@ page += f'''
 </div></section>
 
 <section id="signature"><div class="wrap">
- <div class="sec-h"><div><p class="kick">Already know the vibe?</p><h2>Start with a signature safari</h2><p>Five routes Ryan builds most often. Open one to see it day by day, then send it to Ryan to tailor.</p></div></div>
+ <div class="sec-h"><div><p class="kick">Already know the vibe?</p><h2>Start with a signature safari</h2><p>Ten routes Ryan builds most often. Open one to see it day by day, then send it to Ryan to tailor.</p></div></div>
  <div class="sf-sigs">{sig}</div>
 </div></section>
 

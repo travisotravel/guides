@@ -97,19 +97,20 @@
     var mc = mi < 0 ? 'p' : t.months.charAt(mi);
     var monthPart = { p: 1, g: 0.7, o: 0.25 }[mc];
     var areaPart = !S.areas.length ? 1 : (t.areas.some(function (a) { return S.areas.indexOf(a) > -1; }) ? 1 : 0.2);
-    var kidsBad = S.kids === 'yes' && t.permit;
-    var sc = Math.round((animalPart * 0.55 + monthPart * 0.3 + areaPart * 0.15) * 100) - (kidsBad ? 15 : 0);
+    var kidsBad = S.kids === 'yes' && t.permit, kidsGood = S.kids === 'yes' && t.family;
+    var sc = Math.round((animalPart * 0.55 + monthPart * 0.3 + areaPart * 0.15) * 100) - (kidsBad ? 15 : 0) + (kidsGood ? 8 : 0);
     var hits = want.filter(function (a) { return (t.animals[a] || 0) >= 2; }).map(function (a) { return byId(D.animals, a).name; });
     if (hits.length) why.push('Strong for ' + hits.join(', ').replace(/, ([^,]*)$/, ' and $1'));
     if (mi > -1) why.push(S.month + ' is ' + { p: 'peak season here', g: 'a good month here', o: 'off season here: quieter, greener and better rates, with some trade-offs' }[mc]);
     if (S.areas.length && areaPart === 1) why.push('In the area you picked');
+    if (kidsGood) why.push('Built for families, in a malaria-free reserve');
     if (kidsBad) why.push('Gorilla treks are 15+, so Ryan would swap in a family-friendly option');
     var better = '';
     if (mc === 'o') { var bm = []; for (var i = 0; i < 12; i++) if (t.months.charAt(i) === 'p') bm.push(D.months[i]); better = bm.length ? 'Best in ' + bm[0] + '–' + bm[bm.length - 1] : ''; }
     return { t: t, score: Math.max(5, Math.min(99, sc)), why: why, better: better, season: mi < 0 ? 'peak' : seasonOf(t, mi) };
   }
   function ranked() { return D.trips.map(score).sort(function (a, b) { return b.score - a.score; }); }
-  function liveCount() { return ranked().filter(function (r) { return r.score >= 60; }).length; }
+  function liveCount() { return ranked().filter(function (r) { return r.score >= 55; }).length; }
 
   function bubble(text, sub) {
     return '<div class="sf-bub"><img src="/assets/img/ryan-avatar.webp" alt="Ryan" width="52" height="52"><div><b>Ryan</b><p>' + text + '</p>' + (sub ? '<small>' + sub + '</small>' : '') + '</div></div>';
@@ -176,7 +177,7 @@
   }
 
   function results() {
-    var R = ranked().slice(0, 3), tier = (S.tier && S.tier !== 'guide') ? S.tier : 'rhino', tn = byId(D.tiers, tier).name;
+    var ALL = ranked(), R = ALL.slice(0, 3), MORE = ALL.slice(3).filter(function (r) { return r.score >= 45; }).slice(0, 4), tier = (S.tier && S.tier !== 'guide') ? S.tier : 'rhino', tn = byId(D.tiers, tier).name;
     var cards = R.map(function (r, i) {
       var t = r.t, p = price(t, tier, S.nights, r.season);
       return '<article class="sf-res' + (i === 0 ? ' top' : '') + '"><span class="ph" style="background-image:url(\'' + IMG + t.hero + '.webp\')">' + (i === 0 ? '<span class="tag">Best match</span>' : '') + '<span class="pct">' + r.score + '% match</span></span>' +
@@ -191,6 +192,7 @@
     box.innerHTML = '<div class="sec-h"><div><p class="kick">Your Wild Match</p><h2>Three safaris built around you</h2><p>' +
       esc([S.month && S.month !== 'Flexible' ? S.month : 'Flexible dates', S.animals.length ? S.animals.map(function (a) { return byId(D.animals, a).name; }).join(', ') : 'any wildlife', S.nights + ' nights', addons.length ? 'plus ' + addons.join(', ') : ''].filter(Boolean).join(' · ')) +
       '</p></div><button type="button" class="more" data-restart>Start over</button></div><div class="sf-resgrid">' + cards + '</div>' +
+      (MORE.length ? '<h3 class="sf-moreh">More safaris that fit</h3><div class="sf-more">' + MORE.map(function (r) { var t = r.t, p = price(t, tier, S.nights, r.season); return '<a class="sf-mini" href="' + t.slug + '/"><span class="ph" style="background-image:url(\'' + IMG + t.hero + '.webp\')"></span><span><small>' + esc(t.country) + ' · ' + r.score + '% match</small><b>' + esc(t.short) + '</b><small>est. ' + rng(p) + ' pp</small></span></a>'; }).join('') + '</div>' : '') +
       '<p class="sf-fine">Matches use the wildlife calendar and Ryan’s signature routes. Every one can be reshaped: different lodges, more nights, a beach finish. Prices are estimate ranges, not quotes.</p><div data-sendbox></div>';
     ga('safari_finder_results', { month: S.month, animals: S.animals.join(','), top: R[0].t.id });
     box.scrollIntoView({ behavior: 'smooth', block: 'start' });

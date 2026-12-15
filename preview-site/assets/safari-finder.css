@@ -156,8 +156,7 @@
 .sf-sig .st{font-size:13.5px;color:var(--muted)}
 .sf-sig .pr{font-size:14px;margin-top:auto;padding-top:10px;border-top:1px solid var(--line)}
 .sf-sig .more{margin-top:4px}
-.sf-sigs .sf-sig:nth-child(4),.sf-sigs .sf-sig:nth-child(5){grid-column:span 1}
-@media(min-width:981px){.sf-sigs{grid-template-columns:repeat(6,minmax(0,1fr))}.sf-sig{grid-column:span 2}.sf-sigs .sf-sig:nth-child(4),.sf-sigs .sf-sig:nth-child(5){grid-column:span 3}}
+@media(min-width:981px){.sf-sigs{grid-template-columns:repeat(12,minmax(0,1fr))}.sf-sig{grid-column:span 3}.sf-sigs .sf-sig:nth-child(-n+2){grid-column:span 6}.sf-sig:not(:nth-child(-n+2)) b{font-size:21px}.sf-sig:not(:nth-child(-n+2)) .st{display:none}}
 @media(max-width:980px){.sf-sigs{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.sf-sigs{grid-template-columns:1fr}}
 /* pricing */
@@ -283,3 +282,8 @@
 @media(max-width:900px){.sf-minis{grid-template-columns:1fr 1fr}}
 .faye{display:flex;align-items:center;gap:14px;margin-top:20px;padding:14px 18px;border:1px solid #E2D3B4;border-radius:12px;background:#F2EADC;text-decoration:none;color:#161616;max-width:440px}.faye:hover{border-color:#C9A24D}.faye-ic{width:40px;height:40px;border-radius:20px;border:1.5px solid #C9A24D;color:#8A6D2C;display:flex;align-items:center;justify-content:center;flex:none}.faye b{display:block;font:400 16px 'Fjalla One','Arial Narrow',sans-serif;letter-spacing:.06em;text-transform:uppercase}.faye small{font-size:13px;color:#5E584F}.faye-go{margin-left:auto;color:#8A6D2C;font-size:18px}
 @media(max-width:640px){.sf-side{padding:16px 18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 12px}.sf-side .kick{margin:0}.sf-stepno{margin:0}.sf-steps{display:none}.sf-live{margin:0;padding:0;border:0;width:100%;display:flex;gap:8px;align-items:baseline}.sf-live small{display:none}.sf-live b{font-size:20px;margin:0}}
+
+.sf-moreh{margin:40px 0 14px;font-size:22px;text-transform:uppercase}
+.sf-more{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.sf-more .sf-mini small+b+small{margin-top:4px;color:var(--gold-d)}
+@media(max-width:900px){.sf-more{grid-template-columns:1fr 1fr}}
