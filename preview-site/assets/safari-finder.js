@@ -266,6 +266,14 @@
     },
     price: price
   };
-  function boot() { pricebox(); maps(); }
+  // the site's floating chat button: on safari pages it opens the Safari Finder instead of the cruise chat
+  function chatButton() {
+    var a = document.querySelector('.cchat'); if (!a || a.__sf) return false; a.__sf = 1;
+    a.href = document.getElementById('finder') ? '#finder' : '../#finder';
+    a.setAttribute('aria-label', 'Safari chat with Ryan: find your Wild Match');
+    var t = a.querySelector('.cchat-t'); if (t) t.innerHTML = '<b>Safari chat</b><small>Find your Wild Match with Ryan</small>';
+    return true;
+  }
+  function boot() { pricebox(); maps(); if (!chatButton()) { var n = 0, i = setInterval(function () { if (chatButton() || ++n > 40) clearInterval(i); }, 150); } }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
 })();
