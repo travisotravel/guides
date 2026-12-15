@@ -10,6 +10,7 @@ COLS = [('Europe', 'europe', ['amalfi-coast', 'lake-como', 'tuscany', 'rome', 'p
         ('The Americas', 'the-americas-antarctica', ['new-york-city', 'california-road-trip', 'miami', 'caribbean', 'turks-caicos', 'mexico', 'costa-rica', 'alaska', 'whistler', 'patagonia-peru']),
         ('Asia &amp; Pacific', 'asia-the-pacific', ['japan', 'bali', 'maldives', 'thailand', 'vietnam-cambodia', 'australia', 'french-polynesia', 'hawaii']),
         ('Africa &amp; Middle East', 'africa-the-middle-east', ['morocco', 'egypt-nile', 'kenya-tanzania', 'cape-town-winelands', 'dubai-abu-dhabi', 'jordan'])]
+THEME = [('walt-disney-world', 'Walt Disney World'), ('universal-orlando', 'Universal Orlando'), ('disneyland-resort', 'Disneyland'), ('disneyland-paris', 'Disneyland Paris'), ('tokyo-disney-universal-japan', 'Tokyo Disney &amp; Universal Japan')]
 PAT = re.compile(r'<div class="picks">.*?(?=<div class="side">)', re.S)
 
 
@@ -19,7 +20,10 @@ def mega(pre, G):
     out = ['<div class="picks"><h4>Traviso picks</h4>' + a('madeira') + a('azores') + a('portugal')
            + '<p style="color:var(--muted);font-size:13px;margin:8px 0 0">The places I know best and send clients back to.</p>'
            + more(f'{pre}destinations/', f'All {len(G)} destination guides →').replace('font-weight', 'margin-top:10px;font-weight')
-           + more(f'{pre}destinations/#map', 'Explore the map →') + '</div>']
+           + more(f'{pre}destinations/#map', 'Explore the map →')
+           + '<h4 style="margin-top:18px">Theme parks</h4>'
+           + ''.join(f'<a href="{pre}{s}/" style="font:inherit;font-size:15px;padding:3px 0">{t}</a>' for s, t in THEME)
+           + f'<a href="{pre}trip-styles/theme-parks/" style="font:inherit;font-size:15px;font-weight:600;padding:3px 0">All theme parks →</a></div>']
     for t, anc, ss in COLS[:2]:
         out.append(f'<div><h4>{t}</h4>' + ''.join(a(s) for s in ss) + more(f'{pre}destinations/#{anc}', f'All {t} →') + '</div>')
     (t1, a1, s1), (t2, a2, s2) = COLS[2], COLS[3]
@@ -30,7 +34,7 @@ def mega(pre, G):
 
 def main():
     G = {g['s']: g['n'] for g in json.load(open(P('preview-site', 'assets', 'map', 'guides.json')))}
-    files = glob.glob(P('preview-site', '*', 'index.html')) + glob.glob(P('preview-site', 'trip-styles', '*', 'index.html')) + [P('tools', 'cruise_build', 'hdr.html')]
+    files = glob.glob(P('preview-site', '*', 'index.html')) + glob.glob(P('preview-site', 'trip-styles', '*', 'index.html')) + glob.glob(P('preview-site', 'blog', '*', 'index.html')) + [P('tools', 'cruise_build', 'hdr.html')]
     n = 0
     for f in files:
         s = open(f).read()
