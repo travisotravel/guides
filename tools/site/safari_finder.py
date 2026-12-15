@@ -308,7 +308,7 @@ def head(title, desc, canon, img, depth, extra_ld=None):
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link rel="stylesheet" href="{up}assets/site.css?v=6">
 <link rel="stylesheet" href="{up}assets/theme-b.css?v=9">
-<link rel="stylesheet" href="{up}assets/safari-finder.css?v=1">
+<link rel="stylesheet" href="{up}assets/safari-finder.css?v=2">
 <link rel="icon" href="{up}assets/img/icon.png">
 {''.join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False) + '</script>' for x in ld)}
 </head>
