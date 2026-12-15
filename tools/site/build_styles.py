@@ -147,8 +147,8 @@ def page(sp, tpl, G):
         imgs = ''.join(f'<div style="background:url(\'{u(ph, 900)}\') {pos} / cover no-repeat"></div>' for ph, pos in sp['hero_collage'])
         body = body.replace('<section class="hero" ', '<section class="hero hero-collage" ', 1)
         k = body.find('>', body.find('<section class="hero')) + 1
-        body = (body[:k] + '<style>.hero-collage{isolation:isolate;background-image:none!important}.hero-collage .hc{position:absolute;inset:0;z-index:-1;display:grid;grid-template-columns:repeat(' + str(len(sp['hero_collage'])) + ',1fr);gap:3px;background:#111}'
-                '@media(max-width:760px){.hero-collage .hc{grid-template-columns:1fr 1fr;grid-auto-rows:1fr}}</style><div class="hc">' + imgs + '</div>' + body[k:])
+        body = (body[:k] + '<style>section.hero.hero-collage{isolation:isolate;background-image:none!important;min-height:470px!important}.hero-collage .hc{position:absolute;inset:0;z-index:-1;display:grid;grid-template-columns:repeat(' + str(len(sp['hero_collage'])) + ',1fr);gap:3px;background:#111}'
+                '@media(max-width:760px){.hero-collage .hc{grid-template-columns:1fr 1fr;grid-auto-rows:1fr}.hero-collage:before{background:rgba(0,0,0,.58)!important}}</style><div class="hc">' + imgs + '</div>' + body[k:])
     if sp.get('where_first'):
         m = re.search(r'\n<section id="where">.*?</section>\n', body, re.S)
         if m:
@@ -166,7 +166,7 @@ def page(sp, tpl, G):
                  '@media(max-width:1100px){.grid6{grid-template-columns:repeat(3,minmax(0,1fr))}}'
                  '@media(max-width:640px){.grid6{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.grid6 .dest{min-height:300px}.grid6 .dest .t{height:128px}.grid6 .dest h3{font-size:18px}}</style>') + w
             k = body.find('</section>') + len('</section>')
-            body = body[:k] + w + body[k:]
+            body = body[:k] + w.replace('<section id="where">', '<section id="where" style="padding-top:48px;padding-bottom:56px">', 1) + body[k:]
             body = body.replace('<a class="btn" href="#itineraries">Itineraries</a>', '<a class="btn" href="#where">' + e(sp.get('where_button', 'Where to go')) + '</a>', 1)
     plan_tail = tpl[tpl.find('<a class="faye"', tpl.find('<section id="plan"')):tpl.find('<footer')]
     return deeper(head + nav) + body.replace('href="../home/"', 'href="../../home/"').replace('href="../trip-styles/"', 'href="../"').replace('href="../destinations/"', 'href="../../destinations/"') + deeper(plan_tail + foot)
