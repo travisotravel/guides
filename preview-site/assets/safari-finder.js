@@ -98,11 +98,12 @@
     var monthPart = { p: 1, g: 0.7, o: 0.25 }[mc];
     var areaPart = !S.areas.length ? 1 : (t.areas.some(function (a) { return S.areas.indexOf(a) > -1; }) ? 1 : 0.2);
     var kidsBad = S.kids === 'yes' && t.permit, kidsGood = S.kids === 'yes' && t.family;
-    var sc = Math.round((animalPart * 0.55 + monthPart * 0.3 + areaPart * 0.15) * 100) - (kidsBad ? 15 : 0) + (kidsGood ? 8 : 0);
+    var sc = Math.round((animalPart * 0.55 + monthPart * 0.3 + areaPart * 0.15) * 100) - (kidsBad ? 15 : 0) + (kidsGood ? 8 : 0) + (S.nights === 7 ? (t.nights === 7 ? 8 : -4) : (t.nights === 7 ? -6 : 0));
     var hits = want.filter(function (a) { return (t.animals[a] || 0) >= 2; }).map(function (a) { return byId(D.animals, a).name; });
     if (hits.length) why.push('Strong for ' + hits.join(', ').replace(/, ([^,]*)$/, ' and $1'));
     if (mi > -1) why.push(S.month + ' is ' + { p: 'peak season here', g: 'a good month here', o: 'off season here: quieter, greener and better rates, with some trade-offs' }[mc]);
     if (S.areas.length && areaPart === 1) why.push('In the area you picked');
+    if (S.nights === 7 && t.nights === 7) why.push('Built for a one-week trip');
     if (kidsGood) why.push('Built for families, in a malaria-free reserve');
     if (kidsBad) why.push('Gorilla treks are 15+, so Ryan would swap in a family-friendly option');
     var better = '';

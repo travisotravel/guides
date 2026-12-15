@@ -63,7 +63,7 @@ def add_links(s):
         g = lambda slug: f'{pre}{slug}/'
         nav = (f'<li data-sf="nav"><a href="{sf}">Safari</a>\n    <div class="drop"><div class="wrap mini">\n'
                f'     <a href="{sf}"><b>Safari Finder</b><small>Pick your animals, find your Wild Match</small></a>\n'
-               f'     <a href="{sf}#signature"><b>Signature safaris</b><small>10 routes, day by day</small></a>\n'
+               f'     <a href="{sf}#signature"><b>Signature safaris</b><small>14 routes, 7 to 10 nights</small></a>\n'
                f'     <a href="{sf}#pricing"><b>What a safari costs</b><small>The Lion, The Rhino, The Gorilla</small></a>\n'
                f'     <a href="{g("kenya-tanzania")}"><b>Kenya &amp; Tanzania</b><small>The Great Migration</small></a>\n'
                f'     <a href="{g("rwanda")}"><b>Rwanda</b><small>Gorilla trekking</small></a>\n'
@@ -91,7 +91,7 @@ def home_bits(s):
         band = band.replace('<p class="kick">Wild Match · Safari Finder</p><h2>Not sure which safari is yours?</h2>', '<p class="kick">New · Wild Match Safari Finder</p><h2>Pick your animals.<br> We’ll find your safari.</h2>')
         band = band.replace('<p>Pick your month and the animals you most want to see. Six quick', '<p>Gorillas, the Great Migration, leopards, elephants: tell us what is on your list. Six quick')
         band = band.replace('aria-label="Wild Match Safari Finder">', 'aria-label="Wild Match Safari Finder" id="safari">')
-        band = band.replace('<a class="btn" href="../safari-finder/">Find my Wild Match</a>', '<a class="btn" href="../safari-finder/">Find my Wild Match</a> <a class="sfb-2" href="../safari-finder/#signature">Browse 10 signature safaris →</a>')
+        band = band.replace('<a class="btn" href="../safari-finder/">Find my Wild Match</a>', '<a class="btn" href="../safari-finder/">Find my Wild Match</a> <a class="sfb-2" href="../safari-finder/#signature">Browse 14 signature safaris →</a>')
         band = band.replace('.sfb .btn{', '.sfb-2{color:#E9CF94;margin-left:16px;font:400 14px var(--fj);letter-spacing:.1em;text-transform:uppercase}.sfb .btn{')
         s = s[:i] + '\n' + band + s[i:]
     if '<!--SF-NAVFIT-->' not in s:
