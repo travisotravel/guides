@@ -184,7 +184,7 @@ textarea{padding:12px;min-height:110px;resize:vertical}
     <label>Who’s going?<select id="qWho"><option>A couple</option><option>A family</option><option>Friends or a group</option><option>Just me</option></select></label>
     <button class="btn" type="submit">Start planning</button>
    </form>
-   <p class="alt">Not sure where? <a href="#when">See where to go when</a> · <a href="/cruises/#dates">Search cruises</a></p>
+   <p class="alt">Not sure where? <a href="#when">See where to go when</a> · <a data-sf="alt" href="/safari-finder/">Find your safari</a> · <a href="/cruises/#dates">Search cruises</a></p>
   </div>
  </div>
  <span class="credit">Madeira · Photo: Unsplash</span>
@@ -258,6 +258,18 @@ textarea{padding:12px;min-height:110px;resize:vertical}
  <div class="head"><div><div class="kick">Trip styles</div><h2>Or start with how you want to travel</h2></div></div>
  <div class="styles" id="styleCards"></div>
 </div></section>
+<!--SF-HOME-->
+<style>.sfb{padding:0!important;background:#161616;color:#F2EADC}.sfb .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:stretch;gap:0}.sfb .ph{background:#333 url(/preview-site/assets/img/safari/cats.webp) center/cover;min-height:280px}.sfb .tx{padding:44px 48px}.sfb .kick{color:#E9CF94}.sfb h2{color:#fff;margin:6px 0 10px;font-size:clamp(28px,3vw,40px)}.sfb p{color:#D9D1BF;margin:0 0 22px;max-width:520px}.sfb-2{color:#E9CF94;margin-left:16px;font:400 14px var(--fj);letter-spacing:.1em;text-transform:uppercase}.sfb .btn{background:#F0E3C2;border-color:#F0E3C2;color:#161616}.sfb .tiers{display:flex;gap:10px;align-items:center;margin:0 0 22px;font-size:13px;color:#B9B09C}.sfb .tiers img{width:34px;height:34px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #E8D5A8}@media(max-width:800px){.sfb .wrap{grid-template-columns:1fr;padding:0}.sfb .ph{min-height:200px}.sfb .tx{padding:28px 22px 34px}}</style>
+<section class="sfb" aria-label="Wild Match Safari Finder" id="safari"><div class="wrap">
+ <div class="ph" role="img" aria-label="Leopard resting on an acacia branch"></div>
+ <div class="tx"><p class="kick">New · Wild Match Safari Finder</p><h2>Pick your animals.<br> We’ll find your safari.</h2>
+  <p>Gorillas, the Great Migration, leopards, elephants: tell us what is on your list. Six quick questions match you with sample safaris, lodges, the best months and an honest price range.</p>
+  <div class="tiers"><img src="/preview-site/assets/img/safari/tier-lion.webp" alt=""><img src="/preview-site/assets/img/safari/tier-rhino.webp" alt=""><img src="/preview-site/assets/img/safari/tier-gor.webp" alt=""><span>From The Lion to The Gorilla</span></div>
+  <a class="btn" href="/safari-finder/">Find my Wild Match</a> <a class="sfb-2" href="/safari-finder/#signature">Browse 10 signature safaris →</a></div>
+</div></section>
+<!--/SF-HOME-->
+
+
 
 <style>
 .months{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 30px}
@@ -926,5 +938,18 @@ section.trust{margin-top:-46px;padding:0 0 8px}
 </style>
 <script src="/preview-site/assets/theme-b.js?v=6"></script>
 <script src="/preview-site/assets/leads.js?v=3" defer></script>
+<!--SF-BALLOON-->
+<style>.sfbal{position:fixed;z-index:48;display:none;align-items:center;gap:10px;max-width:290px;padding:8px 34px 8px 8px;border-radius:16px;background:#161616;color:#F2EADC;text-decoration:none;box-shadow:0 12px 30px rgba(0,0,0,.3);font-size:13px;line-height:1.35;animation:sfpop .35s ease-out}
+.sfbal.on{display:flex}.sfbal img{width:46px;height:46px;border-radius:12px;object-fit:cover;flex:none}.sfbal b{display:block;font:400 14px 'Fjalla One',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#E9CF94}
+.sfbal:after{content:"";position:absolute;right:34px;width:12px;height:12px;background:#161616;transform:rotate(45deg)}.sfbal.dn:after{top:-6px}.sfbal.up:after{bottom:-6px}
+.sfbal button{position:absolute;top:4px;right:4px;width:28px;height:28px;border:0;border-radius:50%;background:transparent;color:#B9B09C;font-size:18px;cursor:pointer}
+@keyframes sfpop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}@media (prefers-reduced-motion:reduce){.sfbal{animation:none}}</style>
+<a class="sfbal" href="/safari-finder/" id="sfBal"><img src="/preview-site/assets/img/menu/safari.webp" alt=""><span><b>New: Safari Finder</b>Pick your animals and find your safari.</span><button type="button" aria-label="Close">×</button></a>
+<script>(function(){var b=document.getElementById('sfBal');if(!b)return;try{if(localStorage.getItem('tvSfBal'))return}catch(e){}
+b.querySelector('button').addEventListener('click',function(e){e.preventDefault();e.stopPropagation();b.classList.remove('on');try{localStorage.setItem('tvSfBal','1')}catch(x){}});
+function place(){var c=document.querySelector('.cchat');if(!c){b.classList.remove('on');return}var r=c.getBoundingClientRect(),W=innerWidth;b.style.right=Math.max(12,W-r.right)+'px';
+if(r.top>innerHeight/2){b.style.top='auto';b.style.bottom=(innerHeight-r.top+12)+'px';b.className='sfbal on up'}else{b.style.bottom='auto';b.style.top=(r.bottom+12)+'px';b.className='sfbal on dn'}}
+setTimeout(function(){place();addEventListener('scroll',function(){requestAnimationFrame(place)},{passive:true});addEventListener('resize',place)},1500);})();</script>
+<!--/SF-BALLOON-->
 </body>
 </html>

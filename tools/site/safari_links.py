@@ -67,6 +67,40 @@ def add_links(s):
     return s
 
 
+def home_bits(s):
+    """Home page: hero link, a Safari Finder band after Trip styles, and a small balloon by the chat button."""
+    if 'href="#when">See where to go when</a>' in s and 'data-sf="alt"' not in s:
+        s = s.replace('href="#when">See where to go when</a>', 'href="#when">See where to go when</a> · <a data-sf="alt" href="../safari-finder/">Find your safari</a>', 1)
+    if '<!--SF-HOME-->' not in s and 'id="styles"' in s:
+        i = s.find('</section>', s.find('id="styles"')) + len('</section>')
+        band = banner('../', 'home').replace('<!--SF-BANNER-->', '<!--SF-HOME-->').replace('<!--/SF-BANNER-->', '<!--/SF-HOME-->')
+        band = band.replace('<p class="kick">Wild Match · Safari Finder</p><h2>Not sure which safari is yours?</h2>', '<p class="kick">New · Wild Match Safari Finder</p><h2>Pick your animals.<br> We’ll find your safari.</h2>')
+        band = band.replace('<p>Pick your month and the animals you most want to see. Six quick', '<p>Gorillas, the Great Migration, leopards, elephants: tell us what is on your list. Six quick')
+        band = band.replace('aria-label="Wild Match Safari Finder">', 'aria-label="Wild Match Safari Finder" id="safari">')
+        band = band.replace('<a class="btn" href="../safari-finder/">Find my Wild Match</a>', '<a class="btn" href="../safari-finder/">Find my Wild Match</a> <a class="sfb-2" href="../safari-finder/#signature">Browse 10 signature safaris →</a>')
+        band = band.replace('.sfb .btn{', '.sfb-2{color:#E9CF94;margin-left:16px;font:400 14px var(--fj);letter-spacing:.1em;text-transform:uppercase}.sfb .btn{')
+        s = s[:i] + '\n' + band + s[i:]
+    if '<!--SF-BALLOON-->' not in s:
+        s = s.replace('</body>', BALLOON + '</body>', 1)
+    return s
+
+
+BALLOON = """<!--SF-BALLOON-->
+<style>.sfbal{position:fixed;z-index:48;display:none;align-items:center;gap:10px;max-width:290px;padding:8px 34px 8px 8px;border-radius:16px;background:#161616;color:#F2EADC;text-decoration:none;box-shadow:0 12px 30px rgba(0,0,0,.3);font-size:13px;line-height:1.35;animation:sfpop .35s ease-out}
+.sfbal.on{display:flex}.sfbal img{width:46px;height:46px;border-radius:12px;object-fit:cover;flex:none}.sfbal b{display:block;font:400 14px 'Fjalla One',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#E9CF94}
+.sfbal:after{content:"";position:absolute;right:34px;width:12px;height:12px;background:#161616;transform:rotate(45deg)}.sfbal.dn:after{top:-6px}.sfbal.up:after{bottom:-6px}
+.sfbal button{position:absolute;top:4px;right:4px;width:28px;height:28px;border:0;border-radius:50%;background:transparent;color:#B9B09C;font-size:18px;cursor:pointer}
+@keyframes sfpop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}@media (prefers-reduced-motion:reduce){.sfbal{animation:none}}</style>
+<a class="sfbal" href="../safari-finder/" id="sfBal"><img src="../assets/img/menu/safari.webp" alt=""><span><b>New: Safari Finder</b>Pick your animals and find your safari.</span><button type="button" aria-label="Close">×</button></a>
+<script>(function(){var b=document.getElementById('sfBal');if(!b)return;try{if(localStorage.getItem('tvSfBal'))return}catch(e){}
+b.querySelector('button').addEventListener('click',function(e){e.preventDefault();e.stopPropagation();b.classList.remove('on');try{localStorage.setItem('tvSfBal','1')}catch(x){}});
+function place(){var c=document.querySelector('.cchat');if(!c){b.classList.remove('on');return}var r=c.getBoundingClientRect(),W=innerWidth;b.style.right=Math.max(12,W-r.right)+'px';
+if(r.top>innerHeight/2){b.style.top='auto';b.style.bottom=(innerHeight-r.top+12)+'px';b.className='sfbal on up'}else{b.style.bottom='auto';b.style.top=(r.bottom+12)+'px';b.className='sfbal on dn'}}
+setTimeout(function(){place();addEventListener('scroll',function(){requestAnimationFrame(place)},{passive:true});addEventListener('resize',place)},1500);})();</script>
+<!--/SF-BALLOON-->
+"""
+
+
 def run():
     files = glob.glob(os.path.join(P, '*', 'index.html')) + glob.glob(os.path.join(P, 'trip-styles', '*', 'index.html')) \
         + glob.glob(os.path.join(P, 'blog', '*', 'index.html')) + glob.glob(os.path.join(P, 'safari-finder', '*', 'index.html'))
@@ -78,6 +112,8 @@ def run():
         s = open(f).read()
         t = add_links(s)
         slug = os.path.basename(os.path.dirname(f))
+        if slug == 'home':
+            t = home_bits(t)
         if slug in BANNER_GUIDES and '<!--SF-BANNER-->' not in t and '<section id="itineraries">' in t:
             pre = re.search(r'<a href="([^"]*?)madeira/">', t).group(1)
             t = t.replace('<section id="itineraries">', banner(pre, slug) + '\n<section id="itineraries">', 1)
