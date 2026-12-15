@@ -45,6 +45,19 @@ def add_links(s):
     if 'data-sf="side"' not in s:
         s = re.sub(r'(<a class="card" href="[^"]*#styles"><b>Browse by trip style</b>.*?</a>)',
                    lambda x: x.group(1) + f'<a class="card" data-sf="side" href="{sf}"><b>Safari Finder</b><br><span style="color:var(--muted)">Match your must-see animals to a safari</span></a>', s, count=1, flags=re.S)
+    # thumbnails on the "Not sure where yet?" cards
+    if 'class="card th"' not in s:
+        def th(x):
+            href, inner = x.group(1), x.group(2)
+            key = 'safari' if 'safari-finder' in href else ('when' if '#when' in href else ('styles' if '#styles' in href else None))
+            if not key:
+                return x.group(0)
+            return (f'<a class="card th"{x.group(3) or ""} href="{href}"><img src="{pre}assets/img/menu/{key}.webp" alt="" width="56" height="56" loading="lazy">'
+                    f'<span>{inner}</span></a>')
+        side = re.search(r'<div class="side">.*?</div>', s, re.S)
+        if side:
+            new = re.sub(r'<a class="card"((?: data-sf="side")?) href="([^"]+)">(.*?)</a>', lambda x: th(type('m', (), {'group': lambda self, i: [x.group(0), x.group(2), x.group(3), x.group(1)][i]})()), side.group(0), flags=re.S)
+            s = s[:side.start()] + new + s[side.end():]
     # mobile menu
     if 'data-sf="mm"' not in s:
         s = re.sub(r'(<details class="mm">.*?<a href="[^"]*trip-styles/">Trip Styles</a>)', lambda x: x.group(1) + f'<a data-sf="mm" href="{sf}">Safari Finder</a>', s, count=1, flags=re.S)
