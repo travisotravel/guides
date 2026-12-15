@@ -1,4 +1,4 @@
-/* Wild Match Safari Finder (preview-site/safari-finder/) */
+/* Wild Match Safari Finder (preview-site/safari/) */
 .sf-draft{background:#8A6420;color:#fff;font-size:13px;padding:8px 16px;position:fixed;left:16px;bottom:16px;z-index:90;border-radius:999px;max-width:calc(100% - 32px);box-shadow:0 6px 20px rgba(0,0,0,.25)}
 @media(max-width:900px){.sf-draft{bottom:84px}}
 .sf-draft b{color:#F2EADC}

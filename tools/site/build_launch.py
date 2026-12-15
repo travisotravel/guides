@@ -17,7 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 P = os.path.join(ROOT, 'preview-site')
 SITE = 'https://travisotravel.com'
 SPECIAL = {'home': '/', 'destinations': '/destinations/', 'insider-offers': '/insider-offers/', 'trip-styles': '/trip-styles/', 'blog': '/blog/',
-           'privacy': '/privacy/', 'terms': '/terms/', 'cruises': '/cruises/', 'safari-finder': '/safari-finder/'}
+           'privacy': '/privacy/', 'terms': '/terms/', 'cruises': '/cruises/', 'safari': '/safari/'}
 SKIP = {'assets', 'home-b', 'cruises', 'map'}
 _PUB = os.path.join(ROOT, 'tools', 'site', 'published.json')
 _ORIG = os.path.join(ROOT, 'tools', 'site', 'guides_original.json')
@@ -67,8 +67,8 @@ def main():
         pages.append('trip-styles')
     if os.path.exists(os.path.join(P, 'blog', 'index.html')):
         pages.append('blog')
-    if os.path.exists(os.path.join(P, 'safari-finder', 'index.html')):
-        pages.append('safari-finder')
+    if os.path.exists(os.path.join(P, 'safari', 'index.html')):
+        pages.append('safari')
     urls = []
     for name in pages:
         html = rewrite(open(os.path.join(P, name, 'index.html')).read(), name)
@@ -85,15 +85,25 @@ def main():
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         open(dst, 'w').write(h)
         urls.append(f'{SITE}/trip-styles/{slug}/')
-    # safari itineraries: preview-site/safari-finder/<slug>/ -> /safari-finder/<slug>/
-    for f in glob.glob(os.path.join(P, 'safari-finder', '*', 'index.html')):
+    # safari itineraries: preview-site/safari/<slug>/ -> /safari/<slug>/
+    sf_slugs = []
+    for f in glob.glob(os.path.join(P, 'safari', '*', 'index.html')):
         slug = os.path.basename(os.path.dirname(f))
-        h = open(f).read().replace('../../', '../').replace('href="../"', 'href="/safari-finder/"').replace('href="../#finder"', 'href="/safari-finder/#finder"')
+        sf_slugs.append(slug)
+        h = open(f).read().replace('../../', '../').replace('href="../"', 'href="/safari/"').replace('href="../#finder"', 'href="/safari/#finder"')
         h = rewrite(h, slug)
-        dst = os.path.join(ROOT, 'safari-finder', slug, 'index.html')
+        dst = os.path.join(ROOT, 'safari', slug, 'index.html')
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         open(dst, 'w').write(h)
-        urls.append(f'{SITE}/safari-finder/{slug}/')
+        urls.append(f'{SITE}/safari/{slug}/')
+    # the Safari Finder's first address (/safari-finder/) forwards to /safari/, keeping any #section
+    for slug in [''] + sf_slugs:
+        new = '/safari/' + (slug + '/' if slug else '')
+        d = os.path.join(ROOT, 'safari-finder', slug) if slug else os.path.join(ROOT, 'safari-finder')
+        os.makedirs(d, exist_ok=True)
+        open(os.path.join(d, 'index.html'), 'w').write(
+            f'<!DOCTYPE html><meta charset="utf-8"><title>Traviso Safari Finder</title><link rel="canonical" href="{SITE}{new}">'
+            f'<meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url={new}"><script>location.replace("{new}"+location.hash)</script>')
     # blog posts: preview-site/blog/<slug>/ -> /blog/<slug>/
     for f in glob.glob(os.path.join(P, 'blog', '*', 'index.html')):
         slug = os.path.basename(os.path.dirname(f))

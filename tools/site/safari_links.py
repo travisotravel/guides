@@ -25,7 +25,7 @@ def banner(pre, slug):
  <div class="tx"><p class="kick">Wild Match · Safari Finder</p><h2>Not sure which safari is yours?</h2>
   <p>{lede} Six quick questions match you with sample safaris, lodges, the best months and an honest price range.</p>
   <div class="tiers"><img src="{pre}assets/img/safari/tier-lion.webp" alt=""><img src="{pre}assets/img/safari/tier-rhino.webp" alt=""><img src="{pre}assets/img/safari/tier-gor.webp" alt=""><span>From The Lion to The Gorilla</span></div>
-  <a class="btn" href="{pre}safari-finder/">Find my Wild Match</a></div>
+  <a class="btn" href="{pre}safari/">Find my Wild Match</a></div>
 </div></section>
 <!--/SF-BANNER-->
 '''
@@ -36,7 +36,7 @@ def add_links(s):
     if not m:
         return s
     pre = m.group(1)
-    sf = pre + 'safari-finder/'
+    sf = pre + 'safari/'
     # mega menu: end of the Africa & Middle East column
     if 'data-sf="mega"' not in s:
         s = re.sub(r'(<h4 style="margin-top:16px">Africa &amp; Middle East</h4>.*?)(<a href="[^"]*destinations/#africa-the-middle-east")',
@@ -49,7 +49,7 @@ def add_links(s):
     if 'class="card th"' not in s:
         def th(x):
             href, inner = x.group(1), x.group(2)
-            key = 'safari' if 'safari-finder' in href else ('when' if '#when' in href else ('styles' if '#styles' in href else None))
+            key = 'safari' if 'safari' in href else ('when' if '#when' in href else ('styles' if '#styles' in href else None))
             if not key:
                 return x.group(0)
             return (f'<a class="card th"{x.group(3) or ""} href="{href}"><img src="{pre}assets/img/menu/{key}.webp" alt="" width="56" height="56" loading="lazy">'
@@ -84,14 +84,14 @@ def add_links(s):
 def home_bits(s):
     """Home page: hero link, a Safari Finder band after Trip styles, and a small balloon by the chat button."""
     if 'href="#when">See where to go when</a>' in s and 'data-sf="alt"' not in s:
-        s = s.replace('href="#when">See where to go when</a>', 'href="#when">See where to go when</a> · <a data-sf="alt" href="../safari-finder/">Find your safari</a>', 1)
+        s = s.replace('href="#when">See where to go when</a>', 'href="#when">See where to go when</a> · <a data-sf="alt" href="../safari/">Find your safari</a>', 1)
     if '<!--SF-HOME-->' not in s and 'id="styles"' in s:
         i = s.find('</section>', s.find('id="styles"')) + len('</section>')
         band = banner('../', 'home').replace('<!--SF-BANNER-->', '<!--SF-HOME-->').replace('<!--/SF-BANNER-->', '<!--/SF-HOME-->')
         band = band.replace('<p class="kick">Wild Match · Safari Finder</p><h2>Not sure which safari is yours?</h2>', '<p class="kick">New · Wild Match Safari Finder</p><h2>Pick your animals.<br> We’ll find your safari.</h2>')
         band = band.replace('<p>Pick your month and the animals you most want to see. Six quick', '<p>Gorillas, the Great Migration, leopards, elephants: tell us what is on your list. Six quick')
         band = band.replace('aria-label="Wild Match Safari Finder">', 'aria-label="Wild Match Safari Finder" id="safari">')
-        band = band.replace('<a class="btn" href="../safari-finder/">Find my Wild Match</a>', '<a class="btn" href="../safari-finder/">Find my Wild Match</a> <a class="sfb-2" href="../safari-finder/#signature">Browse 14 signature safaris →</a>')
+        band = band.replace('<a class="btn" href="../safari/">Find my Wild Match</a>', '<a class="btn" href="../safari/">Find my Wild Match</a> <a class="sfb-2" href="../safari/#signature">Browse 14 signature safaris →</a>')
         band = band.replace('.sfb .btn{', '.sfb-2{color:#E9CF94;margin-left:16px;font:400 14px var(--fj);letter-spacing:.1em;text-transform:uppercase}.sfb .btn{')
         s = s[:i] + '\n' + band + s[i:]
     if '<!--SF-NAVFIT-->' not in s:
@@ -107,7 +107,7 @@ BALLOON = """<!--SF-BALLOON-->
 .sfbal:after{content:"";position:absolute;right:34px;width:12px;height:12px;background:#161616;transform:rotate(45deg)}.sfbal.dn:after{top:-6px}.sfbal.up:after{bottom:-6px}
 .sfbal button{position:absolute;top:4px;right:4px;width:28px;height:28px;border:0;border-radius:50%;background:transparent;color:#B9B09C;font-size:18px;cursor:pointer}
 @keyframes sfpop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}@media (prefers-reduced-motion:reduce){.sfbal{animation:none}}</style>
-<a class="sfbal" href="../safari-finder/" id="sfBal"><img src="../assets/img/menu/safari.webp" alt=""><span><b>New: Safari Finder</b>Pick your animals and find your safari.</span><button type="button" aria-label="Close">×</button></a>
+<a class="sfbal" href="../safari/" id="sfBal"><img src="../assets/img/menu/safari.webp" alt=""><span><b>New: Safari Finder</b>Pick your animals and find your safari.</span><button type="button" aria-label="Close">×</button></a>
 <script>(function(){var b=document.getElementById('sfBal');if(!b)return;try{if(localStorage.getItem('tvSfBal'))return}catch(e){}
 b.querySelector('button').addEventListener('click',function(e){e.preventDefault();e.stopPropagation();b.classList.remove('on');try{localStorage.setItem('tvSfBal','1')}catch(x){}});
 function place(){var c=document.querySelector('.cchat');if(!c){b.classList.remove('on');return}var r=c.getBoundingClientRect(),W=innerWidth;b.style.right=Math.max(12,W-r.right)+'px';
@@ -119,7 +119,7 @@ setTimeout(function(){place();addEventListener('scroll',function(){requestAnimat
 
 def run():
     files = glob.glob(os.path.join(P, '*', 'index.html')) + glob.glob(os.path.join(P, 'trip-styles', '*', 'index.html')) \
-        + glob.glob(os.path.join(P, 'blog', '*', 'index.html')) + glob.glob(os.path.join(P, 'safari-finder', '*', 'index.html'))
+        + glob.glob(os.path.join(P, 'blog', '*', 'index.html')) + glob.glob(os.path.join(P, 'safari', '*', 'index.html'))
     hdr = os.path.join(ROOT, 'tools', 'cruise_build', 'hdr.html')
     if os.path.exists(hdr):
         files.append(hdr)

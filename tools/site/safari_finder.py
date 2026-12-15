@@ -1,7 +1,7 @@
 """Build the Wild Match Safari Finder preview pages.
 
-  preview-site/safari-finder/index.html            the finder, calendar, signature safaris, pricing, FAQ
-  preview-site/safari-finder/<slug>/index.html     one page per signature safari
+  preview-site/safari/index.html            the finder, calendar, signature safaris, pricing, FAQ
+  preview-site/safari/<slug>/index.html     one page per signature safari
   preview-site/assets/safari-data.js               shared data (trips, calendar, price model) used by both
 
 Header and footer are copied from the Kenya & Tanzania guide so the pages always match the site.
@@ -13,7 +13,7 @@ import os, re, json, html
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 P = os.path.join(ROOT, 'preview-site')
-OUT = os.path.join(P, 'safari-finder')
+OUT = os.path.join(P, 'safari')
 DRAFT = False
 IMG = '../assets/img/safari/'
 NAME = 'Wild Match Safari Finder'
@@ -645,9 +645,9 @@ def itinerary(t):
     ld[0]['offers'] = {"@type": "AggregateOffer", "priceCurrency": "USD", "lowPrice": price(t, 'lion')[0], "highPrice": price(t, 'gor')[1]}
     ld.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://travisotravel.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Safari Finder", "item": "https://travisotravel.com/safari-finder/"},
-        {"@type": "ListItem", "position": 3, "name": t['short'], "item": f"https://travisotravel.com/safari-finder/{t['slug']}/"}]})
-    page = head(SEO_TITLE.get(t['id'], t['title']), seo_desc(t), f'safari-finder/{t["slug"]}/', t['hero'] + '-wide.webp', d, ld)
+        {"@type": "ListItem", "position": 2, "name": "Safari Finder", "item": "https://travisotravel.com/safari/"},
+        {"@type": "ListItem", "position": 3, "name": t['short'], "item": f"https://travisotravel.com/safari/{t['slug']}/"}]})
+    page = head(SEO_TITLE.get(t['id'], t['title']), seo_desc(t), f'safari/{t["slug"]}/', t['hero'] + '-wide.webp', d, ld)
     page += f'''
 <section class="hero sf-hero" style="padding:0;background-image:url('{img}{t['hero']}-wide.webp')" role="img" aria-label="{esc(t['alt'])}">
  <div class="in">
@@ -760,7 +760,7 @@ ld = [{"@context": "https://schema.org", "@type": "WebApplication", "name": NAME
        "description": 'Pick the month, the animals and your style, and get sample safari itineraries from Traviso Travel.',
        "provider": {"@type": "TravelAgency", "name": "Traviso Travel", "url": "https://travisotravel.com/"}},
       {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": faq_ld}]
-page = head('Safari Finder: Match Your African Safari by Animal & Month', 'Pick your month, the animals you want to see and your style. The Wild Match Safari Finder matches you with sample safari itineraries, lodges and price ranges.', 'safari-finder/', 'cats-wide.webp', d, ld)
+page = head('Safari Finder: Match Your African Safari by Animal & Month', 'Pick your month, the animals you want to see and your style. The Wild Match Safari Finder matches you with sample safari itineraries, lodges and price ranges.', 'safari/', 'cats-wide.webp', d, ld)
 page += f'''
 <section class="hero sf-hero" style="padding:0;background-image:url('{img}cats-wide.webp')" role="img" aria-label="Leopard resting on an acacia branch">
  <div class="in">

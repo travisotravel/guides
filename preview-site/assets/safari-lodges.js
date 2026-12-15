@@ -46,7 +46,7 @@
       total += ls.length;
       var brief = !S.r && !S.q && S.c === 'All', extra = brief && ls.length > 3 ? ls.length - 3 : 0;
       if (extra) ls = ls.slice(0, 3);
-      var trips = r.trips.length ? '<span class="trips">' + r.trips.map(function (t) { return '<a href="../safari-finder/' + t.s + '/">' + esc(t.n) + ' →</a>'; }).join('') + '</span>' : '';
+      var trips = r.trips.length ? '<span class="trips">' + r.trips.map(function (t) { return '<a href="../safari/' + t.s + '/">' + esc(t.n) + ' →</a>'; }).join('') + '</span>' : '';
       html += '<section class="sl-group" id="' + r.id + '"><div class="sl-gh"><h2><small>' + esc(r.c) + '</small>' + esc(r.n) + '</h2><p>' + esc(r.note) + trips + '</p></div><div class="sl-grid">' + ls.map(card).join('') + '</div>' + (extra ? '<button type="button" class="sl-more" data-r="' + r.id + '">See all ' + (extra + 3) + ' lodges in ' + esc(r.n) + ' →</button>' : '') + '</section>';
     });
     if (!total) html = '<div class="sl-empty">No lodges match those filters. <button type="button" class="sl-ask" data-reset>Clear filters</button></div>';

@@ -142,11 +142,11 @@ def build():
     page += f'''
 <section class="hero sf-hero sl-hero" style="padding:0;background-image:url('{img}ele-wide.webp')" role="img" aria-label="Elephants">
  <div class="in">
-  <div class="crumbs"><a href="../home/">Home</a> › <a href="../safari-finder/">Safari Finder</a> › Safari lodges</div>
+  <div class="crumbs"><a href="../home/">Home</a> › <a href="../safari/">Safari Finder</a> › Safari lodges</div>
   <p class="eyebrow">Wild Match · Safari lodges</p>
   <h1>The lodges worth it,<br> region by region.</h1>
   <p class="lede">Pick where you want to go and see the camps and lodges Ryan books, from The Lion to The Gorilla, with Fora Reserve perks where you see the badge.</p>
-  <div class="btns"><a class="btn solid" href="#lodges">Find my lodge</a><a class="btn" href="../safari-finder/">Not sure where yet? Find my Wild Match</a></div>
+  <div class="btns"><a class="btn solid" href="#lodges">Find my lodge</a><a class="btn" href="../safari/">Not sure where yet? Find my Wild Match</a></div>
  </div>
 </section>
 
