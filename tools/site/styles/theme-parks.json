@@ -215,8 +215,42 @@
   "flicksbygurdaa",
   "sushioutlaw",
   "auroras13",
-  "nandacoco"
+  "nandacoco",
+  "hampter",
+  "amyjoyhumphrie",
+  "aditya1702"
  ],
  "where_first": true,
- "where_button": "See the parks"
+ "where_button": "See the parks",
+ "where_labels": {
+  "Universal Orlando & Epic Universe": "Universal Orlando",
+  "Tokyo Disney Resort & Universal Studios Japan": "Tokyo & Osaka",
+  "Universal Studios Hollywood": "Universal Hollywood"
+ },
+ "where_blurbs": {
+  "Walt Disney World": "Four parks, two water parks and dozens of resorts.",
+  "Universal Orlando": "Epic Universe and Orlando's best thrill rides.",
+  "Disneyland Resort": "Walt's original park, all within walking distance.",
+  "Universal Hollywood": "A working film studio and theme park in LA.",
+  "Disneyland Paris": "A storybook castle, 40 minutes from Paris.",
+  "Tokyo & Osaka": "Tokyo DisneySea, Tokyo Disneyland and Universal Japan."
+ },
+ "hero_collage": [
+  [
+   "photo-1770589514447-aed1a7d06b66",
+   "center"
+  ],
+  [
+   "photo-1759179125042-98534a3d47bf",
+   "85% 30%"
+  ],
+  [
+   "photo-1541000045529-97c5f580457e",
+   "center"
+  ],
+  [
+   "photo-1618945373370-7bde4f8dd9c3",
+   "center"
+  ]
+ ]
 }

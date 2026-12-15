@@ -143,11 +143,28 @@ def page(sp, tpl, G):
 <section id="plan" class="dark">
  <div class="wrap contact">
   <div><p class="eyebrow">Plan with Ryan</p><h2 style="font-size:40px;text-transform:uppercase">{e(sp['cta'])}</h2><p style="color:#d9d4ca;font-size:17px">Tell us your dates, who's traveling and what you have in mind. Ryan will shape the trip, add hotel perks and handle flights, transfers and the details.</p><div class="btns" style="margin-top:18px"><a class="btn gold" href="https://calendar.app.google/tvFMJVp1KqiW3yre7">Book a planning call</a></div>'''
+    if sp.get('hero_collage'):
+        imgs = ''.join(f'<div style="background:url(\'{u(ph, 900)}\') {pos} / cover no-repeat"></div>' for ph, pos in sp['hero_collage'])
+        body = body.replace('<section class="hero" ', '<section class="hero hero-collage" ', 1)
+        k = body.find('>', body.find('<section class="hero')) + 1
+        body = (body[:k] + '<style>.hero-collage{isolation:isolate;background-image:none!important}.hero-collage .hc{position:absolute;inset:0;z-index:-1;display:grid;grid-template-columns:repeat(' + str(len(sp['hero_collage'])) + ',1fr);gap:3px;background:#111}'
+                '@media(max-width:760px){.hero-collage .hc{grid-template-columns:1fr 1fr;grid-auto-rows:1fr}}</style><div class="hc">' + imgs + '</div>' + body[k:])
     if sp.get('where_first'):
         m = re.search(r'\n<section id="where">.*?</section>\n', body, re.S)
         if m:
             w = m.group(0)
             body = body.replace(w, '\n', 1)
+            w = w.replace('<div class="grid3">', '<div class="grid6">', 1)
+            for full, short in sp.get('where_labels', {}).items():
+                w = w.replace('<h3>' + e(full) + '</h3>', '<h3>' + e(short) + '</h3>')
+            for name, blurb in sp.get('where_blurbs', {}).items():
+                w = re.sub(r'(<h3>' + re.escape(e(name)) + r'</h3><p>)[^<]*', lambda m: m.group(1) + e(blurb), w)
+            w = ('<style>.grid6{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}'
+                 '.grid6 .dest{min-height:400px;margin:0}.grid6 .dest .t{margin:10px;padding:14px;height:150px;box-sizing:border-box;width:calc(100% - 20px)}'
+                 '.grid6 .dest h3{font-size:20px;line-height:1.1}'
+                 '.grid6 .dest p{font-size:13px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}'
+                 '@media(max-width:1100px){.grid6{grid-template-columns:repeat(3,minmax(0,1fr))}}'
+                 '@media(max-width:640px){.grid6{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.grid6 .dest{min-height:300px}.grid6 .dest .t{height:128px}.grid6 .dest h3{font-size:18px}}</style>') + w
             k = body.find('</section>') + len('</section>')
             body = body[:k] + w + body[k:]
             body = body.replace('<a class="btn" href="#itineraries">Itineraries</a>', '<a class="btn" href="#where">' + e(sp.get('where_button', 'Where to go')) + '</a>', 1)
