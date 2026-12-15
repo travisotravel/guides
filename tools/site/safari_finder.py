@@ -571,7 +571,7 @@ page += f'''
   <p class="eyebrow">Wild Match · Safari Finder</p>
   <h1>Pick your animals.<br> I’ll find your safari.</h1>
   <p class="lede">Six quick questions. You get sample safaris built around the animals you care about most, with lodges, the best months and an honest price range.</p>
-  <div class="btns"><a class="btn solid" href="#finder">Start the finder</a><a class="btn" href="#signature">Browse signature safaris</a></div>
+  <div class="btns"><a class="btn solid" href="#finder">Find my safari</a><a class="btn" href="#signature">Browse signature safaris</a></div>
  </div>
 </section>
 
