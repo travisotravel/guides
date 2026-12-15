@@ -17,7 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 P = os.path.join(ROOT, 'preview-site')
 SITE = 'https://travisotravel.com'
 SPECIAL = {'home': '/', 'destinations': '/destinations/', 'insider-offers': '/insider-offers/', 'trip-styles': '/trip-styles/', 'blog': '/blog/',
-           'privacy': '/privacy/', 'terms': '/terms/', 'cruises': '/cruises/'}
+           'privacy': '/privacy/', 'terms': '/terms/', 'cruises': '/cruises/', 'safari-finder': '/safari-finder/'}
 SKIP = {'assets', 'home-b', 'cruises', 'map'}
 _PUB = os.path.join(ROOT, 'tools', 'site', 'published.json')
 _ORIG = os.path.join(ROOT, 'tools', 'site', 'guides_original.json')
@@ -67,6 +67,8 @@ def main():
         pages.append('trip-styles')
     if os.path.exists(os.path.join(P, 'blog', 'index.html')):
         pages.append('blog')
+    if os.path.exists(os.path.join(P, 'safari-finder', 'index.html')):
+        pages.append('safari-finder')
     urls = []
     for name in pages:
         html = rewrite(open(os.path.join(P, name, 'index.html')).read(), name)
@@ -83,6 +85,15 @@ def main():
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         open(dst, 'w').write(h)
         urls.append(f'{SITE}/trip-styles/{slug}/')
+    # safari itineraries: preview-site/safari-finder/<slug>/ -> /safari-finder/<slug>/
+    for f in glob.glob(os.path.join(P, 'safari-finder', '*', 'index.html')):
+        slug = os.path.basename(os.path.dirname(f))
+        h = open(f).read().replace('../../', '../').replace('href="../"', 'href="/safari-finder/"').replace('href="../#finder"', 'href="/safari-finder/#finder"')
+        h = rewrite(h, slug)
+        dst = os.path.join(ROOT, 'safari-finder', slug, 'index.html')
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        open(dst, 'w').write(h)
+        urls.append(f'{SITE}/safari-finder/{slug}/')
     # blog posts: preview-site/blog/<slug>/ -> /blog/<slug>/
     for f in glob.glob(os.path.join(P, 'blog', '*', 'index.html')):
         slug = os.path.basename(os.path.dirname(f))

@@ -14,7 +14,7 @@ import os, re, json, html
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 P = os.path.join(ROOT, 'preview-site')
 OUT = os.path.join(P, 'safari-finder')
-DRAFT = True
+DRAFT = False
 IMG = '../assets/img/safari/'
 NAME = 'Wild Match Safari Finder'
 CREDITS = ('Wildlife photos via Unsplash: Jorge Tung, Dmitrii Zhodzishskii, David Clode, Catherine Merlin, Fabrizio Frigeni, Zeke Tucker, '
