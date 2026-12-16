@@ -15,6 +15,7 @@ from html import escape
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_styles import shell  # noqa: E402
 from cruise_regions_content import REGIONS, SEASON, NOTES  # noqa: E402
+from cruise_port_photos import PORTS as PHOTO_PORTS  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 P = lambda *a: os.path.join(ROOT, *a)
@@ -76,6 +77,66 @@ def region_of(r):
         if n > bn:
             best, bn = k, n
     return best if bn >= 2 else None
+
+
+PH = [(re.compile(r'\b(?:' + pat + r')', re.I), name, pid, cr) for pat, name, pid, cr in PHOTO_PORTS]
+USED_CREDITS = set()
+
+
+def photo_of(port):
+    for rx, name, pid, cr in PH:
+        if rx.search(port):
+            return (name, pid, cr) if pid else None
+    return None
+
+
+def img_url(pid, w, h):
+    return f'https://images.unsplash.com/{pid}?auto=format&fit=crop&w={w}&h={h}&q=60'
+
+
+def stop_photos(r):
+    """Photos for the places a sailing visits, in order, embarkation and disembarkation ports last."""
+    st = stops(r)
+    mid, ends, seen = [], [], set()
+    for i, p in enumerate(st):
+        ph = photo_of(p)
+        if not ph or ph[0] in seen:
+            continue
+        seen.add(ph[0])
+        (ends if i in (0, len(st) - 1) else mid).append(ph)
+    return mid + ends
+
+
+def port_strip(r, n=4):
+    phs = stop_photos(r)[:n]
+    if not phs:
+        return ''
+    for _, _, cr in phs:
+        if cr:
+            USED_CREDITS.add(cr)
+    return '<div class="cr-strip">' + ''.join(
+        f'<figure><img loading="lazy" src="{img_url(pid, 240, 160)}" alt="{e(name)}" width="120" height="80"><figcaption>{e(name)}</figcaption></figure>'
+        for name, pid, _ in phs) + '</div>'
+
+
+def port_gallery(rows, n=8):
+    c = collections.Counter()
+    info = {}
+    for r in rows:
+        for ph in stop_photos(r):
+            c[ph[0]] += 1
+            info[ph[0]] = ph
+    top = [k for k, _ in c.most_common(n)]
+    if len(top) < 4:
+        return ''
+    cards = []
+    for k in top:
+        name, pid, cr = info[k]
+        if cr:
+            USED_CREDITS.add(cr)
+        cards.append(f'<div class="cr-port"><img loading="lazy" src="{img_url(pid, 600, 420)}" alt="{e(name)}"><div class="t"><h3>{e(name)}</h3>'
+                     f'<p>On {c[k]:,} sailing{"s" if c[k] != 1 else ""}</p></div></div>')
+    return '<div class="cr-ports">' + ''.join(cards) + '</div>'
 
 
 def low(r):
@@ -141,7 +202,7 @@ def card(r, idx, label=None):
     return (f'<div class="sail nomap" data-k="{e(key)}" data-m="{r[0][:7]}" data-line="{e(line)}"><div>'
             f'<div class="ln">{e(line)} · {e(r[4])}</div><h3>{e(r[5])}</h3>'
             f'<div class="meta">{e(r[1])} · {r[2]} nights · {e(route(r))}</div>'
-            + (f'<div class="meta via">Visiting {e(via)}</div>' if via else '') + lab + badges +
+            + (f'<div class="meta via">Visiting {e(via)}</div>' if via else '') + lab + badges + port_strip(r) +
             f'</div><div class="pr"><span class="meta">from, per person</span><b class="fare">{money(low(r))}</b>'
             f'<span class="meta pn">about {pn} a night</span>'
             f'<a class="btn solid req" href="#plan" data-req="{e(req)}">Request this sailing</a>{ship}</div></div>')
@@ -181,6 +242,13 @@ CSS = '''<style>
 .cr-months{width:100%;border-collapse:collapse;font-size:15px}.cr-months th,.cr-months td{border-bottom:1px solid #EADFC6;padding:12px 10px;text-align:left;vertical-align:top}
 .cr-months th{background:#F9F3E3;font-weight:600}.cr-months a{color:#8A6D2C;font-weight:600}
 .cr-perks{background:#161616;color:#fff;border-radius:8px;padding:20px 24px;margin:26px 0 0}.cr-perks b{color:#E8D5A8}
+.cr-strip{display:flex;gap:8px;margin-top:12px;overflow-x:auto;scrollbar-width:none}.cr-strip::-webkit-scrollbar{display:none}
+.cr-strip figure{margin:0;flex:none;width:120px}.cr-strip img{width:120px;height:80px;object-fit:cover;border-radius:6px;display:block;background:#F2EADC}
+.cr-strip figcaption{font-size:11.5px;color:#5E584F;margin-top:4px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cr-ports{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.cr-port{position:relative;border-radius:8px;overflow:hidden;aspect-ratio:4/3;background:#222}
+.cr-port img{width:100%;height:100%;object-fit:cover;display:block}.cr-port .t{position:absolute;left:0;right:0;bottom:0;padding:40px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.72));color:#fff}
+.cr-port h3{font:400 20px 'Fjalla One','Arial Narrow',sans-serif;letter-spacing:.03em;text-transform:uppercase;margin:0;color:#fff}.cr-port p{margin:2px 0 0;font-size:13px;color:#eee}
+@media(max-width:800px){.cr-ports{grid-template-columns:repeat(2,1fr)}.cr-strip figure{width:96px}.cr-strip img{width:96px;height:66px}}
 .cr-mnav{display:flex;flex-wrap:wrap;gap:8px}.cr-mnav a{border:1px solid #EADFC6;border-radius:20px;padding:8px 14px;text-decoration:none;color:#1C1A17;background:#FFFDF8;font-size:14px}
 .cr-mnav a.on{background:#161616;color:#fff;border-color:#161616}.cr-gone{opacity:.55}
 @media(max-width:800px){.sail.nomap{grid-template-columns:1fr}.cr-stats{grid-template-columns:repeat(2,1fr)}.sail .pr{align-items:flex-start}.cr-months{font-size:13px}.cr-months th,.cr-months td{padding:8px 6px}}
@@ -250,6 +318,8 @@ def assemble(tpl, title, desc, url, hero_img, ld, body, plan_h):
     head = head.replace('</head>', CSS + '</head>')
     foot = plan_section(tpl, plan_h)
     foot = foot.replace('</body>', JS + '\n</body>')
+    if USED_CREDITS:
+        foot = foot.replace('Photos via Unsplash.', 'Photos via Unsplash: ' + e(', '.join(sorted(USED_CREDITS))) + '.', 1)
     return head + nav + body + foot
 
 
@@ -304,6 +374,15 @@ def month_page(gk, m, rows, allrows, idx, tpl, G):
     shown = rows[:80]
     chips = ''.join(f'<button data-line="{e(l)}">{e(l)}</button>' for l in top(collections.Counter(idx['lines'][r[3]] for r in shown), 8))
     months_nav = ''.join(f'<a href="/cruises/{gk}/{slug_m(x)}/"{" class=on" if x == m else ""}>{MN[x - 1]}</a>' for x in R['months'])
+    USED_CREDITS.clear()
+    gallery = port_gallery(rows)
+    gal_sec = f'''<section>
+ <div class="wrap">
+  <div class="sec-h"><div><p class="eyebrow" style="color:var(--gold-d)">Ports of call</p><h2>Where you'll stop in {mn}</h2><p>The places these sailings visit most often.</p></div></div>
+  {gallery}
+ </div>
+</section>
+''' if gallery else ''
     note = NOTES.get(gk, {}).get(m)
     note_html = f'<div class="card" style="margin-top:18px"><p class="eyebrow" style="color:var(--gold-d)">Ryan\'s Notes</p><p>{e(note)}</p></div>' if note else ''
     body = f'''<section class="hero" style="padding:0;min-height:460px;background-image:url('{hero}')">
@@ -330,7 +409,7 @@ def month_page(gk, m, rows, allrows, idx, tpl, G):
   </div>
  </div>
 </section>
-<section class="cream">
+{gal_sec}<section class="cream">
  <div class="wrap">
   <div class="sec-h"><div><p class="eyebrow" style="color:var(--gold-d)">Lowest fare per night</p><h2>Best values in {mn}</h2><p>One sailing per ship, ranked by fare per night. Fares are per person, double occupancy, including taxes and fees, as of <span class="asof">{e(idx["asof"])}</span>.</p></div></div>
   <div class="cr-list">{"".join(card(r, idx, "Best value") for r in best)}</div>
@@ -398,6 +477,15 @@ def hub_page(gk, rows, idx, tpl, G, built):
     emb = top(st['emb'], 6)
     best = picks(rows, 6)
     busiest = max(bym, key=lambda m: len(bym[m]))
+    USED_CREDITS.clear()
+    gallery = port_gallery(rows)
+    gal_sec = (f'''<section class="cream">
+ <div class="wrap">
+  <div class="sec-h"><div><p class="eyebrow" style="color:var(--gold-d)">Ports of call</p><h2>Where you'll stop</h2><p>The places {e(short)} sailings visit most often in {YEAR}.</p></div></div>
+  {gallery}
+ </div>
+</section>
+''' if gallery else '')
     tips = ''.join(f'<div class="card"><h3>{e(a)}</h3><p>{e(b)}</p></div>' for a, b in R['tips'])
     if gk == 'transatlantic':
         spring = sum(len(bym.get(m, [])) for m in (3, 4, 5))
@@ -469,7 +557,7 @@ def hub_page(gk, rows, idx, tpl, G, built):
   {('<div class="cr-mnav" style="margin-top:30px">' + "".join(f'<a href="/cruises/{gk}/{slug_m(x)}/">{MN[x - 1]} {YEAR}</a>' for x in sorted(built)) + '</div>') if built else ''}
  </div>
 </section>
-''' + extra + f'''<section>
+''' + gal_sec + extra + f'''<section>
  <div class="wrap">
   <div class="sec-h"><div><p class="eyebrow" style="color:var(--gold-d)">Planning tips</p><h2>Getting it right</h2></div></div>
   <div class="grid3">{tips}</div>
