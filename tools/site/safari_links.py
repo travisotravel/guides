@@ -72,6 +72,9 @@ def add_links(s):
                f'     <a href="{g("namibia")}"><b>Namibia</b><small>Dunes &amp; desert wildlife</small></a>\n'
                f'    </div></div></li>\n   ')
         s = re.sub(r'(<ul class="nav"[^>]*>.*?<a href="[^"]*cruises/">Cruises</a>.*?</li>\s*)(<li>)', lambda x: x.group(1) + nav + x.group(2), s, count=1, flags=re.S)
+    # home page's pop-up phone menu
+    if 'class="mnav"' in s and 'data-sf="mnav"' not in s:
+        s = re.sub(r'(<nav class="mnav"[^>]*>.*?<a href="[^"]*cruises/">Cruises</a>)', lambda x: x.group(1) + f'<a data-sf="mnav" href="{sf}">Safari</a>', s, count=1, flags=re.S)
     # mobile menu
     if 'data-sf="mm"' not in s:
         s = re.sub(r'(<details class="mm">.*?<a href="[^"]*trip-styles/">Trip Styles</a>)', lambda x: x.group(1) + f'<a data-sf="mm" href="{sf}">Safari</a>', s, count=1, flags=re.S)
