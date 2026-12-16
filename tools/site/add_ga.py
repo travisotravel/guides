@@ -23,7 +23,9 @@ def run(root=ROOT):
             if not f.endswith('.html'): continue
             p = os.path.join(d, f); s = open(p, encoding='utf-8').read(); n += 1
             import re as _re
-            t = _re.sub(r'<!--tvga-->.*?<!--/tvga-->', '', s, flags=_re.S).replace(OLD_TAG, '')
+            t = _re.sub(r'<!--tvga-->.*?<!--/tvga-->', '', s, flags=_re.S)
+            # also clear a block whose closing marker went missing, so the click tracker is never added twice
+            t = t.replace('<!--tvga-->', '').replace('<!--/tvga-->', '').replace(OLD_TAG, '').replace(CLICKS, '')
             if '<head' not in t: continue
             i = t.find('>', t.find('<head')) + 1
             t = t[:i] + TAG + t[i:]
