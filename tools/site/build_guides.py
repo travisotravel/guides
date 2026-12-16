@@ -16,6 +16,15 @@ FAYE = ('https://www.withfaye.com/quote/offer?utm_campaign=RyanAliForaTravel&amp
 e = lambda t: html.escape(str(t), quote=True)
 
 
+
+def region_link(slug):
+    """The guide's cruise-region page when it has one (cruise_regions_content.REGIONS), else the date search."""
+    from cruise_regions_content import REGIONS
+    for gk, R in REGIONS.items():
+        if slug in R['guides']:
+            return f'<a class="more" href="/cruises/{gk}/">{e(R.get("short", R["name"]))} cruises by month →</a>'
+    return '<a class="more" href="/cruises/#dates">See all sailings →</a>'
+
 def u(photo, w):
     pid = photo['id'] if isinstance(photo, dict) else photo
     pid = pid.split('?')[0].replace('https://images.unsplash.com/', '')
@@ -66,7 +75,7 @@ def cruises(spec, idx, rows):
     name = spec['name']
     return f'''<section id="cruises">
  <div class="wrap">
-  <div class="sec-h"><div><p class="eyebrow" style="color:var(--gold-d)">Prefer to arrive by sea?</p><h2>Cruises that call at {e(spec.get('cruise_name', name))}</h2><p>{e(spec.get('cruise_intro', ''))} A few 2027 options with live Fora fares from the Traviso cruise finder ({len(hits):,} sailing{'' if len(hits) == 1 else 's'} in 2027). Fares are per person, double occupancy, including taxes and fees, as of {e(idx['asof'])}.</p></div><a class="more" href="/cruises/#dates">See all sailings →</a></div>
+  <div class="sec-h"><div><p class="eyebrow" style="color:var(--gold-d)">Prefer to arrive by sea?</p><h2>Cruises that call at {e(spec.get('cruise_name', name))}</h2><p>{e(spec.get('cruise_intro', ''))} A few 2027 options with live Fora fares from the Traviso cruise finder ({len(hits):,} sailing{'' if len(hits) == 1 else 's'} in 2027). Fares are per person, double occupancy, including taxes and fees, as of {e(idx['asof'])}.</p></div>{region_link(spec['slug'])}</div>
   <div style="display:flex;flex-direction:column;gap:12px">
 {chr(10).join(out)}
   </div>

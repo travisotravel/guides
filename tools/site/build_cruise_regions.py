@@ -585,6 +585,51 @@ def write(rel, html):
     open(out, 'w').write(html)
 
 
+def link_guides():
+    """Point each matching destination guide's cruise section at its region page (preview source; build_launch publishes it)."""
+    done = {}
+    for gk, R in REGIONS.items():
+        for slug in R['guides']:
+            done.setdefault(slug, (gk, R.get('short', R['name'])))
+    n = 0
+    for slug, (gk, short) in done.items():
+        f = P('preview-site', slug, 'index.html')
+        if not os.path.exists(f):
+            continue
+        h = open(f).read()
+        new = re.sub(r'<a class="more" href="[^"]*">(?:See all sailings|[^<]* cruises by month) →</a>',
+                     f'<a class="more" href="/cruises/{gk}/">{e(short)} cruises by month →</a>', h, count=1)
+        if new != h:
+            open(f, 'w').write(new)
+            n += 1
+    return n
+
+
+def cruise_page_tiles(by, idx, G):
+    """Write the "Cruise by region" tiles into the Cruises page intro (tools/cruise_build/cruise_intro.html)."""
+    tiles = []
+    for gk, R in REGIONS.items():
+        rows = by.get(gk, [])
+        if not rows:
+            continue
+        short = R.get('short', R['name'])
+        img = G[R['hero']]['i'].replace('w=640', 'w=900')
+        tiles.append(f'<a class="tvst" href="/cruises/{gk}/" style="background-image:url(\'{img}\')"><div class="t"><h3>{e(short)}</h3>'
+                     f'<p>From {money(min(low(r) for r in rows))} per person</p><span>{len(rows):,} sailings in {YEAR}</span></div></a>')
+    block = ('<!--REGIONS--><section class="tvsec cream" aria-label="Cruises by region"><div class="tw">'
+             '<div class="tvhead"><div><p class="tv-k">Where to sail</p><h2>Cruises by region and month</h2>'
+             '<p>The best months, live fares and the ports you\'ll visit, region by region.</p></div></div>'
+             f'<div class="tvstyles">{"".join(tiles)}</div></div></section><!--/REGIONS-->')
+    f = P('tools', 'cruise_build', 'cruise_intro.html')
+    h = open(f).read()
+    if '<!--REGIONS-->' in h:
+        h = re.sub(r'<!--REGIONS-->.*?<!--/REGIONS-->', lambda m: block, h, flags=re.S)
+    else:
+        anchor = '<section class="tvsec cream" aria-label="Sailings with perks">'
+        h = h.replace(anchor, block + '\n\n' + anchor, 1)
+    open(f, 'w').write(h)
+
+
 def main():
     tpl = open(P('blog', 'madeira-vs-azores', 'index.html')).read()
     G = {g['s']: g for g in json.load(open(P('preview-site', 'assets', 'map', 'guides.json')))}
@@ -604,6 +649,10 @@ def main():
         n += 1
         print(f'{gk}: {len(rows)} sailings, hub + {len(built)} month pages')
     print(n, 'pages', '(live)' if LIVE else '(preview, noindex)')
+    if LIVE:
+        print(link_guides(), 'destination guides linked')
+        cruise_page_tiles(by, idx, G)
+        print('Cruises page tiles updated: now run tools/cruise_build/build_cruise_live.py, then tools/site/build_launch.py')
 
 
 if __name__ == '__main__':
