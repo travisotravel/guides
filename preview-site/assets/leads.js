@@ -49,14 +49,14 @@
       [['I review your request', 'and come back with ideas, options and honest advice.'], ['I design it and secure the perks', 'hotels, cruises, flights, transfers and private touring, with partner perks wherever they are available.'], ['You travel, I handle the details', 'one itinerary, one point of contact, and help before, during and after your trip.']].map(function (s, i) {
         return '<tr><td valign="top" style="width:28px;padding:0 0 10px;font-family:' + SERIF + ';font-size:18px;color:#b8925a">' + (i + 1) + '</td><td style="padding:0 0 10px"><b>' + s[0] + '</b>, ' + s[1] + '</td></tr>';
       }).join('') + '</table>');
-    h += '<tr><td style="padding:22px 32px 0"><div style="background:#faf6ec;border:1px solid ' + LINE + ';border-radius:8px;padding:16px 18px"><div style="font-family:' + F + ';font-size:11px;letter-spacing:.16em;color:' + GOLD + ';text-transform:uppercase;margin:0 0 6px">Traviso new client offer</div>' +
+    if (o.offerBox !== false) h += '<tr><td style="padding:22px 32px 0"><div style="background:#faf6ec;border:1px solid ' + LINE + ';border-radius:8px;padding:16px 18px"><div style="font-family:' + F + ';font-size:11px;letter-spacing:.16em;color:' + GOLD + ';text-transform:uppercase;margin:0 0 6px">Traviso new client offer</div>' +
       '<div style="font-family:' + F + ';font-size:14px;line-height:1.55;color:' + INK + '">' + (o.offer || OFFER_TRIP) + '</div></div></td></tr>';
-    h += '<tr><td style="padding:22px 32px 0">' + P('Want to talk it through sooner? Grab a time on my calendar, or just reply to this email.') + btn(CAL, 'Book a call with Ryan') + '</td></tr>';
-    var links = (o.links || []).concat([['This week\u2019s Insider Offers', u('/insider-offers/')], ['Become a client and get your own booking portal', INTAKE]]);
+    if (o.cta !== false) h += '<tr><td style="padding:22px 32px 0">' + P('Want to talk it through sooner? Grab a time on my calendar, or just reply to this email.') + btn(CAL, 'Book a call with Ryan') + '</td></tr>';
+    var links = o.linksOnly ? o.links : (o.links || []).concat([['This week\u2019s Insider Offers', u('/insider-offers/')], ['Become a client and get your own booking portal', INTAKE]]);
     h += sec('While you wait', links.map(function (l) { return '<div style="margin:0 0 8px;font-family:' + F + ';font-size:14px"><a href="' + l[1] + '" style="color:' + GOLD + ';font-weight:bold;text-decoration:none">' + l[0] + ' &rarr;</a></div>'; }).join(''));
     if (o.optIn) h += '<tr><td style="padding:10px 32px 0">' + P('You\u2019re also on the Traviso Insider List, so the best hotel and cruise offers will land in your inbox.') + '</td></tr>';
     h += '<tr><td style="padding:22px 32px 26px;font-family:' + F + ';font-size:14px;line-height:1.55;color:' + INK + '">Best,<br><b>Ryan Ali</b><br>Chief Vacation Officer, Traviso Travel<br><a href="mailto:Ryan.Ali@fora.travel" style="color:' + GOLD + '">Ryan.Ali@fora.travel</a> &middot; <a href="' + BOOK + '" style="color:' + GOLD + '">go.travisotravel.com/book</a> &middot; <a href="https://www.instagram.com/travisotravel/" style="color:' + GOLD + '">@travisotravel</a></td></tr>' +
-      '<tr><td style="background:' + INK + ';padding:16px 32px;font-family:' + F + ';font-size:11px;line-height:1.6;color:#bdb6aa">Traviso Travel LLC &middot; Affiliated with Fora Travel &middot; IATA #33520476 &middot; Jacksonville, Florida.' + (o.fine ? ' ' + o.fine : '') + ' You are receiving this because you sent a request on travisotravel.com.</td></tr>' +
+      '<tr><td style="background:' + INK + ';padding:16px 32px;font-family:' + F + ';font-size:11px;line-height:1.6;color:#bdb6aa">Traviso Travel LLC &middot; Affiliated with Fora Travel &middot; IATA #33520476 &middot; Jacksonville, Florida.' + (o.fine ? ' ' + o.fine : '') + ' You are receiving this because you sent ' + (o.why || 'a request') + ' on travisotravel.com.</td></tr>' +
       '</table></td></tr></table>';
     return h;
   }
@@ -69,6 +69,13 @@
     var recap = fields.filter(function (f) { return ['Name', 'Email', 'Insider List'].indexOf(f[0]) < 0; })
       .map(function (f) { return [REN[f[0]] || f[0], f[0] === 'Destination' ? get('Destination') : f[1]]; });
     var k = String(kind).toLowerCase();
+    if (k.indexOf('partner offer') >= 0) {
+      var who = get('Property or ship') || get('Company') || 'your offer';
+      return { subject: 'We received your offer: ' + who, html: emailHtml({ label: 'Partner offer', first: first, recap: recap, recapTitle: 'The offer you submitted', next: false, offerBox: false, cta: false, why: 'an offer',
+        intro: P('Thank you for sharing an offer for ' + esc(who) + ' with Traviso! I review every partner offer before it goes live, and I\u2019ll let you know as soon as it\u2019s on the Insider Offers page.') +
+          P('If anything changes before then (dates, terms or availability), just reply to this email.'),
+        linksOnly: true, links: [['See the Insider Offers page', u('/insider-offers/')], ['Submit another offer', 'https://travisotravel.com/partner-offers/']] }) };
+    }
     if (k.indexOf('cruise') >= 0) {
       var ship = get('Ship') || get('Cruise line') || 'your cruise';
       return { subject: 'Your cruise request with Traviso: ' + ship, html: emailHtml({ label: 'Cruise request', first: first, optIn: optIn, offer: OFFER_CRUISE, recap: recap,
@@ -110,6 +117,7 @@
         body: JSON.stringify({ service_id: EJ.serviceId, template_id: tpl, user_id: EJ.publicKey, template_params: params })
       }).then(function (r) { if (!r.ok) throw new Error('send'); });
     };
+    if (extra && extra.partner_json) p.details_html += '<div style="margin:14px 0 0;padding:10px 12px;background:#f4f1ea;border-radius:6px;font-family:Menlo,Consolas,monospace;font-size:11px;color:#55524c;word-break:break-all">PARTNER_OFFER_JSON ' + esc(extra.partner_json) + ' END_PARTNER_OFFER_JSON</div><p style="font-family:Arial,sans-serif;font-size:12px;color:#8a6d2c;margin:8px 0 0">Claude adds this to your Insider Offers sheet as a Preview row and sends you the preview link.</p>';
     var isSignup = kind === 'Insider List signup';
     var reply = isSignup ? null : replyFor(kind, name, fields, extra && extra.optIn);
     if (reply) p.details_html += '<p style="font-family:Arial,sans-serif;font-size:12px;color:#8a6d2c;margin:10px 0 0">An automatic confirmation with next steps and your Insider Offers was sent to ' + esc(email) + '.</p>';
