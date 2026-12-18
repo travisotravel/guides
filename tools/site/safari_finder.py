@@ -504,7 +504,7 @@ def foot(depth, scripts=''):
 <script src="{up}assets/safari-finder.js?v=3"></script>
 {scripts}
 <script src="{up}assets/theme-b.js?v=6"></script>
-<script src="{up}assets/leads.js?v=3" defer></script>
+<script src="{up}assets/leads.js?v=4" defer></script>
 </body>
 </html>
 '''

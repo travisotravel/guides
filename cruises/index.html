@@ -6,17 +6,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="/preview-site/assets/img/icon.png">
 <meta name="description" content="Search 50,000+ sailings on 27 cruise lines by date, port, price and offers, plus deck plans and ship guides. Fora fares and perks when you book with Ryan.">
-<link rel="canonical" href="https://travisotravel.com/cruises/">
+<link rel="canonical" href="https://guides.travisotravel.com/cruises/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Cruise Search by Date, Ship Guides &amp; Deck Plans | Traviso">
 <meta property="og:description" content="Search 50,000+ sailings on 27 cruise lines by date, port, price and offers, plus deck plans and ship guides. Fora fares and perks when you book with Ryan.">
-<meta property="og:url" content="https://travisotravel.com/cruises/">
-<meta property="og:image" content="https://travisotravel.com/assets/img/ship-53fe38.webp">
+<meta property="og:url" content="https://guides.travisotravel.com/cruises/">
+<meta property="og:image" content="https://guides.travisotravel.com/assets/img/ship-53fe38.webp">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TravelAgency", "@id": "https://travisotravel.com/#agency", "name": "Traviso Travel", "url": "https://travisotravel.com/", "founder": {"@type": "Person", "name": "Ryan Ali", "jobTitle": "Chief Vacation Officer"}, "address": {"@type": "PostalAddress", "addressLocality": "Jacksonville", "addressRegion": "FL", "addressCountry": "US"}, "parentOrganization": {"@type": "Organization", "name": "Fora Travel", "url": "https://www.foratravel.com/"}}, {"@type": "WebPage", "url": "https://travisotravel.com/cruises/", "name": "Cruise Search by Date, Ship Guides & Deck Plans | Traviso", "publisher": {"@id": "https://travisotravel.com/#agency"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TravelAgency", "@id": "https://travisotravel.com/#agency", "name": "Traviso Travel", "url": "https://travisotravel.com/", "founder": {"@type": "Person", "name": "Ryan Ali", "jobTitle": "Chief Vacation Officer"}, "address": {"@type": "PostalAddress", "addressLocality": "Jacksonville", "addressRegion": "FL", "addressCountry": "US"}, "parentOrganization": {"@type": "Organization", "name": "Fora Travel", "url": "https://www.foratravel.com/"}}, {"@type": "WebPage", "url": "https://guides.travisotravel.com/cruises/", "name": "Cruise Search by Date, Ship Guides & Deck Plans | Traviso", "publisher": {"@id": "https://travisotravel.com/#agency"}}]}</script>
 <link rel="stylesheet" href="/assets/mobile.css?v=1">
 <link rel="stylesheet" href="/preview-site/assets/theme-b.css?v=11">
 <script src="/assets/app.js"></script>
+<script src="/preview-site/assets/leads.js?v=4" defer></script>
 </head>
 <body>
 <template id="dc-tpl">
@@ -804,7 +805,7 @@ class Component extends DCLogic {
     const st = this.state;
     const payload = { n: st.qName.trim(), d: new Date().toISOString().slice(0, 10), s: st.cmp.map((c) => [c.r[0].slice(0, 7), c.key]) };
     const b64 = btoa(unescape(encodeURIComponent(JSON.stringify(payload)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
-    return 'https://travisotravel.com/cruises/quote/?q=' + b64;
+    return 'https://guides.travisotravel.com/cruises/quote/?q=' + b64;
   }
   sendQuote(money, offersOf) {
     const st = this.state, em = st.qEmail.trim(), nm = st.qName.trim();
@@ -826,8 +827,16 @@ class Component extends DCLogic {
       body: JSON.stringify({ service_id: EJ.serviceId, template_id: tpl, user_id: EJ.publicKey, template_params: params }) }).then((r) => { if (!r.ok) throw new Error('send'); });
     this.setState({ qSending: true, qErr: '' });
     Promise.all([
-      send(EJ.clientTemplate, Object.assign({}, common, { to_email: em, to_name: nm, sailings_rows: clientRows })),
-      send(EJ.ryanTemplate, Object.assign({}, common, { lead_name: nm || '(no name)', lead_email: em, requested_at: now.toLocaleString('en-US', { timeZone: 'America/New_York', dateStyle: 'medium', timeStyle: 'short' }) + ' ET', sailings_cards: ryanCards, subject_line: 'New cruise quote request: ' + (nm || em) + ' (' + em + ')', lead_label: 'CRUISE QUOTE', headline: (nm || 'A client') + ' wants a quote on ' + st.cmp.length + ' ' + (st.cmp.length === 1 ? 'sailing' : 'sailings'), details_html: '<p style="font-family:Arial,sans-serif;font-size:14px;margin:0 0 12px"><a href="' + url + '">View the exact quote they received &rarr;</a></p>' + ryanCards, footer_note: 'Fares as of ' + (st.idx ? st.idx.asof : '') + '.' })),
+      send(EJ.clientTemplate, Object.assign({}, common, { to_email: em, to_name: nm, sailings_rows: clientRows,
+        subject_line: 'Your Traviso cruise quote: ' + st.cmp.length + ' ' + (st.cmp.length === 1 ? 'sailing' : 'sailings') + ' compared',
+        email_html: window.TravisoLeads && window.TravisoLeads.emailHtml ? window.TravisoLeads.emailHtml({ label: 'Cruise quote', first: nm || 'there', next: false, offer: window.TravisoLeads.OFFER_CRUISE,
+          intro: '<p style="margin:0 0 14px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.6;color:#1d1d1b">Thanks for comparing cruises with Traviso! Your quote for the ' + st.cmp.length + ' ' + (st.cmp.length === 1 ? 'sailing' : 'sailings') + ' you picked is ready, side by side with current Fora fares, offers and full itineraries.</p>' +
+            '<a href="' + url + '" style="display:inline-block;background:#1d1d1b;color:#ffffff;text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-size:13px;letter-spacing:.12em;text-transform:uppercase;padding:13px 24px;border-radius:30px">View &amp; download your quote (PDF)</a>',
+          block: '<div style="font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:.16em;color:#8a6d2c;text-transform:uppercase;margin:18px 0 6px">Your sailings</div><table role="presentation" width="100%" cellpadding="0" cellspacing="0">' + clientRows + '</table>' +
+            '<p style="margin:14px 0 0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.6;color:#1d1d1b">Fares and cabins move fast, so reply to this email or grab a time on my calendar and I\u2019ll confirm live availability and add my perks.</p>',
+          links: [['Compare more sailings', 'https://travisotravel.com/cruises/?utm_source=traviso&utm_medium=email&utm_campaign=cruise_quote']],
+          fine: 'Fares are per person, double occupancy, incl. taxes and fees, as of ' + (st.idx ? st.idx.asof : '') + ', and not guaranteed until booked.' }) : '' })),
+      send(EJ.ryanTemplate, Object.assign({}, common, { lead_name: nm || '(no name)', lead_email: em, requested_at: now.toLocaleString('en-US', { timeZone: 'America/New_York', dateStyle: 'medium', timeStyle: 'short' }) + ' ET', sailings_cards: ryanCards, subject_line: 'Website lead \u00b7 cruise quote: ' + (nm || em) + ' (' + em + ')', lead_label: 'CRUISE QUOTE', headline: (nm || 'A client') + ' wants a quote on ' + st.cmp.length + ' ' + (st.cmp.length === 1 ? 'sailing' : 'sailings'), details_html: '<p style="font-family:Arial,sans-serif;font-size:14px;margin:0 0 12px"><a href="' + url + '">View the exact quote they received &rarr;</a></p>' + ryanCards, footer_note: 'Fares as of ' + (st.idx ? st.idx.asof : '') + '.' })),
     ]).then(() => { if (typeof window.gtag === 'function') window.gtag('event', 'generate_lead', { lead_type: 'cruise quote', sailings: st.cmp.length }); this.setState({ qSending: false, qSent: em }); })
       .catch(() => this.setState({ qSending: false, qErr: 'Sorry, that did not send. Please try again, or tap "Email Ryan about these sailings" below.' }));
   }

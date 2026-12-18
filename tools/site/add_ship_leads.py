@@ -57,7 +57,7 @@ def run(root=ROOT, prefix=''):
             at = m if m > 0 else s.find('<footer')
             s = s[:at] + b + '\n' + s[at:]
             if 'assets/leads.js' not in s:
-                s = s.replace('</body>', '<script src="/preview-site/assets/leads.js?v=3" defer></script></body>', 1)
+                s = s.replace('</body>', '<script src="/preview-site/assets/leads.js?v=4" defer></script></body>', 1)
             open(p, 'w', encoding='utf-8').write(s); done += 1
     print('quote form on', done, 'ship and fleet pages')
 
