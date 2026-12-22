@@ -17,7 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 P = os.path.join(ROOT, 'preview-site')
 SITE = 'https://travisotravel.com'
 SPECIAL = {'home': '/', 'destinations': '/destinations/', 'insider-offers': '/insider-offers/', 'trip-styles': '/trip-styles/', 'blog': '/blog/',
-           'privacy': '/privacy/', 'terms': '/terms/', 'cruises': '/cruises/', 'safari': '/safari/'}
+           'privacy': '/privacy/', 'terms': '/terms/', 'faq': '/faq/', 'cruises': '/cruises/', 'safari': '/safari/'}
 SKIP = {'assets', 'home-b', 'cruises', 'map'}
 _PUB = os.path.join(ROOT, 'tools', 'site', 'published.json')
 _ORIG = os.path.join(ROOT, 'tools', 'site', 'guides_original.json')
@@ -62,7 +62,7 @@ def out_path(name):
 
 
 def main():
-    pages = ['home', 'destinations', 'insider-offers', 'privacy', 'terms'] + GUIDES
+    pages = ['home', 'destinations', 'insider-offers', 'privacy', 'terms', 'faq'] + GUIDES
     if os.path.exists(os.path.join(P, 'trip-styles', 'index.html')):
         pages.append('trip-styles')
     if os.path.exists(os.path.join(P, 'blog', 'index.html')):

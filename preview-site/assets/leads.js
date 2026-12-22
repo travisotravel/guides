@@ -165,7 +165,7 @@
     wire(document.getElementById('planForm'), function (f) {
       var chk = f.querySelector('.chk input[type=checkbox]');
       return { kind: 'trip request', name: byId('fName'), email: byId('fEmail'), optIn: chk && chk.checked,
-        fields: [['Name', byId('fName')], ['Email', byId('fEmail')], ['Phone', byId('fPhone')], ['Budget pp', byId('fBudget')], ['Their trip', byId('fTrip')], ['Insider List', chk && chk.checked ? 'Yes, opted in' : 'No']] };
+        fields: [['Name', byId('fName')], ['Email', byId('fEmail')], ['Phone', byId('fPhone')], ['Where', byId('qWhere')], ['When', byId('qWhen')], ['Budget pp', byId('fBudget')], ['Their trip', byId('fTrip')], ['Insider List', chk && chk.checked ? 'Yes, opted in' : 'No']] };
     }, function (f) { f.style.display = 'none'; var t = document.getElementById('thanks'); if (t) t.style.display = 'block'; });
     // Home: Insider List
     wire(document.getElementById('ilForm'), function () {
