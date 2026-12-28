@@ -9,7 +9,7 @@
 <link rel="canonical" href="https://travisotravel.com/wave/">
 <meta property="og:title" content="Wave Season Cruise Deals 2027 | Traviso Travel">
 <meta property="og:description" content="74 wave season cruise deals from 42 cruise lines: savings, onboard credit, free upgrades and more on ocean, river, expedition and yacht cruises. Book with Traviso Travel.">
-<meta property="og:image" content="https://travisotravel.com/preview-site/wave/img/antarctica21-01.webp">
+<meta property="og:image" content="https://travisotravel.com/preview-site/assets/wave/antarctica21-01.webp">
 <meta property="og:url" content="https://travisotravel.com/wave/">
 <link rel="stylesheet" href="../assets/site.css?v=6">
 <link rel="stylesheet" href="../assets/theme-b.css?v=12">
@@ -209,7 +209,7 @@ function when(x){
 }
 function card(x){
  var badge=x.days<=14?'<span class="end">'+(x.days===0?'Ends today':x.days===1?'Ends tomorrow':'Ends in '+x.days+' days')+'</span>':'';
- return '<article class="dc" id="'+x.id+'"><div class="ph">'+(x.pic?'<img src="/preview-site/wave/img/'+x.pic+'" alt="'+e(x.line)+'" loading="lazy" width="800" height="500">':'')+'<span class="tag">'+e(x.kind)+'</span>'+badge+'</div>'+
+ return '<article class="dc" id="'+x.id+'"><div class="ph">'+(x.pic?'<img src="/preview-site/assets/wave/'+x.pic+'" alt="'+e(x.line)+'" loading="lazy" width="800" height="500">':'')+'<span class="tag">'+e(x.kind)+'</span>'+badge+'</div>'+
   '<div class="bd"><p class="ln">'+e(x.line)+'</p><h3>'+e(x.title)+'</h3><ul>'+x.points.map(function(p){return '<li>'+e(p)+'</li>';}).join('')+'</ul>'+
   '<p class="when">'+when(x)+'</p><div class="ac"><button class="btn" type="button" data-get="'+x.id+'">Get this deal</button>'+
   (x.guide?'<a class="g" href="https://guides.travisotravel.com/'+x.guide+'/">'+e(x.line)+' ship guide →</a>':'')+'</div></div></article>';

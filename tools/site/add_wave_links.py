@@ -12,7 +12,7 @@ MM = '<a href="/wave/" data-wv>Wave Season deals</a>'
 
 BANNER = ('<!--wvb--><section style="padding:28px 22px;background:#FDFBF6"><a href="/wave/" style="display:flex;max-width:1180px;margin:0 auto;'
           'background:#161616;color:#fff;border-radius:18px;overflow:hidden;text-decoration:none;flex-wrap:wrap">'
-          '<img src="/preview-site/wave/img/silversea-18.webp" alt="" loading="lazy" width="800" height="500" style="flex:1 1 300px;max-width:100%;min-height:210px;width:340px;object-fit:cover">'
+          '<img src="/preview-site/assets/wave/silversea-18.webp" alt="" loading="lazy" width="800" height="500" style="flex:1 1 300px;max-width:100%;min-height:210px;width:340px;object-fit:cover">'
           '<span style="flex:2 1 320px;padding:30px 32px;display:flex;flex-direction:column;justify-content:center;gap:10px">'
           '<span style="font:400 13px \'Fjalla One\',Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#C9A24D">Wave Season 2027</span>'
           '<span style="font:400 clamp(26px,3.4vw,38px)/1.1 \'Fjalla One\',Arial,sans-serif;text-transform:uppercase;letter-spacing:.03em">Cruise deals from 42 lines</span>'
