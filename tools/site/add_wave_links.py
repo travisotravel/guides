@@ -19,6 +19,7 @@ BANNER = ('<!--wvb--><section style="padding:28px 22px;background:#FDFBF6"><a hr
           '<span style="color:#D9D1BF;font-size:16px;line-height:1.55">Savings, onboard credit, free upgrades and more on ocean, river, expedition and yacht cruises. Many end soon.</span>'
           '<span style="align-self:flex-start;margin-top:6px;font:400 14px \'Fjalla One\',Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:#fff;color:#161616;border-radius:999px;padding:13px 24px">See the deals</span>'
           '</span></a></section><!--/wvb-->')
+HERO = '<a class="nh-btn o" href="/wave/" data-wv>See cruise deals</a>'
 SPOTS = ['<section class="nh-light" id="ships">', '<div class="obar">', '<section class="tvsec" aria-label="Cruise styles">']
 
 
@@ -30,6 +31,9 @@ def fix(s):
                 s = s.replace(sp, BANNER + sp, 1)
                 break
     s = re.sub(r'(<p class="nh-deals">Just want the deals\? <a href=")[^"]*(">)[^<]*(</a>)', r'\1/wave/\2See all Wave Season deals\3' if ON else r'\1/insider-offers/?type=cruises\2See them all\3', s)
+    s = s.replace(HERO, '')
+    if ON:
+        s = s.replace('<a class="nh-btn w" href="#plan">Plan my trip</a>', '<a class="nh-btn w" href="#plan">Plan my trip</a>' + HERO, 1)
     n = re.sub(r'<div class="promo">.*?</div>', BAR if ON else OLD_BAR, s, count=1, flags=re.S)
     n = re.sub(r'<a href="[^"]*wave/"(?: data-wv)?><b>Wave Season deals</b><small>[^<]*</small></a>\n     ', '', n)
     n = n.replace(MM, '')
